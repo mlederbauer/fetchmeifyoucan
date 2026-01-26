@@ -31,4 +31,5 @@ HUGGINGFACE_TOKEN = os.getenv("HUGGINGFACE_TOKEN")
 HUGGINGFACE_MODEL = os.getenv("HUGGINGFACE_MODEL", "meta-llama/Llama-3.2-3B-Instruct")
 
 # Todoist Configuration
+# Get your API token from: https://todoist.com/app/settings/integrations
 TODOIST_API_TOKEN = os.getenv("TODOIST_API_TOKEN")
