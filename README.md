@@ -1,6 +1,6 @@
 # fetchmeifyoucan
 
-A modular RSS feed aggregator that uses AI to filter articles based on your interests and sends personalized email digests.
+A modular RSS feed aggregator that uses AI to filter articles based on your interests and creates Todoist tasks for reading.
 
 ## Features
 
@@ -8,10 +8,10 @@ A modular RSS feed aggregator that uses AI to filter articles based on your inte
 - 🤖 AI-powered filtering using LLM APIs:
   - OpenAI-compatible APIs (OpenAI, DeepSeek, Gemini)
   - Hugging Face Inference API (free tier with 300 requests/hour)
-- ✉️ HTML email digest with relevant articles
+- ✅ Creates Todoist tasks with "Reading" label for relevant articles
 - 🔒 Secure configuration using `python-dotenv`
 - 📋 Structured JSON responses validated with Pydantic
-- ⏰ Weekly scheduling with timestamp tracking (sends only new articles since last run)
+- ⏰ Weekly scheduling with timestamp tracking (creates tasks only for new articles since last run)
 
 ## Project Structure
 
@@ -20,7 +20,7 @@ fetchmeifyoucan/
 ├── config.py              # Configuration for RSS feeds, user interests, API keys
 ├── fetcher.py             # RSS feed fetching using feedparser
 ├── llm_client.py          # LLM integration with OpenAI API (supports custom base_url)
-├── mailer.py              # Email digest sender using smtplib
+├── todoist_client.py      # Todoist API integration for task creation
 ├── main.py                # Main orchestration script
 ├── timestamp_tracker.py   # Timestamp tracking for weekly scheduling
 ├── requirements.txt       # Python dependencies
@@ -45,7 +45,7 @@ uv sync
 3. Configure environment variables:
 ```bash
 cp .env.example .env
-# Edit .env with your API keys and email configuration
+# Edit .env with your API keys and Todoist token
 ```
 
 ## Configuration
@@ -77,14 +77,11 @@ Set `LLM_PROVIDER=huggingface` and configure:
 - **HUGGINGFACE_MODEL**: Model name (e.g., `meta-llama/Llama-3.2-3B-Instruct`)
   - Available models: https://huggingface.co/models?pipeline_tag=text-generation&sort=trending
 
-#### Email Configuration
+#### Todoist Configuration
 
-- **SMTP_SERVER**: SMTP server address (e.g., `smtp.gmail.com`)
-- **SMTP_PORT**: SMTP port (usually `587` for TLS)
-- **SMTP_USERNAME**: Your email username
-- **SMTP_PASSWORD**: Your email password (use app password for Gmail)
-- **EMAIL_FROM**: Sender email address
-- **EMAIL_TO**: Recipient email address
+- **TODOIST_API_TOKEN**: Your Todoist API token
+  - Get it from: https://todoist.com/app/settings/integrations
+  - Click on "Developer" tab and copy your API token
 
 ### Customize RSS Feeds and Interests
 
@@ -114,15 +111,15 @@ uv run main.py
 ```
 
 The script will:
-1. Check when the last email was sent (stored in `last_run.json`)
+1. Check when the last run was (stored in `last_run.json`)
 2. Fetch articles from configured RSS feeds published since the last run
 3. Use AI to filter articles based on your interests
-4. Generate and send an HTML email digest with relevant articles
+4. Create Todoist tasks with "Reading" label for relevant articles (due date: today)
 5. Save the current timestamp for the next run
 
 ### Automated Weekly Scheduling
 
-You have two options for automating weekly email digests:
+You have two options for automating weekly task creation:
 
 #### Option 1: GitHub Actions (Recommended)
 
@@ -135,12 +132,7 @@ The repository includes a GitHub Actions workflow that runs automatically every 
    - `LLM_API_KEY`: Your LLM API key
    - `LLM_BASE_URL`: LLM API base URL (e.g., `https://api.openai.com/v1`)
    - `LLM_MODEL`: Model name (e.g., `gpt-3.5-turbo`)
-   - `SMTP_SERVER`: SMTP server address (e.g., `smtp.gmail.com`)
-   - `SMTP_PORT`: SMTP port (e.g., `587`)
-   - `SMTP_USERNAME`: Your email username
-   - `SMTP_PASSWORD`: Your email password
-   - `EMAIL_FROM`: Sender email address
-   - `EMAIL_TO`: Recipient email address
+   - `TODOIST_API_TOKEN`: Your Todoist API token
 
 3. The workflow will run automatically every Monday, or you can trigger it manually from the Actions tab
 
@@ -181,8 +173,8 @@ Set up a cron job on your own server or computer.
 2. **Fetching**: `fetcher.py` uses `feedparser` to retrieve articles from RSS feeds, filtering for articles published since the last run
 3. **Filtering**: `llm_client.py` sends article title and abstract to the LLM with a system prompt that filters based on user interests
 4. **Response Validation**: LLM returns JSON response `{"relevant": bool, "summary": str}` validated with Pydantic
-5. **Email Digest**: `mailer.py` aggregates relevant articles and sends an HTML email using `smtplib`
-6. **Update Timestamp**: After successful email send, the current timestamp is saved for the next run
+5. **Todoist Task Creation**: `todoist_client.py` creates tasks in Todoist with "Reading" label, article summary in description, and due date set to "today"
+6. **Update Timestamp**: After successful task creation, the current timestamp is saved for the next run
 
 ## LLM Response Format
 
@@ -201,10 +193,10 @@ This is validated using Pydantic's `ArticleRelevance` model.
 
 ```
 ============================================================
-RSS Feed Aggregator with LLM Filtering
+RSS Feed Aggregator with LLM Filtering and Todoist
 ============================================================
 
-Last email sent: 2026-01-19 09:00:00
+Last run: 2026-01-19 09:00:00
 Fetching articles published since then...
 
 Step 1: Fetching RSS feeds...
@@ -219,13 +211,18 @@ Processing article 2/15: Local restaurant opens downtown...
 ...
 Found 5 relevant articles out of 15
 
-Step 3: Sending email digest...
-Connecting to SMTP server smtp.gmail.com:587...
-Email digest sent successfully to recipient@example.com
+Step 3: Creating Todoist tasks...
+  ✓ Created task: New AI breakthrough in natural language...
+  ✓ Created task: Machine learning model optimization...
+  ✓ Created task: Software development best practices...
+  ✓ Created task: AI safety research update...
+  ✓ Created task: Programming language trends...
+
+Todoist tasks created: 5 succeeded, 0 failed
 Saved last run timestamp: 2026-01-26T09:00:00+00:00
 
 ============================================================
-✓ Digest sent successfully!
+✓ Todoist tasks created successfully!
 ============================================================
 ```
 
@@ -233,7 +230,7 @@ Saved last run timestamp: 2026-01-26T09:00:00+00:00
 
 ### How Timestamp Tracking Works
 
-The application uses a `last_run.json` file to track when emails were last sent successfully:
+The application uses a `last_run.json` file to track when tasks were last created successfully:
 
 1. **First Run**: When you run the script for the first time, no `last_run.json` exists, so all available articles from the RSS feeds are fetched.
 
@@ -241,16 +238,16 @@ The application uses a `last_run.json` file to track when emails were last sent 
    - Reads the timestamp from `last_run.json`
    - Fetches only articles published after that timestamp
    - Filters articles using AI
-   - Sends the email digest
-   - Updates `last_run.json` with the current timestamp (only on successful send)
+   - Creates Todoist tasks for relevant articles
+   - Updates `last_run.json` with the current timestamp (only on successful task creation)
 
 3. **Timestamp File Location**: The `last_run.json` file is stored in the project root directory and is automatically created/updated by the script. It's excluded from git via `.gitignore`.
 
 ### Benefits of This Approach
 
-- **No Duplicate Emails**: You'll only receive articles that haven't been sent before
-- **Flexible Scheduling**: Run the script daily, weekly, or at any interval - it will always send only new articles
-- **Resume After Failure**: If an email send fails, the timestamp isn't updated, so those articles will be included in the next successful run
+- **No Duplicate Tasks**: You'll only create tasks for articles that haven't been processed before
+- **Flexible Scheduling**: Run the script daily, weekly, or at any interval - it will always create tasks only for new articles
+- **Resume After Failure**: If task creation fails, the timestamp isn't updated, so those articles will be included in the next successful run
 - **Manual Control**: You can delete `last_run.json` to reset and fetch all articles again
 
 ### Customizing the Schedule
