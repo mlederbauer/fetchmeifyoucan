@@ -16,9 +16,12 @@ def _load_feeds_config():
         with open(config_path, 'r') as f:
             feeds_config = yaml.safe_load(f)
             rss_feeds = [feed['url'] for feed in feeds_config.get('rss_feeds', [])]
-            no_filter_journals = feeds_config.get('no_filter_journals', []) or []
+            no_filter_journals = feeds_config.get('no_filter_journals', [])
+            # Handle case where no_filter_journals is None (empty YAML list with only comments)
+            if no_filter_journals is None:
+                no_filter_journals = []
             return rss_feeds, no_filter_journals
-    except Exception as e:
+    except (FileNotFoundError, yaml.YAMLError, PermissionError) as e:
         print(f"Warning: Error loading feeds.yaml: {e}")
         # Fallback to default feed
         return ["https://www.nature.com/subjects/chemistry/natcomputsci.rss"], []
