@@ -73,7 +73,9 @@ def main():
                 model=config.HUGGINGFACE_MODEL,
                 article_title=article["title"],
                 article_abstract=article["abstract"],
-                user_interests=config.USER_INTERESTS
+                user_interests=config.USER_INTERESTS,
+                categories=config.CATEGORIES,
+                feed_name=article["source"]
             )
         else:
             result = filter_article(
@@ -81,7 +83,9 @@ def main():
                 model=config.LLM_MODEL,
                 article_title=article["title"],
                 article_abstract=article["abstract"],
-                user_interests=config.USER_INTERESTS
+                user_interests=config.USER_INTERESTS,
+                categories=config.CATEGORIES,
+                feed_name=article["source"]
             )
         
         if result.relevant:
@@ -89,9 +93,12 @@ def main():
                 "title": article["title"],
                 "summary": result.summary,
                 "link": article["link"],
-                "source": article["source"]
+                "source": article["source"],
+                "categories": result.categories,
+                "feed_name": result.feed_name
             })
-            print(f"  ✓ Relevant")
+            cat_str = ", ".join(result.categories) if result.categories else "none"
+            print(f"  ✓ Relevant (categories: {cat_str})")
         else:
             print(f"  ✗ Not relevant")
     

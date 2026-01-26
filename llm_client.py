@@ -12,6 +12,8 @@ class ArticleRelevance(BaseModel):
     """Pydantic model for LLM response validation."""
     relevant: bool
     summary: str
+    categories: List[str] = []  # List of assigned category names
+    feed_name: str = ""  # Source feed name for tagging
 
 
 def filter_article_huggingface(
@@ -19,7 +21,9 @@ def filter_article_huggingface(
     model: str,
     article_title: str,
     article_abstract: str,
-    user_interests: List[str]
+    user_interests: List[str],
+    categories: dict = None,
+    feed_name: str = ""
 ) -> ArticleRelevance:
     """
     Use Hugging Face Inference API to determine if an article is relevant to user interests.
@@ -30,18 +34,30 @@ def filter_article_huggingface(
         article_title: Article title
         article_abstract: Article summary/abstract
         user_interests: List of user interests
+        categories: Dictionary of categories with descriptions
+        feed_name: Name of the RSS feed source
         
     Returns:
-        ArticleRelevance object with relevant flag and summary
+        ArticleRelevance object with relevant flag, summary, categories, and feed name
     """
     interests_str = ", ".join(user_interests)
     
+    # Build category instructions
+    category_instructions = ""
+    if categories:
+        category_instructions = "\n\nAvailable categories for tagging:\n"
+        for cat_name, cat_info in categories.items():
+            category_instructions += f"- '{cat_name}': {cat_info['description']}\n"
+        category_instructions += "\nAssign a category ONLY if the article clearly matches ALL requirements in the category description. Be strict - do not assign categories based on superficial keyword matches."
+    
     system_prompt = f"""You are a content filter that evaluates articles based on user interests.
 User interests: {interests_str}
+{category_instructions}
 
 Determine if the article is relevant to these interests. Respond ONLY with valid JSON in this exact format:
-{{"relevant": true/false, "summary": "brief summary if relevant, empty string otherwise"}}
+{{"relevant": true/false, "summary": "brief summary if relevant, empty string otherwise", "categories": ["category1", "category2"], "feed_name": "{feed_name}"}}
 
+The 'categories' field should be a list of category names that apply (can be empty if none apply).
 Be strict - only mark as relevant if there's a clear connection to the stated interests."""
 
     user_message = f"Title: {article_title}\n\nAbstract: {article_abstract}"
@@ -84,7 +100,7 @@ Be strict - only mark as relevant if there's a clear connection to the stated in
     except Exception as e:
         print(f"Error filtering article with Hugging Face: {str(e)}")
         # Return as not relevant on error
-        return ArticleRelevance(relevant=False, summary="")
+        return ArticleRelevance(relevant=False, summary="", categories=[], feed_name=feed_name)
 
 
 def filter_article(
@@ -92,7 +108,9 @@ def filter_article(
     model: str,
     article_title: str,
     article_abstract: str,
-    user_interests: List[str]
+    user_interests: List[str],
+    categories: dict = None,
+    feed_name: str = ""
 ) -> ArticleRelevance:
     """
     Use LLM to determine if an article is relevant to user interests.
@@ -103,18 +121,30 @@ def filter_article(
         article_title: Article title
         article_abstract: Article summary/abstract
         user_interests: List of user interests
+        categories: Dictionary of categories with descriptions
+        feed_name: Name of the RSS feed source
         
     Returns:
-        ArticleRelevance object with relevant flag and summary
+        ArticleRelevance object with relevant flag, summary, categories, and feed name
     """
     interests_str = ", ".join(user_interests)
     
+    # Build category instructions
+    category_instructions = ""
+    if categories:
+        category_instructions = "\n\nAvailable categories for tagging:\n"
+        for cat_name, cat_info in categories.items():
+            category_instructions += f"- '{cat_name}': {cat_info['description']}\n"
+        category_instructions += "\nAssign a category ONLY if the article clearly matches ALL requirements in the category description. Be strict - do not assign categories based on superficial keyword matches."
+    
     system_prompt = f"""You are a content filter that evaluates articles based on user interests.
 User interests: {interests_str}
+{category_instructions}
 
 Determine if the article is relevant to these interests. Respond ONLY with valid JSON in this exact format:
-{{"relevant": true/false, "summary": "brief summary if relevant, empty string otherwise"}}
+{{"relevant": true/false, "summary": "brief summary if relevant, empty string otherwise", "categories": ["category1", "category2"], "feed_name": "{feed_name}"}}
 
+The 'categories' field should be a list of category names that apply (can be empty if none apply).
 Be strict - only mark as relevant if there's a clear connection to the stated interests."""
 
     user_message = f"Title: {article_title}\n\nAbstract: {article_abstract}"
@@ -140,7 +170,7 @@ Be strict - only mark as relevant if there's a clear connection to the stated in
     except Exception as e:
         print(f"Error filtering article: {str(e)}")
         # Return as not relevant on error
-        return ArticleRelevance(relevant=False, summary="")
+        return ArticleRelevance(relevant=False, summary="", categories=[], feed_name=feed_name)
 
 
 def create_llm_client(api_key: str, base_url: str) -> OpenAI:

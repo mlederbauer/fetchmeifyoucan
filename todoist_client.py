@@ -70,7 +70,7 @@ def create_todoist_tasks(
     
     Args:
         api_token: Todoist API token
-        articles: List of relevant articles with title, summary, link, and source
+        articles: List of relevant articles with title, summary, link, source, categories, and feed_name
         
     Returns:
         True if tasks created successfully, False otherwise
@@ -85,26 +85,44 @@ def create_todoist_tasks(
         "Content-Type": "application/json"
     }
     
-    # Ensure the "Reading" label exists
-    use_label = _ensure_label_exists(api_token, "Reading")
-    if not use_label:
-        print("Warning: Could not ensure 'Reading' label exists. Tasks will be created without the label.")
+    # Collect all unique labels that will be needed
+    all_labels = {"Reading"}  # Always include Reading label
+    for article in articles:
+        # Add feed name as label if present
+        if article.get("feed_name"):
+            all_labels.add(article["feed_name"])
+        # Add all categories as labels
+        for category in article.get("categories", []):
+            all_labels.add(category)
+    
+    # Ensure all labels exist
+    print(f"Ensuring {len(all_labels)} labels exist...")
+    for label in all_labels:
+        _ensure_label_exists(api_token, label)
     
     success_count = 0
     failed_count = 0
     
     for article in articles:
         try:
+            # Build list of labels for this article
+            article_labels = ["Reading"]
+            
+            # Add feed name as label
+            if article.get("feed_name"):
+                article_labels.append(article["feed_name"])
+            
+            # Add category labels
+            for category in article.get("categories", []):
+                article_labels.append(category)
+            
             # Create task with article title
             task_data = {
                 "content": article["title"],
                 "description": f"{article['summary']}\n\nSource: {article['source']}\nLink: {article['link']}",
-                "due_string": "today"
+                "due_string": "today",
+                "labels": article_labels
             }
-            
-            # Only add label if it exists
-            if use_label:
-                task_data["labels"] = ["Reading"]
             
             response = requests.post(
                 f"{base_url}/tasks",
@@ -115,7 +133,8 @@ def create_todoist_tasks(
             
             if response.status_code in [200, 201]:
                 success_count += 1
-                print(f"  ✓ Created task: {article['title'][:50]}...")
+                label_str = ", ".join(article_labels)
+                print(f"  ✓ Created task: {article['title'][:50]}... (labels: {label_str})")
             else:
                 failed_count += 1
                 print(f"  ✗ Failed to create task: {article['title'][:50]}...")
