@@ -8,12 +8,48 @@ from pydantic import BaseModel
 from huggingface_hub import InferenceClient
 
 
+def _extract_json_from_response(content: str) -> str:
+    """
+    Extract JSON object from LLM response text.
+    Handles responses wrapped in markdown code blocks.
+    
+    Args:
+        content: LLM response text
+        
+    Returns:
+        Extracted JSON string
+    """
+    # Try to extract from code blocks first
+    json_match = re.search(r'```(?:json)?\s*(\{[^`]*\})\s*```', content, re.DOTALL)
+    if json_match:
+        return json_match.group(1).strip()
+    
+    # If no code block, try to find JSON object in the content
+    json_match = re.search(r'\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}', content, re.DOTALL)
+    if json_match:
+        return json_match.group(0).strip()
+    
+    return content
+
+
 class ArticleRelevance(BaseModel):
     """Pydantic model for LLM response validation."""
     relevant: bool
     summary: str
     categories: List[str] = []  # List of assigned category names
     feed_name: str = ""  # Source feed name for tagging
+
+
+class LiteratureReviewMatrix(BaseModel):
+    """Pydantic model for detailed article analysis (literature review matrix)."""
+    tldr: str
+    relevance_to_interests: str
+    contribution_type: str  # theoretical/conceptual/empirical
+    problem_or_purpose: str
+    key_findings: str
+    methods_and_evaluations: str
+    broader_implications: str
+    limitations: str
 
 
 def filter_article_huggingface(
@@ -80,17 +116,7 @@ Be strict - only mark as relevant if there's a clear connection to the stated in
         content = response.choices[0].message.content
         
         # Try to extract JSON from the response
-        # Some models may wrap JSON in markdown code blocks
-        # First, try to extract from code blocks
-        json_match = re.search(r'```(?:json)?\s*(\{[^`]*\})\s*```', content, re.DOTALL)
-        if json_match:
-            content = json_match.group(1).strip()
-        else:
-            # If no code block, try to find JSON object in the content
-            # Look for a JSON object containing required fields
-            json_match = re.search(r'\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}', content, re.DOTALL)
-            if json_match:
-                content = json_match.group(0).strip()
+        content = _extract_json_from_response(content)
         
         data = json.loads(content)
         
@@ -186,3 +212,175 @@ def create_llm_client(api_key: str, base_url: str) -> OpenAI:
         OpenAI client instance
     """
     return OpenAI(api_key=api_key, base_url=base_url)
+
+
+def analyze_article_detailed(
+    client: OpenAI,
+    model: str,
+    article_title: str,
+    article_abstract: str,
+    article_content: str,
+    user_interests: List[str]
+) -> LiteratureReviewMatrix:
+    """
+    Perform detailed analysis of an article to create a literature review matrix.
+    
+    Args:
+        client: OpenAI client instance
+        model: LLM model name
+        article_title: Article title
+        article_abstract: Article summary/abstract
+        article_content: Full article text content
+        user_interests: List of user interests
+        
+    Returns:
+        LiteratureReviewMatrix object with detailed analysis
+    """
+    interests_str = ", ".join(user_interests)
+    
+    # Combine article content for analysis
+    full_text = f"Title: {article_title}\n\nAbstract: {article_abstract}\n\n"
+    if article_content:
+        full_text += f"Full Text: {article_content}"
+    
+    system_prompt = f"""You are an expert academic reviewer creating a literature review matrix.
+User interests: {interests_str}
+
+Analyze the provided article thoroughly and provide a comprehensive literature review analysis.
+Be specific and extract concrete information from the article.
+
+Respond ONLY with valid JSON in this exact format:
+{{
+  "tldr": "concise summary of the article (2-3 sentences)",
+  "relevance_to_interests": "explain specifically how this article relates to the user's interests",
+  "contribution_type": "describe whether this is primarily theoretical, conceptual, or empirical, and explain",
+  "problem_or_purpose": "what problem does this article address or what is its purpose",
+  "key_findings": "main findings or results from the article",
+  "methods_and_evaluations": "research methods used and how they were evaluated",
+  "broader_implications": "translational impact, practical applications, or broader implications of this work",
+  "limitations": "limitations of the study or gaps identified"
+}}
+
+If information for a field is not available in the article, provide a brief note like "Not specified in abstract" or "Requires full text access" rather than leaving it empty."""
+
+    try:
+        response = client.chat.completions.create(
+            model=model,
+            messages=[
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": full_text}
+            ],
+            temperature=0.3,
+            response_format={"type": "json_object"}
+        )
+        
+        content = response.choices[0].message.content
+        data = json.loads(content)
+        
+        # Validate response with Pydantic
+        result = LiteratureReviewMatrix(**data)
+        return result
+        
+    except Exception as e:
+        print(f"Error analyzing article: {str(e)}")
+        # Return default analysis on error
+        return LiteratureReviewMatrix(
+            tldr="Analysis unavailable",
+            relevance_to_interests="Could not analyze relevance",
+            contribution_type="Unknown",
+            problem_or_purpose="Could not determine",
+            key_findings="Analysis failed",
+            methods_and_evaluations="Could not extract methods",
+            broader_implications="Analysis unavailable",
+            limitations="Could not identify"
+        )
+
+
+def analyze_article_detailed_huggingface(
+    token: str,
+    model: str,
+    article_title: str,
+    article_abstract: str,
+    article_content: str,
+    user_interests: List[str]
+) -> LiteratureReviewMatrix:
+    """
+    Perform detailed analysis of an article using Hugging Face API.
+    
+    Args:
+        token: Hugging Face API token
+        model: Hugging Face model name
+        article_title: Article title
+        article_abstract: Article summary/abstract
+        article_content: Full article text content
+        user_interests: List of user interests
+        
+    Returns:
+        LiteratureReviewMatrix object with detailed analysis
+    """
+    interests_str = ", ".join(user_interests)
+    
+    # Combine article content for analysis
+    full_text = f"Title: {article_title}\n\nAbstract: {article_abstract}\n\n"
+    if article_content:
+        full_text += f"Full Text: {article_content}"
+    
+    system_prompt = f"""You are an expert academic reviewer creating a literature review matrix.
+User interests: {interests_str}
+
+Analyze the provided article thoroughly and provide a comprehensive literature review analysis.
+Be specific and extract concrete information from the article.
+
+Respond ONLY with valid JSON in this exact format:
+{{
+  "tldr": "concise summary of the article (2-3 sentences)",
+  "relevance_to_interests": "explain specifically how this article relates to the user's interests",
+  "contribution_type": "describe whether this is primarily theoretical, conceptual, or empirical, and explain",
+  "problem_or_purpose": "what problem does this article address or what is its purpose",
+  "key_findings": "main findings or results from the article",
+  "methods_and_evaluations": "research methods used and how they were evaluated",
+  "broader_implications": "translational impact, practical applications, or broader implications of this work",
+  "limitations": "limitations of the study or gaps identified"
+}}
+
+If information for a field is not available in the article, provide a brief note like "Not specified in abstract" or "Requires full text access" rather than leaving it empty."""
+
+    try:
+        client = InferenceClient(token=token)
+        
+        messages = [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": full_text}
+        ]
+        
+        response = client.chat_completion(
+            model=model,
+            messages=messages,
+            temperature=0.3,
+            max_tokens=1500
+        )
+        
+        content = response.choices[0].message.content
+        
+        # Try to extract JSON from the response
+        content = _extract_json_from_response(content)
+        
+        data = json.loads(content)
+        
+        # Validate response with Pydantic
+        result = LiteratureReviewMatrix(**data)
+        return result
+        
+    except Exception as e:
+        print(f"Error analyzing article with Hugging Face: {str(e)}")
+        # Return default analysis on error
+        return LiteratureReviewMatrix(
+            tldr="Analysis unavailable",
+            relevance_to_interests="Could not analyze relevance",
+            contribution_type="Unknown",
+            problem_or_purpose="Could not determine",
+            key_findings="Analysis failed",
+            methods_and_evaluations="Could not extract methods",
+            broader_implications="Analysis unavailable",
+            limitations="Could not identify"
+        )

@@ -2,9 +2,16 @@
 
 import config
 from fetcher import fetch_rss_feeds
-from llm_client import create_llm_client, filter_article, filter_article_huggingface
+from llm_client import (
+    create_llm_client,
+    filter_article,
+    filter_article_huggingface,
+    analyze_article_detailed,
+    analyze_article_detailed_huggingface
+)
 from todoist_client import create_todoist_tasks
 from timestamp_tracker import get_last_run_time, save_last_run_time
+from web_content_fetcher import fetch_article_content
 
 
 def main():
@@ -118,8 +125,73 @@ def main():
     
     print(f"\nFound {len(relevant_articles)} relevant articles out of {len(articles)}")
     
-    # Step 3: Create Todoist tasks
-    print("\nStep 3: Creating Todoist tasks...")
+    # Step 3: Perform detailed analysis for relevant articles
+    if relevant_articles:
+        print(f"\nStep 3: Performing detailed analysis on {len(relevant_articles)} relevant articles...")
+        
+        # Initialize LLM client for detailed analysis
+        detailed_llm_client = None
+        if provider != "huggingface":
+            detailed_llm_client = create_llm_client(config.DETAILED_LLM_API_KEY, config.DETAILED_LLM_BASE_URL)
+        
+        for i, article in enumerate(relevant_articles, 1):
+            print(f"Analyzing article {i}/{len(relevant_articles)}: {article['title'][:50]}...")
+            
+            # Fetch full article content
+            article_content = fetch_article_content(article['link'])
+            if article_content:
+                print(f"  ✓ Fetched full article content ({len(article_content)} chars)")
+            else:
+                print(f"  ⚠ Could not fetch full content, using abstract only")
+            
+            # Perform detailed analysis
+            try:
+                if provider == "huggingface":
+                    analysis = analyze_article_detailed_huggingface(
+                        token=config.DETAILED_HUGGINGFACE_TOKEN,
+                        model=config.DETAILED_HUGGINGFACE_MODEL,
+                        article_title=article["title"],
+                        article_abstract=article["summary"],
+                        article_content=article_content or "",
+                        user_interests=config.USER_INTERESTS
+                    )
+                else:
+                    analysis = analyze_article_detailed(
+                        client=detailed_llm_client,
+                        model=config.DETAILED_LLM_MODEL,
+                        article_title=article["title"],
+                        article_abstract=article["summary"],
+                        article_content=article_content or "",
+                        user_interests=config.USER_INTERESTS
+                    )
+                
+                # Format the analysis as a comment
+                comment_text = f"""📚 Literature Review Analysis
+
+**TL;DR:** {analysis.tldr}
+
+**Relevance to Interests:** {analysis.relevance_to_interests}
+
+**Contribution Type:** {analysis.contribution_type}
+
+**Problem/Purpose:** {analysis.problem_or_purpose}
+
+**Key Findings:** {analysis.key_findings}
+
+**Methods & Evaluations:** {analysis.methods_and_evaluations}
+
+**Broader Implications:** {analysis.broader_implications}
+
+**Limitations:** {analysis.limitations}"""
+                
+                article["detailed_analysis"] = comment_text
+                print(f"  ✓ Detailed analysis completed")
+                
+            except Exception as e:
+                print(f"  ✗ Error during detailed analysis: {str(e)}")
+    
+    # Step 4: Create Todoist tasks
+    print("\nStep 4: Creating Todoist tasks...")
     success = create_todoist_tasks(
         api_token=config.TODOIST_API_TOKEN,
         articles=relevant_articles
