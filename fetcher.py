@@ -2,8 +2,53 @@
 
 import feedparser
 from typing import List, Dict, Optional
-from datetime import datetime
+from datetime import datetime, timezone
 import time
+
+
+def _parse_entry_date(entry) -> Optional[datetime]:
+    """
+    Extract published date from RSS feed entry.
+    
+    Args:
+        entry: RSS feed entry object
+        
+    Returns:
+        datetime object or None if date cannot be parsed
+    """
+    published_date = None
+    if hasattr(entry, 'published_parsed') and entry.published_parsed:
+        try:
+            published_date = datetime.fromtimestamp(time.mktime(entry.published_parsed))
+        except (ValueError, OverflowError):
+            pass
+    elif hasattr(entry, 'updated_parsed') and entry.updated_parsed:
+        try:
+            published_date = datetime.fromtimestamp(time.mktime(entry.updated_parsed))
+        except (ValueError, OverflowError):
+            pass
+    return published_date
+
+
+def _normalize_timezone(dt1: datetime, dt2: datetime) -> tuple[datetime, datetime]:
+    """
+    Normalize two datetime objects to have compatible timezones for comparison.
+    
+    Args:
+        dt1: First datetime object
+        dt2: Second datetime object
+        
+    Returns:
+        Tuple of normalized datetime objects
+    """
+    # Make both timezone-aware or both naive for comparison
+    if dt1.tzinfo is not None and dt2.tzinfo is None:
+        # If dt1 is aware and dt2 is naive, assume dt2 is UTC
+        dt2 = dt2.replace(tzinfo=timezone.utc)
+    elif dt1.tzinfo is None and dt2.tzinfo is not None:
+        # If dt1 is naive and dt2 is aware, remove timezone from dt2
+        dt2 = dt2.replace(tzinfo=None)
+    return dt1, dt2
 
 
 def fetch_rss_feeds(feed_urls: List[str], since_date: Optional[datetime] = None) -> List[Dict[str, str]]:
@@ -34,30 +79,12 @@ def fetch_rss_feeds(feed_urls: List[str], since_date: Optional[datetime] = None)
             
             for entry in feed.entries:
                 # Get published date
-                published_date = None
-                if hasattr(entry, 'published_parsed') and entry.published_parsed:
-                    try:
-                        published_date = datetime.fromtimestamp(time.mktime(entry.published_parsed))
-                    except (ValueError, OverflowError):
-                        pass
-                elif hasattr(entry, 'updated_parsed') and entry.updated_parsed:
-                    try:
-                        published_date = datetime.fromtimestamp(time.mktime(entry.updated_parsed))
-                    except (ValueError, OverflowError):
-                        pass
+                published_date = _parse_entry_date(entry)
                 
                 # Filter by date if since_date is provided
                 if since_date and published_date:
-                    # Make both timezone-aware or both naive for comparison
-                    if since_date.tzinfo is not None and published_date.tzinfo is None:
-                        # If since_date is aware and published_date is naive, assume published_date is UTC
-                        from datetime import timezone
-                        published_date = published_date.replace(tzinfo=timezone.utc)
-                    elif since_date.tzinfo is None and published_date.tzinfo is not None:
-                        # If since_date is naive and published_date is aware, remove timezone
-                        published_date = published_date.replace(tzinfo=None)
-                    
-                    if published_date < since_date:
+                    normalized_since, normalized_published = _normalize_timezone(since_date, published_date)
+                    if normalized_published < normalized_since:
                         continue  # Skip articles older than since_date
                 
                 article = {
