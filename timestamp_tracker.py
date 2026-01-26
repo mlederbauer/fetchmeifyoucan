@@ -1,4 +1,4 @@
-"""Timestamp tracking for weekly email scheduling."""
+"""Timestamp tracking for task scheduling."""
 
 import json
 import os

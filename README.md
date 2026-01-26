@@ -169,7 +169,7 @@ Set up a cron job on your own server or computer.
 
 ## How It Works
 
-1. **Timestamp Tracking**: `timestamp_tracker.py` maintains a `last_run.json` file that stores when the last email was successfully sent
+1. **Timestamp Tracking**: `timestamp_tracker.py` maintains a `last_run.json` file that stores when tasks were last successfully created
 2. **Fetching**: `fetcher.py` uses `feedparser` to retrieve articles from RSS feeds, filtering for articles published since the last run
 3. **Filtering**: `llm_client.py` sends article title and abstract to the LLM with a system prompt that filters based on user interests
 4. **Response Validation**: LLM returns JSON response `{"relevant": bool, "summary": str}` validated with Pydantic
