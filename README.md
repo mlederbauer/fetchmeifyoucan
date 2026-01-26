@@ -206,6 +206,48 @@ Saved last run timestamp: 2026-01-26T09:00:00+00:00
 ============================================================
 ```
 
+## Weekly Scheduling Details
+
+### How Timestamp Tracking Works
+
+The application uses a `last_run.json` file to track when emails were last sent successfully:
+
+1. **First Run**: When you run the script for the first time, no `last_run.json` exists, so all available articles from the RSS feeds are fetched.
+
+2. **Subsequent Runs**: On future runs, the script:
+   - Reads the timestamp from `last_run.json`
+   - Fetches only articles published after that timestamp
+   - Filters articles using AI
+   - Sends the email digest
+   - Updates `last_run.json` with the current timestamp (only on successful send)
+
+3. **Timestamp File Location**: The `last_run.json` file is stored in the project root directory and is automatically created/updated by the script. It's excluded from git via `.gitignore`.
+
+### Benefits of This Approach
+
+- **No Duplicate Emails**: You'll only receive articles that haven't been sent before
+- **Flexible Scheduling**: Run the script daily, weekly, or at any interval - it will always send only new articles
+- **Resume After Failure**: If an email send fails, the timestamp isn't updated, so those articles will be included in the next successful run
+- **Manual Control**: You can delete `last_run.json` to reset and fetch all articles again
+
+### Customizing the Schedule
+
+The default GitHub Actions workflow runs **every Monday at 9:00 AM UTC**. To change this:
+
+1. Edit `.github/workflows/weekly-digest.yml`
+2. Modify the cron expression on line 5:
+   ```yaml
+   - cron: '0 9 * * 1'  # minute hour day month weekday
+   ```
+
+**Common schedules:**
+- `0 9 * * 1` - Mondays at 9 AM UTC (default)
+- `0 9 * * 5` - Fridays at 9 AM UTC
+- `0 18 * * 0` - Sundays at 6 PM UTC
+- `0 6 * * 1,4` - Mondays and Thursdays at 6 AM UTC
+
+For cron jobs, use the same cron syntax in your `crontab -e` configuration.
+
 ## License
 
 See LICENSE file for details.
