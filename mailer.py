@@ -39,7 +39,7 @@ def create_html_digest(articles: List[Dict[str, str]]) -> str:
         </style>
     </head>
     <body>
-        <h1>Your Daily RSS Digest</h1>
+        <h1>Your Weekly RSS Digest</h1>
         <p>Generated on {timestamp}</p>
         <p><strong>{article_count}</strong> relevant articles found:</p>
     """
@@ -95,7 +95,7 @@ def send_email_digest(
     try:
         # Create message
         msg = MIMEMultipart('alternative')
-        msg['Subject'] = f'RSS Digest - {len(articles)} Relevant Articles - {datetime.now().strftime("%Y-%m-%d")}'
+        msg['Subject'] = f'Weekly RSS Digest - {len(articles)} Relevant Articles - {datetime.now().strftime("%Y-%m-%d")}'
         msg['From'] = from_email
         msg['To'] = to_email
         

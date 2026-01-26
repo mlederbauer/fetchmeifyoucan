@@ -9,18 +9,22 @@ A modular RSS feed aggregator that uses AI to filter articles based on your inte
 - ✉️ HTML email digest with relevant articles
 - 🔒 Secure configuration using `python-dotenv`
 - 📋 Structured JSON responses validated with Pydantic
+- ⏰ Weekly scheduling with timestamp tracking (sends only new articles since last run)
 
 ## Project Structure
 
 ```
 fetchmeifyoucan/
-├── config.py          # Configuration for RSS feeds, user interests, API keys
-├── fetcher.py         # RSS feed fetching using feedparser
-├── llm_client.py      # LLM integration with OpenAI API (supports custom base_url)
-├── mailer.py          # Email digest sender using smtplib
-├── main.py            # Main orchestration script
-├── requirements.txt   # Python dependencies
-└── .env.example       # Environment variables template
+├── config.py              # Configuration for RSS feeds, user interests, API keys
+├── fetcher.py             # RSS feed fetching using feedparser
+├── llm_client.py          # LLM integration with OpenAI API (supports custom base_url)
+├── mailer.py              # Email digest sender using smtplib
+├── main.py                # Main orchestration script
+├── timestamp_tracker.py   # Timestamp tracking for weekly scheduling
+├── requirements.txt       # Python dependencies
+├── .env.example           # Environment variables template
+└── .github/workflows/
+    └── weekly-digest.yml  # GitHub Actions workflow for automation
 ```
 
 ## Installation
@@ -79,22 +83,83 @@ USER_INTERESTS = [
 
 ## Usage
 
-Run the main script:
+### Manual Execution
+
+Run the main script manually:
 ```bash
 python main.py
 ```
 
 The script will:
-1. Fetch articles from configured RSS feeds
-2. Use AI to filter articles based on your interests
-3. Generate and send an HTML email digest with relevant articles
+1. Check when the last email was sent (stored in `last_run.json`)
+2. Fetch articles from configured RSS feeds published since the last run
+3. Use AI to filter articles based on your interests
+4. Generate and send an HTML email digest with relevant articles
+5. Save the current timestamp for the next run
+
+### Automated Weekly Scheduling
+
+You have two options for automating weekly email digests:
+
+#### Option 1: GitHub Actions (Recommended)
+
+The repository includes a GitHub Actions workflow that runs automatically every Monday at 9:00 AM UTC.
+
+**Setup:**
+
+1. Go to your GitHub repository Settings → Secrets and variables → Actions
+2. Add the following repository secrets:
+   - `LLM_API_KEY`: Your LLM API key
+   - `LLM_BASE_URL`: LLM API base URL (e.g., `https://api.openai.com/v1`)
+   - `LLM_MODEL`: Model name (e.g., `gpt-3.5-turbo`)
+   - `SMTP_SERVER`: SMTP server address (e.g., `smtp.gmail.com`)
+   - `SMTP_PORT`: SMTP port (e.g., `587`)
+   - `SMTP_USERNAME`: Your email username
+   - `SMTP_PASSWORD`: Your email password
+   - `EMAIL_FROM`: Sender email address
+   - `EMAIL_TO`: Recipient email address
+
+3. The workflow will run automatically every Monday, or you can trigger it manually from the Actions tab
+
+**To customize the schedule:**
+- Edit `.github/workflows/weekly-digest.yml`
+- Modify the cron expression (default: `0 9 * * 1` = Mondays at 9 AM UTC)
+- Examples:
+  - `0 9 * * 0`: Sundays at 9 AM UTC
+  - `0 6 * * 3`: Wednesdays at 6 AM UTC
+  - `0 18 * * 5`: Fridays at 6 PM UTC
+
+#### Option 2: Cron Job (Self-Hosted)
+
+Set up a cron job on your own server or computer.
+
+**Setup:**
+
+1. Open your crontab:
+   ```bash
+   crontab -e
+   ```
+
+2. Add a weekly schedule (example: every Monday at 9 AM):
+   ```cron
+   0 9 * * 1 cd /path/to/fetchmeifyoucan && /usr/bin/python3 main.py >> /var/log/rss-digest.log 2>&1
+   ```
+
+3. Adjust the schedule as needed:
+   - `0 9 * * 1`: Mondays at 9 AM
+   - `0 9 * * 0`: Sundays at 9 AM
+   - `0 18 * * 5`: Fridays at 6 PM
+
+**Note:** Ensure your `.env` file is properly configured with all required credentials.
 
 ## How It Works
 
-1. **Fetching**: `fetcher.py` uses `feedparser` to retrieve articles from RSS feeds
-2. **Filtering**: `llm_client.py` sends article title and abstract to the LLM with a system prompt that filters based on user interests
-3. **Response Validation**: LLM returns JSON response `{"relevant": bool, "summary": str}` validated with Pydantic
-4. **Email Digest**: `mailer.py` aggregates relevant articles and sends an HTML email using `smtplib`
+1. **Timestamp Tracking**: `timestamp_tracker.py` maintains a `last_run.json` file that stores when the last email was successfully sent
+2. **Fetching**: `fetcher.py` uses `feedparser` to retrieve articles from RSS feeds, filtering for articles published since the last run
+3. **Filtering**: `llm_client.py` sends article title and abstract to the LLM with a system prompt that filters based on user interests
+4. **Response Validation**: LLM returns JSON response `{"relevant": bool, "summary": str}` validated with Pydantic
+5. **Email Digest**: `mailer.py` aggregates relevant articles and sends an HTML email using `smtplib`
+6. **Update Timestamp**: After successful email send, the current timestamp is saved for the next run
 
 ## LLM Response Format
 
@@ -116,21 +181,25 @@ This is validated using Pydantic's `ArticleRelevance` model.
 RSS Feed Aggregator with LLM Filtering
 ============================================================
 
+Last email sent: 2026-01-19 09:00:00
+Fetching articles published since then...
+
 Step 1: Fetching RSS feeds...
 Fetching feed: https://news.ycombinator.com/rss
-Total articles fetched: 30
+Total articles fetched: 15
 
-Step 2: Filtering 30 articles using LLM...
-Processing article 1/30: New AI breakthrough in natural language...
+Step 2: Filtering 15 articles using LLM...
+Processing article 1/15: New AI breakthrough in natural language...
   ✓ Relevant
-Processing article 2/30: Local restaurant opens downtown...
+Processing article 2/15: Local restaurant opens downtown...
   ✗ Not relevant
 ...
-Found 5 relevant articles out of 30
+Found 5 relevant articles out of 15
 
 Step 3: Sending email digest...
 Connecting to SMTP server smtp.gmail.com:587...
 Email digest sent successfully to recipient@example.com
+Saved last run timestamp: 2026-01-26T09:00:00+00:00
 
 ============================================================
 ✓ Digest sent successfully!
