@@ -17,6 +17,19 @@ A modular RSS feed aggregator that uses AI to filter articles based on your inte
   - Supports multiple categories per article
   - Includes feed name as a tag
   - Strict matching (not just keyword-based) using AI analysis
+- 📚 **Literature Review Matrix** (NEW):
+  - Fetches full article content from webpages
+  - Uses a separate LLM for detailed analysis
+  - Creates comprehensive literature review analysis including:
+    - TL;DR summary
+    - Relevance to your interests
+    - Theoretical/conceptual/empirical contribution
+    - Problem or Purpose
+    - Key findings
+    - Methods & evaluations
+    - Broader implications / translational impact
+    - Limitations
+  - Posts analysis as comments on Todoist tasks
 - ✅ Creates Todoist tasks with "Reading" label for relevant articles
 - 🔒 Secure configuration using `python-dotenv`
 - 📋 Structured JSON responses validated with Pydantic
@@ -30,7 +43,8 @@ fetchmeifyoucan/
 ├── config.py              # Categories, user interests, and API keys configuration
 ├── fetcher.py             # RSS feed fetching using feedparser
 ├── llm_client.py          # LLM integration with OpenAI API (supports custom base_url)
-├── todoist_client.py      # Todoist API integration for task creation
+├── web_content_fetcher.py # Web scraping for full article content
+├── todoist_client.py      # Todoist API integration for task creation and comments
 ├── main.py                # Main orchestration script
 ├── timestamp_tracker.py   # Timestamp tracking for weekly scheduling
 ├── requirements.txt       # Python dependencies
@@ -70,6 +84,7 @@ Choose your LLM provider by setting `LLM_PROVIDER` to either `openai` or `huggin
 
 Set `LLM_PROVIDER=openai` and configure:
 
+**For Initial Filtering (First LLM):**
 - **LLM_API_KEY**: Your API key for the LLM service
 - **LLM_BASE_URL**: Base URL for the LLM API
   - OpenAI: `https://api.openai.com/v1`
@@ -77,15 +92,27 @@ Set `LLM_PROVIDER=openai` and configure:
   - Gemini: Configure accordingly
 - **LLM_MODEL**: Model name (e.g., `gpt-3.5-turbo`, `deepseek-chat`)
 
+**For Detailed Analysis (Second LLM - Optional):**
+- **DETAILED_LLM_API_KEY**: API key for detailed analysis (defaults to LLM_API_KEY if not set)
+- **DETAILED_LLM_BASE_URL**: Base URL for detailed analysis (defaults to LLM_BASE_URL if not set)
+- **DETAILED_LLM_MODEL**: Model for detailed analysis (defaults to `gpt-4` for better quality analysis)
+
+**Recommendation**: Use a faster, cheaper model like `gpt-3.5-turbo` for initial filtering, and a more powerful model like `gpt-4` for detailed literature review analysis.
+
 #### Option 2: Hugging Face Inference API (Free Tier)
 
 Set `LLM_PROVIDER=huggingface` and configure:
 
+**For Initial Filtering (First LLM):**
 - **HUGGINGFACE_TOKEN**: Your Hugging Face API token
   - Get it from: https://huggingface.co/settings/tokens
   - Free tier: 300 requests per hour
 - **HUGGINGFACE_MODEL**: Model name (e.g., `meta-llama/Llama-3.2-3B-Instruct`)
   - Available models: https://huggingface.co/models?pipeline_tag=text-generation&sort=trending
+
+**For Detailed Analysis (Second LLM - Optional):**
+- **DETAILED_HUGGINGFACE_TOKEN**: Token for detailed analysis (defaults to HUGGINGFACE_TOKEN if not set)
+- **DETAILED_HUGGINGFACE_MODEL**: Model for detailed analysis (defaults to HUGGINGFACE_MODEL if not set)
 
 #### Todoist Configuration
 
@@ -227,11 +254,22 @@ Set up a cron job on your own server or computer.
 
 1. **Timestamp Tracking**: `timestamp_tracker.py` maintains a `last_run.json` file that stores when tasks were last successfully created
 2. **Fetching**: `fetcher.py` uses `feedparser` to retrieve articles from RSS feeds, filtering for articles published since the last run
-3. **Filtering**: `llm_client.py` sends article title and abstract to the LLM with a system prompt that filters based on user interests
+3. **Filtering (First LLM Pass)**: `llm_client.py` sends article title and abstract to the first LLM with a system prompt that filters based on user interests
 4. **Categorization**: The LLM analyzes the article and assigns appropriate category tags based on the category definitions in `config.py`
 5. **Response Validation**: LLM returns JSON response with relevance, summary, categories, and feed name - validated with Pydantic
-6. **Todoist Task Creation**: `todoist_client.py` creates tasks in Todoist with multiple labels (Reading + feed name + categories), article summary in description, and due date set to "today"
-7. **Update Timestamp**: After successful task creation, the current timestamp is saved for the next run
+6. **Web Content Fetching**: `web_content_fetcher.py` fetches full article content from the webpage URL for relevant articles
+7. **Detailed Analysis (Second LLM Pass)**: A second LLM (can be a different, more powerful model) performs detailed analysis creating a literature review matrix with:
+   - TL;DR summary
+   - Relevance to your specific interests
+   - Contribution type (theoretical/conceptual/empirical)
+   - Problem or purpose of the research
+   - Key findings
+   - Methods and evaluations used
+   - Broader implications and translational impact
+   - Limitations of the study
+8. **Todoist Task Creation**: `todoist_client.py` creates tasks in Todoist with multiple labels (Reading + feed name + categories), article summary in description, and due date set to "today"
+9. **Comment Addition**: The detailed literature review analysis is posted as a comment on each Todoist task for easy reference
+10. **Update Timestamp**: After successful task creation, the current timestamp is saved for the next run
 
 ## LLM Response Format
 
