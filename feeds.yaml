@@ -1,0 +1,16 @@
+# RSS Feed Configuration
+# This file manages all RSS feeds and journal settings
+
+# List of RSS feeds to monitor
+rss_feeds:
+  - url: "https://www.nature.com/subjects/chemistry/natcomputsci.rss"
+    name: "Nature Computational Science - Chemistry"
+
+# List of journals where ALL articles should be saved without filtering
+# Articles from these journals will bypass LLM filtering and be automatically
+# saved to Todoist with the journal tag and moved to the reading category
+no_filter_journals:
+  # Add journal names here (must match the feed's title)
+  # Example:
+  # - "Nature Computational Science"
+  # - "Science Magazine"

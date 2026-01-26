@@ -1,15 +1,29 @@
 """Configuration for RSS feed aggregator."""
 
 import os
+import yaml
+from pathlib import Path
 from dotenv import load_dotenv
 
 # Load environment variables from .env file
 load_dotenv()
 
-# RSS Feeds to monitor
-RSS_FEEDS = [
-    "https://www.nature.com/subjects/chemistry/natcomputsci.rss",
-]
+# Load RSS feeds from YAML configuration file
+def _load_feeds_config():
+    """Load RSS feeds and no-filter journals from feeds.yaml"""
+    config_path = Path(__file__).parent / "feeds.yaml"
+    try:
+        with open(config_path, 'r') as f:
+            feeds_config = yaml.safe_load(f)
+            rss_feeds = [feed['url'] for feed in feeds_config.get('rss_feeds', [])]
+            no_filter_journals = feeds_config.get('no_filter_journals', []) or []
+            return rss_feeds, no_filter_journals
+    except Exception as e:
+        print(f"Warning: Error loading feeds.yaml: {e}")
+        # Fallback to default feed
+        return ["https://www.nature.com/subjects/chemistry/natcomputsci.rss"], []
+
+RSS_FEEDS, NO_FILTER_JOURNALS = _load_feeds_config()
 
 # Category definitions for smart tagging and filtering
 # Each category requires ALL criteria to be met for assignment
