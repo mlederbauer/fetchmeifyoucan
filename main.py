@@ -5,7 +5,6 @@ from fetcher import fetch_rss_feeds
 from llm_client import create_llm_client, filter_article
 from mailer import send_email_digest
 from timestamp_tracker import get_last_run_time, save_last_run_time
-from datetime import datetime, timedelta
 
 
 def main():
