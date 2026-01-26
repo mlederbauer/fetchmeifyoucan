@@ -88,9 +88,9 @@ Set `LLM_PROVIDER=huggingface` and configure:
   - Get it from: https://todoist.com/app/settings/integrations
   - Click on "Developer" tab and copy your API token
 
-### Customize RSS Feeds and Interests
+### Customize RSS Feeds and Categories
 
-Edit `config.py` to add your RSS feeds and interests:
+Edit `config.py` to add your RSS feeds and define categories for filtering and tagging:
 
 ```python
 RSS_FEEDS = [
@@ -99,18 +99,6 @@ RSS_FEEDS = [
     # Add more feeds here
 ]
 
-USER_INTERESTS = [
-    "artificial intelligence",
-    "machine learning",
-    # Add your interests here
-]
-```
-
-### Configure Categories for Smart Tagging
-
-The application includes smart categorization that assigns multiple tags to articles based on AI analysis of their title and abstract. Edit `config.py` to customize categories:
-
-```python
 CATEGORIES = {
     "structure elucidation, analytical chemistry": {
         "description": "Articles about determining the molecular structure..."
@@ -120,9 +108,15 @@ CATEGORIES = {
     },
     # Add more categories here
 }
+
+# USER_INTERESTS is automatically derived from CATEGORIES keys
+# No need to maintain a separate interests list
 ```
 
-**How category assignment works:**
+**How it works:**
+- Categories define both what topics you're interested in AND how articles should be tagged
+- `USER_INTERESTS` is automatically generated from your category names
+- Articles are filtered based on relevance to any category
 - Categories are assigned only if the article clearly matches ALL requirements in the category description
 - The AI performs strict matching, not just keyword detection
 - Articles can receive multiple category tags if they match multiple categories

@@ -11,16 +11,7 @@ RSS_FEEDS = [
     "https://www.nature.com/subjects/chemistry/natcomputsci.rss",
 ]
 
-# User interests for LLM filtering
-USER_INTERESTS = [
-    "artificial intelligence",
-    "machine learning",
-    "programming",
-    "software development",
-    "structure elucidation",
-]
-
-# Category definitions for smart tagging
+# Category definitions for smart tagging and filtering
 # Each category requires ALL criteria to be met for assignment
 CATEGORIES = {
     "structure elucidation, analytical chemistry": {
@@ -36,6 +27,10 @@ CATEGORIES = {
         "description": "Articles applying machine learning or AI methods to chemistry problems. Must involve specific ML/AI techniques (neural networks, deep learning, etc.) applied to chemical tasks like prediction, classification, or discovery. Not just mentioning 'chemistry' or 'data analysis'."
     }
 }
+
+# Derive user interests from category names for backward compatibility
+# This list is automatically generated from CATEGORIES keys
+USER_INTERESTS = list(CATEGORIES.keys())
 
 # LLM Configuration
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "openai")  # Options: openai, huggingface
