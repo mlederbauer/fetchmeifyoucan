@@ -21,6 +21,14 @@ def fetch_rss_feeds(feed_urls: List[str]) -> List[Dict[str, str]]:
             print(f"Fetching feed: {feed_url}")
             feed = feedparser.parse(feed_url)
             
+            # Check for parse errors or empty feeds
+            if feed.bozo:
+                print(f"Warning: Feed {feed_url} has parse errors: {feed.get('bozo_exception', 'Unknown error')}")
+            
+            if not feed.entries:
+                print(f"Warning: No entries found in feed {feed_url}")
+                continue
+            
             for entry in feed.entries:
                 article = {
                     "title": entry.get("title", "No title"),

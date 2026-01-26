@@ -1,6 +1,7 @@
 """Email digest sender using smtplib."""
 
 import smtplib
+import html
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 from typing import List, Dict
@@ -20,42 +21,51 @@ def create_html_digest(articles: List[Dict[str, str]]) -> str:
     if not articles:
         return "<html><body><h2>No relevant articles found today.</h2></body></html>"
     
-    html = """
+    timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    article_count = len(articles)
+    
+    html_content = f"""
     <html>
     <head>
         <style>
-            body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
-            h1 { color: #2c3e50; }
-            .article { margin-bottom: 30px; padding: 15px; border-left: 4px solid #3498db; background-color: #f8f9fa; }
-            .article h2 { margin-top: 0; color: #2980b9; }
-            .article .source { color: #7f8c8d; font-size: 0.9em; }
-            .article .summary { margin: 10px 0; }
-            .article a { color: #3498db; text-decoration: none; }
-            .article a:hover { text-decoration: underline; }
+            body {{ font-family: Arial, sans-serif; line-height: 1.6; color: #333; }}
+            h1 {{ color: #2c3e50; }}
+            .article {{ margin-bottom: 30px; padding: 15px; border-left: 4px solid #3498db; background-color: #f8f9fa; }}
+            .article h2 {{ margin-top: 0; color: #2980b9; }}
+            .article .source {{ color: #7f8c8d; font-size: 0.9em; }}
+            .article .summary {{ margin: 10px 0; }}
+            .article a {{ color: #3498db; text-decoration: none; }}
+            .article a:hover {{ text-decoration: underline; }}
         </style>
     </head>
     <body>
         <h1>Your Daily RSS Digest</h1>
-        <p>Generated on """ + datetime.now().strftime("%Y-%m-%d %H:%M:%S") + """</p>
-        <p><strong>""" + str(len(articles)) + """</strong> relevant articles found:</p>
+        <p>Generated on {timestamp}</p>
+        <p><strong>{article_count}</strong> relevant articles found:</p>
     """
     
     for article in articles:
-        html += f"""
+        # Escape HTML to prevent injection attacks
+        title = html.escape(article['title'])
+        source = html.escape(article['source'])
+        summary = html.escape(article['summary'])
+        link = html.escape(article['link'])
+        
+        html_content += f"""
         <div class="article">
-            <h2>{article['title']}</h2>
-            <p class="source">Source: {article['source']}</p>
-            <p class="summary">{article['summary']}</p>
-            <p><a href="{article['link']}">Read more →</a></p>
+            <h2>{title}</h2>
+            <p class="source">Source: {source}</p>
+            <p class="summary">{summary}</p>
+            <p><a href="{link}">Read more →</a></p>
         </div>
         """
     
-    html += """
+    html_content += """
     </body>
     </html>
     """
     
-    return html
+    return html_content
 
 
 def send_email_digest(
