@@ -132,13 +132,18 @@ def create_todoist_tasks(
             )
             
             if response.status_code in [200, 201]:
-                task_id = response.json().get("id")
+                try:
+                    task_id = response.json().get("id")
+                except (ValueError, KeyError):
+                    # Failed to parse task ID, task created but can't add comment
+                    task_id = None
+                
                 success_count += 1
                 label_str = ", ".join(article_labels)
                 print(f"  ✓ Created task: {article['title'][:50]}... (labels: {label_str})")
                 
                 # Add detailed analysis as comment if available
-                if article.get("detailed_analysis"):
+                if article.get("detailed_analysis") and task_id:
                     add_task_comment(api_token, task_id, article["detailed_analysis"])
             else:
                 failed_count += 1

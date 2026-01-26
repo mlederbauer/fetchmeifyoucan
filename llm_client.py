@@ -8,6 +8,30 @@ from pydantic import BaseModel
 from huggingface_hub import InferenceClient
 
 
+def _extract_json_from_response(content: str) -> str:
+    """
+    Extract JSON object from LLM response text.
+    Handles responses wrapped in markdown code blocks.
+    
+    Args:
+        content: LLM response text
+        
+    Returns:
+        Extracted JSON string
+    """
+    # Try to extract from code blocks first
+    json_match = re.search(r'```(?:json)?\s*(\{[^`]*\})\s*```', content, re.DOTALL)
+    if json_match:
+        return json_match.group(1).strip()
+    
+    # If no code block, try to find JSON object in the content
+    json_match = re.search(r'\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}', content, re.DOTALL)
+    if json_match:
+        return json_match.group(0).strip()
+    
+    return content
+
+
 class ArticleRelevance(BaseModel):
     """Pydantic model for LLM response validation."""
     relevant: bool
@@ -92,17 +116,7 @@ Be strict - only mark as relevant if there's a clear connection to the stated in
         content = response.choices[0].message.content
         
         # Try to extract JSON from the response
-        # Some models may wrap JSON in markdown code blocks
-        # First, try to extract from code blocks
-        json_match = re.search(r'```(?:json)?\s*(\{[^`]*\})\s*```', content, re.DOTALL)
-        if json_match:
-            content = json_match.group(1).strip()
-        else:
-            # If no code block, try to find JSON object in the content
-            # Look for a JSON object containing required fields
-            json_match = re.search(r'\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}', content, re.DOTALL)
-            if json_match:
-                content = json_match.group(0).strip()
+        content = _extract_json_from_response(content)
         
         data = json.loads(content)
         
@@ -349,13 +363,7 @@ If information for a field is not available in the article, provide a brief note
         content = response.choices[0].message.content
         
         # Try to extract JSON from the response
-        json_match = re.search(r'```(?:json)?\s*(\{[^`]*\})\s*```', content, re.DOTALL)
-        if json_match:
-            content = json_match.group(1).strip()
-        else:
-            json_match = re.search(r'\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}', content, re.DOTALL)
-            if json_match:
-                content = json_match.group(0).strip()
+        content = _extract_json_from_response(content)
         
         data = json.loads(content)
         
