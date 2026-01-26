@@ -87,7 +87,8 @@ Be strict - only mark as relevant if there's a clear connection to the stated in
             content = json_match.group(1).strip()
         else:
             # If no code block, try to find JSON object in the content
-            json_match = re.search(r'\{[^}]*"relevant"[^}]*"summary"[^}]*\}', content, re.DOTALL)
+            # Look for a JSON object containing required fields
+            json_match = re.search(r'\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}', content, re.DOTALL)
             if json_match:
                 content = json_match.group(0).strip()
         

@@ -113,12 +113,10 @@ The application includes smart categorization that assigns multiple tags to arti
 ```python
 CATEGORIES = {
     "structure elucidation, analytical chemistry": {
-        "description": "Articles about determining the molecular structure...",
-        "keywords": ["structure", "elucidation", "analytical", ...]
+        "description": "Articles about determining the molecular structure..."
     },
     "mass spectrometry": {
-        "description": "Articles specifically focused on mass spectrometry...",
-        "keywords": ["mass spectrometry", "MS", "MS/MS", ...]
+        "description": "Articles specifically focused on mass spectrometry..."
     },
     # Add more categories here
 }
