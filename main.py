@@ -1,0 +1,93 @@
+"""Main orchestration script for RSS feed aggregator."""
+
+import config
+from fetcher import fetch_rss_feeds
+from llm_client import create_llm_client, filter_article
+from mailer import send_email_digest
+
+
+def main():
+    """
+    Main workflow:
+    1. Fetch RSS feeds
+    2. Filter articles using LLM
+    3. Send email digest with relevant articles
+    """
+    print("=" * 60)
+    print("RSS Feed Aggregator with LLM Filtering")
+    print("=" * 60)
+    
+    # Validate configuration
+    if not config.LLM_API_KEY:
+        print("Error: LLM_API_KEY not set in environment variables")
+        return
+    
+    if not config.SMTP_USERNAME or not config.SMTP_PASSWORD:
+        print("Error: SMTP credentials not set in environment variables")
+        return
+    
+    if not config.EMAIL_FROM or not config.EMAIL_TO:
+        print("Error: Email addresses not set in environment variables")
+        return
+    
+    # Step 1: Fetch RSS feeds
+    print("\nStep 1: Fetching RSS feeds...")
+    articles = fetch_rss_feeds(config.RSS_FEEDS)
+    
+    if not articles:
+        print("No articles fetched. Exiting.")
+        return
+    
+    # Step 2: Filter articles using LLM
+    print(f"\nStep 2: Filtering {len(articles)} articles using LLM...")
+    llm_client = create_llm_client(config.LLM_API_KEY, config.LLM_BASE_URL)
+    
+    relevant_articles = []
+    for i, article in enumerate(articles, 1):
+        print(f"Processing article {i}/{len(articles)}: {article['title'][:50]}...")
+        
+        result = filter_article(
+            client=llm_client,
+            model=config.LLM_MODEL,
+            article_title=article["title"],
+            article_abstract=article["abstract"],
+            user_interests=config.USER_INTERESTS
+        )
+        
+        if result.relevant:
+            relevant_articles.append({
+                "title": article["title"],
+                "summary": result.summary,
+                "link": article["link"],
+                "source": article["source"]
+            })
+            print(f"  ✓ Relevant")
+        else:
+            print(f"  ✗ Not relevant")
+    
+    print(f"\nFound {len(relevant_articles)} relevant articles out of {len(articles)}")
+    
+    # Step 3: Send email digest
+    print("\nStep 3: Sending email digest...")
+    success = send_email_digest(
+        smtp_server=config.SMTP_SERVER,
+        smtp_port=config.SMTP_PORT,
+        username=config.SMTP_USERNAME,
+        password=config.SMTP_PASSWORD,
+        from_email=config.EMAIL_FROM,
+        to_email=config.EMAIL_TO,
+        articles=relevant_articles
+    )
+    
+    if success:
+        print("\n" + "=" * 60)
+        print("✓ Digest sent successfully!")
+        print("=" * 60)
+    else:
+        print("\n" + "=" * 60)
+        print("✗ Failed to send digest")
+        print("=" * 60)
+
+
+if __name__ == "__main__":
+    main()
