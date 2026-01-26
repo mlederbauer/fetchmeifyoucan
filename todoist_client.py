@@ -132,9 +132,14 @@ def create_todoist_tasks(
             )
             
             if response.status_code in [200, 201]:
+                task_id = response.json().get("id")
                 success_count += 1
                 label_str = ", ".join(article_labels)
                 print(f"  ✓ Created task: {article['title'][:50]}... (labels: {label_str})")
+                
+                # Add detailed analysis as comment if available
+                if article.get("detailed_analysis"):
+                    add_task_comment(api_token, task_id, article["detailed_analysis"])
             else:
                 failed_count += 1
                 print(f"  ✗ Failed to create task: {article['title'][:50]}...")
@@ -148,3 +153,46 @@ def create_todoist_tasks(
     
     # Return True if at least one task was created successfully
     return success_count > 0
+
+
+def add_task_comment(api_token: str, task_id: str, comment_text: str) -> bool:
+    """
+    Add a comment to a Todoist task.
+    
+    Args:
+        api_token: Todoist API token
+        task_id: ID of the task to comment on
+        comment_text: Text content of the comment
+        
+    Returns:
+        True if comment added successfully, False otherwise
+    """
+    base_url = "https://api.todoist.com/rest/v2"
+    headers = {
+        "Authorization": f"Bearer {api_token}",
+        "Content-Type": "application/json"
+    }
+    
+    try:
+        comment_data = {
+            "task_id": task_id,
+            "content": comment_text
+        }
+        
+        response = requests.post(
+            f"{base_url}/comments",
+            headers=headers,
+            json=comment_data,
+            timeout=10
+        )
+        
+        if response.status_code in [200, 201]:
+            print(f"    ✓ Added literature review analysis as comment")
+            return True
+        else:
+            print(f"    ✗ Failed to add comment: {response.status_code}")
+            return False
+            
+    except Exception as e:
+        print(f"    ✗ Error adding comment: {str(e)}")
+        return False

@@ -55,9 +55,19 @@ LLM_API_KEY = os.getenv("LLM_API_KEY")
 LLM_BASE_URL = os.getenv("LLM_BASE_URL", "https://api.openai.com/v1")  # Default to OpenAI, can be DeepSeek/Gemini
 LLM_MODEL = os.getenv("LLM_MODEL", "gpt-3.5-turbo")
 
+# Detailed Analysis LLM Configuration (for literature review matrix)
+# If not set, uses the same configuration as the main LLM
+DETAILED_LLM_API_KEY = os.getenv("DETAILED_LLM_API_KEY", LLM_API_KEY)
+DETAILED_LLM_BASE_URL = os.getenv("DETAILED_LLM_BASE_URL", LLM_BASE_URL)
+DETAILED_LLM_MODEL = os.getenv("DETAILED_LLM_MODEL", os.getenv("LLM_MODEL", "gpt-4"))
+
 # Hugging Face Configuration (only used if LLM_PROVIDER=huggingface)
 HUGGINGFACE_TOKEN = os.getenv("HUGGINGFACE_TOKEN")
 HUGGINGFACE_MODEL = os.getenv("HUGGINGFACE_MODEL", "meta-llama/Llama-3.2-3B-Instruct")
+
+# Detailed Analysis Hugging Face Configuration
+DETAILED_HUGGINGFACE_TOKEN = os.getenv("DETAILED_HUGGINGFACE_TOKEN", HUGGINGFACE_TOKEN)
+DETAILED_HUGGINGFACE_MODEL = os.getenv("DETAILED_HUGGINGFACE_MODEL", HUGGINGFACE_MODEL)
 
 # Todoist Configuration
 # Get your API token from: https://todoist.com/app/settings/integrations
