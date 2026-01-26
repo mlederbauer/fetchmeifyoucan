@@ -1,8 +1,61 @@
 """Todoist API client for creating tasks from articles."""
 
 import requests
-from typing import List, Dict
+from typing import List, Dict, Optional
 from datetime import datetime
+
+
+def _ensure_label_exists(api_token: str, label_name: str) -> bool:
+    """
+    Ensure a label exists in Todoist, creating it if necessary.
+    
+    Args:
+        api_token: Todoist API token
+        label_name: Name of the label to ensure exists
+        
+    Returns:
+        True if label exists or was created successfully, False otherwise
+    """
+    base_url = "https://api.todoist.com/rest/v2"
+    headers = {
+        "Authorization": f"Bearer {api_token}",
+        "Content-Type": "application/json"
+    }
+    
+    # First, check if the label already exists
+    try:
+        response = requests.get(
+            f"{base_url}/labels",
+            headers=headers,
+            timeout=10
+        )
+        
+        if response.status_code == 200:
+            labels = response.json()
+            for label in labels:
+                if label.get("name", "").lower() == label_name.lower():
+                    print(f"Label '{label_name}' already exists")
+                    return True
+        
+        # Label doesn't exist, create it
+        print(f"Creating label '{label_name}'...")
+        create_response = requests.post(
+            f"{base_url}/labels",
+            headers=headers,
+            json={"name": label_name},
+            timeout=10
+        )
+        
+        if create_response.status_code in [200, 201]:
+            print(f"  ✓ Label '{label_name}' created successfully")
+            return True
+        else:
+            print(f"  ✗ Failed to create label '{label_name}': {create_response.status_code} - {create_response.text}")
+            return False
+            
+    except Exception as e:
+        print(f"Error ensuring label exists: {str(e)}")
+        return False
 
 
 def create_todoist_tasks(
@@ -29,6 +82,10 @@ def create_todoist_tasks(
         "Content-Type": "application/json"
     }
     
+    # Ensure the "Reading" label exists
+    if not _ensure_label_exists(api_token, "Reading"):
+        print("Warning: Could not ensure 'Reading' label exists. Tasks will be created without the label.")
+    
     success_count = 0
     failed_count = 0
     
@@ -49,7 +106,7 @@ def create_todoist_tasks(
                 timeout=10
             )
             
-            if response.status_code == 200:
+            if response.status_code in [200, 201]:
                 success_count += 1
                 print(f"  ✓ Created task: {article['title'][:50]}...")
             else:
