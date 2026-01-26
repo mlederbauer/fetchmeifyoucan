@@ -1,4 +1,9 @@
-# fetchmeifyoucan
+<div align="center">
+
+![](assets/banner.png)
+*created by Nano Banana*
+</div>
+
 
 A modular RSS feed aggregator that uses AI to filter articles based on your interests and creates Todoist tasks for reading.
 
