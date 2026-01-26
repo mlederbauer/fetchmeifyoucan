@@ -66,6 +66,20 @@ def main():
     for i, article in enumerate(articles, 1):
         print(f"Processing article {i}/{len(articles)}: {article['title'][:50]}...")
         
+        # Check if article source is in no-filter list
+        if article["source"] in config.NO_FILTER_JOURNALS:
+            # Skip LLM filtering for no-filter journals
+            print(f"  ✓ Auto-saved (no-filter journal: {article['source']})")
+            relevant_articles.append({
+                "title": article["title"],
+                "summary": article.get("abstract", "No summary available"),
+                "link": article["link"],
+                "source": article["source"],
+                "categories": [],  # No categories assigned for no-filter journals
+                "feed_name": article["source"]
+            })
+            continue
+        
         # Use appropriate filtering method based on provider
         if provider == "huggingface":
             result = filter_article_huggingface(

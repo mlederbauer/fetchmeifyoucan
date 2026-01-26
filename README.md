@@ -26,7 +26,8 @@ A modular RSS feed aggregator that uses AI to filter articles based on your inte
 
 ```
 fetchmeifyoucan/
-├── config.py              # Configuration for RSS feeds, user interests, API keys
+├── feeds.yaml             # RSS feeds and no-filter journals configuration
+├── config.py              # Categories, user interests, and API keys configuration
 ├── fetcher.py             # RSS feed fetching using feedparser
 ├── llm_client.py          # LLM integration with OpenAI API (supports custom base_url)
 ├── todoist_client.py      # Todoist API integration for task creation
@@ -94,15 +95,39 @@ Set `LLM_PROVIDER=huggingface` and configure:
 
 ### Customize RSS Feeds and Categories
 
-Edit `config.py` to add your RSS feeds and define categories for filtering and tagging:
+#### RSS Feeds Configuration
+
+Edit `feeds.yaml` to add your RSS feeds and manage journals:
+
+```yaml
+# List of RSS feeds to monitor
+rss_feeds:
+  - url: "https://news.ycombinator.com/rss"
+    name: "Hacker News"
+  - url: "https://www.reddit.com/r/technology/.rss"
+    name: "Reddit Technology"
+  # Add more feeds here
+
+# List of journals where ALL articles should be saved without filtering
+# Articles from these journals will bypass LLM filtering and be automatically
+# saved to Todoist with the journal tag
+no_filter_journals:
+  - "Nature Computational Science"
+  - "Science Magazine"
+  # Add journal names here (must match the feed's title)
+```
+
+**Benefits of `feeds.yaml`:**
+- Centralized feed management - no need to search through Python code
+- Easy to add, remove, or update RSS feeds
+- Support for no-filter journals that automatically save all articles
+- Clean separation of configuration from code
+
+#### Categories Configuration
+
+Edit `config.py` to define categories for filtering and tagging:
 
 ```python
-RSS_FEEDS = [
-    "https://news.ycombinator.com/rss",
-    "https://www.reddit.com/r/technology/.rss",
-    # Add more feeds here
-]
-
 CATEGORIES = {
     "structure elucidation, analytical chemistry": {
         "description": "Articles about determining the molecular structure..."
@@ -125,6 +150,12 @@ CATEGORIES = {
 - The AI performs strict matching, not just keyword detection
 - Articles can receive multiple category tags if they match multiple categories
 - Each task in Todoist will have: "Reading" label + feed name + category tags
+
+**No-Filter Journals:**
+- Articles from journals in the `no_filter_journals` list bypass LLM filtering entirely
+- All articles from these journals are automatically saved to Todoist
+- Useful for high-quality journals where you want to read everything published
+- The journal name is still added as a tag for organization
 
 ## Usage
 
