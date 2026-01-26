@@ -34,8 +34,6 @@ def filter_article_huggingface(
     Returns:
         ArticleRelevance object with relevant flag and summary
     """
-    from huggingface_hub import InferenceClient
-    
     interests_str = ", ".join(user_interests)
     
     system_prompt = f"""You are a content filter that evaluates articles based on user interests.
@@ -67,9 +65,15 @@ Be strict - only mark as relevant if there's a clear connection to the stated in
         
         # Try to extract JSON from the response
         # Some models may wrap JSON in markdown code blocks
-        json_match = re.search(r'```(?:json)?\s*(\{.*?\})\s*```', content, re.DOTALL)
+        # First, try to extract from code blocks
+        json_match = re.search(r'```(?:json)?\s*(\{[^`]*\})\s*```', content, re.DOTALL)
         if json_match:
-            content = json_match.group(1)
+            content = json_match.group(1).strip()
+        else:
+            # If no code block, try to find JSON object in the content
+            json_match = re.search(r'\{[^}]*"relevant"[^}]*"summary"[^}]*\}', content, re.DOTALL)
+            if json_match:
+                content = json_match.group(0).strip()
         
         data = json.loads(content)
         
