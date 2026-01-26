@@ -2,7 +2,7 @@
 
 import config
 from fetcher import fetch_rss_feeds
-from llm_client import create_llm_client, filter_article
+from llm_client import create_llm_client, filter_article, filter_article_huggingface
 from mailer import send_email_digest
 
 
@@ -17,10 +17,19 @@ def main():
     print("RSS Feed Aggregator with LLM Filtering")
     print("=" * 60)
     
-    # Validate configuration
-    if not config.LLM_API_KEY:
-        print("Error: LLM_API_KEY not set in environment variables")
-        return
+    # Validate configuration based on provider
+    provider = config.LLM_PROVIDER.lower()
+    
+    if provider == "huggingface":
+        if not config.HUGGINGFACE_TOKEN:
+            print("Error: HUGGINGFACE_TOKEN not set in environment variables")
+            return
+        print(f"Using Hugging Face provider with model: {config.HUGGINGFACE_MODEL}")
+    else:  # Default to openai
+        if not config.LLM_API_KEY:
+            print("Error: LLM_API_KEY not set in environment variables")
+            return
+        print(f"Using OpenAI-compatible provider with model: {config.LLM_MODEL}")
     
     if not config.SMTP_USERNAME or not config.SMTP_PASSWORD:
         print("Error: SMTP credentials not set in environment variables")
@@ -40,19 +49,34 @@ def main():
     
     # Step 2: Filter articles using LLM
     print(f"\nStep 2: Filtering {len(articles)} articles using LLM...")
-    llm_client = create_llm_client(config.LLM_API_KEY, config.LLM_BASE_URL)
+    
+    # Initialize LLM client based on provider
+    if provider == "huggingface":
+        llm_client = None  # Not needed for Hugging Face
+    else:
+        llm_client = create_llm_client(config.LLM_API_KEY, config.LLM_BASE_URL)
     
     relevant_articles = []
     for i, article in enumerate(articles, 1):
         print(f"Processing article {i}/{len(articles)}: {article['title'][:50]}...")
         
-        result = filter_article(
-            client=llm_client,
-            model=config.LLM_MODEL,
-            article_title=article["title"],
-            article_abstract=article["abstract"],
-            user_interests=config.USER_INTERESTS
-        )
+        # Use appropriate filtering method based on provider
+        if provider == "huggingface":
+            result = filter_article_huggingface(
+                token=config.HUGGINGFACE_TOKEN,
+                model=config.HUGGINGFACE_MODEL,
+                article_title=article["title"],
+                article_abstract=article["abstract"],
+                user_interests=config.USER_INTERESTS
+            )
+        else:
+            result = filter_article(
+                client=llm_client,
+                model=config.LLM_MODEL,
+                article_title=article["title"],
+                article_abstract=article["abstract"],
+                user_interests=config.USER_INTERESTS
+            )
         
         if result.relevant:
             relevant_articles.append({

@@ -5,7 +5,9 @@ A modular RSS feed aggregator that uses AI to filter articles based on your inte
 ## Features
 
 - 📰 Fetch articles from multiple RSS feeds using `feedparser`
-- 🤖 AI-powered filtering using OpenAI API (supports DeepSeek, Gemini, and other compatible APIs)
+- 🤖 AI-powered filtering using LLM APIs:
+  - OpenAI-compatible APIs (OpenAI, DeepSeek, Gemini)
+  - Hugging Face Inference API (free tier with 300 requests/hour)
 - ✉️ HTML email digest with relevant articles
 - 🔒 Secure configuration using `python-dotenv`
 - 📋 Structured JSON responses validated with Pydantic
@@ -46,12 +48,33 @@ cp .env.example .env
 
 ### Environment Variables (.env)
 
+#### LLM Provider Selection
+
+Choose your LLM provider by setting `LLM_PROVIDER` to either `openai` or `huggingface`.
+
+#### Option 1: OpenAI-Compatible APIs (OpenAI, DeepSeek, Gemini)
+
+Set `LLM_PROVIDER=openai` and configure:
+
 - **LLM_API_KEY**: Your API key for the LLM service
 - **LLM_BASE_URL**: Base URL for the LLM API
   - OpenAI: `https://api.openai.com/v1`
   - DeepSeek: `https://api.deepseek.com/v1`
   - Gemini: Configure accordingly
 - **LLM_MODEL**: Model name (e.g., `gpt-3.5-turbo`, `deepseek-chat`)
+
+#### Option 2: Hugging Face Inference API (Free Tier)
+
+Set `LLM_PROVIDER=huggingface` and configure:
+
+- **HUGGINGFACE_TOKEN**: Your Hugging Face API token
+  - Get it from: https://huggingface.co/settings/tokens
+  - Free tier: 300 requests per hour
+- **HUGGINGFACE_MODEL**: Model name (e.g., `meta-llama/Llama-3.2-3B-Instruct`)
+  - Available models: https://huggingface.co/models?pipeline_tag=text-generation&sort=trending
+
+#### Email Configuration
+
 - **SMTP_SERVER**: SMTP server address (e.g., `smtp.gmail.com`)
 - **SMTP_PORT**: SMTP port (usually `587` for TLS)
 - **SMTP_USERNAME**: Your email username
