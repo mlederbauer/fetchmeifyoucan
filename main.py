@@ -3,7 +3,7 @@
 import config
 from fetcher import fetch_rss_feeds
 from llm_client import create_llm_client, filter_article, filter_article_huggingface
-from mailer import send_email_digest
+from todoist_client import create_todoist_tasks
 from timestamp_tracker import get_last_run_time, save_last_run_time
 
 
@@ -13,11 +13,11 @@ def main():
     1. Check last run time (for weekly scheduling)
     2. Fetch RSS feeds (only articles since last run)
     3. Filter articles using LLM
-    4. Send email digest with relevant articles
+    4. Create Todoist tasks with relevant articles
     5. Save current timestamp for next run
     """
     print("=" * 60)
-    print("RSS Feed Aggregator with LLM Filtering")
+    print("RSS Feed Aggregator with LLM Filtering and Todoist")
     print("=" * 60)
     
     # Validate configuration based on provider
@@ -34,18 +34,14 @@ def main():
             return
         print(f"Using OpenAI-compatible provider with model: {config.LLM_MODEL}")
     
-    if not config.SMTP_USERNAME or not config.SMTP_PASSWORD:
-        print("Error: SMTP credentials not set in environment variables")
-        return
-    
-    if not config.EMAIL_FROM or not config.EMAIL_TO:
-        print("Error: Email addresses not set in environment variables")
+    if not config.TODOIST_API_TOKEN:
+        print("Error: TODOIST_API_TOKEN not set in environment variables")
         return
     
     # Check last run time
     last_run = get_last_run_time()
     if last_run:
-        print(f"\nLast email sent: {last_run.strftime('%Y-%m-%d %H:%M:%S')}")
+        print(f"\nLast run: {last_run.strftime('%Y-%m-%d %H:%M:%S')}")
         print(f"Fetching articles published since then...")
     else:
         print("\nFirst run - fetching all available articles")
@@ -101,27 +97,22 @@ def main():
     
     print(f"\nFound {len(relevant_articles)} relevant articles out of {len(articles)}")
     
-    # Step 3: Send email digest
-    print("\nStep 3: Sending email digest...")
-    success = send_email_digest(
-        smtp_server=config.SMTP_SERVER,
-        smtp_port=config.SMTP_PORT,
-        username=config.SMTP_USERNAME,
-        password=config.SMTP_PASSWORD,
-        from_email=config.EMAIL_FROM,
-        to_email=config.EMAIL_TO,
+    # Step 3: Create Todoist tasks
+    print("\nStep 3: Creating Todoist tasks...")
+    success = create_todoist_tasks(
+        api_token=config.TODOIST_API_TOKEN,
         articles=relevant_articles
     )
     
     if success:
-        # Save timestamp after successful send
+        # Save timestamp after successful task creation
         save_last_run_time()
         print("\n" + "=" * 60)
-        print("✓ Digest sent successfully!")
+        print("✓ Todoist tasks created successfully!")
         print("=" * 60)
     else:
         print("\n" + "=" * 60)
-        print("✗ Failed to send digest")
+        print("✗ Failed to create Todoist tasks")
         print("=" * 60)
 
 
