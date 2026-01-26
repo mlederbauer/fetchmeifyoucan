@@ -1,4 +1,4 @@
-"""Timestamp tracking for weekly email scheduling."""
+"""Timestamp tracking for task scheduling."""
 
 import json
 import os
@@ -11,7 +11,7 @@ TIMESTAMP_FILE = "last_run.json"
 
 def get_last_run_time() -> Optional[datetime]:
     """
-    Get the timestamp of the last successful email send.
+    Get the timestamp of the last successful task creation.
     
     Returns:
         datetime object of last run, or None if never run before
@@ -34,7 +34,7 @@ def get_last_run_time() -> Optional[datetime]:
 
 def save_last_run_time(timestamp: Optional[datetime] = None) -> None:
     """
-    Save the timestamp of the current successful email send.
+    Save the timestamp of the current successful task creation.
     
     Args:
         timestamp: datetime to save (defaults to current UTC time)
@@ -44,7 +44,7 @@ def save_last_run_time(timestamp: Optional[datetime] = None) -> None:
     
     data = {
         'last_run': timestamp.isoformat(),
-        'description': 'Timestamp of last successful email digest send'
+        'description': 'Timestamp of last successful Todoist task creation'
     }
     
     try:
