@@ -1,18 +1,66 @@
 """RSS feed fetcher using feedparser."""
 
 import feedparser
-from typing import List, Dict
+from typing import List, Dict, Optional
+from datetime import datetime, timezone
+import time
 
 
-def fetch_rss_feeds(feed_urls: List[str]) -> List[Dict[str, str]]:
+def _parse_entry_date(entry) -> Optional[datetime]:
+    """
+    Extract published date from RSS feed entry.
+    
+    Args:
+        entry: RSS feed entry object
+        
+    Returns:
+        datetime object or None if date cannot be parsed
+    """
+    published_date = None
+    if hasattr(entry, 'published_parsed') and entry.published_parsed:
+        try:
+            published_date = datetime.fromtimestamp(time.mktime(entry.published_parsed))
+        except (ValueError, OverflowError):
+            pass
+    elif hasattr(entry, 'updated_parsed') and entry.updated_parsed:
+        try:
+            published_date = datetime.fromtimestamp(time.mktime(entry.updated_parsed))
+        except (ValueError, OverflowError):
+            pass
+    return published_date
+
+
+def _normalize_timezone(dt1: datetime, dt2: datetime) -> tuple[datetime, datetime]:
+    """
+    Normalize two datetime objects to have compatible timezones for comparison.
+    
+    Args:
+        dt1: First datetime object
+        dt2: Second datetime object
+        
+    Returns:
+        Tuple of normalized datetime objects
+    """
+    # Make both timezone-aware or both naive for comparison
+    if dt1.tzinfo is not None and dt2.tzinfo is None:
+        # If dt1 is aware and dt2 is naive, assume dt2 is UTC
+        dt2 = dt2.replace(tzinfo=timezone.utc)
+    elif dt1.tzinfo is None and dt2.tzinfo is not None:
+        # If dt1 is naive and dt2 is aware, remove timezone from dt2
+        dt2 = dt2.replace(tzinfo=None)
+    return dt1, dt2
+
+
+def fetch_rss_feeds(feed_urls: List[str], since_date: Optional[datetime] = None) -> List[Dict[str, str]]:
     """
     Fetch articles from multiple RSS feeds.
     
     Args:
         feed_urls: List of RSS feed URLs to fetch
+        since_date: Optional datetime to filter articles published after this date
         
     Returns:
-        List of article dictionaries with title, abstract/summary, and link
+        List of article dictionaries with title, abstract/summary, link, and published date
     """
     articles = []
     
@@ -30,11 +78,21 @@ def fetch_rss_feeds(feed_urls: List[str]) -> List[Dict[str, str]]:
                 continue
             
             for entry in feed.entries:
+                # Get published date
+                published_date = _parse_entry_date(entry)
+                
+                # Filter by date if since_date is provided
+                if since_date and published_date:
+                    normalized_since, normalized_published = _normalize_timezone(since_date, published_date)
+                    if normalized_published < normalized_since:
+                        continue  # Skip articles older than since_date
+                
                 article = {
                     "title": entry.get("title", "No title"),
                     "abstract": entry.get("summary", entry.get("description", "No description available")),
                     "link": entry.get("link", ""),
                     "source": feed.feed.get("title", feed_url),
+                    "published": published_date.isoformat() if published_date else None,
                 }
                 articles.append(article)
                 

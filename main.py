@@ -4,14 +4,17 @@ import config
 from fetcher import fetch_rss_feeds
 from llm_client import create_llm_client, filter_article
 from mailer import send_email_digest
+from timestamp_tracker import get_last_run_time, save_last_run_time
 
 
 def main():
     """
     Main workflow:
-    1. Fetch RSS feeds
-    2. Filter articles using LLM
-    3. Send email digest with relevant articles
+    1. Check last run time (for weekly scheduling)
+    2. Fetch RSS feeds (only articles since last run)
+    3. Filter articles using LLM
+    4. Send email digest with relevant articles
+    5. Save current timestamp for next run
     """
     print("=" * 60)
     print("RSS Feed Aggregator with LLM Filtering")
@@ -30,9 +33,17 @@ def main():
         print("Error: Email addresses not set in environment variables")
         return
     
+    # Check last run time
+    last_run = get_last_run_time()
+    if last_run:
+        print(f"\nLast email sent: {last_run.strftime('%Y-%m-%d %H:%M:%S')}")
+        print(f"Fetching articles published since then...")
+    else:
+        print("\nFirst run - fetching all available articles")
+    
     # Step 1: Fetch RSS feeds
     print("\nStep 1: Fetching RSS feeds...")
-    articles = fetch_rss_feeds(config.RSS_FEEDS)
+    articles = fetch_rss_feeds(config.RSS_FEEDS, since_date=last_run)
     
     if not articles:
         print("No articles fetched. Exiting.")
@@ -80,6 +91,8 @@ def main():
     )
     
     if success:
+        # Save timestamp after successful send
+        save_last_run_time()
         print("\n" + "=" * 60)
         print("✓ Digest sent successfully!")
         print("=" * 60)
