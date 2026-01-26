@@ -1,9 +1,11 @@
 """LLM client for filtering articles based on user interests."""
 
 import json
-from typing import List, Union
+import re
+from typing import List
 from openai import OpenAI
 from pydantic import BaseModel
+from huggingface_hub import InferenceClient
 
 
 class ArticleRelevance(BaseModel):
@@ -65,10 +67,9 @@ Be strict - only mark as relevant if there's a clear connection to the stated in
         
         # Try to extract JSON from the response
         # Some models may wrap JSON in markdown code blocks
-        if "```json" in content:
-            content = content.split("```json")[1].split("```")[0].strip()
-        elif "```" in content:
-            content = content.split("```")[1].split("```")[0].strip()
+        json_match = re.search(r'```(?:json)?\s*(\{.*?\})\s*```', content, re.DOTALL)
+        if json_match:
+            content = json_match.group(1)
         
         data = json.loads(content)
         

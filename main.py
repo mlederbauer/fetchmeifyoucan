@@ -50,10 +50,9 @@ def main():
     # Step 2: Filter articles using LLM
     print(f"\nStep 2: Filtering {len(articles)} articles using LLM...")
     
-    # Initialize LLM client based on provider
-    if provider == "huggingface":
-        llm_client = None  # Not needed for Hugging Face
-    else:
+    # Initialize LLM client for OpenAI-compatible providers
+    llm_client = None
+    if provider != "huggingface":
         llm_client = create_llm_client(config.LLM_API_KEY, config.LLM_BASE_URL)
     
     relevant_articles = []
