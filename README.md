@@ -8,6 +8,11 @@ A modular RSS feed aggregator that uses AI to filter articles based on your inte
 - 🤖 AI-powered filtering using LLM APIs:
   - OpenAI-compatible APIs (OpenAI, DeepSeek, Gemini)
   - Hugging Face Inference API (free tier with 300 requests/hour)
+- 🏷️ Smart categorization and tagging:
+  - Automatically assigns category tags based on article content
+  - Supports multiple categories per article
+  - Includes feed name as a tag
+  - Strict matching (not just keyword-based) using AI analysis
 - ✅ Creates Todoist tasks with "Reading" label for relevant articles
 - 🔒 Secure configuration using `python-dotenv`
 - 📋 Structured JSON responses validated with Pydantic
@@ -101,6 +106,30 @@ USER_INTERESTS = [
 ]
 ```
 
+### Configure Categories for Smart Tagging
+
+The application includes smart categorization that assigns multiple tags to articles based on AI analysis of their title and abstract. Edit `config.py` to customize categories:
+
+```python
+CATEGORIES = {
+    "structure elucidation, analytical chemistry": {
+        "description": "Articles about determining the molecular structure...",
+        "keywords": ["structure", "elucidation", "analytical", ...]
+    },
+    "mass spectrometry": {
+        "description": "Articles specifically focused on mass spectrometry...",
+        "keywords": ["mass spectrometry", "MS", "MS/MS", ...]
+    },
+    # Add more categories here
+}
+```
+
+**How category assignment works:**
+- Categories are assigned only if the article clearly matches ALL requirements in the category description
+- The AI performs strict matching, not just keyword detection
+- Articles can receive multiple category tags if they match multiple categories
+- Each task in Todoist will have: "Reading" label + feed name + category tags
+
 ## Usage
 
 ### Manual Execution
@@ -172,9 +201,10 @@ Set up a cron job on your own server or computer.
 1. **Timestamp Tracking**: `timestamp_tracker.py` maintains a `last_run.json` file that stores when tasks were last successfully created
 2. **Fetching**: `fetcher.py` uses `feedparser` to retrieve articles from RSS feeds, filtering for articles published since the last run
 3. **Filtering**: `llm_client.py` sends article title and abstract to the LLM with a system prompt that filters based on user interests
-4. **Response Validation**: LLM returns JSON response `{"relevant": bool, "summary": str}` validated with Pydantic
-5. **Todoist Task Creation**: `todoist_client.py` creates tasks in Todoist with "Reading" label, article summary in description, and due date set to "today"
-6. **Update Timestamp**: After successful task creation, the current timestamp is saved for the next run
+4. **Categorization**: The LLM analyzes the article and assigns appropriate category tags based on the category definitions in `config.py`
+5. **Response Validation**: LLM returns JSON response with relevance, summary, categories, and feed name - validated with Pydantic
+6. **Todoist Task Creation**: `todoist_client.py` creates tasks in Todoist with multiple labels (Reading + feed name + categories), article summary in description, and due date set to "today"
+7. **Update Timestamp**: After successful task creation, the current timestamp is saved for the next run
 
 ## LLM Response Format
 
@@ -183,11 +213,13 @@ The LLM is configured to return structured JSON responses:
 ```json
 {
   "relevant": true,
-  "summary": "Brief summary of why this article is relevant to your interests"
+  "summary": "Brief summary of why this article is relevant to your interests",
+  "categories": ["mass spectrometry", "machine learning chemistry"],
+  "feed_name": "Nature Computational Science"
 }
 ```
 
-This is validated using Pydantic's `ArticleRelevance` model.
+This is validated using Pydantic's `ArticleRelevance` model. The `categories` field contains an array of category names that were assigned based on the article content, and `feed_name` contains the source feed for tagging.
 
 ## Example Output
 
@@ -205,18 +237,25 @@ Total articles fetched: 15
 
 Step 2: Filtering 15 articles using LLM...
 Processing article 1/15: New AI breakthrough in natural language...
-  ✓ Relevant
+  ✓ Relevant (categories: machine learning chemistry)
 Processing article 2/15: Local restaurant opens downtown...
   ✗ Not relevant
 ...
 Found 5 relevant articles out of 15
 
 Step 3: Creating Todoist tasks...
-  ✓ Created task: New AI breakthrough in natural language...
-  ✓ Created task: Machine learning model optimization...
-  ✓ Created task: Software development best practices...
-  ✓ Created task: AI safety research update...
-  ✓ Created task: Programming language trends...
+Ensuring 8 labels exist...
+Label 'Reading' already exists
+Creating label 'Hacker News'...
+  ✓ Label 'Hacker News' created successfully
+Creating label 'machine learning chemistry'...
+  ✓ Label 'machine learning chemistry' created successfully
+...
+  ✓ Created task: New AI breakthrough in natural language... (labels: Reading, Hacker News, machine learning chemistry)
+  ✓ Created task: Machine learning model optimization... (labels: Reading, Hacker News, automated structure elucidation)
+  ✓ Created task: Software development best practices... (labels: Reading, Hacker News)
+  ✓ Created task: AI safety research update... (labels: Reading, Reddit, machine learning chemistry)
+  ✓ Created task: Programming language trends... (labels: Reading, Hacker News)
 
 Todoist tasks created: 5 succeeded, 0 failed
 Saved last run timestamp: 2026-01-26T09:00:00+00:00
