@@ -8,9 +8,7 @@ load_dotenv()
 
 # RSS Feeds to monitor
 RSS_FEEDS = [
-    "https://news.ycombinator.com/rss",
-    "https://www.reddit.com/r/technology/.rss",
-    # Add more RSS feeds here
+    "https://www.nature.com/subjects/chemistry/natcomputsci.rss",
 ]
 
 # User interests for LLM filtering
@@ -19,7 +17,7 @@ USER_INTERESTS = [
     "machine learning",
     "programming",
     "software development",
-    "technology trends",
+    "structure elucidation",
 ]
 
 # LLM Configuration

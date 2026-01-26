@@ -37,7 +37,7 @@ cd fetchmeifyoucan
 
 2. Install dependencies:
 ```bash
-pip install -r requirements.txt
+uv sync
 ```
 
 3. Configure environment variables:
@@ -87,7 +87,7 @@ USER_INTERESTS = [
 
 Run the main script manually:
 ```bash
-python main.py
+uv run main.py
 ```
 
 The script will:
