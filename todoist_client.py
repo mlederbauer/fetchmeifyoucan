@@ -36,6 +36,9 @@ def _ensure_label_exists(api_token: str, label_name: str) -> bool:
                 if label.get("name", "").lower() == label_name.lower():
                     print(f"Label '{label_name}' already exists")
                     return True
+        else:
+            print(f"Warning: Could not fetch labels: {response.status_code}")
+            # Continue to try creating the label anyway
         
         # Label doesn't exist, create it
         print(f"Creating label '{label_name}'...")
@@ -83,7 +86,8 @@ def create_todoist_tasks(
     }
     
     # Ensure the "Reading" label exists
-    if not _ensure_label_exists(api_token, "Reading"):
+    use_label = _ensure_label_exists(api_token, "Reading")
+    if not use_label:
         print("Warning: Could not ensure 'Reading' label exists. Tasks will be created without the label.")
     
     success_count = 0
@@ -95,9 +99,12 @@ def create_todoist_tasks(
             task_data = {
                 "content": article["title"],
                 "description": f"{article['summary']}\n\nSource: {article['source']}\nLink: {article['link']}",
-                "due_string": "today",
-                "labels": ["Reading"]
+                "due_string": "today"
             }
+            
+            # Only add label if it exists
+            if use_label:
+                task_data["labels"] = ["Reading"]
             
             response = requests.post(
                 f"{base_url}/tasks",
