@@ -7,27 +7,51 @@
 #   - name: A user-defined identifier for the feed
 #   - filter: Set to false to bypass LLM filtering (saves all articles), true or omit to enable filtering
 rss_feeds:
-  # - url: "https://www.nature.com/subjects/chemistry/natcomputsci.rss"
-  #   name: "natcs-chem"
-  #   filter: true
-  # - url: "http://feeds.rsc.org/rss/mo"
-  #   name: "rsc-mo"
-  #   filter: true
+  - url: "https://www.nature.com/subjects/chemistry/natcomputsci.rss"
+    name: "natcs-chem"
+    filter: true
+  - url: "http://feeds.rsc.org/rss/mo"
+    name: "rsc-mo"
+    filter: true
   - url: "http://feeds.rsc.org/rss/re"
     name: "rsc-rce"
     filter: true
-  # - url: "https://rss.arxiv.org/rss/cs.LG"
-  #   name: "arxiv-cs-LG"
-  #   filter: true
-  # - url: "https://rss.arxiv.org/rss/cs.AI"
-  #   name: "arxiv-cs-AI"
-  #   filter: true
-  # - url: "https://rss.arxiv.org/rss/eess"
-  #   name: "arxiv-eess"
-  #   filter: true
-  # - url: "https://rss.arxiv.org/rss/stat.ML"
-  #   name: "arxiv-stat-ML"
-  #   filter: true
-  # - url: "https://rss.arxiv.org/rss/stat.AP"
-  #   name: "arxiv-stat-AP"
-  #   filter: true
+  - url: "https://sebastianraschka.com/rss_feed.xml"
+    name: "raschka-blog"
+    filter: true
+  - url: "http://feeds.rsc.org/rss/ja"
+    name: "rsc-ja"
+    filter: true
+  - url: "https://www.nature.com/subjects/machine-learning/natcomputsci.rss"
+    name: "Nature CompSci ML"
+    filter: true
+  - url: "http://feeds.rsc.org/rss/fd"
+    name: "RSC Faraday Discussions"
+    filter: true
+  - url: "https://www.nature.com/nature.rss"
+    name: "Nature"
+    filter: false
+  - url: "https://www.nature.com/nchem.rss"
+    name: "Nature Chemistry"
+    filter: false
+  - url: "http://feeds.rsc.org/rss/dd"
+    name: "RSC Digital Discovery"
+    filter: false
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=acscii"
+    name: "ACS Central Science"
+    filter: false
+  - url: "https://rss.arxiv.org/rss/cs.LG"
+    name: "arxiv-cs-LG"
+    filter: true
+  - url: "https://rss.arxiv.org/rss/cs.AI"
+    name: "arxiv-cs-AI"
+    filter: true
+  - url: "https://rss.arxiv.org/rss/eess"
+    name: "arxiv-eess"
+    filter: true
+  - url: "https://rss.arxiv.org/rss/stat.ML"
+    name: "arxiv-stat-ML"
+    filter: true
+  - url: "https://rss.arxiv.org/rss/stat.AP"
+    name: "arxiv-stat-AP"
+    filter: true
