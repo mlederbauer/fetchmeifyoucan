@@ -6,6 +6,44 @@ from datetime import datetime, timezone
 import time
 
 
+def _extract_authors(entry) -> str:
+    """
+    Extract all author information from RSS feed entry.
+    
+    Args:
+        entry: RSS feed entry object
+        
+    Returns:
+        Comma-separated string of author names, or empty string if no authors found
+    """
+    # First, try to get the authors list (plural) which contains all authors
+    authors = entry.get('authors', [])
+    if authors:
+        # Extract names from the authors list
+        author_names = []
+        for author in authors:
+            if isinstance(author, dict):
+                # Author is a dictionary with 'name' and possibly 'email'
+                name = author.get('name', '').strip()
+                if name:
+                    author_names.append(name)
+            elif isinstance(author, str):
+                # In some cases, author might be a simple string
+                author_names.append(author.strip())
+        
+        if author_names:
+            return ', '.join(author_names)
+    
+    # Fall back to single author field (may only contain last author)
+    # Try different common author field names
+    for field in ['author', 'dc:creator', 'creator']:
+        author = entry.get(field, '')
+        if author:
+            return author.strip()
+    
+    return ''
+
+
 def _parse_entry_date(entry) -> Optional[datetime]:
     """
     Extract published date from RSS feed entry.
@@ -90,6 +128,9 @@ def fetch_rss_feeds(feed_configs: List[Dict], since_date: Optional[datetime] = N
                     if normalized_published < normalized_since:
                         continue  # Skip articles older than since_date
                 
+                # Extract author information from various possible fields
+                author = _extract_authors(entry)
+                
                 article = {
                     "title": entry.get("title", "No title"),
                     "abstract": entry.get("summary", entry.get("description", "No description available")),
@@ -97,6 +138,7 @@ def fetch_rss_feeds(feed_configs: List[Dict], since_date: Optional[datetime] = N
                     "source": feed_name,  # Use the user-defined feed name
                     "feed_config": feed_config,  # Include full feed config for later use
                     "published": published_date.isoformat() if published_date else None,
+                    "author": author,  # Add author information
                 }
                 articles.append(article)
                 
