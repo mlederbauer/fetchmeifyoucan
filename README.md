@@ -6,6 +6,60 @@
 
 A modular RSS feed aggregator that uses AI to filter articles based on your interests and creates Todoist tasks for reading.
 
+## Table of Contents
+
+- [Features](#features)
+- [Prerequisites](#prerequisites)
+- [Quick Start](#quick-start)
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Usage](#usage)
+- [Running with GitHub Actions](#running-with-github-actions)
+- [Project Structure](#project-structure)
+- [How It Works](#how-it-works)
+- [Troubleshooting](#troubleshooting)
+- [Contributing](#contributing)
+- [License](#license)
+
+## Prerequisites
+
+Before you begin, ensure you have the following:
+
+- **Python 3.10 or higher** - Check with `python --version`
+- **uv** (recommended) or pip for dependency management
+  - Install uv: `curl -LsSf https://astral.sh/uv/install.sh | sh` or `pip install uv`
+- **API Keys:**
+  - **LLM Provider** (choose one):
+    - OpenAI API key from [platform.openai.com](https://platform.openai.com/api-keys)
+    - DeepSeek API key from [platform.deepseek.com](https://platform.deepseek.com)
+    - Hugging Face token from [huggingface.co/settings/tokens](https://huggingface.co/settings/tokens) (free tier available)
+  - **Todoist API token** from [todoist.com/app/settings/integrations/developer](https://todoist.com/app/settings/integrations/developer)
+
+## Quick Start
+
+Get up and running in 5 minutes:
+
+```bash
+# 1. Clone or fork the repository
+git clone https://github.com/mlederbauer/fetchmeifyoucan.git
+cd fetchmeifyoucan
+
+# 2. Install dependencies
+uv sync
+
+# 3. Set up your environment variables
+cp .env.example .env
+# Edit .env and add your API keys
+
+# 4. Customize your RSS feeds and interests
+# Edit configs/feeds.yaml and configs/categories.yaml
+
+# 5. Run the application
+uv run main.py
+```
+
+That's it! The script will fetch articles, filter them using AI, and create Todoist tasks for relevant ones.
+
 ## Features
 
 - Fetch articles from multiple RSS feeds using feedparser
@@ -54,22 +108,49 @@ fetchmeifyoucan/
 
 ## Installation
 
-1. Clone the repository:
-```bash
-git clone https://github.com/mlederbauer/fetchmeifyoucan.git
-cd fetchmeifyoucan
-```
+### For Personal Use (Recommended for Beginners)
 
-2. Install dependencies:
-```bash
-uv sync
-```
+If you just want to use this tool for yourself:
 
-3. Configure environment variables:
-```bash
-cp .env.example .env
-# Edit .env with your API keys and Todoist token
-```
+1. **Fork the repository** (if you want to use GitHub Actions) or **clone it** (for local use only):
+   
+   **Option A: Fork (for GitHub Actions automation)**
+   - Go to [github.com/mlederbauer/fetchmeifyoucan](https://github.com/mlederbauer/fetchmeifyoucan)
+   - Click the "Fork" button in the top-right corner
+   - Clone your fork:
+     ```bash
+     git clone https://github.com/YOUR-USERNAME/fetchmeifyoucan.git
+     cd fetchmeifyoucan
+     ```
+   
+   **Option B: Clone (for local use only)**
+   ```bash
+   git clone https://github.com/mlederbauer/fetchmeifyoucan.git
+   cd fetchmeifyoucan
+   ```
+
+2. **Install dependencies:**
+   
+   Using uv (recommended):
+   ```bash
+   uv sync
+   ```
+   
+   Or using pip:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Configure environment variables:**
+   ```bash
+   cp .env.example .env
+   # Edit .env with your API keys and Todoist token
+   # Use any text editor: nano .env, vim .env, or code .env
+   ```
+
+### For Contributors
+
+If you want to contribute to the project, see [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 ## Configuration
 
@@ -218,26 +299,66 @@ Supported Models:
 
 You have two options for automating weekly task creation:
 
-#### Option 1: GitHub Actions (Recommended)
+#### Option 1: GitHub Actions (Recommended - No Server Required)
 
-The repository includes a GitHub Actions workflow that runs automatically every Monday at 9:00 AM UTC.
+**Important:** To use GitHub Actions, you must **fork the repository** to your own GitHub account. GitHub Actions will not run on a cloned repository unless it's in your account.
 
-Setup:
+The repository includes a GitHub Actions workflow that runs automatically every Monday and Thursday at 9:00 AM UTC.
 
-1. Go to your GitHub repository Settings > Secrets and variables > Actions
-2. Add the following repository secrets:
-   - LLM_API_KEY: Your LLM API key
-   - LLM_BASE_URL: LLM API base URL
-   - LLM_MODEL: Model name
-   - TODOIST_API_TOKEN: Your Todoist API token
+Setup steps:
 
-3. The workflow runs automatically every Monday or can be triggered manually
+1. **Fork the repository:**
+   - Go to [github.com/mlederbauer/fetchmeifyoucan](https://github.com/mlederbauer/fetchmeifyoucan)
+   - Click the "Fork" button in the top-right corner
+   - This creates a copy in your GitHub account
 
-To customize the schedule:
-- Edit .github/workflows/weekly-digest.yml
-- Modify the cron expression (default: 0 9 * * 1 = Mondays at 9 AM UTC)
+2. **Configure GitHub Actions secrets:**
+   - Go to your forked repository on GitHub
+   - Navigate to: **Settings** > **Secrets and variables** > **Actions**
+   - Click **New repository secret** and add the following secrets:
+   
+   **Required secrets:**
+   - `LLM_PROVIDER`: Your LLM provider (`openai` or `huggingface`)
+   - `TODOIST_API_TOKEN`: Your Todoist API token
+   
+   **For OpenAI/DeepSeek/Gemini (if LLM_PROVIDER=openai):**
+   - `LLM_API_KEY`: Your API key
+   - `LLM_BASE_URL`: API base URL (e.g., `https://api.openai.com/v1`)
+   - `LLM_MODEL`: Model name (e.g., `gpt-3.5-turbo`)
+   
+   **Optional - For better detailed analysis:**
+   - `DETAILED_LLM_API_KEY`: API key for detailed analysis
+   - `DETAILED_LLM_BASE_URL`: Base URL for detailed analysis
+   - `DETAILED_LLM_MODEL`: Model for detailed analysis (e.g., `gpt-4`)
+   
+   **For Hugging Face (if LLM_PROVIDER=huggingface):**
+   - `HUGGINGFACE_TOKEN`: Your Hugging Face API token
+   - `HUGGINGFACE_MODEL`: Model name (e.g., `meta-llama/Llama-3.2-3B-Instruct`)
+   
+   **Optional - For Hugging Face detailed analysis:**
+   - `DETAILED_HUGGINGFACE_TOKEN`: Token for detailed analysis
+   - `DETAILED_HUGGINGFACE_MODEL`: Model for detailed analysis
 
-#### Option 2: Cron Job (Self-Hosted)
+3. **Enable GitHub Actions in your fork:**
+   - Go to the **Actions** tab in your forked repository
+   - If prompted, click **I understand my workflows, go ahead and enable them**
+
+4. **Customize the schedule (optional):**
+   - Edit `.github/workflows/weekly-digest.yml` in your fork
+   - Modify the cron expression (default: `0 9 * * 1,4` = Mondays and Thursdays at 9 AM UTC)
+   - Commit and push the changes to your fork
+
+5. **Test the workflow:**
+   - Go to **Actions** tab in your repository
+   - Click on "RSS Digest with Todoist" workflow
+   - Click **Run workflow** > **Run workflow** to trigger manually
+   - Check the workflow logs to ensure it runs successfully
+
+The workflow will now run automatically on the schedule and can also be triggered manually anytime!
+
+**Note:** The workflow automatically commits `last_run.json` back to your repository to track when it last ran, preventing duplicate tasks.
+
+#### Option 2: Cron Job (Self-Hosted - Requires Your Own Server)
 
 Set up a cron job on your own server or computer.
 
@@ -308,6 +429,73 @@ Benefits:
 - Flexible scheduling intervals
 - Resume after failure
 - Manual reset by deleting last_run.json
+
+## Troubleshooting
+
+### Common Issues
+
+**1. Import errors or "module not found"**
+```bash
+# Make sure dependencies are installed
+uv sync
+# or
+pip install -r requirements.txt
+```
+
+**2. "LLM_API_KEY not set" error**
+- Ensure your `.env` file exists and contains the required API keys
+- Check that the variable names match exactly (case-sensitive)
+- Make sure there are no extra spaces around the `=` sign
+
+**3. No articles being fetched**
+- Check if the RSS feed URLs in `configs/feeds.yaml` are valid and accessible
+- Verify that the feeds have published articles since your `last_run.json` timestamp
+- Delete `last_run.json` to fetch all available articles on the next run
+
+**4. Todoist tasks not being created**
+- Verify your `TODOIST_API_TOKEN` is correct
+- Check that you have permission to create tasks in Todoist
+- Ensure the "Reading" label exists in your Todoist account (the script will try to create it if it doesn't exist)
+
+**5. GitHub Actions workflow not running**
+- Make sure you **forked** the repository (workflows don't run on cloned repos)
+- Check that GitHub Actions is enabled in your fork (Actions tab)
+- Verify all required secrets are set in Settings > Secrets and variables > Actions
+- Check the Actions tab for error logs
+
+**6. Rate limiting errors**
+- For Hugging Face free tier: Maximum 300 requests/hour
+- For OpenAI: Check your usage limits and billing
+- Consider reducing the number of feeds or using a cheaper/faster model for initial filtering
+
+**7. Python version issues**
+- Ensure you have Python 3.10 or higher: `python --version`
+- If using multiple Python versions, try `python3.10` or `python3.11` explicitly
+
+**8. uv command not found**
+- Install uv: `curl -LsSf https://astral.sh/uv/install.sh | sh`
+- Or use pip instead: `pip install -r requirements.txt`
+- Restart your terminal after installing uv
+
+### Getting Help
+
+If you encounter issues not listed here:
+1. Check the [Issues](https://github.com/mlederbauer/fetchmeifyoucan/issues) page for similar problems
+2. Create a new issue with:
+   - Your Python version
+   - Error message (full traceback)
+   - Steps to reproduce
+   - Your environment (OS, how you installed dependencies)
+
+## Contributing
+
+We welcome contributions! Whether you want to:
+- Fix a bug
+- Add a new feature
+- Improve documentation
+- Add support for new LLM providers
+
+Please see [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines on how to contribute to this project.
 
 ## License
 
