@@ -9,10 +9,10 @@
 rss_feeds:
   - url: "https://www.nature.com/subjects/chemistry/natcomputsci.rss"
     name: "natcs-chem"
-    filter: false  # Auto-save all articles without LLM filtering
+    filter: true
   - url: "http://feeds.rsc.org/rss/mo"
     name: "rsc-mo"
-    filter: true  # Use LLM filtering
+    filter: true
   - url: "http://feeds.rsc.org/rss/re"
     name: "rsc-rce"
-    filter: false  # Auto-save all articles without LLM filtering
+    filter: true
