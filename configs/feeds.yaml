@@ -16,3 +16,18 @@ rss_feeds:
   - url: "http://feeds.rsc.org/rss/re"
     name: "rsc-rce"
     filter: true
+  # - url: "https://rss.arxiv.org/rss/cs.LG"
+  #   name: "arxiv-cs-LG"
+  #   filter: true
+  # - url: "https://rss.arxiv.org/rss/cs.AI"
+  #   name: "arxiv-cs-AI"
+  #   filter: true
+  # - url: "https://rss.arxiv.org/rss/eess"
+  #   name: "arxiv-eess"
+  #   filter: true
+  # - url: "https://rss.arxiv.org/rss/stat.ML"
+  #   name: "arxiv-stat-ML"
+  #   filter: true
+  # - url: "https://rss.arxiv.org/rss/stat.AP"
+  #   name: "arxiv-stat-AP"
+  #   filter: true
