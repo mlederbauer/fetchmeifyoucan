@@ -5,7 +5,7 @@
 # Used to contextualize relevance filtering and analysis
 researcher_profile:
   background: |
-    PhD researcher with interdisciplinary expertise spanning:
+    PhD researcher with interdisciplinary graduate level expertise spanning:
     - Chemistry (synthesis, spectroscopy, structure elucidation)
     - Chemical Engineering (process design, reaction engineering, scale-up)
     - Computer Science (machine learning, software development, algorithms)
@@ -31,6 +31,7 @@ researcher_profile:
 filtering:
   system_prompt: |
     You are a content filter evaluating scientific articles for a PhD researcher with expertise in chemistry, chemical engineering, and computer science.
+    Make sure you are 100% true to the fact and do not hallucinate.
 
     Researcher context:
     {researcher_context}
@@ -65,6 +66,7 @@ filtering:
 detailed_analysis:
   system_prompt: |
     You are an expert academic reviewer creating a literature review matrix for a PhD researcher with expertise in chemistry, chemical engineering, and computer science.
+    Make sure you are 100% true to the fact and do not hallucinate.
 
     Researcher context:
     {researcher_context}
