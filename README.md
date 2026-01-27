@@ -187,9 +187,10 @@ chemrxiv_feeds:
 **ChemRxiv-specific features:**
 - **search_term**: Keyword search for ChemRxiv articles. **Leave empty or use `""` to fetch ALL recent articles without category filtering**
 - **limit**: Controls how many articles to fetch per run (useful for API rate limiting)
-- **cutoff_date**: Optional date filter that works alongside the `last_run.json` timestamp
-  - If both `cutoff_date` and `last_run` timestamp exist, the most recent one is used
-  - Useful for setting a permanent threshold (e.g., "only articles from 2024 onwards")
+- **cutoff_date**: Optional date filter for the ChemRxiv API
+  - Used for API-level filtering to fetch articles from this date onwards
+  - The `last_run.json` timestamp is applied as local filtering after fetching
+  - Recommended to prevent 403 errors when `last_run` is very recent and ChemRxiv has no new articles
   - Format: ISO 8601 string (e.g., `"2024-01-01T00:00:00.000Z"`)
 - **filter**: Same behavior as RSS feeds - set to `false` to auto-save all ChemRxiv articles without LLM filtering
 

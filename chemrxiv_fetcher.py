@@ -26,21 +26,17 @@ def fetch_chemrxiv_articles(
     limit = feed_config.get('limit', 10)
     cutoff_date = feed_config.get('cutoff_date')  # Optional cutoff date from config
     
-    # Determine which date to use for filtering
-    # Priority: use the most recent of since_date (from last_run.json) or cutoff_date (from config)
-    filter_date = None
-    if since_date and cutoff_date:
-        # Parse cutoff_date string if provided
+    # Determine date filtering strategy:
+    # - Use cutoff_date for API filtering (if provided) to avoid 403 errors with recent dates
+    # - Use since_date for local filtering after fetching
+    # This prevents issues when since_date is very recent and ChemRxiv has no new articles yet
+    
+    api_filter_date = None  # Date to send to ChemRxiv API
+    local_filter_date = since_date  # Date to use for local filtering after fetch
+    
+    if cutoff_date:
         try:
-            cutoff_dt = datetime.fromisoformat(cutoff_date.replace('Z', '+00:00'))
-            filter_date = max(since_date, cutoff_dt)
-        except (ValueError, AttributeError):
-            filter_date = since_date
-    elif since_date:
-        filter_date = since_date
-    elif cutoff_date:
-        try:
-            filter_date = datetime.fromisoformat(cutoff_date.replace('Z', '+00:00'))
+            api_filter_date = datetime.fromisoformat(cutoff_date.replace('Z', '+00:00'))
         except (ValueError, AttributeError):
             pass
     
@@ -49,8 +45,10 @@ def fetch_chemrxiv_articles(
         if search_term:
             print(f"  Search term: {search_term}")
         print(f"  Limit: {limit}")
-        if filter_date:
-            print(f"  Filtering from: {filter_date.isoformat()}")
+        if api_filter_date:
+            print(f"  API filtering from: {api_filter_date.isoformat()}")
+        if local_filter_date:
+            print(f"  Local filtering from: {local_filter_date.isoformat()}")
         
         # Create ChemRxiv client
         client = chemrxiv.Client()
@@ -62,10 +60,10 @@ def fetch_chemrxiv_articles(
             'sort': chemrxiv.SortCriterion.PUBLISHED_DATE_DESC
         }
         
-        # Add date filter if available
-        if filter_date:
+        # Add date filter for API if available (use cutoff_date only to avoid recent date issues)
+        if api_filter_date:
             # Convert to ISO format string for ChemRxiv API
-            search_params['search_date_from'] = filter_date.isoformat()
+            search_params['search_date_from'] = api_filter_date.isoformat()
         
         # Create search object
         search = chemrxiv.Search(**search_params)
@@ -89,17 +87,17 @@ def fetch_chemrxiv_articles(
                 except (ValueError, AttributeError):
                     pass
             
-            # Filter by date if needed (additional check in case API didn't filter correctly)
-            if filter_date and published_date:
+            # Filter by date if needed (local filtering using since_date from last_run.json)
+            if local_filter_date and published_date:
                 # Normalize timezones for comparison
-                filter_date_normalized = filter_date
-                if filter_date.tzinfo is not None and published_date.tzinfo is None:
+                filter_date_normalized = local_filter_date
+                if local_filter_date.tzinfo is not None and published_date.tzinfo is None:
                     published_date = published_date.replace(tzinfo=timezone.utc)
-                elif filter_date.tzinfo is None and published_date.tzinfo is not None:
-                    filter_date_normalized = filter_date.replace(tzinfo=timezone.utc)
+                elif local_filter_date.tzinfo is None and published_date.tzinfo is not None:
+                    filter_date_normalized = local_filter_date.replace(tzinfo=timezone.utc)
                 
                 if published_date < filter_date_normalized:
-                    continue  # Skip articles older than filter_date
+                    continue  # Skip articles older than local_filter_date
             
             # Build article dictionary
             article = {
