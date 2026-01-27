@@ -2,11 +2,123 @@
 
 import json
 import re
+from pathlib import Path
 from typing import List, Tuple, Optional
+
+import yaml
 from openai import OpenAI
 from pydantic import BaseModel
 from huggingface_hub import InferenceClient
 from cost_tracker import calculate_cost, APICallCost
+
+
+# Path to system prompt configuration
+SYSTEM_PROMPT_CONFIG_PATH = Path(__file__).parent / "configs" / "system_prompt.yaml"
+
+
+def _load_system_prompt_config() -> dict:
+    """
+    Load system prompt configuration from YAML file.
+
+    Returns:
+        Dictionary containing system prompt configuration
+    """
+    if SYSTEM_PROMPT_CONFIG_PATH.exists():
+        with open(SYSTEM_PROMPT_CONFIG_PATH, "r") as f:
+            return yaml.safe_load(f)
+    return {}
+
+
+def _build_filtering_prompt(
+    interests_str: str,
+    category_instructions: str,
+    feed_name: str,
+    config: dict = None
+) -> str:
+    """
+    Build the filtering system prompt from configuration.
+
+    Args:
+        interests_str: Comma-separated user interests
+        category_instructions: Category assignment instructions
+        feed_name: Name of the RSS feed source
+        config: Optional pre-loaded config dict
+
+    Returns:
+        Formatted system prompt string
+    """
+    if config is None:
+        config = _load_system_prompt_config()
+
+    filtering_config = config.get("filtering", {})
+    prompt_template = filtering_config.get("system_prompt", "")
+    researcher_context = filtering_config.get("researcher_context", "")
+
+    if prompt_template:
+        # Format the template with variables
+        return prompt_template.format(
+            researcher_context=researcher_context,
+            interests=interests_str,
+            category_instructions=category_instructions,
+            feed_name=feed_name
+        )
+
+    # Fallback to hardcoded prompt if config not available
+    return f"""You are a content filter that evaluates articles based on user interests.
+User interests: {interests_str}
+{category_instructions}
+
+Determine if the article is relevant to these interests. Respond ONLY with valid JSON in this exact format:
+{{"relevant": true/false, "summary": "brief summary if relevant, empty string otherwise", "categories": ["category1", "category2"], "feed_name": "{feed_name}"}}
+
+The 'categories' field should be a list of category names that apply (can be empty if none apply).
+Be strict - only mark as relevant if there's a clear connection to the stated interests."""
+
+
+def _build_detailed_analysis_prompt(interests_str: str, config: dict = None) -> str:
+    """
+    Build the detailed analysis system prompt from configuration.
+
+    Args:
+        interests_str: Comma-separated user interests
+        config: Optional pre-loaded config dict
+
+    Returns:
+        Formatted system prompt string
+    """
+    if config is None:
+        config = _load_system_prompt_config()
+
+    analysis_config = config.get("detailed_analysis", {})
+    prompt_template = analysis_config.get("system_prompt", "")
+    researcher_context = analysis_config.get("researcher_context", "")
+
+    if prompt_template:
+        return prompt_template.format(
+            researcher_context=researcher_context,
+            interests=interests_str
+        )
+
+    # Fallback to hardcoded prompt if config not available
+    return f"""You are an expert academic reviewer creating a literature review matrix.
+User interests: {interests_str}
+
+Analyze the provided article thoroughly and provide a comprehensive literature review analysis.
+Be specific and extract concrete information from the article.
+
+Respond ONLY with valid JSON in this exact format:
+{{
+  "tldr": "concise summary of the article (2-3 sentences)",
+  "relevance_to_interests": "explain specifically how this article relates to the user's interests",
+  "contribution_type": "describe whether this is primarily theoretical, conceptual, or empirical, and explain",
+  "problem_or_purpose": "what problem does this article address or what is its purpose",
+  "key_findings": "main findings or results from the article",
+  "methods_and_evaluations": "research methods used and how they were evaluated",
+  "broader_implications": "translational impact, practical applications, or broader implications of this work",
+  "limitations": "limitations of the study or gaps identified"
+}}
+
+If information for a field is not available in the article, provide a brief note like "Not specified in abstract" or "Requires full text access" rather than leaving it empty."""
 
 
 def _extract_json_from_response(content: str) -> str:
@@ -94,7 +206,7 @@ def filter_article_huggingface(
         Tuple of (ArticleRelevance object, APICallCost object)
     """
     interests_str = ", ".join(user_interests)
-    
+
     # Build category instructions
     category_instructions = ""
     if categories:
@@ -102,19 +214,11 @@ def filter_article_huggingface(
         for cat_name, cat_info in categories.items():
             category_instructions += f"- '{cat_name}': {cat_info['description']}\n"
         category_instructions += "\nAssign a category ONLY if the article clearly matches ALL requirements in the category description. Be strict - do not assign categories based on superficial keyword matches."
-    
-    system_prompt = f"""You are a content filter that evaluates articles based on user interests.
-User interests: {interests_str}
-{category_instructions}
 
-Determine if the article is relevant to these interests. Respond ONLY with valid JSON in this exact format:
-{{"relevant": true/false, "summary": "brief summary if relevant, empty string otherwise", "categories": ["category1", "category2"], "feed_name": "{feed_name}"}}
-
-The 'categories' field should be a list of category names that apply (can be empty if none apply).
-Be strict - only mark as relevant if there's a clear connection to the stated interests."""
+    system_prompt = _build_filtering_prompt(interests_str, category_instructions, feed_name)
 
     user_message = f"Title: {article_title}\n\nAbstract: {article_abstract}"
-    
+
     try:
         client = InferenceClient(token=token)
         
@@ -179,7 +283,7 @@ def filter_article(
         Tuple of (ArticleRelevance object, APICallCost object)
     """
     interests_str = ", ".join(user_interests)
-    
+
     # Build category instructions
     category_instructions = ""
     if categories:
@@ -187,19 +291,11 @@ def filter_article(
         for cat_name, cat_info in categories.items():
             category_instructions += f"- '{cat_name}': {cat_info['description']}\n"
         category_instructions += "\nAssign a category ONLY if the article clearly matches ALL requirements in the category description. Be strict - do not assign categories based on superficial keyword matches."
-    
-    system_prompt = f"""You are a content filter that evaluates articles based on user interests.
-User interests: {interests_str}
-{category_instructions}
 
-Determine if the article is relevant to these interests. Respond ONLY with valid JSON in this exact format:
-{{"relevant": true/false, "summary": "brief summary if relevant, empty string otherwise", "categories": ["category1", "category2"], "feed_name": "{feed_name}"}}
-
-The 'categories' field should be a list of category names that apply (can be empty if none apply).
-Be strict - only mark as relevant if there's a clear connection to the stated interests."""
+    system_prompt = _build_filtering_prompt(interests_str, category_instructions, feed_name)
 
     user_message = f"Title: {article_title}\n\nAbstract: {article_abstract}"
-    
+
     try:
         response = client.chat.completions.create(
             model=model,
@@ -271,31 +367,13 @@ def analyze_article_detailed(
         Tuple of (LiteratureReviewMatrix object, APICallCost object)
     """
     interests_str = ", ".join(user_interests)
-    
+
     # Combine article content for analysis
     full_text = f"Title: {article_title}\n\nAbstract: {article_abstract}\n\n"
     if article_content:
         full_text += f"Full Text: {article_content}"
-    
-    system_prompt = f"""You are an expert academic reviewer creating a literature review matrix.
-User interests: {interests_str}
 
-Analyze the provided article thoroughly and provide a comprehensive literature review analysis.
-Be specific and extract concrete information from the article.
-
-Respond ONLY with valid JSON in this exact format:
-{{
-  "tldr": "concise summary of the article (2-3 sentences)",
-  "relevance_to_interests": "explain specifically how this article relates to the user's interests",
-  "contribution_type": "describe whether this is primarily theoretical, conceptual, or empirical, and explain",
-  "problem_or_purpose": "what problem does this article address or what is its purpose",
-  "key_findings": "main findings or results from the article",
-  "methods_and_evaluations": "research methods used and how they were evaluated",
-  "broader_implications": "translational impact, practical applications, or broader implications of this work",
-  "limitations": "limitations of the study or gaps identified"
-}}
-
-If information for a field is not available in the article, provide a brief note like "Not specified in abstract" or "Requires full text access" rather than leaving it empty."""
+    system_prompt = _build_detailed_analysis_prompt(interests_str)
 
     try:
         response = client.chat.completions.create(
@@ -307,13 +385,13 @@ If information for a field is not available in the article, provide a brief note
             temperature=0.3,
             response_format={"type": "json_object"}
         )
-        
+
         content = response.choices[0].message.content
         data = json.loads(content)
-        
+
         # Validate response with Pydantic
         result = LiteratureReviewMatrix(**data)
-        
+
         # Calculate cost from token usage
         input_tokens, output_tokens = _extract_token_usage(response)
         cost = calculate_cost(
@@ -322,9 +400,9 @@ If information for a field is not available in the article, provide a brief note
             output_tokens,
             operation="detailed_analysis"
         )
-        
+
         return result, cost
-        
+
     except Exception as e:
         print(f"Error analyzing article: {str(e)}")
         # Return default analysis on error
@@ -363,40 +441,22 @@ def analyze_article_detailed_huggingface(
         Tuple of (LiteratureReviewMatrix object, APICallCost object)
     """
     interests_str = ", ".join(user_interests)
-    
+
     # Combine article content for analysis
     full_text = f"Title: {article_title}\n\nAbstract: {article_abstract}\n\n"
     if article_content:
         full_text += f"Full Text: {article_content}"
-    
-    system_prompt = f"""You are an expert academic reviewer creating a literature review matrix.
-User interests: {interests_str}
 
-Analyze the provided article thoroughly and provide a comprehensive literature review analysis.
-Be specific and extract concrete information from the article.
-
-Respond ONLY with valid JSON in this exact format:
-{{
-  "tldr": "concise summary of the article (2-3 sentences)",
-  "relevance_to_interests": "explain specifically how this article relates to the user's interests",
-  "contribution_type": "describe whether this is primarily theoretical, conceptual, or empirical, and explain",
-  "problem_or_purpose": "what problem does this article address or what is its purpose",
-  "key_findings": "main findings or results from the article",
-  "methods_and_evaluations": "research methods used and how they were evaluated",
-  "broader_implications": "translational impact, practical applications, or broader implications of this work",
-  "limitations": "limitations of the study or gaps identified"
-}}
-
-If information for a field is not available in the article, provide a brief note like "Not specified in abstract" or "Requires full text access" rather than leaving it empty."""
+    system_prompt = _build_detailed_analysis_prompt(interests_str)
 
     try:
         client = InferenceClient(token=token)
-        
+
         messages = [
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": full_text}
         ]
-        
+
         response = client.chat_completion(
             model=model,
             messages=messages,
