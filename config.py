@@ -15,7 +15,7 @@ def _load_feeds_config():
     Returns:
         tuple: (list of feed configs, dict mapping feed name to config)
     """
-    config_path = Path(__file__).parent / "feeds.yaml"
+    config_path = Path(__file__).parent / "configs/feeds.yaml"
     try:
         with open(config_path, 'r') as f:
             feeds_config = yaml.safe_load(f)
@@ -49,7 +49,7 @@ def _load_categories():
     Returns:
         dict: Category definitions with descriptions
     """
-    config_path = Path(__file__).parent / "categories.yaml"
+    config_path = Path(__file__).parent / "configs/categories.yaml"
     try:
         with open(config_path, 'r') as f:
             categories_config = yaml.safe_load(f)
