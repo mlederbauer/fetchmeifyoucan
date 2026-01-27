@@ -2,11 +2,9 @@
   <img src="assets/banner.png" width="70%" />
   <br />
   <em>created by Nano Banana 🍌</em>
+  <br />
+  A modular RSS feed aggregator that uses AI to filter articles based on your interests and creates Todoist tasks for reading. Vibecoded, but made with ❤️.
 </div>
-
-
-
-A modular RSS feed aggregator that uses AI to filter articles based on your interests and creates Todoist tasks for reading. Vibecoded, but made with ❤️.
 
 ## Table of Contents
 
