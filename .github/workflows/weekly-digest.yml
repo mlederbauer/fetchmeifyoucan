@@ -1,16 +1,16 @@
-name: Weekly RSS Digest with Todoist
+name: RSS Digest with Todoist
 
-# Schedule to run every Monday at 9:00 AM UTC (adjust as needed)
+# Schedule to run every Monday and Thursday at 9:00 AM UTC
 on:
   schedule:
-    - cron: '0 9 * * 1'  # Every Monday at 9:00 AM UTC
+    - cron: '0 9 * * 1,4'  # Every Monday (1) and Thursday (4) at 9:00 AM UTC
   workflow_dispatch:  # Allow manual triggering
 
 jobs:
   create-tasks:
     runs-on: ubuntu-latest
     permissions:
-      contents: read
+      contents: write  # Needed to commit last_run.json back to repo
     
     steps:
       - name: Checkout repository
@@ -50,3 +50,11 @@ jobs:
           TODOIST_API_TOKEN: ${{ secrets.TODOIST_API_TOKEN }}
         run: |
           python main.py
+
+      - name: Commit last_run.json
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add last_run.json
+          git diff --staged --quiet || git commit -m "Update last_run.json [skip ci]"
+          git push
