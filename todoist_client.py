@@ -34,14 +34,11 @@ def _ensure_label_exists(api_token: str, label_name: str) -> bool:
             labels = response.json()
             for label in labels:
                 if label.get("name", "").lower() == label_name.lower():
-                    print(f"Label '{label_name}' already exists")
                     return True
         else:
             print(f"Warning: Could not fetch labels: {response.status_code}")
-            # Continue to try creating the label anyway
         
         # Label doesn't exist, create it
-        print(f"Creating label '{label_name}'...")
         create_response = requests.post(
             f"{base_url}/labels",
             headers=headers,
@@ -50,10 +47,9 @@ def _ensure_label_exists(api_token: str, label_name: str) -> bool:
         )
         
         if create_response.status_code in [200, 201]:
-            print(f"  ✓ Label '{label_name}' created successfully")
             return True
         else:
-            print(f"  ✗ Failed to create label '{label_name}': {create_response.status_code} - {create_response.text}")
+            print(f"Failed to create label '{label_name}': {create_response.status_code}")
             return False
             
     except Exception as e:
@@ -96,7 +92,6 @@ def create_todoist_tasks(
             all_labels.add(category)
     
     # Ensure all labels exist
-    print(f"Ensuring {len(all_labels)} labels exist...")
     for label in all_labels:
         _ensure_label_exists(api_token, label)
     
@@ -135,24 +130,22 @@ def create_todoist_tasks(
                 try:
                     task_id = response.json().get("id")
                 except (ValueError, KeyError):
-                    # Failed to parse task ID, task created but can't add comment
                     task_id = None
                 
                 success_count += 1
-                label_str = ", ".join(article_labels)
-                print(f"  ✓ Created task: {article['title'][:50]}... (labels: {label_str})")
+                print(f"  Created task: {article['title'][:50]}...")
                 
                 # Add detailed analysis as comment if available
                 if article.get("detailed_analysis") and task_id:
                     add_task_comment(api_token, task_id, article["detailed_analysis"])
             else:
                 failed_count += 1
-                print(f"  ✗ Failed to create task: {article['title'][:50]}...")
-                print(f"    Error: {response.status_code} - {response.text}")
+                print(f"  Failed to create task: {article['title'][:50]}...")
+                print(f"  Error: {response.status_code}")
                 
         except Exception as e:
             failed_count += 1
-            print(f"  ✗ Error creating task for '{article['title'][:50]}...': {str(e)}")
+            print(f"  Error creating task for '{article['title'][:50]}...': {str(e)}")
     
     print(f"\nTodoist tasks created: {success_count} succeeded, {failed_count} failed")
     
@@ -192,12 +185,11 @@ def add_task_comment(api_token: str, task_id: str, comment_text: str) -> bool:
         )
         
         if response.status_code in [200, 201]:
-            print(f"    ✓ Added literature review analysis as comment")
             return True
         else:
-            print(f"    ✗ Failed to add comment: {response.status_code}")
+            print(f"  Failed to add comment: {response.status_code}")
             return False
             
     except Exception as e:
-        print(f"    ✗ Error adding comment: {str(e)}")
+        print(f"  Error adding comment: {str(e)}")
         return False

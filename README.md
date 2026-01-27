@@ -1,45 +1,30 @@
-<div align="center">
-  <img src="assets/banner.png" width="70%" />
-  <br />
-  <em>created by Nano Banana 🍌</em>
-</div>
-
 A modular RSS feed aggregator that uses AI to filter articles based on your interests and creates Todoist tasks for reading.
 
 ## Features
 
-- 📰 Fetch articles from multiple RSS feeds using `feedparser`
-- 🤖 AI-powered filtering using LLM APIs:
+- Fetch articles from multiple RSS feeds using feedparser
+- AI-powered filtering using LLM APIs:
   - OpenAI-compatible APIs (OpenAI, DeepSeek, Gemini)
   - Hugging Face Inference API (free tier with 300 requests/hour)
-- 🏷️ Smart categorization and tagging:
+- Smart categorization and tagging:
   - Automatically assigns category tags based on article content
   - Supports multiple categories per article
   - Includes feed name as a tag
-  - Strict matching (not just keyword-based) using AI analysis
-- 📚 **Literature Review Matrix** (NEW):
+  - Strict matching using AI analysis
+- Literature Review Matrix:
   - Fetches full article content from webpages
   - Uses a separate LLM for detailed analysis
-  - Creates comprehensive literature review analysis including:
-    - TL;DR summary
-    - Relevance to your interests
-    - Theoretical/conceptual/empirical contribution
-    - Problem or Purpose
-    - Key findings
-    - Methods & evaluations
-    - Broader implications / translational impact
-    - Limitations
+  - Creates comprehensive literature review analysis
   - Posts analysis as comments on Todoist tasks
-- ✅ Creates Todoist tasks with "Reading" label for relevant articles
-- 🔒 Secure configuration using `python-dotenv`
-- 📋 Structured JSON responses validated with Pydantic
-- ⏰ Weekly scheduling with timestamp tracking (creates tasks only for new articles since last run)
-- 💰 **API Cost Tracking** (NEW):
+- Creates Todoist tasks with "Reading" label for relevant articles
+- Secure configuration using python-dotenv
+- Structured JSON responses validated with Pydantic
+- Weekly scheduling with timestamp tracking
+- API Cost Tracking:
   - Automatic tracking of token usage for all LLM API calls
   - Real-time cost calculation based on model pricing
   - Separate cost breakdown for filtering and detailed analysis
   - Summary report at the end of each run
-  - Supports OpenAI, DeepSeek, Gemini, and Hugging Face models
 
 ## Project Structure
 
@@ -150,17 +135,16 @@ rss_feeds:
   # Add more feeds here
 ```
 
-**Benefits of the `feeds.yaml` structure:**
-- **Centralized configuration**: All feed settings in one place - no need to search through Python code
-- **Per-feed filtering control**: Set `filter: false` to automatically save all articles from high-quality journals, or `filter: true` to use LLM filtering
-- **User-defined feed names**: Use meaningful names like "natcs-chem" instead of relying on RSS feed titles
-- **Easy to add, remove, or update**: RSS feeds can be managed without touching any Python code
-- **Clean separation**: Configuration is separated from code logic
+Benefits:
+- Centralized configuration in one place
+- Per-feed filtering control
+- User-defined feed names
+- Easy to add, remove, or update feeds
+- Configuration separated from code logic
 
-**How filtering works:**
-- When `filter: false` - all articles from that feed are automatically saved to Todoist without LLM analysis
-- When `filter: true` or omitted - articles are analyzed by the LLM and only relevant ones are saved
-- Useful for trusted journals where you want to read everything published
+Filtering behavior:
+- filter: false - all articles saved without LLM analysis
+- filter: true or omitted - articles analyzed by LLM, only relevant ones saved
 
 #### Categories Configuration
 
@@ -180,26 +164,19 @@ categories:
   # Add more categories here
 ```
 
-**How it works:**
-- Categories define both what topics you're interested in AND how articles should be tagged
-- `USER_INTERESTS` is automatically generated from your category names in `config.py`
+How it works:
+- Categories define topics of interest and article tagging
+- USER_INTERESTS is automatically generated from category names
 - Articles are filtered based on relevance to any category
-- Categories are assigned only if the article clearly matches ALL requirements in the category description
-- The AI performs strict matching, not just keyword detection
-- Articles can receive multiple category tags if they match multiple categories
-- Each task in Todoist will have: "Reading" label + feed name + category tags
+- Categories assigned only if article clearly matches requirements
+- Articles can receive multiple category tags
+- Each task includes: "Reading" label + feed name + category tags
 
-**Benefits of `categories.yaml`:**
-- **All configuration in YAML**: No need to edit Python code to change your interests
-- **Easy to customize**: Add, remove, or modify categories without touching code
-- **Clear descriptions**: Each category has a detailed description for precise LLM filtering
-- **Modular design**: Categories are separate from feed configuration for better organization
-
-**No-Filter Feeds:**
-- Feeds with `filter: false` bypass LLM filtering entirely
-- All articles from these feeds are automatically saved to Todoist
-- Useful for high-quality journals where you want to read everything published
-- The feed name is still added as a tag for organization
+Benefits:
+- Configuration in YAML format
+- Easy to customize without editing code
+- Clear descriptions for precise filtering
+- Modular design separated from feed configuration
 
 ## Usage
 
@@ -211,56 +188,25 @@ uv run main.py
 ```
 
 The script will:
-1. Check when the last run was (stored in `last_run.json`)
-2. Fetch articles from configured RSS feeds published since the last run
+1. Check when the last run was
+2. Fetch articles from configured RSS feeds published since last run
 3. Use AI to filter articles based on your interests
-4. Create Todoist tasks with "Reading" label for relevant articles (due date: today)
+4. Create Todoist tasks with "Reading" label for relevant articles
 5. Save the current timestamp for the next run
-6. Display a cost summary showing API usage and costs for both filtering and detailed analysis
+6. Display a cost summary showing API usage and costs
 
 ### API Cost Tracking
 
-The application automatically tracks token usage and calculates costs for all LLM API calls. At the end of each run, you'll see a detailed cost summary:
+The application automatically tracks token usage and calculates costs for all LLM API calls. At the end of each run, a cost summary is displayed showing:
+- Filtering LLM calls, tokens, and cost
+- Detailed Analysis LLM calls, tokens, and cost
+- Total API usage and cost
 
-```
-============================================================
-💰 API COST SUMMARY
-============================================================
-
-📊 Filtering LLM (gpt-3.5-turbo):
-   Calls: 10
-   Tokens: 8,000 input + 2,000 output = 10,000 total
-   Cost: $0.0070
-
-🔬 Detailed Analysis LLM (gpt-4o):
-   Calls: 3
-   Tokens: 9,000 input + 4,500 output = 13,500 total
-   Cost: $0.1125
-
-📈 Total:
-   Calls: 13
-   Tokens: 17,000 input + 6,500 output = 23,500 total
-   Cost: $0.1195
-============================================================
-```
-
-**Supported Models:**
+Supported Models:
 - OpenAI: gpt-4, gpt-4-turbo, gpt-4o, gpt-4o-mini, gpt-3.5-turbo
 - DeepSeek: deepseek-chat, deepseek-coder
 - Google Gemini: gemini-pro, gemini-1.5-pro, gemini-1.5-flash
-- Hugging Face: All models (typically free or $0 cost tracked)
-
-**Cost Calculation:**
-- Costs are calculated based on actual token usage from API responses
-- Pricing is automatically updated based on current model rates (as of 2026-01)
-- Separate tracking for filtering LLM vs. detailed analysis LLM
-- Unknown models default to $0 cost
-
-**Why Track Costs?**
-- Monitor your API spending in real-time
-- Compare costs between different models and configurations
-- Make informed decisions about which models to use for filtering vs. detailed analysis
-- Budget planning for automated weekly runs
+- Hugging Face: All models
 
 ### Automated Weekly Scheduling
 
@@ -270,30 +216,26 @@ You have two options for automating weekly task creation:
 
 The repository includes a GitHub Actions workflow that runs automatically every Monday at 9:00 AM UTC.
 
-**Setup:**
+Setup:
 
-1. Go to your GitHub repository Settings → Secrets and variables → Actions
+1. Go to your GitHub repository Settings > Secrets and variables > Actions
 2. Add the following repository secrets:
-   - `LLM_API_KEY`: Your LLM API key
-   - `LLM_BASE_URL`: LLM API base URL (e.g., `https://api.openai.com/v1`)
-   - `LLM_MODEL`: Model name (e.g., `gpt-3.5-turbo`)
-   - `TODOIST_API_TOKEN`: Your Todoist API token
+   - LLM_API_KEY: Your LLM API key
+   - LLM_BASE_URL: LLM API base URL
+   - LLM_MODEL: Model name
+   - TODOIST_API_TOKEN: Your Todoist API token
 
-3. The workflow will run automatically every Monday, or you can trigger it manually from the Actions tab
+3. The workflow runs automatically every Monday or can be triggered manually
 
-**To customize the schedule:**
-- Edit `.github/workflows/weekly-digest.yml`
-- Modify the cron expression (default: `0 9 * * 1` = Mondays at 9 AM UTC)
-- Examples:
-  - `0 9 * * 0`: Sundays at 9 AM UTC
-  - `0 6 * * 3`: Wednesdays at 6 AM UTC
-  - `0 18 * * 5`: Fridays at 6 PM UTC
+To customize the schedule:
+- Edit .github/workflows/weekly-digest.yml
+- Modify the cron expression (default: 0 9 * * 1 = Mondays at 9 AM UTC)
 
 #### Option 2: Cron Job (Self-Hosted)
 
 Set up a cron job on your own server or computer.
 
-**Setup:**
+Setup:
 
 1. Open your crontab:
    ```bash
@@ -305,12 +247,7 @@ Set up a cron job on your own server or computer.
    0 9 * * 1 cd /path/to/fetchmeifyoucan && /usr/bin/python3 main.py >> /var/log/rss-digest.log 2>&1
    ```
 
-3. Adjust the schedule as needed:
-   - `0 9 * * 1`: Mondays at 9 AM
-   - `0 9 * * 0`: Sundays at 9 AM
-   - `0 18 * * 5`: Fridays at 6 PM
-
-**Note:** Ensure your `.env` file is properly configured with all required credentials.
+Note: Ensure your .env file is properly configured with all required credentials.
 
 ## How It Works
 
@@ -348,91 +285,23 @@ The LLM is configured to return structured JSON responses:
 
 This is validated using Pydantic's `ArticleRelevance` model. The `categories` field contains an array of category names that were assigned based on the article content, and `feed_name` contains the source feed for tagging.
 
-## Example Output
 
-```
-============================================================
-RSS Feed Aggregator with LLM Filtering and Todoist
-============================================================
-
-Last run: 2026-01-19 09:00:00
-Fetching articles published since then...
-
-Step 1: Fetching RSS feeds...
-Fetching feed: https://news.ycombinator.com/rss
-Total articles fetched: 15
-
-Step 2: Filtering 15 articles using LLM...
-Processing article 1/15: New AI breakthrough in natural language...
-  ✓ Relevant (categories: machine learning chemistry)
-Processing article 2/15: Local restaurant opens downtown...
-  ✗ Not relevant
-...
-Found 5 relevant articles out of 15
-
-Step 3: Creating Todoist tasks...
-Ensuring 8 labels exist...
-Label 'Reading' already exists
-Creating label 'Hacker News'...
-  ✓ Label 'Hacker News' created successfully
-Creating label 'machine learning chemistry'...
-  ✓ Label 'machine learning chemistry' created successfully
-...
-  ✓ Created task: New AI breakthrough in natural language... (labels: Reading, Hacker News, machine learning chemistry)
-  ✓ Created task: Machine learning model optimization... (labels: Reading, Hacker News, automated structure elucidation)
-  ✓ Created task: Software development best practices... (labels: Reading, Hacker News)
-  ✓ Created task: AI safety research update... (labels: Reading, Reddit, machine learning chemistry)
-  ✓ Created task: Programming language trends... (labels: Reading, Hacker News)
-
-Todoist tasks created: 5 succeeded, 0 failed
-Saved last run timestamp: 2026-01-26T09:00:00+00:00
-
-============================================================
-✓ Todoist tasks created successfully!
-============================================================
-```
 
 ## Weekly Scheduling Details
 
-### How Timestamp Tracking Works
+### Timestamp Tracking
 
-The application uses a `last_run.json` file to track when tasks were last created successfully:
+The application uses a last_run.json file to track when tasks were last created:
 
-1. **First Run**: When you run the script for the first time, no `last_run.json` exists, so all available articles from the RSS feeds are fetched.
+1. First Run: Fetches all available articles
+2. Subsequent Runs: Fetches only articles published after the last run timestamp
+3. The timestamp file is automatically created and updated on successful task creation
 
-2. **Subsequent Runs**: On future runs, the script:
-   - Reads the timestamp from `last_run.json`
-   - Fetches only articles published after that timestamp
-   - Filters articles using AI
-   - Creates Todoist tasks for relevant articles
-   - Updates `last_run.json` with the current timestamp (only on successful task creation)
-
-3. **Timestamp File Location**: The `last_run.json` file is stored in the project root directory and is automatically created/updated by the script. It's excluded from git via `.gitignore`.
-
-### Benefits of This Approach
-
-- **No Duplicate Tasks**: You'll only create tasks for articles that haven't been processed before
-- **Flexible Scheduling**: Run the script daily, weekly, or at any interval - it will always create tasks only for new articles
-- **Resume After Failure**: If task creation fails, the timestamp isn't updated, so those articles will be included in the next successful run
-- **Manual Control**: You can delete `last_run.json` to reset and fetch all articles again
-
-### Customizing the Schedule
-
-The default GitHub Actions workflow runs **every Monday at 9:00 AM UTC**. To change this:
-
-1. Edit `.github/workflows/weekly-digest.yml`
-2. Modify the cron expression on line 5:
-   ```yaml
-   - cron: '0 9 * * 1'  # minute hour day month weekday
-   ```
-
-**Common schedules:**
-- `0 9 * * 1` - Mondays at 9 AM UTC (default)
-- `0 9 * * 5` - Fridays at 9 AM UTC
-- `0 18 * * 0` - Sundays at 6 PM UTC
-- `0 6 * * 1,4` - Mondays and Thursdays at 6 AM UTC
-
-For cron jobs, use the same cron syntax in your `crontab -e` configuration.
+Benefits:
+- No duplicate tasks
+- Flexible scheduling intervals
+- Resume after failure
+- Manual reset by deleting last_run.json
 
 ## License
 
