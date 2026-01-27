@@ -34,6 +34,12 @@ A modular RSS feed aggregator that uses AI to filter articles based on your inte
 - 🔒 Secure configuration using `python-dotenv`
 - 📋 Structured JSON responses validated with Pydantic
 - ⏰ Weekly scheduling with timestamp tracking (creates tasks only for new articles since last run)
+- 💰 **API Cost Tracking** (NEW):
+  - Automatic tracking of token usage for all LLM API calls
+  - Real-time cost calculation based on model pricing
+  - Separate cost breakdown for filtering and detailed analysis
+  - Summary report at the end of each run
+  - Supports OpenAI, DeepSeek, Gemini, and Hugging Face models
 
 ## Project Structure
 
@@ -46,6 +52,7 @@ fetchmeifyoucan/
 ├── llm_client.py          # LLM integration with OpenAI API (supports custom base_url)
 ├── web_content_fetcher.py # Web scraping for full article content
 ├── todoist_client.py      # Todoist API integration for task creation and comments
+├── cost_tracker.py        # API cost tracking and calculation
 ├── main.py                # Main orchestration script
 ├── timestamp_tracker.py   # Timestamp tracking for weekly scheduling
 ├── requirements.txt       # Python dependencies
@@ -209,6 +216,51 @@ The script will:
 3. Use AI to filter articles based on your interests
 4. Create Todoist tasks with "Reading" label for relevant articles (due date: today)
 5. Save the current timestamp for the next run
+6. Display a cost summary showing API usage and costs for both filtering and detailed analysis
+
+### API Cost Tracking
+
+The application automatically tracks token usage and calculates costs for all LLM API calls. At the end of each run, you'll see a detailed cost summary:
+
+```
+============================================================
+💰 API COST SUMMARY
+============================================================
+
+📊 Filtering LLM (gpt-3.5-turbo):
+   Calls: 10
+   Tokens: 8,000 input + 2,000 output = 10,000 total
+   Cost: $0.0070
+
+🔬 Detailed Analysis LLM (gpt-4o):
+   Calls: 3
+   Tokens: 9,000 input + 4,500 output = 13,500 total
+   Cost: $0.1125
+
+📈 Total:
+   Calls: 13
+   Tokens: 17,000 input + 6,500 output = 23,500 total
+   Cost: $0.1195
+============================================================
+```
+
+**Supported Models:**
+- OpenAI: gpt-4, gpt-4-turbo, gpt-4o, gpt-4o-mini, gpt-3.5-turbo
+- DeepSeek: deepseek-chat, deepseek-coder
+- Google Gemini: gemini-pro, gemini-1.5-pro, gemini-1.5-flash
+- Hugging Face: All models (typically free or $0 cost tracked)
+
+**Cost Calculation:**
+- Costs are calculated based on actual token usage from API responses
+- Pricing is automatically updated based on current model rates (as of 2026-01)
+- Separate tracking for filtering LLM vs. detailed analysis LLM
+- Unknown models default to $0 cost
+
+**Why Track Costs?**
+- Monitor your API spending in real-time
+- Compare costs between different models and configurations
+- Make informed decisions about which models to use for filtering vs. detailed analysis
+- Budget planning for automated weekly runs
 
 ### Automated Weekly Scheduling
 
