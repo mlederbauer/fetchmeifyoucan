@@ -125,6 +125,8 @@ Be strict - only mark as relevant if there's a clear connection to the stated in
         result = ArticleRelevance(**data)
         
         # Calculate cost (Hugging Face usage info if available)
+        # Note: HF Inference API may not provide usage stats; defaults to 0 tokens
+        # This is acceptable as HF models are typically free (cost = $0)
         usage = getattr(response, 'usage', None)
         input_tokens = getattr(usage, 'prompt_tokens', 0) if usage else 0
         output_tokens = getattr(usage, 'completion_tokens', 0) if usage else 0
@@ -399,6 +401,8 @@ If information for a field is not available in the article, provide a brief note
         result = LiteratureReviewMatrix(**data)
         
         # Calculate cost (Hugging Face usage info if available)
+        # Note: HF Inference API may not provide usage stats; defaults to 0 tokens
+        # This is acceptable as HF models are typically free (cost = $0)
         usage = getattr(response, 'usage', None)
         input_tokens = getattr(usage, 'prompt_tokens', 0) if usage else 0
         output_tokens = getattr(usage, 'completion_tokens', 0) if usage else 0
