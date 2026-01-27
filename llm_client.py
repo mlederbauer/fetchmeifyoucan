@@ -126,8 +126,8 @@ Be strict - only mark as relevant if there's a clear connection to the stated in
         
         # Calculate cost (Hugging Face usage info if available)
         usage = getattr(response, 'usage', None)
-        input_tokens = usage.prompt_tokens if usage else 0
-        output_tokens = usage.completion_tokens if usage else 0
+        input_tokens = getattr(usage, 'prompt_tokens', 0) if usage else 0
+        output_tokens = getattr(usage, 'completion_tokens', 0) if usage else 0
         cost = calculate_cost(model, input_tokens, output_tokens, operation="filtering")
         
         return result, cost
@@ -400,8 +400,8 @@ If information for a field is not available in the article, provide a brief note
         
         # Calculate cost (Hugging Face usage info if available)
         usage = getattr(response, 'usage', None)
-        input_tokens = usage.prompt_tokens if usage else 0
-        output_tokens = usage.completion_tokens if usage else 0
+        input_tokens = getattr(usage, 'prompt_tokens', 0) if usage else 0
+        output_tokens = getattr(usage, 'completion_tokens', 0) if usage else 0
         cost = calculate_cost(model, input_tokens, output_tokens, operation="detailed_analysis")
         
         return result, cost
