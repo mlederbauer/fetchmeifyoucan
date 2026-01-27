@@ -10,23 +10,41 @@ load_dotenv()
 
 # Load RSS feeds from YAML configuration file
 def _load_feeds_config():
-    """Load RSS feeds and no-filter journals from feeds.yaml"""
+    """Load RSS feeds configuration from feeds.yaml
+    
+    Returns:
+        tuple: (list of feed configs, dict mapping feed name to config)
+    """
     config_path = Path(__file__).parent / "feeds.yaml"
     try:
         with open(config_path, 'r') as f:
             feeds_config = yaml.safe_load(f)
-            rss_feeds = [feed['url'] for feed in feeds_config.get('rss_feeds', [])]
-            no_filter_journals = feeds_config.get('no_filter_journals', [])
-            # Handle case where no_filter_journals is None (empty YAML list with only comments)
-            if no_filter_journals is None:
-                no_filter_journals = []
-            return rss_feeds, no_filter_journals
+            rss_feeds = feeds_config.get('rss_feeds', [])
+            
+            # Build a mapping from feed name to feed config for easy lookup
+            feed_configs = {}
+            for feed in rss_feeds:
+                # Default filter to true if not specified
+                if 'filter' not in feed:
+                    feed['filter'] = True
+                # Default categories to empty list if not specified
+                if 'categories' not in feed:
+                    feed['categories'] = []
+                feed_configs[feed['name']] = feed
+            
+            return rss_feeds, feed_configs
     except (FileNotFoundError, yaml.YAMLError, PermissionError) as e:
         print(f"Warning: Error loading feeds.yaml: {e}")
         # Fallback to default feed
-        return ["https://www.nature.com/subjects/chemistry/natcomputsci.rss"], []
+        default_feed = {
+            'url': "https://www.nature.com/subjects/chemistry/natcomputsci.rss",
+            'name': 'default',
+            'filter': True,
+            'categories': []
+        }
+        return [default_feed], {'default': default_feed}
 
-RSS_FEEDS, NO_FILTER_JOURNALS = _load_feeds_config()
+RSS_FEEDS, FEED_CONFIGS = _load_feeds_config()
 
 # Category definitions for smart tagging and filtering
 # Each category requires ALL criteria to be met for assignment

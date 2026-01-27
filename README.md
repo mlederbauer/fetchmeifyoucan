@@ -124,31 +124,39 @@ Set `LLM_PROVIDER=huggingface` and configure:
 
 #### RSS Feeds Configuration
 
-Edit `feeds.yaml` to add your RSS feeds and manage journals:
+Edit `feeds.yaml` to add your RSS feeds and configure filtering behavior:
 
 ```yaml
 # List of RSS feeds to monitor
+# Each feed has:
+#   - url: The RSS feed URL
+#   - name: A user-defined identifier for the feed
+#   - filter: Set to false to bypass LLM filtering (saves all articles), true or omit to enable filtering
+#   - categories: Optional list of custom categories for this feed (can be empty)
 rss_feeds:
   - url: "https://news.ycombinator.com/rss"
-    name: "Hacker News"
-  - url: "https://www.reddit.com/r/technology/.rss"
-    name: "Reddit Technology"
+    name: "hacker-news"
+    filter: true  # Use LLM filtering
+    categories: []
+  - url: "https://www.nature.com/subjects/chemistry/natcomputsci.rss"
+    name: "natcs-chem"
+    filter: false  # Auto-save all articles without LLM filtering
+    categories: []
   # Add more feeds here
-
-# List of journals where ALL articles should be saved without filtering
-# Articles from these journals will bypass LLM filtering and be automatically
-# saved to Todoist with the journal tag
-no_filter_journals:
-  - "Nature Computational Science"
-  - "Science Magazine"
-  # Add journal names here (must match the feed's title)
 ```
 
-**Benefits of `feeds.yaml`:**
-- Centralized feed management - no need to search through Python code
-- Easy to add, remove, or update RSS feeds
-- Support for no-filter journals that automatically save all articles
-- Clean separation of configuration from code
+**Benefits of the new `feeds.yaml` structure:**
+- **Centralized configuration**: All feed settings in one place - no need to search through Python code
+- **Per-feed filtering control**: Set `filter: false` to automatically save all articles from high-quality journals, or `filter: true` to use LLM filtering
+- **User-defined feed names**: Use meaningful names like "natcs-chem" instead of relying on RSS feed titles
+- **Feed-specific categories**: Optionally assign custom categories to feeds for better organization
+- **Easy to add, remove, or update**: RSS feeds can be managed without touching any Python code
+- **Clean separation**: Configuration is separated from code logic
+
+**How filtering works:**
+- When `filter: false` - all articles from that feed are automatically saved to Todoist without LLM analysis
+- When `filter: true` or omitted - articles are analyzed by the LLM and only relevant ones are saved
+- Useful for trusted journals where you want to read everything published
 
 #### Categories Configuration
 
@@ -178,11 +186,12 @@ CATEGORIES = {
 - Articles can receive multiple category tags if they match multiple categories
 - Each task in Todoist will have: "Reading" label + feed name + category tags
 
-**No-Filter Journals:**
-- Articles from journals in the `no_filter_journals` list bypass LLM filtering entirely
-- All articles from these journals are automatically saved to Todoist
+**No-Filter Feeds:**
+- Feeds with `filter: false` bypass LLM filtering entirely
+- All articles from these feeds are automatically saved to Todoist
 - Useful for high-quality journals where you want to read everything published
-- The journal name is still added as a tag for organization
+- The feed name is still added as a tag for organization
+- Feed-specific categories (if any) are assigned to the tasks
 
 ## Usage
 

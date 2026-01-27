@@ -73,16 +73,20 @@ def main():
     for i, article in enumerate(articles, 1):
         print(f"Processing article {i}/{len(articles)}: {article['title'][:50]}...")
         
-        # Check if article source is in no-filter list
-        if article["source"] in config.NO_FILTER_JOURNALS:
-            # Skip LLM filtering for no-filter journals
-            print(f"  ✓ Auto-saved (no-filter journal: {article['source']})")
+        # Get feed configuration
+        feed_config = article.get("feed_config", {})
+        should_filter = feed_config.get("filter", True)
+        
+        # Check if article should bypass LLM filtering
+        if not should_filter:
+            # Skip LLM filtering for feeds with filter=false
+            print(f"  ✓ Auto-saved (no-filter feed: {article['source']})")
             relevant_articles.append({
                 "title": article["title"],
                 "summary": article.get("abstract", "No summary available"),
                 "link": article["link"],
                 "source": article["source"],
-                "categories": [],  # No categories assigned for no-filter journals
+                "categories": feed_config.get("categories", []),  # Use feed-specific categories
                 "feed_name": article["source"]
             })
             continue
