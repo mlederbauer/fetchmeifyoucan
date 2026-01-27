@@ -15,10 +15,7 @@
 - [Configuration](#configuration)
 - [Usage](#usage)
 - [Running with GitHub Actions](#running-with-github-actions)
-- [Project Structure](#project-structure)
 - [How It Works](#how-it-works)
-- [Troubleshooting](#troubleshooting)
-- [Contributing](#contributing)
 - [License](#license)
 
 ## Prerequisites
@@ -81,29 +78,8 @@ uv run main.py
   - Separate cost breakdown for filtering and detailed analysis
   - Summary report at the end of each run
 
-## Project Structure
-
-```
-fetchmeifyoucan/
-├── configs/feeds.yaml             # RSS feeds configuration
-├── configs/categories.yaml        # Category definitions for filtering and tagging
-├── config.py              # Configuration loader and API keys
-├── fetcher.py             # RSS feed fetching using feedparser
-├── llm_client.py          # LLM integration with OpenAI API (supports custom base_url)
-├── web_content_fetcher.py # Web scraping for full article content
-├── todoist_client.py      # Todoist API integration for task creation and comments
-├── cost_tracker.py        # API cost tracking and calculation
-├── main.py                # Main orchestration script
-├── timestamp_tracker.py   # Timestamp tracking for weekly scheduling
-├── requirements.txt       # Python dependencies
-├── .env.example           # Environment variables template
-└── .github/workflows/
-    └── weekly-digest.yml  # GitHub Actions workflow for automation
-```
-
 ## Installation
 
-### For Personal Use (Recommended for Beginners)
 
 If you just want to use this tool for yourself:
 
@@ -143,9 +119,6 @@ If you just want to use this tool for yourself:
    # Use any text editor: nano .env, vim .env, or code .env
    ```
 
-### For Contributors
-
-If you want to contribute to the project, see [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 ## Configuration
 
@@ -217,13 +190,6 @@ rss_feeds:
   # Add more feeds here
 ```
 
-Benefits:
-- Centralized configuration in one place
-- Per-feed filtering control
-- User-defined feed names
-- Easy to add, remove, or update feeds
-- Configuration separated from code logic
-
 Filtering behavior:
 - filter: false - all articles saved without LLM analysis
 - filter: true or omitted - articles analyzed by LLM, only relevant ones saved
@@ -254,12 +220,6 @@ How it works:
 - Articles can receive multiple category tags
 - Each task includes: "Reading" label + feed name + category tags
 
-Benefits:
-- Configuration in YAML format
-- Easy to customize without editing code
-- Clear descriptions for precise filtering
-- Modular design separated from feed configuration
-
 ## Usage
 
 ### Manual Execution
@@ -279,16 +239,10 @@ The script will:
 
 ### API Cost Tracking
 
-The application automatically tracks token usage and calculates costs for all LLM API calls. At the end of each run, a cost summary is displayed showing:
+The application automatically tracks token usage and calculates costs for all LLM API calls (note, for LLMs where the costs are noted in `cost_tracker.py`). At the end of each run, a cost summary is displayed showing:
 - Filtering LLM calls, tokens, and cost
 - Detailed Analysis LLM calls, tokens, and cost
 - Total API usage and cost
-
-Supported Models:
-- OpenAI: gpt-4, gpt-4-turbo, gpt-4o, gpt-4o-mini, gpt-3.5-turbo
-- DeepSeek: deepseek-chat, deepseek-coder
-- Google Gemini: gemini-pro, gemini-1.5-pro, gemini-1.5-flash
-- Hugging Face: All models
 
 ### Automated Weekly Scheduling
 
@@ -425,63 +379,6 @@ Benefits:
 - Resume after failure
 - Manual reset by deleting last_run.json
 
-## Troubleshooting
-
-### Common Issues
-
-**1. Import errors or "module not found"**
-```bash
-# Make sure dependencies are installed
-uv sync
-# or
-pip install -r requirements.txt
-```
-
-**2. "LLM_API_KEY not set" error**
-- Ensure your `.env` file exists and contains the required API keys
-- Check that the variable names match exactly (case-sensitive)
-- Make sure there are no extra spaces around the `=` sign
-
-**3. No articles being fetched**
-- Check if the RSS feed URLs in `configs/feeds.yaml` are valid and accessible
-- Verify that the feeds have published articles since your `last_run.json` timestamp
-- Delete `last_run.json` to fetch all available articles on the next run
-
-**4. Todoist tasks not being created**
-- Verify your `TODOIST_API_TOKEN` is correct
-- Check that you have permission to create tasks in Todoist
-- Ensure the "Reading" label exists in your Todoist account (the script will try to create it if it doesn't exist)
-
-**5. GitHub Actions workflow not running**
-- Make sure you **forked** the repository (workflows don't run on cloned repos)
-- Check that GitHub Actions is enabled in your fork (Actions tab)
-- Verify all required secrets are set in Settings > Secrets and variables > Actions
-- Check the Actions tab for error logs
-
-**6. Rate limiting errors**
-- For Hugging Face free tier: Maximum 300 requests/hour
-- For OpenAI: Check your usage limits and billing
-- Consider reducing the number of feeds or using a cheaper/faster model for initial filtering
-
-**7. Python version issues**
-- Ensure you have Python 3.10 or higher: `python --version`
-- If using multiple Python versions, try `python3.10` or `python3.11` explicitly
-
-**8. uv command not found**
-- Install uv: `curl -LsSf https://astral.sh/uv/install.sh | sh`
-- Or use pip instead: `pip install -r requirements.txt`
-- Restart your terminal after installing uv
-
-### Getting Help
-
-If you encounter issues not listed here:
-1. Check the [Issues](https://github.com/mlederbauer/fetchmeifyoucan/issues) page for similar problems
-2. Create a new issue with:
-   - Your Python version
-   - Error message (full traceback)
-   - Steps to reproduce
-   - Your environment (OS, how you installed dependencies)
-
 ## Contributing
 
 We welcome contributions! Whether you want to:
@@ -491,6 +388,7 @@ We welcome contributions! Whether you want to:
 - Add support for new LLM providers
 
 Please see [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines on how to contribute to this project.
+Don't hesitate to open issues on GitHub or contact [magled@mit.edu](mailto:magled@mit.edu).
 
 ## License
 
