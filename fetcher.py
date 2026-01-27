@@ -35,8 +35,13 @@ def _extract_authors(entry) -> str:
             return ', '.join(author_names)
     
     # Fall back to single author field (may only contain last author)
-    author = entry.get('author', entry.get('dc:creator', entry.get('creator', '')))
-    return author.strip() if author else ''
+    # Try different common author field names
+    for field in ['author', 'dc:creator', 'creator']:
+        author = entry.get(field, '')
+        if author:
+            return author.strip()
+    
+    return ''
 
 
 def _parse_entry_date(entry) -> Optional[datetime]:
