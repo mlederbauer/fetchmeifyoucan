@@ -2,6 +2,7 @@
 
 import config
 from fetcher import fetch_rss_feeds
+from chemrxiv_fetcher import fetch_chemrxiv_articles
 from llm_client import (
     create_llm_client,
     filter_article,
@@ -56,6 +57,13 @@ def main():
     # Step 1: Fetch RSS feeds
     print("\nStep 1: Fetching RSS feeds...")
     articles = fetch_rss_feeds(config.RSS_FEEDS, since_date=last_run)
+    
+    # Step 1b: Fetch ChemRxiv articles
+    if config.CHEMRXIV_FEEDS:
+        print("\nStep 1b: Fetching ChemRxiv articles...")
+        for chemrxiv_feed in config.CHEMRXIV_FEEDS:
+            chemrxiv_articles = fetch_chemrxiv_articles(chemrxiv_feed, since_date=last_run)
+            articles.extend(chemrxiv_articles)
     
     if not articles:
         print("No articles fetched. Exiting.")

@@ -13,13 +13,14 @@ def _load_feeds_config():
     """Load RSS feeds configuration from feeds.yaml
     
     Returns:
-        tuple: (list of feed configs, dict mapping feed name to config)
+        tuple: (list of rss feed configs, list of chemrxiv feed configs, dict mapping feed name to config)
     """
     config_path = Path(__file__).parent / "feeds.yaml"
     try:
         with open(config_path, 'r') as f:
             feeds_config = yaml.safe_load(f)
             rss_feeds = feeds_config.get('rss_feeds', [])
+            chemrxiv_feeds = feeds_config.get('chemrxiv_feeds', []) or []
             
             # Build a mapping from feed name to feed config for easy lookup
             feed_configs = {}
@@ -29,7 +30,15 @@ def _load_feeds_config():
                     feed['filter'] = True
                 feed_configs[feed['name']] = feed
             
-            return rss_feeds, feed_configs
+            for feed in chemrxiv_feeds:
+                # Default filter to true if not specified
+                if 'filter' not in feed:
+                    feed['filter'] = True
+                # Mark as chemrxiv feed
+                feed['type'] = 'chemrxiv'
+                feed_configs[feed['name']] = feed
+            
+            return rss_feeds, chemrxiv_feeds, feed_configs
     except (FileNotFoundError, yaml.YAMLError, PermissionError) as e:
         print(f"Warning: Error loading feeds.yaml: {e}")
         # Fallback to default feed
@@ -38,9 +47,9 @@ def _load_feeds_config():
             'name': 'default',
             'filter': True
         }
-        return [default_feed], {'default': default_feed}
+        return [default_feed], [], {'default': default_feed}
 
-RSS_FEEDS, FEED_CONFIGS = _load_feeds_config()
+RSS_FEEDS, CHEMRXIV_FEEDS, FEED_CONFIGS = _load_feeds_config()
 
 # Load category definitions from YAML configuration file
 def _load_categories():
