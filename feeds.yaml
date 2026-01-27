@@ -6,16 +6,16 @@
 #   - url: The RSS feed URL
 #   - name: A user-defined identifier for the feed
 #   - filter: Set to false to bypass LLM filtering (saves all articles), true or omit to enable filtering
-rss_feeds:
-  - url: "https://www.nature.com/subjects/chemistry/natcomputsci.rss"
-    name: "natcs-chem"
-    filter: true
-  - url: "http://feeds.rsc.org/rss/mo"
-    name: "rsc-mo"
-    filter: true
-  - url: "http://feeds.rsc.org/rss/re"
-    name: "rsc-rce"
-    filter: true
+# rss_feeds:
+#   - url: "https://www.nature.com/subjects/chemistry/natcomputsci.rss"
+#     name: "natcs-chem"
+#     filter: true
+#   - url: "http://feeds.rsc.org/rss/mo"
+#     name: "rsc-mo"
+#     filter: true
+#   - url: "http://feeds.rsc.org/rss/re"
+#     name: "rsc-rce"
+#     filter: true
 
 # List of ChemRxiv feeds to monitor (uses Python API instead of RSS)
 # Each feed has:
@@ -30,7 +30,7 @@ chemrxiv_feeds:
     search_term: ""  # Empty string fetches all recent articles
     limit: 20
     filter: true
-    cutoff_date: "2024-01-01T00:00:00.000Z"
+    cutoff_date: "2026-01-01T00:00:00.000Z"
   # Example: Fetch specific topic articles
   # - name: "chemrxiv-catalysis"
   #   search_term: "catalysis"
