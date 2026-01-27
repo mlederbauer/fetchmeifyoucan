@@ -112,9 +112,20 @@ def create_todoist_tasks(
                 article_labels.append(category)
             
             # Create task with article title
+            # Build description with author if available
+            description_parts = [article['summary']]
+            
+            # Add author before source if available
+            author = article.get("author", "")
+            if author:
+                description_parts.append(f"\nAuthors: {author}")
+            
+            description_parts.append(f"\nSource: {article['source']}")
+            description_parts.append(f"Link: {article['link']}")
+            
             task_data = {
                 "content": article["title"],
-                "description": f"{article['summary']}\n\nSource: {article['source']}\nLink: {article['link']}",
+                "description": "\n".join(description_parts),
                 "due_string": "today",
                 "labels": article_labels
             }

@@ -90,6 +90,9 @@ def fetch_rss_feeds(feed_configs: List[Dict], since_date: Optional[datetime] = N
                     if normalized_published < normalized_since:
                         continue  # Skip articles older than since_date
                 
+                # Extract author information from various possible fields
+                author = entry.get("author", entry.get("dc:creator", entry.get("creator", "")))
+                
                 article = {
                     "title": entry.get("title", "No title"),
                     "abstract": entry.get("summary", entry.get("description", "No description available")),
@@ -97,6 +100,7 @@ def fetch_rss_feeds(feed_configs: List[Dict], since_date: Optional[datetime] = N
                     "source": feed_name,  # Use the user-defined feed name
                     "feed_config": feed_config,  # Include full feed config for later use
                     "published": published_date.isoformat() if published_date else None,
+                    "author": author,  # Add author information
                 }
                 articles.append(article)
                 

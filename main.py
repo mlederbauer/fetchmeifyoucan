@@ -89,7 +89,8 @@ def main():
                 "link": article["link"],
                 "source": article["source"],
                 "categories": [],  # No categories assigned for no-filter feeds
-                "feed_name": article["source"]
+                "feed_name": article["source"],
+                "author": article.get("author", "")
             })
             continue
         
@@ -126,7 +127,8 @@ def main():
                 "link": article["link"],
                 "source": article["source"],
                 "categories": result.categories,
-                "feed_name": result.feed_name
+                "feed_name": result.feed_name,
+                "author": article.get("author", "")
             })
             cat_str = ", ".join(result.categories) if result.categories else "none"
             print(f"  Relevant (categories: {cat_str})")
