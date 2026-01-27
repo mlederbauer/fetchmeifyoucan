@@ -15,9 +15,21 @@ rss_feeds:
     filter: true
   - url: "https://sebastianraschka.com/rss_feed.xml"
     name: "Raschka Blog"
-    filter: true
+    filter: false
+  - url: "https://patwalters.github.io/feed.xml"
+    name: "Pat Walters Blog"
+    filter: false
   - url: "http://feeds.rsc.org/rss/ja"
     name: "RSC - J. Anal. At. Spectrom."
+    filter: true
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=ancham"
+    name: "ACS Analytical Chemistry"
+    filter: true
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jnprdf"
+    name: "ACS Journal of Natural Products"
+    filter: true
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7"
+    name: "ACS Organic Letters"
     filter: true
   - url: "https://www.nature.com/subjects/machine-learning/natcomputsci.rss"
     name: "Nature CompSci ML"
@@ -104,8 +116,17 @@ rss_feeds:
   - url: "https://www.nature.com/natchemeng.rss"
     name: "Nature Chemical Engineering"
     filter: false
+  - url: "https://www.nature.com/natrevchem.rss"
+    name: "Nature Reviews Chemistry"
+    filter: false
+  - url: "https://www.nature.com/nrd.rss"
+    name: "Nature Reviews Drug Discovery"
+    filter: false
   - url: "http://feeds.rsc.org/rss/cc"
     name: "RSC Chemical Communications"
+    filter: false
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat"
+    name: "ACS Journal of the American Chemical Society"
     filter: false
 
   - url: "https://rss.arxiv.org/rss/cs.LG"
