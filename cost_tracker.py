@@ -89,22 +89,22 @@ class CostSummary:
         """Format the cost summary as a readable string."""
         lines = []
         lines.append("\n" + "=" * 60)
-        lines.append("💰 API COST SUMMARY")
+        lines.append("API COST SUMMARY")
         lines.append("=" * 60)
         
         if self.filtering_calls > 0:
-            lines.append(f"\n📊 Filtering LLM ({self.filtering_model}):")
+            lines.append(f"\nFiltering LLM ({self.filtering_model}):")
             lines.append(f"   Calls: {self.filtering_calls}")
             lines.append(f"   Tokens: {self.filtering_input_tokens:,} input + {self.filtering_output_tokens:,} output = {self.filtering_input_tokens + self.filtering_output_tokens:,} total")
             lines.append(f"   Cost: ${self.filtering_cost:.4f}")
         
         if self.detailed_calls > 0:
-            lines.append(f"\n🔬 Detailed Analysis LLM ({self.detailed_model}):")
+            lines.append(f"\nDetailed Analysis LLM ({self.detailed_model}):")
             lines.append(f"   Calls: {self.detailed_calls}")
             lines.append(f"   Tokens: {self.detailed_input_tokens:,} input + {self.detailed_output_tokens:,} output = {self.detailed_input_tokens + self.detailed_output_tokens:,} total")
             lines.append(f"   Cost: ${self.detailed_cost:.4f}")
         
-        lines.append(f"\n📈 Total:")
+        lines.append(f"\nTotal:")
         lines.append(f"   Calls: {self.total_calls}")
         lines.append(f"   Tokens: {self.total_input_tokens:,} input + {self.total_output_tokens:,} output = {self.total_tokens:,} total")
         lines.append(f"   Cost: ${self.total_cost:.4f}")

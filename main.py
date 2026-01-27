@@ -18,15 +18,14 @@ from cost_tracker import CostSummary
 def main():
     """
     Main workflow:
-    1. Check last run time (for weekly scheduling)
-    2. Fetch RSS feeds (only articles since last run)
+    1. Check last run time
+    2. Fetch RSS feeds
     3. Filter articles using LLM
     4. Create Todoist tasks with relevant articles
-    5. Save current timestamp for next run
+    5. Save current timestamp
     """
-    print("=" * 60)
     print("RSS Feed Aggregator with LLM Filtering and Todoist")
-    print("=" * 60)
+    print("-" * 60)
     
     # Validate configuration based on provider
     provider = config.LLM_PROVIDER.lower()
@@ -50,12 +49,11 @@ def main():
     last_run = get_last_run_time()
     if last_run:
         print(f"\nLast run: {last_run.strftime('%Y-%m-%d %H:%M:%S')}")
-        print(f"Fetching articles published since then...")
     else:
         print("\nFirst run - fetching all available articles")
     
     # Step 1: Fetch RSS feeds
-    print("\nStep 1: Fetching RSS feeds...")
+    print("\nFetching RSS feeds...")
     articles = fetch_rss_feeds(config.RSS_FEEDS, since_date=last_run)
     
     if not articles:
@@ -63,7 +61,7 @@ def main():
         return
     
     # Step 2: Filter articles using LLM
-    print(f"\nStep 2: Filtering {len(articles)} articles using LLM...")
+    print(f"\nFiltering {len(articles)} articles using LLM...")
     
     # Initialize cost tracking
     cost_summary = CostSummary()
@@ -84,7 +82,7 @@ def main():
         # Check if article should bypass LLM filtering
         if not should_filter:
             # Skip LLM filtering for feeds with filter=false
-            print(f"  ✓ Auto-saved (no-filter feed: {article['source']})")
+            print(f"  Auto-saved (no-filter feed: {article['source']})")
             relevant_articles.append({
                 "title": article["title"],
                 "summary": article.get("abstract", "No summary available"),
@@ -131,15 +129,15 @@ def main():
                 "feed_name": result.feed_name
             })
             cat_str = ", ".join(result.categories) if result.categories else "none"
-            print(f"  ✓ Relevant (categories: {cat_str})")
+            print(f"  Relevant (categories: {cat_str})")
         else:
-            print(f"  ✗ Not relevant")
+            print(f"  Not relevant")
     
     print(f"\nFound {len(relevant_articles)} relevant articles out of {len(articles)}")
     
     # Step 3: Perform detailed analysis for relevant articles
     if relevant_articles:
-        print(f"\nStep 3: Performing detailed analysis on {len(relevant_articles)} relevant articles...")
+        print(f"\nPerforming detailed analysis on {len(relevant_articles)} relevant articles...")
         
         # Initialize LLM client for detailed analysis
         detailed_llm_client = None
@@ -152,9 +150,9 @@ def main():
             # Fetch full article content
             article_content = fetch_article_content(article['link'])
             if article_content:
-                print(f"  ✓ Fetched full article content ({len(article_content)} chars)")
+                print(f"  Fetched full article content ({len(article_content)} chars)")
             else:
-                print(f"  ⚠ Could not fetch full content, using abstract only")
+                print(f"  Could not fetch full content, using abstract only")
             
             # Perform detailed analysis
             try:
@@ -182,7 +180,7 @@ def main():
                     cost_summary.add_call(call_cost)
                 
                 # Format the analysis as a comment
-                comment_text = f"""📚 Literature Review Analysis
+                comment_text = f"""Literature Review Analysis
 
 **TL;DR:** {analysis.tldr}
 
@@ -201,13 +199,13 @@ def main():
 **Limitations:** {analysis.limitations}"""
                 
                 article["detailed_analysis"] = comment_text
-                print(f"  ✓ Detailed analysis completed")
+                print(f"  Detailed analysis completed")
                 
             except Exception as e:
-                print(f"  ✗ Error during detailed analysis: {str(e)}")
+                print(f"  Error during detailed analysis: {str(e)}")
     
     # Step 4: Create Todoist tasks
-    print("\nStep 4: Creating Todoist tasks...")
+    print("\nCreating Todoist tasks...")
     success = create_todoist_tasks(
         api_token=config.TODOIST_API_TOKEN,
         articles=relevant_articles
@@ -216,13 +214,9 @@ def main():
     if success:
         # Save timestamp after successful task creation
         save_last_run_time()
-        print("\n" + "=" * 60)
-        print("✓ Todoist tasks created successfully!")
-        print("=" * 60)
+        print("\nTodoist tasks created successfully!")
     else:
-        print("\n" + "=" * 60)
-        print("✗ Failed to create Todoist tasks")
-        print("=" * 60)
+        print("\nFailed to create Todoist tasks")
     
     # Display cost summary
     print(cost_summary.format_summary())
