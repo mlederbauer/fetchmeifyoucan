@@ -143,6 +143,9 @@ rss_feeds:
   - url: "http://feeds.rsc.org/rss/qo"
     name: "RSC Org. Chem. Front."
     filter: false
+  - url: "https://www.nature.com/subjects/analytical-chemistry.rss"
+    name: "Nature Analytical Chemistry"
+    filter: false
 
   - url: "https://rss.arxiv.org/rss/cs.LG"
     name: "arxiv-cs-LG"
