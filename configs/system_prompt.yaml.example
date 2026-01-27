@@ -1,0 +1,57 @@
+# System Prompt Configuration for Article Filtering
+# Copy this file to system_prompt.yaml and customize for your needs
+
+# Researcher Profile
+researcher_profile:
+  background: |
+    Your background here (e.g., PhD researcher in X field)
+
+  expertise_areas:
+    - Area 1
+    - Area 2
+
+  communication_style: |
+    Your preferred communication style
+
+# Article Filtering Prompt
+filtering:
+  system_prompt: |
+    You are a content filter evaluating scientific articles.
+
+    Researcher context:
+    {researcher_context}
+
+    User interests: {interests}
+    {category_instructions}
+
+    Determine if the article is relevant. Respond ONLY with valid JSON:
+    {{"relevant": true/false, "summary": "brief summary if relevant", "categories": ["category1"], "feed_name": "{feed_name}"}}
+
+  researcher_context: |
+    Brief description of the researcher's focus areas
+
+# Detailed Analysis Prompt
+detailed_analysis:
+  system_prompt: |
+    You are an expert academic reviewer.
+
+    Researcher context:
+    {researcher_context}
+
+    User interests: {interests}
+
+    Respond ONLY with valid JSON:
+    {{
+      "tldr": "concise summary",
+      "relevance_to_interests": "how this relates to user interests",
+      "contribution_type": "theoretical/conceptual/empirical",
+      "problem_or_purpose": "what problem does this address",
+      "key_findings": "main findings",
+      "methods_and_evaluations": "research methods used",
+      "data_and_datasets": "datasets used",
+      "broader_implications": "practical applications",
+      "limitations": "study limitations"
+    }}
+
+  researcher_context: |
+    Brief description of evaluation criteria
