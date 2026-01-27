@@ -51,22 +51,25 @@ def _normalize_timezone(dt1: datetime, dt2: datetime) -> tuple[datetime, datetim
     return dt1, dt2
 
 
-def fetch_rss_feeds(feed_urls: List[str], since_date: Optional[datetime] = None) -> List[Dict[str, str]]:
+def fetch_rss_feeds(feed_configs: List[Dict], since_date: Optional[datetime] = None) -> List[Dict[str, str]]:
     """
     Fetch articles from multiple RSS feeds.
     
     Args:
-        feed_urls: List of RSS feed URLs to fetch
+        feed_configs: List of feed configuration dictionaries with 'url', 'name', 'filter', and 'categories'
         since_date: Optional datetime to filter articles published after this date
         
     Returns:
-        List of article dictionaries with title, abstract/summary, link, and published date
+        List of article dictionaries with title, abstract/summary, link, published date, and feed metadata
     """
     articles = []
     
-    for feed_url in feed_urls:
+    for feed_config in feed_configs:
+        feed_url = feed_config['url']
+        feed_name = feed_config['name']
+        
         try:
-            print(f"Fetching feed: {feed_url}")
+            print(f"Fetching feed: {feed_url} (name: {feed_name})")
             feed = feedparser.parse(feed_url)
             
             # Check for parse errors or empty feeds
@@ -91,7 +94,8 @@ def fetch_rss_feeds(feed_urls: List[str], since_date: Optional[datetime] = None)
                     "title": entry.get("title", "No title"),
                     "abstract": entry.get("summary", entry.get("description", "No description available")),
                     "link": entry.get("link", ""),
-                    "source": feed.feed.get("title", feed_url),
+                    "source": feed_name,  # Use the user-defined feed name
+                    "feed_config": feed_config,  # Include full feed config for later use
                     "published": published_date.isoformat() if published_date else None,
                 }
                 articles.append(article)
