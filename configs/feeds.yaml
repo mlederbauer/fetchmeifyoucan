@@ -61,7 +61,7 @@ rss_feeds:
 
   - url: "https://www.nature.com/nature.rss"
     name: "Nature"
-    filter: false
+    filter: true
   - url: "https://www.nature.com/nchem.rss"
     name: "Nature Chemistry"
     filter: false
