@@ -6,6 +6,39 @@ from datetime import datetime, timezone
 import time
 
 
+def _extract_authors(entry) -> str:
+    """
+    Extract all author information from RSS feed entry.
+    
+    Args:
+        entry: RSS feed entry object
+        
+    Returns:
+        Comma-separated string of author names, or empty string if no authors found
+    """
+    # First, try to get the authors list (plural) which contains all authors
+    authors = entry.get('authors', [])
+    if authors:
+        # Extract names from the authors list
+        author_names = []
+        for author in authors:
+            if isinstance(author, dict):
+                # Author is a dictionary with 'name' and possibly 'email'
+                name = author.get('name', '').strip()
+                if name:
+                    author_names.append(name)
+            elif isinstance(author, str):
+                # In some cases, author might be a simple string
+                author_names.append(author.strip())
+        
+        if author_names:
+            return ', '.join(author_names)
+    
+    # Fall back to single author field (may only contain last author)
+    author = entry.get('author', entry.get('dc:creator', entry.get('creator', '')))
+    return author.strip() if author else ''
+
+
 def _parse_entry_date(entry) -> Optional[datetime]:
     """
     Extract published date from RSS feed entry.
@@ -91,7 +124,7 @@ def fetch_rss_feeds(feed_configs: List[Dict], since_date: Optional[datetime] = N
                         continue  # Skip articles older than since_date
                 
                 # Extract author information from various possible fields
-                author = entry.get("author", entry.get("dc:creator", entry.get("creator", "")))
+                author = _extract_authors(entry)
                 
                 article = {
                     "title": entry.get("title", "No title"),
