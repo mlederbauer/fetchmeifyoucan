@@ -1,0 +1,31 @@
+# Example Categories Configuration
+# Copy this to configs/categories.yaml and customize for your interests
+
+categories:
+  # Technology
+  "artificial intelligence":
+    description: "Articles about AI, machine learning, deep learning, neural networks, LLMs, or AI applications. Must explicitly discuss AI/ML techniques, models, or implementations."
+
+  "web development":
+    description: "Articles about web technologies, JavaScript frameworks (React, Vue, Angular), backend development, APIs, or web performance. Must involve actual web development practices."
+
+  "software engineering":
+    description: "Articles about software development practices, architecture, design patterns, DevOps, testing, or engineering best practices."
+
+  # Science
+  "computer science research":
+    description: "Academic research papers or articles about theoretical computer science, algorithms, data structures, or computational complexity."
+
+  "biology":
+    description: "Articles about biological research, genetics, molecular biology, or life sciences. Must involve scientific research or discoveries."
+
+  # Business & Tech
+  "startups":
+    description: "Articles about startup companies, entrepreneurship, venture capital, or building new businesses."
+
+  "product management":
+    description: "Articles about product development, product strategy, user experience, or managing software products."
+
+  # Add your own categories below:
+  # "your-topic":
+  #   description: "Clear, specific description of what articles should match this category. Be as specific as possible for better AI filtering."
