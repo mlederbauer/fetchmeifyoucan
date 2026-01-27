@@ -33,6 +33,22 @@ def _extract_json_from_response(content: str) -> str:
     return content
 
 
+def _extract_token_usage(response) -> tuple:
+    """
+    Extract token usage from API response.
+    
+    Args:
+        response: API response object (OpenAI or HuggingFace)
+        
+    Returns:
+        Tuple of (input_tokens, output_tokens)
+    """
+    usage = getattr(response, 'usage', None)
+    input_tokens = getattr(usage, 'prompt_tokens', 0) if usage else 0
+    output_tokens = getattr(usage, 'completion_tokens', 0) if usage else 0
+    return input_tokens, output_tokens
+
+
 class ArticleRelevance(BaseModel):
     """Pydantic model for LLM response validation."""
     relevant: bool
@@ -127,9 +143,7 @@ Be strict - only mark as relevant if there's a clear connection to the stated in
         # Calculate cost (Hugging Face usage info if available)
         # Note: HF Inference API may not provide usage stats; defaults to 0 tokens
         # This is acceptable as HF models are typically free (cost = $0)
-        usage = getattr(response, 'usage', None)
-        input_tokens = getattr(usage, 'prompt_tokens', 0) if usage else 0
-        output_tokens = getattr(usage, 'completion_tokens', 0) if usage else 0
+        input_tokens, output_tokens = _extract_token_usage(response)
         cost = calculate_cost(model, input_tokens, output_tokens, operation="filtering")
         
         return result, cost
@@ -204,11 +218,11 @@ Be strict - only mark as relevant if there's a clear connection to the stated in
         result = ArticleRelevance(**data)
         
         # Calculate cost from token usage
-        usage = response.usage
+        input_tokens, output_tokens = _extract_token_usage(response)
         cost = calculate_cost(
             model,
-            usage.prompt_tokens,
-            usage.completion_tokens,
+            input_tokens,
+            output_tokens,
             operation="filtering"
         )
         
@@ -301,11 +315,11 @@ If information for a field is not available in the article, provide a brief note
         result = LiteratureReviewMatrix(**data)
         
         # Calculate cost from token usage
-        usage = response.usage
+        input_tokens, output_tokens = _extract_token_usage(response)
         cost = calculate_cost(
             model,
-            usage.prompt_tokens,
-            usage.completion_tokens,
+            input_tokens,
+            output_tokens,
             operation="detailed_analysis"
         )
         
@@ -403,9 +417,7 @@ If information for a field is not available in the article, provide a brief note
         # Calculate cost (Hugging Face usage info if available)
         # Note: HF Inference API may not provide usage stats; defaults to 0 tokens
         # This is acceptable as HF models are typically free (cost = $0)
-        usage = getattr(response, 'usage', None)
-        input_tokens = getattr(usage, 'prompt_tokens', 0) if usage else 0
-        output_tokens = getattr(usage, 'completion_tokens', 0) if usage else 0
+        input_tokens, output_tokens = _extract_token_usage(response)
         cost = calculate_cost(model, input_tokens, output_tokens, operation="detailed_analysis")
         
         return result, cost
