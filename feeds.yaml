@@ -16,6 +16,15 @@ rss_feeds:
   - url: "http://feeds.rsc.org/rss/re"
     name: "rsc-rce"
     filter: true
+  - url: "https://sebastianraschka.com/rss_feed.xml"
+    name: "raschka-blog"
+    filter: true
+  - url: "http://feeds.rsc.org/rss/ja"
+    name: "rsc-ja"
+    filter: true
+  - url: "https://www.nature.com/subjects/machine-learning/natcomputsci.rss"
+    name: "natcs-ml"
+    filter: true
   # - url: "https://rss.arxiv.org/rss/cs.LG"
   #   name: "arxiv-cs-LG"
   #   filter: true
