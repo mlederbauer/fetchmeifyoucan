@@ -3,7 +3,7 @@
   <br />
   <em>created by Nano Banana 🍌</em>
   <br />
-  A modular RSS feed aggregator that uses AI to filter articles based on your interests and creates Todoist tasks for reading. Vibecoded, but made with ❤️.
+  For scientists who use ToDoIst. An RSS feed aggregator that uses AI to filter articles based on your interests and creates Todoist tasks for reading. Vibecoded, but made with ❤️.
 </div>
 
 ## Table of Contents
@@ -50,7 +50,7 @@ cp .env.example .env
 uv run main.py
 ```
 
-**Or use GitHub Actions:** Fork this repo, add your API keys as secrets (Settings → Secrets and variables → Actions), and the workflow runs automatically.
+**Or use GitHub Actions:** Fork this repo, add your API keys as secrets (Settings -> Secrets and variables -> Actions), and the workflow runs automatically.
 
 ## Features
 
