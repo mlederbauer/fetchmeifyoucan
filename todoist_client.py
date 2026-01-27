@@ -113,14 +113,14 @@ def create_todoist_tasks(
             
             # Create task with article title
             # Build description with author if available
-            description_parts = [article['summary']]
+            description_parts = [article['summary'], ""]  # Add empty string for blank line
             
             # Add author before source if available
             author = article.get("author", "")
             if author:
-                description_parts.append(f"\nAuthors: {author}")
+                description_parts.append(f"Authors: {author}")
             
-            description_parts.append(f"\nSource: {article['source']}")
+            description_parts.append(f"Source: {article['source']}")
             description_parts.append(f"Link: {article['link']}")
             
             task_data = {
