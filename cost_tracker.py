@@ -7,26 +7,8 @@ from dataclasses import dataclass, field
 # Pricing data for common LLM models (prices per 1M tokens)
 # Last updated: 2026-01
 MODEL_PRICING = {
-    # OpenAI Models
-    "gpt-4": {"input": 30.0, "output": 60.0},
-    "gpt-4-turbo": {"input": 10.0, "output": 30.0},
-    "gpt-4o": {"input": 5.0, "output": 15.0},
-    "gpt-4o-mini": {"input": 0.15, "output": 0.6},
-    "gpt-3.5-turbo": {"input": 0.5, "output": 1.5},
-    
-    # DeepSeek Models
-    "deepseek-chat": {"input": 0.14, "output": 0.28},
-    "deepseek-coder": {"input": 0.14, "output": 0.28},
-    
     # Google Gemini Models
-    "gemini-pro": {"input": 0.5, "output": 1.5},
-    "gemini-1.5-pro": {"input": 1.25, "output": 5.0},
-    "gemini-1.5-flash": {"input": 0.075, "output": 0.3},
-    
-    # Hugging Face is typically free or pay-per-compute-time
-    # Setting a nominal $0 cost for HF models
-    "meta-llama/Llama-3.2-3B-Instruct": {"input": 0.0, "output": 0.0},
-    "meta-llama/Llama-3.3-70B-Instruct": {"input": 0.0, "output": 0.0},
+    "gemini-2.5-flash-lite": {"input": 0.10, "output": 0.40},
 }
 
 
