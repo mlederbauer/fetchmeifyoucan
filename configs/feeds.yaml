@@ -7,9 +7,6 @@
 #   - name: A user-defined identifier for the feed
 #   - filter: Set to false to bypass LLM filtering (saves all articles), true or omit to enable filtering
 rss_feeds:
-  - url: "https://www.nature.com/subjects/chemistry/natcomputsci.rss"
-    name: "natcs-chem"
-    filter: true
   - url: "http://feeds.rsc.org/rss/mo"
     name: "rsc-mo"
     filter: true
@@ -28,11 +25,48 @@ rss_feeds:
   - url: "http://feeds.rsc.org/rss/fd"
     name: "RSC Faraday Discussions"
     filter: true
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=accacs"
+    name: "ACS Catalysis"
+    filter: true
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=achre4"
+    name: "ACS Accounts of Chemical Research"
+    filter: true
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=amrcda"
+    name: "ACS Accounts of Materials Research"
+    filter: true
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=iecred"
+    name: "ACS Industrial & Engineering Chemistry Research"
+    filter: true
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=inocaj"
+    name: "ACS Inorganic Chemistry"
+    filter: true
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jceda8"
+    name: "ACS Journal of Chemical Education"
+    filter: true
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jctcce"
+    name: "ACS Journal of Chemical Theory and Computation"
+    filter: true
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=oprdfk"
+    name: "ACS Organic Process Research & Development"
+    filter: true
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orgnd7"
+    name: "ACS Organometallics"
+    filter: true
+  - url: "http://feeds.rsc.org/rss/cy"
+    name: "RSC Catalysis Science & Technology"
+    filter: true
+  - url: "http://feeds.rsc.org/rss/sc"
+    name: "RSC Chem. Sci."
+    filter: true
+
   - url: "https://www.nature.com/nature.rss"
     name: "Nature"
     filter: false
   - url: "https://www.nature.com/nchem.rss"
     name: "Nature Chemistry"
+    filter: false
+  - url: "https://www.nature.com/natcomputsci.rss"
+    name: "Nature Computational Science"
     filter: false
   - url: "http://feeds.rsc.org/rss/dd"
     name: "RSC Digital Discovery"
@@ -40,6 +74,40 @@ rss_feeds:
   - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=acscii"
     name: "ACS Central Science"
     filter: false
+  - url: "https://www.science.org/blogs/pipeline/feed"
+    name: "In the Pipeline"
+    filter: false
+  - url: "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
+    name: "Science Magazine"
+    filter: false
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=cbehb5"
+    name: "ACS Chem & Bioengineering"
+    filter: false
+  - url: "https://feeds.feedburner.com/acs/8euy3j7qexv"
+    name: "C&EN News"
+    filter: false
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay"
+    name: "ACS Chemical Reviews"
+    filter: false
+  - url: "https://www.nature.com/commschem.rss"
+    name: "Communications Chemistry"
+    filter: false
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jaaucr"
+    name: "ACS Au Chemistry"
+    filter: false
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jcisd8"
+    name: "ACS Journal of Chemical Information and Modeling"
+    filter: false
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jamsef"
+    name: "ACS Journal of American Society for Mass Spectrometry"
+    filter: false
+  - url: "https://www.nature.com/natchemeng.rss"
+    name: "Nature Chemical Engineering"
+    filter: false
+  - url: "http://feeds.rsc.org/rss/cc"
+    name: "RSC Chemical Communications"
+    filter: false
+
   - url: "https://rss.arxiv.org/rss/cs.LG"
     name: "arxiv-cs-LG"
     filter: true
