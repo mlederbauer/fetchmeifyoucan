@@ -4,7 +4,9 @@
   <em>created by Nano Banana 🍌</em>
 </div>
 
-A modular RSS feed aggregator that uses AI to filter articles based on your interests and creates Todoist tasks for reading.
+
+
+A modular RSS feed aggregator that uses AI to filter articles based on your interests and creates Todoist tasks for reading. Vibecoded, but made with ❤️.
 
 ## Table of Contents
 
