@@ -6,6 +6,8 @@
 
 A modular RSS feed aggregator that uses AI to filter articles based on your interests and creates Todoist tasks for reading.
 
+**📚 New to this project? Start with the [Quick Start Guide](QUICKSTART.md) for a condensed 10-minute setup!**
+
 ## Table of Contents
 
 - [Features](#features)
