@@ -45,8 +45,8 @@ A modular RSS feed aggregator that uses AI to filter articles based on your inte
 
 ```
 fetchmeifyoucan/
-├── feeds.yaml             # RSS feeds configuration
-├── categories.yaml        # Category definitions for filtering and tagging
+├── configs/feeds.yaml             # RSS feeds configuration
+├── configs/categories.yaml        # Category definitions for filtering and tagging
 ├── config.py              # Configuration loader and API keys
 ├── fetcher.py             # RSS feed fetching using feedparser
 ├── llm_client.py          # LLM integration with OpenAI API (supports custom base_url)
