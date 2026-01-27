@@ -8,16 +8,16 @@
 #   - filter: Set to false to bypass LLM filtering (saves all articles), true or omit to enable filtering
 rss_feeds:
   - url: "http://feeds.rsc.org/rss/mo"
-    name: "rsc-mo"
+    name: "RSC - Mol. Omics"
     filter: true
   - url: "http://feeds.rsc.org/rss/re"
-    name: "rsc-rce"
+    name: "RSC - React. Chem. Eng."
     filter: true
   - url: "https://sebastianraschka.com/rss_feed.xml"
-    name: "raschka-blog"
+    name: "Raschka Blog"
     filter: true
   - url: "http://feeds.rsc.org/rss/ja"
-    name: "rsc-ja"
+    name: "RSC - J. Anal. At. Spectrom."
     filter: true
   - url: "https://www.nature.com/subjects/machine-learning/natcomputsci.rss"
     name: "Nature CompSci ML"
