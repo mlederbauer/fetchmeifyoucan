@@ -9,6 +9,7 @@ A modular RSS feed aggregator that uses AI to filter articles based on your inte
 ## Features
 
 - 📰 Fetch articles from multiple RSS feeds using `feedparser`
+- 🧪 Fetch articles from ChemRxiv preprint server using Python API wrapper
 - 🤖 AI-powered filtering using LLM APIs:
   - OpenAI-compatible APIs (OpenAI, DeepSeek, Gemini)
   - Hugging Face Inference API (free tier with 300 requests/hour)
@@ -39,10 +40,11 @@ A modular RSS feed aggregator that uses AI to filter articles based on your inte
 
 ```
 fetchmeifyoucan/
-├── feeds.yaml             # RSS feeds configuration
+├── feeds.yaml             # RSS and ChemRxiv feeds configuration
 ├── categories.yaml        # Category definitions for filtering and tagging
 ├── config.py              # Configuration loader and API keys
 ├── fetcher.py             # RSS feed fetching using feedparser
+├── chemrxiv_fetcher.py    # ChemRxiv article fetching using chemrxiv API
 ├── llm_client.py          # LLM integration with OpenAI API (supports custom base_url)
 ├── web_content_fetcher.py # Web scraping for full article content
 ├── todoist_client.py      # Todoist API integration for task creation and comments
@@ -154,6 +156,46 @@ rss_feeds:
 - When `filter: false` - all articles from that feed are automatically saved to Todoist without LLM analysis
 - When `filter: true` or omitted - articles are analyzed by the LLM and only relevant ones are saved
 - Useful for trusted journals where you want to read everything published
+
+#### ChemRxiv Feeds Configuration
+
+In addition to RSS feeds, you can also fetch articles from the ChemRxiv preprint server using the Python API wrapper. Add ChemRxiv feeds to `feeds.yaml`:
+
+```yaml
+# List of ChemRxiv feeds to monitor (uses Python API instead of RSS)
+# Each feed has:
+#   - name: A user-defined identifier for the feed
+#   - search_term: Search keywords for ChemRxiv API (optional, empty string fetches all)
+#   - limit: Maximum number of articles to fetch (default: 10)
+#   - filter: Set to false to bypass LLM filtering (saves all articles), true or omit to enable filtering
+#   - cutoff_date: Optional ISO format date to fetch articles from (e.g., "2024-01-01T00:00:00.000Z")
+chemrxiv_feeds:
+  - name: "chemrxiv-catalysis"
+    search_term: "catalysis"
+    limit: 10
+    filter: true
+    cutoff_date: "2024-01-01T00:00:00.000Z"  # Optional: only fetch articles from this date onwards
+  - name: "chemrxiv-all"
+    search_term: ""  # Empty search term fetches recent articles
+    limit: 20
+    filter: true
+    # No cutoff_date - will use last_run timestamp
+```
+
+**ChemRxiv-specific features:**
+- **search_term**: Keyword search for ChemRxiv articles (leave empty to fetch recent articles)
+- **limit**: Controls how many articles to fetch per run (useful for API rate limiting)
+- **cutoff_date**: Optional date filter that works alongside the `last_run.json` timestamp
+  - If both `cutoff_date` and `last_run` timestamp exist, the most recent one is used
+  - Useful for setting a permanent threshold (e.g., "only articles from 2024 onwards")
+  - Format: ISO 8601 string (e.g., `"2024-01-01T00:00:00.000Z"`)
+- **filter**: Same behavior as RSS feeds - set to `false` to auto-save all ChemRxiv articles without LLM filtering
+
+**Why use ChemRxiv feeds?**
+- ChemRxiv doesn't provide RSS feeds, but this integration uses their official Python API
+- Get early access to chemistry research before peer review
+- Search and filter by specific chemistry topics
+- Control fetch volume with the `limit` parameter
 
 #### Categories Configuration
 
