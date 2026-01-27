@@ -6,6 +6,7 @@ Run this to verify your setup before running the main application.
 
 import os
 import sys
+import yaml
 from pathlib import Path
 
 # Add color support for better readability
@@ -156,12 +157,11 @@ def check_config_files():
     if feeds_path.exists():
         print_success("configs/feeds.yaml exists")
         try:
-            import yaml
             with open(feeds_path, 'r') as f:
                 feeds_config = yaml.safe_load(f)
                 num_feeds = len(feeds_config.get('rss_feeds', []))
                 print_info(f"  {num_feeds} RSS feed(s) configured")
-        except Exception as e:
+        except (yaml.YAMLError, FileNotFoundError, KeyError) as e:
             print_warning(f"  Could not parse feeds.yaml: {e}")
             configs_ok = False
     else:
@@ -174,12 +174,11 @@ def check_config_files():
     if categories_path.exists():
         print_success("configs/categories.yaml exists")
         try:
-            import yaml
             with open(categories_path, 'r') as f:
                 categories_config = yaml.safe_load(f)
                 num_categories = len(categories_config.get('categories', {}))
                 print_info(f"  {num_categories} category(ies) configured")
-        except Exception as e:
+        except (yaml.YAMLError, FileNotFoundError, KeyError) as e:
             print_warning(f"  Could not parse categories.yaml: {e}")
             configs_ok = False
     else:
