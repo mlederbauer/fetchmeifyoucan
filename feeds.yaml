@@ -20,12 +20,18 @@ rss_feeds:
 # List of ChemRxiv feeds to monitor (uses Python API instead of RSS)
 # Each feed has:
 #   - name: A user-defined identifier for the feed
-#   - search_term: Search keywords for ChemRxiv API (optional, empty string fetches all)
+#   - search_term: Search keywords for ChemRxiv API (optional, empty string or omit to fetch all recent articles)
 #   - limit: Maximum number of articles to fetch (default: 10)
 #   - filter: Set to false to bypass LLM filtering (saves all articles), true or omit to enable filtering
 #   - cutoff_date: Optional ISO format date to fetch articles from (e.g., "2024-01-01T00:00:00.000Z")
 chemrxiv_feeds:
-  # Example: Fetch catalysis-related articles from ChemRxiv
+  # Fetch all recent ChemRxiv articles (no category filtering)
+  - name: "chemrxiv-all"
+    search_term: ""  # Empty string fetches all recent articles
+    limit: 20
+    filter: true
+    cutoff_date: "2024-01-01T00:00:00.000Z"
+  # Example: Fetch specific topic articles
   # - name: "chemrxiv-catalysis"
   #   search_term: "catalysis"
   #   limit: 10

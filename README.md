@@ -165,25 +165,27 @@ In addition to RSS feeds, you can also fetch articles from the ChemRxiv preprint
 # List of ChemRxiv feeds to monitor (uses Python API instead of RSS)
 # Each feed has:
 #   - name: A user-defined identifier for the feed
-#   - search_term: Search keywords for ChemRxiv API (optional, empty string fetches all)
+#   - search_term: Search keywords for ChemRxiv API (optional, empty string or omit to fetch all)
 #   - limit: Maximum number of articles to fetch (default: 10)
 #   - filter: Set to false to bypass LLM filtering (saves all articles), true or omit to enable filtering
 #   - cutoff_date: Optional ISO format date to fetch articles from (e.g., "2024-01-01T00:00:00.000Z")
 chemrxiv_feeds:
-  - name: "chemrxiv-catalysis"
-    search_term: "catalysis"
-    limit: 10
-    filter: true
-    cutoff_date: "2024-01-01T00:00:00.000Z"  # Optional: only fetch articles from this date onwards
+  # Fetch ALL recent ChemRxiv articles (no category/topic filtering)
   - name: "chemrxiv-all"
-    search_term: ""  # Empty search term fetches recent articles
+    search_term: ""  # Empty = fetch all recent articles
     limit: 20
     filter: true
-    # No cutoff_date - will use last_run timestamp
+    cutoff_date: "2024-01-01T00:00:00.000Z"
+  # Example: Fetch specific topic articles
+  # - name: "chemrxiv-catalysis"
+  #   search_term: "catalysis"
+  #   limit: 10
+  #   filter: true
+  #   cutoff_date: "2024-01-01T00:00:00.000Z"
 ```
 
 **ChemRxiv-specific features:**
-- **search_term**: Keyword search for ChemRxiv articles (leave empty to fetch recent articles)
+- **search_term**: Keyword search for ChemRxiv articles. **Leave empty or use `""` to fetch ALL recent articles without category filtering**
 - **limit**: Controls how many articles to fetch per run (useful for API rate limiting)
 - **cutoff_date**: Optional date filter that works alongside the `last_run.json` timestamp
   - If both `cutoff_date` and `last_run` timestamp exist, the most recent one is used
@@ -194,7 +196,8 @@ chemrxiv_feeds:
 **Why use ChemRxiv feeds?**
 - ChemRxiv doesn't provide RSS feeds, but this integration uses their official Python API
 - Get early access to chemistry research before peer review
-- Search and filter by specific chemistry topics
+- **Fetch the entire ChemRxiv database** by using empty `search_term` (subject to `limit` and date filters)
+- Or search and filter by specific chemistry topics using keywords
 - Control fetch volume with the `limit` parameter
 
 #### Categories Configuration
