@@ -27,9 +27,6 @@ def _load_feeds_config():
                 # Default filter to true if not specified
                 if 'filter' not in feed:
                     feed['filter'] = True
-                # Default categories to empty list if not specified
-                if 'categories' not in feed:
-                    feed['categories'] = []
                 feed_configs[feed['name']] = feed
             
             return rss_feeds, feed_configs
@@ -39,29 +36,34 @@ def _load_feeds_config():
         default_feed = {
             'url': "https://www.nature.com/subjects/chemistry/natcomputsci.rss",
             'name': 'default',
-            'filter': True,
-            'categories': []
+            'filter': True
         }
         return [default_feed], {'default': default_feed}
 
 RSS_FEEDS, FEED_CONFIGS = _load_feeds_config()
 
-# Category definitions for smart tagging and filtering
-# Each category requires ALL criteria to be met for assignment
-CATEGORIES = {
-    "structure elucidation, analytical chemistry": {
-        "description": "Articles about determining the molecular structure of compounds using analytical techniques. Must involve chemical structure determination, spectroscopic analysis, or analytical methods for characterizing molecular composition and configuration."
-    },
-    "mass spectrometry": {
-        "description": "Articles specifically focused on mass spectrometry techniques, instrumentation, or applications. Must explicitly discuss MS methods, ionization techniques, mass analyzers, or MS-based analysis."
-    },
-    "automated structure elucidation": {
-        "description": "Articles about automated or computational approaches to determining molecular structures. Must involve automation, computational algorithms, or software tools for structure determination, not just manual analytical methods."
-    },
-    "machine learning chemistry": {
-        "description": "Articles applying machine learning or AI methods to chemistry problems. Must involve specific ML/AI techniques (neural networks, deep learning, etc.) applied to chemical tasks like prediction, classification, or discovery. Not just mentioning 'chemistry' or 'data analysis'."
-    }
-}
+# Load category definitions from YAML configuration file
+def _load_categories():
+    """Load category definitions from categories.yaml
+    
+    Returns:
+        dict: Category definitions with descriptions
+    """
+    config_path = Path(__file__).parent / "categories.yaml"
+    try:
+        with open(config_path, 'r') as f:
+            categories_config = yaml.safe_load(f)
+            return categories_config.get('categories', {})
+    except (FileNotFoundError, yaml.YAMLError, PermissionError) as e:
+        print(f"Warning: Error loading categories.yaml: {e}")
+        # Fallback to default categories
+        return {
+            "machine learning chemistry": {
+                "description": "Articles applying machine learning or AI methods to chemistry problems."
+            }
+        }
+
+CATEGORIES = _load_categories()
 
 # Derive user interests from category names for backward compatibility
 # This list is automatically generated from CATEGORIES keys

@@ -39,8 +39,9 @@ A modular RSS feed aggregator that uses AI to filter articles based on your inte
 
 ```
 fetchmeifyoucan/
-├── feeds.yaml             # RSS feeds and no-filter journals configuration
-├── config.py              # Categories, user interests, and API keys configuration
+├── feeds.yaml             # RSS feeds configuration
+├── categories.yaml        # Category definitions for filtering and tagging
+├── config.py              # Configuration loader and API keys
 ├── fetcher.py             # RSS feed fetching using feedparser
 ├── llm_client.py          # LLM integration with OpenAI API (supports custom base_url)
 ├── web_content_fetcher.py # Web scraping for full article content
@@ -132,24 +133,20 @@ Edit `feeds.yaml` to add your RSS feeds and configure filtering behavior:
 #   - url: The RSS feed URL
 #   - name: A user-defined identifier for the feed
 #   - filter: Set to false to bypass LLM filtering (saves all articles), true or omit to enable filtering
-#   - categories: Optional list of custom categories for this feed (can be empty)
 rss_feeds:
   - url: "https://news.ycombinator.com/rss"
     name: "hacker-news"
     filter: true  # Use LLM filtering
-    categories: []
   - url: "https://www.nature.com/subjects/chemistry/natcomputsci.rss"
     name: "natcs-chem"
     filter: false  # Auto-save all articles without LLM filtering
-    categories: []
   # Add more feeds here
 ```
 
-**Benefits of the new `feeds.yaml` structure:**
+**Benefits of the `feeds.yaml` structure:**
 - **Centralized configuration**: All feed settings in one place - no need to search through Python code
 - **Per-feed filtering control**: Set `filter: false` to automatically save all articles from high-quality journals, or `filter: true` to use LLM filtering
 - **User-defined feed names**: Use meaningful names like "natcs-chem" instead of relying on RSS feed titles
-- **Feed-specific categories**: Optionally assign custom categories to feeds for better organization
 - **Easy to add, remove, or update**: RSS feeds can be managed without touching any Python code
 - **Clean separation**: Configuration is separated from code logic
 
@@ -160,38 +157,42 @@ rss_feeds:
 
 #### Categories Configuration
 
-Edit `config.py` to define categories for filtering and tagging:
+Edit `categories.yaml` to define categories for filtering and tagging:
 
-```python
-CATEGORIES = {
-    "structure elucidation, analytical chemistry": {
-        "description": "Articles about determining the molecular structure..."
-    },
-    "mass spectrometry": {
-        "description": "Articles specifically focused on mass spectrometry..."
-    },
-    # Add more categories here
-}
-
-# USER_INTERESTS is automatically derived from CATEGORIES keys
-# No need to maintain a separate interests list
+```yaml
+categories:
+  "structure elucidation, analytical chemistry":
+    description: "Articles about determining the molecular structure of compounds using analytical techniques. Must involve chemical structure determination, spectroscopic analysis, or analytical methods for characterizing molecular composition and configuration."
+  
+  "mass spectrometry":
+    description: "Articles specifically focused on mass spectrometry techniques, instrumentation, or applications. Must explicitly discuss MS methods, ionization techniques, mass analyzers, or MS-based analysis."
+  
+  "machine learning chemistry":
+    description: "Articles applying machine learning or AI methods to chemistry problems. Must involve specific ML/AI techniques (neural networks, deep learning, etc.) applied to chemical tasks like prediction, classification, or discovery."
+  
+  # Add more categories here
 ```
 
 **How it works:**
 - Categories define both what topics you're interested in AND how articles should be tagged
-- `USER_INTERESTS` is automatically generated from your category names
+- `USER_INTERESTS` is automatically generated from your category names in `config.py`
 - Articles are filtered based on relevance to any category
 - Categories are assigned only if the article clearly matches ALL requirements in the category description
 - The AI performs strict matching, not just keyword detection
 - Articles can receive multiple category tags if they match multiple categories
 - Each task in Todoist will have: "Reading" label + feed name + category tags
 
+**Benefits of `categories.yaml`:**
+- **All configuration in YAML**: No need to edit Python code to change your interests
+- **Easy to customize**: Add, remove, or modify categories without touching code
+- **Clear descriptions**: Each category has a detailed description for precise LLM filtering
+- **Modular design**: Categories are separate from feed configuration for better organization
+
 **No-Filter Feeds:**
 - Feeds with `filter: false` bypass LLM filtering entirely
 - All articles from these feeds are automatically saved to Todoist
 - Useful for high-quality journals where you want to read everything published
 - The feed name is still added as a tag for organization
-- Feed-specific categories (if any) are assigned to the tasks
 
 ## Usage
 

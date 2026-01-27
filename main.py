@@ -86,7 +86,7 @@ def main():
                 "summary": article.get("abstract", "No summary available"),
                 "link": article["link"],
                 "source": article["source"],
-                "categories": feed_config.get("categories", []),  # Use feed-specific categories
+                "categories": [],  # No categories assigned for no-filter feeds
                 "feed_name": article["source"]
             })
             continue
