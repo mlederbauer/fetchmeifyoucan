@@ -92,12 +92,11 @@ def fetch_chemrxiv_articles(
             # Filter by date if needed (additional check in case API didn't filter correctly)
             if filter_date and published_date:
                 # Normalize timezones for comparison
+                filter_date_normalized = filter_date
                 if filter_date.tzinfo is not None and published_date.tzinfo is None:
                     published_date = published_date.replace(tzinfo=timezone.utc)
                 elif filter_date.tzinfo is None and published_date.tzinfo is not None:
                     filter_date_normalized = filter_date.replace(tzinfo=timezone.utc)
-                else:
-                    filter_date_normalized = filter_date
                 
                 if published_date < filter_date_normalized:
                     continue  # Skip articles older than filter_date
