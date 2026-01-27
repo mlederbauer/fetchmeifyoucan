@@ -85,6 +85,7 @@ detailed_analysis:
       "problem_or_purpose": "what technical problem does this article address or what is its purpose",
       "key_findings": "main findings or results from the article, include quantitative metrics where available",
       "methods_and_evaluations": "research methods used and how they were evaluated, include technical details",
+      "data_and_datasets": "datasets or data sources used, including size and characteristics if available",
       "broader_implications": "translational impact, practical applications, or broader implications for the field",
       "limitations": "limitations of the study, methodological gaps, or areas requiring further investigation"
     }}

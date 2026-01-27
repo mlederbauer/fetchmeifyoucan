@@ -114,6 +114,7 @@ Respond ONLY with valid JSON in this exact format:
   "problem_or_purpose": "what problem does this article address or what is its purpose",
   "key_findings": "main findings or results from the article",
   "methods_and_evaluations": "research methods used and how they were evaluated",
+  "data_and_datasets": "datasets or data sources used, including size and characteristics if available",
   "broader_implications": "translational impact, practical applications, or broader implications of this work",
   "limitations": "limitations of the study or gaps identified"
 }}
@@ -177,6 +178,7 @@ class LiteratureReviewMatrix(BaseModel):
     problem_or_purpose: str
     key_findings: str
     methods_and_evaluations: str
+    data_and_datasets: str
     broader_implications: str
     limitations: str
 
@@ -413,6 +415,7 @@ def analyze_article_detailed(
             problem_or_purpose="Could not determine",
             key_findings="Analysis failed",
             methods_and_evaluations="Could not extract methods",
+            data_and_datasets="Could not extract data information",
             broader_implications="Analysis unavailable",
             limitations="Could not identify"
         ), None
@@ -492,6 +495,7 @@ def analyze_article_detailed_huggingface(
             problem_or_purpose="Could not determine",
             key_findings="Analysis failed",
             methods_and_evaluations="Could not extract methods",
+            data_and_datasets="Could not extract data information",
             broader_implications="Analysis unavailable",
             limitations="Could not identify"
         ), None

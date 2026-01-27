@@ -194,6 +194,8 @@ def main():
 
 **Methods & Evaluations:** {analysis.methods_and_evaluations}
 
+**Data & Datasets:** {analysis.data_and_datasets}
+
 **Broader Implications:** {analysis.broader_implications}
 
 **Limitations:** {analysis.limitations}"""
