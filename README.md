@@ -6,8 +6,6 @@
 
 A modular RSS feed aggregator that uses AI to filter articles based on your interests and creates Todoist tasks for reading.
 
-**📚 New to this project? Start with the [Quick Start Guide](QUICKSTART.md) for a condensed 10-minute setup!**
-
 ## Table of Contents
 
 - [Features](#features)
@@ -39,31 +37,23 @@ Before you begin, ensure you have the following:
 
 ## Quick Start
 
-Get up and running in 5 minutes:
-
 ```bash
-# 1. Clone or fork the repository
+# 1. Clone the repository
 git clone https://github.com/mlederbauer/fetchmeifyoucan.git
 cd fetchmeifyoucan
 
 # 2. Install dependencies
 uv sync
 
-# 3. Set up your environment variables
+# 3. Add your API keys to .env
 cp .env.example .env
-# Edit .env and add your API keys
+# Edit .env with your LLM API key and Todoist token
 
-# 4. Customize your RSS feeds and interests
-# Edit configs/feeds.yaml and configs/categories.yaml
-
-# 5. Validate your setup (optional but recommended)
-python check_setup.py
-
-# 6. Run the application
+# 4. Run the script
 uv run main.py
 ```
 
-That's it! The script will fetch articles, filter them using AI, and create Todoist tasks for relevant ones.
+**Or use GitHub Actions:** Fork this repo, add your API keys as secrets (Settings → Secrets and variables → Actions), and the workflow runs automatically.
 
 ## Features
 

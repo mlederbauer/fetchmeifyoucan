@@ -246,131 +246,43 @@ Before submitting, ensure:
 
 ### Before Reporting
 
-1. **Check existing issues:** Someone might have already reported it
-2. **Try the latest version:** Update your fork and test again
-3. **Verify it's a bug:** Make sure it's not a configuration issue
+1. Check existing issues - someone might have already reported it
+2. Try the latest version - update your fork and test again
+3. Verify it's a bug, not a configuration issue
 
 ### Creating a Bug Report
 
 Include:
-
-1. **Clear title:** Brief description of the issue
-2. **Environment:**
-   - Python version (`python --version`)
-   - Operating system
-   - How you installed dependencies (uv/pip)
-3. **Steps to reproduce:**
-   - Exact steps to trigger the bug
-   - Minimal example if possible
-4. **Expected behavior:** What should happen
-5. **Actual behavior:** What actually happens
-6. **Error messages:** Full traceback or error output
-7. **Configuration:** Relevant parts of your .env (without API keys!)
-8. **Additional context:** Screenshots, logs, etc.
-
-### Bug Report Template
-
-```markdown
-**Description:**
-Brief description of the bug
-
-**Environment:**
-- Python version: 3.11
-- OS: Ubuntu 22.04
-- Install method: uv
-
-**Steps to Reproduce:**
-1. Configure .env with...
-2. Run command...
-3. See error...
-
-**Expected Behavior:**
-Should create Todoist tasks
-
-**Actual Behavior:**
-Error: "TODOIST_API_TOKEN not set"
-
-**Error Message:**
-```
-Full error traceback here
-```
-
-**Configuration:**
-LLM_PROVIDER=openai
-# Other relevant config (no API keys!)
-
-**Additional Context:**
-Any other relevant information
-```
+- Clear title and description
+- Environment (Python version, OS, install method)
+- Steps to reproduce
+- Expected vs actual behavior
+- Error messages or traceback
+- Relevant parts of .env (without API keys!)
 
 ## Suggesting Features
 
-We love new ideas! When suggesting a feature:
-
-1. **Check existing issues:** Your idea might already be proposed
-2. **Explain the use case:** Why is this feature needed?
-3. **Describe the solution:** How should it work?
-4. **Consider alternatives:** Are there other ways to solve this?
-5. **Show examples:** Provide example usage or API design
-
-### Feature Request Template
-
-```markdown
-**Feature Description:**
-Brief description of the feature
-
-**Use Case:**
-What problem does this solve?
-
-**Proposed Solution:**
-How should this work?
-
-Example usage:
-```python
-# Example code showing how it would be used
-```
-
-**Alternatives Considered:**
-Other ways to achieve this
-
-**Additional Context:**
-Mockups, examples from other projects, etc.
-```
+When suggesting a feature:
+1. Check if it's already been proposed
+2. Explain the use case and why it's needed
+3. Describe how it should work
+4. Consider alternatives
 
 ## Areas for Contribution
 
 Here are some areas where contributions are especially welcome:
 
-### Easy/Good First Issues
+**Easy/Good First Issues:** Error messages, logging, documentation, code comments
 
-- Improve error messages
-- Add more detailed logging
-- Fix typos in documentation
-- Add examples to README
-- Improve code comments
+**Medium Difficulty:** New LLM providers, improved web extraction, podcast RSS support, configuration validation, retry logic
 
-### Medium Difficulty
-
-- Add support for new LLM providers (Anthropic, Cohere, etc.)
-- Improve web content extraction
-- Add support for podcast RSS feeds
-- Create configuration validation
-- Add retry logic for API calls
-
-### Advanced
-
-- Add automated testing framework
-- Implement caching for LLM responses
-- Add database support for article history
-- Create a web UI for configuration
-- Add support for multiple task managers (beyond Todoist)
+**Advanced:** Testing framework, LLM response caching, database support, web UI, multiple task managers
 
 ## Questions?
 
 If you have questions:
-- Check the [README.md](README.md) and [Troubleshooting](README.md#troubleshooting) section
+- Check the [README.md](README.md) and troubleshooting section
 - Open an [issue](https://github.com/mlederbauer/fetchmeifyoucan/issues) with the "question" label
-- Start a [discussion](https://github.com/mlederbauer/fetchmeifyoucan/discussions)
 
 ## License
 
