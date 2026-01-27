@@ -12,6 +12,7 @@ from llm_client import (
 from todoist_client import create_todoist_tasks
 from timestamp_tracker import get_last_run_time, save_last_run_time
 from web_content_fetcher import fetch_article_content
+from cost_tracker import CostSummary
 
 
 def main():
@@ -64,6 +65,9 @@ def main():
     # Step 2: Filter articles using LLM
     print(f"\nStep 2: Filtering {len(articles)} articles using LLM...")
     
+    # Initialize cost tracking
+    cost_summary = CostSummary()
+    
     # Initialize LLM client for OpenAI-compatible providers
     llm_client = None
     if provider != "huggingface":
@@ -93,7 +97,7 @@ def main():
         
         # Use appropriate filtering method based on provider
         if provider == "huggingface":
-            result = filter_article_huggingface(
+            result, call_cost = filter_article_huggingface(
                 token=config.HUGGINGFACE_TOKEN,
                 model=config.HUGGINGFACE_MODEL,
                 article_title=article["title"],
@@ -103,7 +107,7 @@ def main():
                 feed_name=article["source"]
             )
         else:
-            result = filter_article(
+            result, call_cost = filter_article(
                 client=llm_client,
                 model=config.LLM_MODEL,
                 article_title=article["title"],
@@ -112,6 +116,10 @@ def main():
                 categories=config.CATEGORIES,
                 feed_name=article["source"]
             )
+        
+        # Track cost if available
+        if call_cost:
+            cost_summary.add_call(call_cost)
         
         if result.relevant:
             relevant_articles.append({
@@ -151,7 +159,7 @@ def main():
             # Perform detailed analysis
             try:
                 if provider == "huggingface":
-                    analysis = analyze_article_detailed_huggingface(
+                    analysis, call_cost = analyze_article_detailed_huggingface(
                         token=config.DETAILED_HUGGINGFACE_TOKEN,
                         model=config.DETAILED_HUGGINGFACE_MODEL,
                         article_title=article["title"],
@@ -160,7 +168,7 @@ def main():
                         user_interests=config.USER_INTERESTS
                     )
                 else:
-                    analysis = analyze_article_detailed(
+                    analysis, call_cost = analyze_article_detailed(
                         client=detailed_llm_client,
                         model=config.DETAILED_LLM_MODEL,
                         article_title=article["title"],
@@ -168,6 +176,10 @@ def main():
                         article_content=article_content or "",
                         user_interests=config.USER_INTERESTS
                     )
+                
+                # Track cost if available
+                if call_cost:
+                    cost_summary.add_call(call_cost)
                 
                 # Format the analysis as a comment
                 comment_text = f"""📚 Literature Review Analysis
@@ -211,6 +223,9 @@ def main():
         print("\n" + "=" * 60)
         print("✗ Failed to create Todoist tasks")
         print("=" * 60)
+    
+    # Display cost summary
+    print(cost_summary.format_summary())
 
 
 if __name__ == "__main__":

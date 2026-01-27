@@ -2,10 +2,11 @@
 
 import json
 import re
-from typing import List
+from typing import List, Tuple, Optional
 from openai import OpenAI
 from pydantic import BaseModel
 from huggingface_hub import InferenceClient
+from cost_tracker import calculate_cost, APICallCost
 
 
 def _extract_json_from_response(content: str) -> str:
@@ -60,7 +61,7 @@ def filter_article_huggingface(
     user_interests: List[str],
     categories: dict = None,
     feed_name: str = ""
-) -> ArticleRelevance:
+) -> Tuple[ArticleRelevance, Optional[APICallCost]]:
     """
     Use Hugging Face Inference API to determine if an article is relevant to user interests.
     
@@ -74,7 +75,7 @@ def filter_article_huggingface(
         feed_name: Name of the RSS feed source
         
     Returns:
-        ArticleRelevance object with relevant flag, summary, categories, and feed name
+        Tuple of (ArticleRelevance object, APICallCost object)
     """
     interests_str = ", ".join(user_interests)
     
@@ -122,12 +123,19 @@ Be strict - only mark as relevant if there's a clear connection to the stated in
         
         # Validate response with Pydantic
         result = ArticleRelevance(**data)
-        return result
+        
+        # Calculate cost (Hugging Face usage info if available)
+        usage = getattr(response, 'usage', None)
+        input_tokens = usage.prompt_tokens if usage else 0
+        output_tokens = usage.completion_tokens if usage else 0
+        cost = calculate_cost(model, input_tokens, output_tokens, operation="filtering")
+        
+        return result, cost
         
     except Exception as e:
         print(f"Error filtering article with Hugging Face: {str(e)}")
         # Return as not relevant on error
-        return ArticleRelevance(relevant=False, summary="", categories=[], feed_name=feed_name)
+        return ArticleRelevance(relevant=False, summary="", categories=[], feed_name=feed_name), None
 
 
 def filter_article(
@@ -138,7 +146,7 @@ def filter_article(
     user_interests: List[str],
     categories: dict = None,
     feed_name: str = ""
-) -> ArticleRelevance:
+) -> Tuple[ArticleRelevance, Optional[APICallCost]]:
     """
     Use LLM to determine if an article is relevant to user interests.
     
@@ -152,7 +160,7 @@ def filter_article(
         feed_name: Name of the RSS feed source
         
     Returns:
-        ArticleRelevance object with relevant flag, summary, categories, and feed name
+        Tuple of (ArticleRelevance object, APICallCost object)
     """
     interests_str = ", ".join(user_interests)
     
@@ -192,12 +200,22 @@ Be strict - only mark as relevant if there's a clear connection to the stated in
         
         # Validate response with Pydantic
         result = ArticleRelevance(**data)
-        return result
+        
+        # Calculate cost from token usage
+        usage = response.usage
+        cost = calculate_cost(
+            model,
+            usage.prompt_tokens,
+            usage.completion_tokens,
+            operation="filtering"
+        )
+        
+        return result, cost
         
     except Exception as e:
         print(f"Error filtering article: {str(e)}")
         # Return as not relevant on error
-        return ArticleRelevance(relevant=False, summary="", categories=[], feed_name=feed_name)
+        return ArticleRelevance(relevant=False, summary="", categories=[], feed_name=feed_name), None
 
 
 def create_llm_client(api_key: str, base_url: str) -> OpenAI:
@@ -221,7 +239,7 @@ def analyze_article_detailed(
     article_abstract: str,
     article_content: str,
     user_interests: List[str]
-) -> LiteratureReviewMatrix:
+) -> Tuple[LiteratureReviewMatrix, Optional[APICallCost]]:
     """
     Perform detailed analysis of an article to create a literature review matrix.
     
@@ -234,7 +252,7 @@ def analyze_article_detailed(
         user_interests: List of user interests
         
     Returns:
-        LiteratureReviewMatrix object with detailed analysis
+        Tuple of (LiteratureReviewMatrix object, APICallCost object)
     """
     interests_str = ", ".join(user_interests)
     
@@ -279,7 +297,17 @@ If information for a field is not available in the article, provide a brief note
         
         # Validate response with Pydantic
         result = LiteratureReviewMatrix(**data)
-        return result
+        
+        # Calculate cost from token usage
+        usage = response.usage
+        cost = calculate_cost(
+            model,
+            usage.prompt_tokens,
+            usage.completion_tokens,
+            operation="detailed_analysis"
+        )
+        
+        return result, cost
         
     except Exception as e:
         print(f"Error analyzing article: {str(e)}")
@@ -293,7 +321,7 @@ If information for a field is not available in the article, provide a brief note
             methods_and_evaluations="Could not extract methods",
             broader_implications="Analysis unavailable",
             limitations="Could not identify"
-        )
+        ), None
 
 
 def analyze_article_detailed_huggingface(
@@ -303,7 +331,7 @@ def analyze_article_detailed_huggingface(
     article_abstract: str,
     article_content: str,
     user_interests: List[str]
-) -> LiteratureReviewMatrix:
+) -> Tuple[LiteratureReviewMatrix, Optional[APICallCost]]:
     """
     Perform detailed analysis of an article using Hugging Face API.
     
@@ -316,7 +344,7 @@ def analyze_article_detailed_huggingface(
         user_interests: List of user interests
         
     Returns:
-        LiteratureReviewMatrix object with detailed analysis
+        Tuple of (LiteratureReviewMatrix object, APICallCost object)
     """
     interests_str = ", ".join(user_interests)
     
@@ -369,7 +397,14 @@ If information for a field is not available in the article, provide a brief note
         
         # Validate response with Pydantic
         result = LiteratureReviewMatrix(**data)
-        return result
+        
+        # Calculate cost (Hugging Face usage info if available)
+        usage = getattr(response, 'usage', None)
+        input_tokens = usage.prompt_tokens if usage else 0
+        output_tokens = usage.completion_tokens if usage else 0
+        cost = calculate_cost(model, input_tokens, output_tokens, operation="detailed_analysis")
+        
+        return result, cost
         
     except Exception as e:
         print(f"Error analyzing article with Hugging Face: {str(e)}")
@@ -383,4 +418,4 @@ If information for a field is not available in the article, provide a brief note
             methods_and_evaluations="Could not extract methods",
             broader_implications="Analysis unavailable",
             limitations="Could not identify"
-        )
+        ), None
