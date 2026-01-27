@@ -1,5 +1,15 @@
 name: RSS Digest with Todoist
 
+# This workflow automatically fetches RSS feeds, filters them using AI,
+# and creates Todoist tasks for relevant articles.
+#
+# IMPORTANT: To use this workflow:
+# 1. Fork this repository (not just clone)
+# 2. Add required secrets in your fork: Settings > Secrets and variables > Actions
+# 3. Enable workflows in your fork: Actions tab > Enable workflows
+#
+# The workflow runs automatically on schedule and can also be triggered manually.
+
 # Schedule to run every Monday and Thursday at 9:00 AM UTC
 on:
   schedule:

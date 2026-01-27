@@ -122,6 +122,20 @@ categories:
 
 ## 5. Run It!
 
+### Validate Your Setup (Recommended)
+
+Before running the application, validate your configuration:
+
+```bash
+python check_setup.py
+```
+
+This will check:
+- Python version (3.10+)
+- Required dependencies
+- .env file and environment variables
+- Configuration files (feeds.yaml, categories.yaml)
+
 ### First Test Run
 
 ```bash

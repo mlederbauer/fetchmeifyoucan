@@ -56,7 +56,10 @@ cp .env.example .env
 # 4. Customize your RSS feeds and interests
 # Edit configs/feeds.yaml and configs/categories.yaml
 
-# 5. Run the application
+# 5. Validate your setup (optional but recommended)
+python check_setup.py
+
+# 6. Run the application
 uv run main.py
 ```
 
