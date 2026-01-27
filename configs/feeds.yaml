@@ -70,6 +70,18 @@ rss_feeds:
   - url: "http://feeds.rsc.org/rss/sc"
     name: "RSC Chem. Sci."
     filter: true
+  - url: "http://feeds.rsc.org/rss/gc"
+    name: "RSC Green Chemistry"
+    filter: true
+  - url: "http://feeds.rsc.org/rss/su"
+    name: "RSC Sustainability"
+    filter: true
+  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jceaax"
+    name: "ACS Journal of Chemical & Engineering Data"
+    filter: true
+  - url: "https://www.nature.com/nmat.rss"
+    name: "Nature Materials"
+    filter: true
 
   - url: "https://www.nature.com/nature.rss"
     name: "Nature"
@@ -127,6 +139,9 @@ rss_feeds:
     filter: false
   - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat"
     name: "ACS Journal of the American Chemical Society"
+    filter: false
+  - url: "http://feeds.rsc.org/rss/qo"
+    name: "RSC Org. Chem. Front."
     filter: false
 
   - url: "https://rss.arxiv.org/rss/cs.LG"
