@@ -4,13 +4,97 @@
 
 categories:
   "structure elucidation, analytical chemistry":
-    description: "Articles about determining the molecular structure of compounds using analytical techniques. Must involve chemical structure determination, spectroscopic analysis, or analytical methods for characterizing molecular composition and configuration."
+    description: "Articles about determining the molecular structure of compounds using analytical techniques. Must involve chemical structure determination, spectroscopic analysis (NMR, IR, UV-Vis, Raman), or analytical methods for characterizing molecular composition and configuration. Includes natural product structure determination, unknown compound identification, and stereochemical assignment."
   
   "mass spectrometry":
-    description: "Articles specifically focused on mass spectrometry techniques, instrumentation, or applications. Must explicitly discuss MS methods, ionization techniques, mass analyzers, or MS-based analysis."
+    description: "Articles specifically focused on mass spectrometry techniques, instrumentation, or applications. Must explicitly discuss MS methods (ESI, MALDI, EI, CI, etc.), ionization techniques, mass analyzers (TOF, Orbitrap, quadrupole, ion trap), fragmentation patterns, tandem MS (MS/MS), or MS-based structural analysis. Excludes articles that only use MS as a minor characterization tool."
   
   "automated structure elucidation":
-    description: "Articles about automated or computational approaches to determining molecular structures. Must involve automation, computational algorithms, or software tools for structure determination, not just manual analytical methods."
-  
-  "machine learning chemistry":
-    description: "Articles applying machine learning or AI methods to chemistry problems. Must involve specific ML/AI techniques (neural networks, deep learning, etc.) applied to chemical tasks like prediction, classification, or discovery. Not just mentioning 'chemistry' or 'data analysis'."
+    description: "Articles about automated or computational approaches to determining molecular structures from spectroscopic or analytical data. Must involve automation, computational algorithms, machine learning models, or software tools (like ACD/Labs, CMC-se, CASE systems) for structure determination. Must go beyond manual interpretation and involve algorithmic or AI-driven structure proposal, ranking, or validation."
+
+  "generative models for molecules":
+    description: "Articles using generative AI models to design, generate, or optimize molecular structures. Must involve generative techniques such as VAEs, GANs, diffusion models, flow-based models, or autoregressive models (like transformers) for molecular generation. Must explicitly generate novel molecular structures or chemical entities, not just predict properties of existing molecules. Includes inverse design and de novo molecule generation."
+
+  "diffusion models, flow models":
+    description: "Articles employing diffusion models (DDPM, score-based models) or continuous normalizing flows for chemistry or materials applications. Must explicitly use diffusion processes, denoising methods, or flow-based generative modeling. Includes applications to molecular conformation generation, protein structure prediction, materials design, or reaction pathway modeling using these specific architectures."
+
+  "multimodal learning chemistry":
+    description: "Articles combining multiple data modalities (text, images, spectra, graphs, 3D structures) for chemistry tasks using machine learning. Must integrate at least two distinct data types (e.g., molecular graphs + text, spectra + structures, images + property data) in a unified model or framework. Includes vision-language models, graph-text models, and multimodal fusion approaches for chemical prediction or generation."
+
+  "uncertainty quantification":
+    description: "Articles focusing on quantifying uncertainty or confidence in predictions for chemistry or materials models. Must explicitly address uncertainty estimation through methods like Bayesian neural networks, ensemble models, conformal prediction, Monte Carlo dropout, Gaussian processes, or calibration techniques. Must go beyond reporting standard errors and involve principled uncertainty quantification frameworks for decision-making."
+
+  "physics-informed neural networks":
+    description: "Articles integrating physical laws, constraints, or domain knowledge directly into neural network architectures or loss functions for chemistry/materials applications. Must encode physical principles (conservation laws, quantum mechanics, thermodynamics, symmetries) into the model structure or training objective. Includes graph neural networks with physical message passing, equivariant networks, and models with physics-based inductive biases."
+
+  "spectroscopy machine learning":
+    description: "Articles applying machine learning to spectroscopic data interpretation, prediction, or simulation. Must involve ML models for spectroscopy applications including NMR chemical shift prediction, IR/Raman spectrum prediction, UV-Vis spectra analysis, mass spectrum prediction (fragmentation patterns, EI-MS, MS/MS), or spectral deconvolution. Must focus on spectrum-structure relationships or spectral feature learning."
+
+  "materials synthesis extraction":
+    description: "Articles about extracting synthesis procedures, conditions, or recipes from scientific literature or experimental data for materials. Must involve automated extraction, text mining, or NLP methods to identify synthesis parameters (precursors, temperatures, times, atmospheres, etc.) from papers, patents, or lab notebooks. Includes synthesis action extraction, recipe standardization, and synthesis knowledge graphs."
+
+  "reaction prediction, retrosynthesis":
+    description: "Articles predicting chemical reaction outcomes or planning synthetic routes through retrosynthetic analysis. Must involve computational methods for forward reaction prediction (predicting products from reactants), retrosynthesis (planning routes from target to starting materials), reaction condition prediction, or reagent selection. Includes template-based and template-free approaches, ML-based reaction models, and computer-aided synthesis planning."
+
+  "reaction discovery, optimization":
+    description: "Articles about discovering new chemical reactions or optimizing reaction conditions using computational or automated experimental methods. Must involve systematic exploration of chemical reaction space, high-throughput experimentation (HTE), active learning for reaction screening, Bayesian optimization of conditions, or ML-guided reaction development. Focuses on finding novel transformations or optimal parameters, not just predicting known reactions."
+
+  "catalysis mechanism, discovery":
+    description: "Articles investigating catalytic mechanisms through computational or experimental methods, or discovering new catalytic systems. Must involve mechanistic studies of catalytic cycles, transition state analysis, DFT studies of catalysis, or systematic screening for new catalysts (organocatalysis, metal catalysis, biocatalysis, photocatalysis). Includes computational catalyst design and data-driven catalyst discovery."
+
+  "exciting chemistry":
+    description: "Breakthrough articles reporting novel chemical transformations, unprecedented reactivity, or new chemical phenomena with potential impact on synthesis or discovery. Must describe genuinely surprising chemistry such as: new reaction mechanisms, reactions that break established selectivity rules, unusual bonding or electronic structure, chemistry under extreme conditions, or transformations enabling previously impossible bond formations. Must connect to reaction discovery, mixture chemistry, combinatorial approaches, or expanding synthetic methodology space. Excludes incremental substrate scope expansions."
+
+  "exciting catalysis":
+    description: "Transformative articles on catalytic systems showing exceptional performance, novel mechanisms, or enabling chemistry previously thought impossible. Must report catalysis with: unprecedented selectivity (e.g., >99:1 where <10:1 was typical), new reactivity modes, catalysis of 'impossible' reactions, Earth-abundant catalysts replacing precious metals with comparable activity, or single-site catalysts enabling new mechanistic pathways. Must relate to reaction discovery, catalyst optimization from complex mixtures, high-throughput catalyst screening, or expanding the scope of catalytic transformations. Excludes minor improvements to known catalytic systems."
+
+  "inverse design":
+    description: "Articles about designing molecules or materials with target properties by working backwards from desired specifications. Must involve inverse approaches where properties/functions are specified first and structures are generated to match, using methods like optimization algorithms, generative models conditioned on properties, or evolutionary strategies. Distinct from forward prediction (structure→property); must explicitly solve the inverse problem (property→structure)."
+
+  "chemical knowledge graphs":
+    description: "Articles building or using knowledge graph representations of chemical information, connecting entities like molecules, reactions, properties, and literature. Must involve graph databases, ontologies, semantic networks, or linked data structures specifically for chemistry/materials. Includes extraction of chemical relationships from text, construction of reaction networks, and graph-based reasoning for chemical discovery."
+
+  "active learning chemistry":
+    description: "Articles using active learning strategies to efficiently explore chemical space or optimize experiments. Must involve iterative selection of experiments or data points based on model uncertainty, expected improvement, or information gain. Includes Bayesian optimization, query-by-committee, and uncertainty-based sampling applied to molecule discovery, reaction screening, or materials optimization. Must demonstrate closed-loop learning, not just one-shot predictions."
+
+  "materials informatics":
+    description: "Articles applying data science and machine learning to materials discovery, design, or characterization. Must focus on inorganic materials, polymers, or solid-state systems (not small molecules). Includes ML for materials properties, structure-property relationships, phase diagram prediction, or high-throughput computational materials screening. Must involve materials-specific representations (crystal graphs, composition features) and materials science applications."
+
+  "experimental automation chemistry":
+    description: "Articles describing automated or robotic systems for chemical experimentation, synthesis, or analysis. Must involve hardware automation (liquid handlers, robotic synthesizers, automated reactors), laboratory automation workflows, or self-driving laboratories. Includes integration of ML with automated platforms for autonomous experimentation. Excludes purely computational automation; must involve physical experimental automation."
+
+  "scientific text mining chemistry":
+    description: "Articles using NLP or text mining to extract chemical information from scientific literature, patents, or databases. Must involve named entity recognition for chemicals, relationship extraction, synthesis procedure mining, or automatic paper summarization for chemistry. Focuses on extracting structured chemical knowledge from unstructured text beyond simple keyword searching."
+
+  "molecular representations":
+    description: "Articles developing or comparing molecular representation methods for machine learning. Must focus on how molecules are encoded (SMILES, graphs, fingerprints, 3D coordinates, quantum descriptors, learned embeddings) and how representation choice affects model performance. Includes development of new molecular featurization schemes, benchmark studies of representations, or representation learning approaches."
+
+  "benchmarking ML chemistry":
+    description: "Articles providing systematic comparisons, benchmarks, or datasets for evaluating ML models in chemistry. Must involve creation of standardized datasets, comparison of multiple ML methods on common tasks, or establishing best practices for model evaluation. Includes dataset papers (with >1000 data points), community challenges, and methodological comparisons that advance reproducibility and standardization."
+
+"mass spectrometry reaction monitoring":
+    description: "Articles using mass spectrometry for real-time reaction monitoring, screening, or optimization. Must involve online MS, ambient ionization MS (DESI, DART, paper spray), acoustic droplet ejection MS (ADE-MS), rapid injection NMR/MS, or automated MS-based reaction analysis. Includes MS for reaction kinetics, mechanism elucidation through intermediate detection, high-throughput reaction screening via MS, or MS feedback for reaction optimization. Must combine MS instrumentation with reaction discovery/optimization workflows, not just product characterization."
+
+"in situ spectroscopy reaction discovery":
+    description: "Articles employing in situ or operando spectroscopic techniques to monitor, understand, or optimize chemical reactions. Must involve real-time spectroscopic observation (in situ IR, Raman, NMR, UV-Vis, EPR, X-ray absorption) during reactions to track intermediates, determine mechanisms, or guide optimization. Includes Reaction Progress Kinetic Analysis (RPKA), automated spectroscopic reaction screening, flow chemistry with inline spectroscopy, or spectroscopy-guided high-throughput experimentation. Must use spectroscopy as an active tool for reaction discovery/optimization, not just endpoint analysis."
+
+"new frontiers chemistry":
+    description: "Paradigm-shifting articles introducing entirely new areas of chemistry or chemical methodology. Must report: novel chemical concepts that redefine understanding (e.g., new bonding models, unconventional activation modes), chemistry in unexplored regimes (extreme pressures, temperatures, or fields), first examples of new reaction classes that open synthetic strategies, breakthrough techniques enabling previously impossible measurements, or discoveries that fundamentally challenge established chemical principles. Should represent conceptual advances creating new research directions, not incremental improvements. Excludes well-established areas receiving minor updates."
+
+"new frontiers catalysis":
+    description: "Groundbreaking articles establishing new catalysis paradigms or mechanisms. Must introduce: entirely new catalytic activation modes (e.g., first examples of photocatalytic/electrocatalytic/mechanocatalytic mechanisms for a reaction class), catalysis by unconventional elements or sites, cooperative catalysis mechanisms not previously demonstrated, catalytic methods enabling bond formations considered chemically impossible, or discoveries revealing new principles of catalytic selectivity control. Should open new research areas in catalysis, not optimize existing catalytic systems. Must represent fundamental advances in understanding or capability."
+
+"reaction prediction machine learning":
+    description: "Articles specifically using machine learning models to predict chemical reaction outcomes, yields, or selectivities. Must involve ML architectures (graph neural networks, transformers, message-passing networks, attention mechanisms) trained on reaction datasets to predict products, regioselectivity, stereoselectivity, or reaction conditions. Includes neural network models for reaction classification, yield prediction, or site-selectivity prediction. Must focus on ML methodology for reaction prediction, not template-based or rule-based systems. Excludes retrosynthesis unless explicitly combined with forward prediction."
+
+"reaction discovery machine learning":
+    description: "Articles using machine learning to discover or propose novel chemical reactions not yet in training data or literature. Must involve ML-guided exploration of reaction space, generative models proposing new transformations, active learning to identify unexplored reactions, or computational screening suggesting unprecedented reactivity. Includes ML models that extrapolate beyond known chemistry, reaction recommender systems for novel disconnections, or models identifying white space in reaction databases. Must focus on discovering NEW reactions, not predicting outcomes of known reaction types."
+
+"automated scientific discovery":
+    description: "Articles describing autonomous systems that formulate hypotheses, design experiments, and iterate to make scientific discoveries without human intervention. Must involve closed-loop autonomous experimentation where AI/ML systems generate hypotheses, plan experiments, execute them (via robotics or simulation), analyze results, and refine hypotheses iteratively. Includes self-driving laboratories, AI scientists, autonomous research platforms, or Bayesian optimization loops coupled with experimental execution. Must demonstrate full autonomy in the discovery cycle, not just automated data collection or analysis."
+
+"in operando spectroscopy":
+    description: "Articles using operando spectroscopic techniques to observe catalysts, materials, or reactions under actual operating conditions. Must involve spectroscopy (XAS, XRD, IR, Raman, NMR, EPR, Mössbauer, UV-Vis) performed while catalyst/material is actively functioning, not just in situ (under reaction conditions but not necessarily active). Includes operando studies revealing active site structures, dynamic changes during catalysis, transient intermediate detection, or structure-activity correlations under working conditions. Must explicitly state 'operando' or demonstrate observation during active catalytic turnover or functional performance."
+
+"automated analytical chemistry":
+    description: "Articles describing automation of analytical workflows, characterization pipelines, or reaction analysis systems. Must involve robotic or software automation of analytical techniques including: automated sample preparation and analysis (LC-MS, GC-MS, NMR), high-throughput characterization platforms, automated reaction conversion/yield determination, automated product identification from crude mixtures, robotic sampling coupled with analytical methods, algorithmic mixture deconvolution, or autonomous quality control systems. Includes ML-assisted spectral interpretation integrated with automated instruments, self-optimizing analytical methods, platforms that automatically extract reaction performance metrics, and laboratory information management systems (LIMS) with intelligent decision-making. Must automate both the analytical measurement/sampling AND data interpretation, not just data analysis of manually collected results."
