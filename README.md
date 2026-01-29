@@ -69,6 +69,8 @@ uv run main.py
   - Creates comprehensive literature review analysis
   - Posts analysis as comments on Todoist tasks
 - Creates Todoist tasks with "Reading" label for relevant articles
+- Automatic retry logic with exponential backoff for API rate limiting
+- Rate limiting between API calls to prevent hitting Todoist API limits
 - Secure configuration using python-dotenv
 - Structured JSON responses validated with Pydantic
 - Weekly scheduling with timestamp tracking
@@ -245,6 +247,21 @@ The application automatically tracks token usage and calculates costs for all LL
 - Total API usage and cost
 
 ### Automated Weekly Scheduling
+
+You have two options for automating weekly task creation:
+
+### Handling Large Pipelines
+
+When processing a large number of articles (e.g., 250+ tasks), the application includes built-in protection against API rate limiting:
+
+- **Automatic Retry Logic**: If the Todoist API returns a 429 (Too Many Requests) error, the application automatically retries with exponential backoff (1s, 2s, 4s, 8s, 16s).
+- **Respects Retry-After Header**: If the API provides a `Retry-After` header, the application will wait the specified time before retrying.
+- **Rate Limiting Between Calls**: A default 0.5-second delay is added between API calls to prevent hitting rate limits in the first place.
+- **Maximum Retry Attempts**: Up to 5 retry attempts per request to ensure robustness.
+
+These features ensure reliable task creation even when processing hundreds of articles in a single run.
+
+### Automated Weekly Scheduling (Options)
 
 You have two options for automating weekly task creation:
 
