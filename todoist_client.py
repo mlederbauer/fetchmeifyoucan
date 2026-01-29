@@ -1,8 +1,83 @@
-"""Todoist API client for creating tasks from articles."""
+"""Todoist API client for creating tasks from articles.
+
+Todoist API Rate Limits:
+- Maximum 1000 requests per 15 minutes (900 seconds) per user
+- Minimum recommended delay: 0.9 seconds between requests
+- API returns 429 (Too Many Requests) when limit exceeded
+"""
 
 import requests
+import time
 from typing import List, Dict, Optional
 from datetime import datetime
+
+
+def _make_api_request_with_retry(
+    method: str,
+    url: str,
+    headers: Dict[str, str],
+    json_data: Optional[Dict] = None,
+    max_retries: int = 5,
+    initial_wait: float = 1.0
+) -> requests.Response:
+    """
+    Make an API request with retry logic for rate limiting.
+    
+    Args:
+        method: HTTP method (GET, POST, etc.)
+        url: Full URL for the request
+        headers: Request headers
+        json_data: Optional JSON data for POST requests
+        max_retries: Maximum number of retry attempts
+        initial_wait: Initial wait time in seconds (doubles with each retry)
+        
+    Returns:
+        Response object (may contain error status if all retries exhausted)
+        
+    Raises:
+        requests.RequestException: If a network error occurs on the final retry
+    """
+    wait_time = initial_wait
+    
+    for attempt in range(max_retries):
+        try:
+            if method.upper() == "GET":
+                response = requests.get(url, headers=headers, timeout=10)
+            elif method.upper() == "POST":
+                response = requests.post(url, headers=headers, json=json_data, timeout=10)
+            else:
+                raise ValueError(f"Unsupported HTTP method: {method}")
+            
+            # If successful or client error (except 429), return immediately
+            if response.status_code < 500 and response.status_code != 429:
+                return response
+            
+            # Handle rate limiting (429) and server errors (5xx)
+            if attempt < max_retries - 1:
+                # Get Retry-After header if available
+                retry_after = response.headers.get('Retry-After')
+                if retry_after:
+                    try:
+                        wait_time = float(retry_after)
+                    except ValueError:
+                        pass  # Use current exponential backoff if header is not a number
+                
+                print(f"    Rate limited (429) or server error ({response.status_code}). Retrying in {wait_time:.1f}s... (attempt {attempt + 1}/{max_retries})")
+                time.sleep(wait_time)
+                
+                # Only apply exponential backoff if we didn't use Retry-After header
+                if not retry_after:
+                    wait_time *= 2
+            else:
+                return response  # Return the error response on final attempt
+            
+        except requests.RequestException as e:
+            if attempt < max_retries - 1:
+                print(f"    Request failed: {str(e)}. Retrying in {wait_time:.1f}s... (attempt {attempt + 1}/{max_retries})")
+                time.sleep(wait_time)
+                wait_time *= 2
+            else:
+                raise
 
 
 def _ensure_label_exists(api_token: str, label_name: str) -> bool:
@@ -24,10 +99,10 @@ def _ensure_label_exists(api_token: str, label_name: str) -> bool:
     
     # First, check if the label already exists
     try:
-        response = requests.get(
-            f"{base_url}/labels",
-            headers=headers,
-            timeout=10
+        response = _make_api_request_with_retry(
+            method="GET",
+            url=f"{base_url}/labels",
+            headers=headers
         )
         
         if response.status_code == 200:
@@ -39,11 +114,11 @@ def _ensure_label_exists(api_token: str, label_name: str) -> bool:
             print(f"Warning: Could not fetch labels: {response.status_code}")
         
         # Label doesn't exist, create it
-        create_response = requests.post(
-            f"{base_url}/labels",
+        create_response = _make_api_request_with_retry(
+            method="POST",
+            url=f"{base_url}/labels",
             headers=headers,
-            json={"name": label_name},
-            timeout=10
+            json_data={"name": label_name}
         )
         
         if create_response.status_code in [200, 201]:
@@ -59,7 +134,8 @@ def _ensure_label_exists(api_token: str, label_name: str) -> bool:
 
 def create_todoist_tasks(
     api_token: str,
-    articles: List[Dict[str, str]]
+    articles: List[Dict[str, str]],
+    rate_limit_delay: float = 1.0
 ) -> bool:
     """
     Create Todoist tasks from filtered articles.
@@ -67,6 +143,9 @@ def create_todoist_tasks(
     Args:
         api_token: Todoist API token
         articles: List of relevant articles with title, summary, link, source, categories, and feed_name
+        rate_limit_delay: Delay in seconds between API calls to avoid rate limiting (default: 1.0s)
+                         Todoist API limit: 1000 requests per 15 minutes (0.9s minimum delay)
+                         Set to 0 to disable rate limiting (not recommended for large batches)
         
     Returns:
         True if tasks created successfully, False otherwise
@@ -74,6 +153,15 @@ def create_todoist_tasks(
     if not articles:
         print("No articles to create tasks for.")
         return True
+    
+    # Validate rate_limit_delay
+    if rate_limit_delay < 0:
+        raise ValueError(f"rate_limit_delay must be non-negative, got {rate_limit_delay}")
+    
+    if rate_limit_delay == 0:
+        print("Warning: Rate limiting disabled (rate_limit_delay=0). This may cause 429 errors for large batches.")
+    elif rate_limit_delay < 0.9:
+        print(f"Warning: rate_limit_delay={rate_limit_delay}s is below Todoist's recommended minimum of 0.9s (1000 requests/15min limit). May cause 429 errors.")
     
     base_url = "https://api.todoist.com/rest/v2"
     headers = {
@@ -91,15 +179,21 @@ def create_todoist_tasks(
         for category in article.get("categories", []):
             all_labels.add(category)
     
-    # Ensure all labels exist
-    for label in all_labels:
+    # Ensure all labels exist with rate limiting
+    for i, label in enumerate(all_labels):
+        if i > 0:
+            time.sleep(rate_limit_delay)  # Rate limit between label creation
         _ensure_label_exists(api_token, label)
     
     success_count = 0
     failed_count = 0
     
-    for article in articles:
+    for i, article in enumerate(articles):
         try:
+            # Rate limiting: Wait between task creation requests
+            if i > 0:
+                time.sleep(rate_limit_delay)
+            
             # Build list of labels for this article
             article_labels = ["Reading"]
             
@@ -130,11 +224,11 @@ def create_todoist_tasks(
                 "labels": article_labels
             }
             
-            response = requests.post(
-                f"{base_url}/tasks",
+            response = _make_api_request_with_retry(
+                method="POST",
+                url=f"{base_url}/tasks",
                 headers=headers,
-                json=task_data,
-                timeout=10
+                json_data=task_data
             )
             
             if response.status_code in [200, 201]:
@@ -148,11 +242,15 @@ def create_todoist_tasks(
                 
                 # Add detailed analysis as comment if available
                 if article.get("detailed_analysis") and task_id:
+                    # Rate limit before adding comment
+                    time.sleep(rate_limit_delay)
                     add_task_comment(api_token, task_id, article["detailed_analysis"])
             else:
                 failed_count += 1
                 print(f"  Failed to create task: {article['title'][:50]}...")
                 print(f"  Error: {response.status_code}")
+                if response.status_code == 403:
+                    print(f"  403 Forbidden: Check API token permissions or quota limits")
                 
         except Exception as e:
             failed_count += 1
@@ -188,11 +286,11 @@ def add_task_comment(api_token: str, task_id: str, comment_text: str) -> bool:
             "content": comment_text
         }
         
-        response = requests.post(
-            f"{base_url}/comments",
+        response = _make_api_request_with_retry(
+            method="POST",
+            url=f"{base_url}/comments",
             headers=headers,
-            json=comment_data,
-            timeout=10
+            json_data=comment_data
         )
         
         if response.status_code in [200, 201]:
