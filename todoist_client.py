@@ -26,10 +26,10 @@ def _make_api_request_with_retry(
         initial_wait: Initial wait time in seconds (doubles with each retry)
         
     Returns:
-        Response object
+        Response object (may contain error status if all retries exhausted)
         
     Raises:
-        Exception: If all retries are exhausted
+        requests.RequestException: If a network error occurs on the final retry
     """
     wait_time = initial_wait
     
@@ -47,21 +47,23 @@ def _make_api_request_with_retry(
                 return response
             
             # Handle rate limiting (429) and server errors (5xx)
-            if response.status_code == 429 or response.status_code >= 500:
-                if attempt < max_retries - 1:
-                    # Get Retry-After header if available
-                    retry_after = response.headers.get('Retry-After')
-                    if retry_after:
-                        try:
-                            wait_time = float(retry_after)
-                        except ValueError:
-                            pass  # Use exponential backoff if header is not a number
-                    
-                    print(f"    Rate limited (429) or server error ({response.status_code}). Retrying in {wait_time:.1f}s... (attempt {attempt + 1}/{max_retries})")
-                    time.sleep(wait_time)
-                    wait_time *= 2  # Exponential backoff
-                else:
-                    return response  # Return the error response on final attempt
+            if attempt < max_retries - 1:
+                # Get Retry-After header if available
+                retry_after = response.headers.get('Retry-After')
+                if retry_after:
+                    try:
+                        wait_time = float(retry_after)
+                    except ValueError:
+                        pass  # Use current exponential backoff if header is not a number
+                
+                print(f"    Rate limited (429) or server error ({response.status_code}). Retrying in {wait_time:.1f}s... (attempt {attempt + 1}/{max_retries})")
+                time.sleep(wait_time)
+                
+                # Only apply exponential backoff if we didn't use Retry-After header
+                if not retry_after:
+                    wait_time *= 2
+            else:
+                return response  # Return the error response on final attempt
             
         except requests.RequestException as e:
             if attempt < max_retries - 1:
@@ -70,8 +72,6 @@ def _make_api_request_with_retry(
                 wait_time *= 2
             else:
                 raise
-    
-    return response
 
 
 def _ensure_label_exists(api_token: str, label_name: str) -> bool:
@@ -138,6 +138,7 @@ def create_todoist_tasks(
         api_token: Todoist API token
         articles: List of relevant articles with title, summary, link, source, categories, and feed_name
         rate_limit_delay: Delay in seconds between API calls to avoid rate limiting (default: 0.5s)
+                         Set to 0 to disable rate limiting (not recommended for large batches)
         
     Returns:
         True if tasks created successfully, False otherwise
@@ -145,6 +146,13 @@ def create_todoist_tasks(
     if not articles:
         print("No articles to create tasks for.")
         return True
+    
+    # Validate rate_limit_delay
+    if rate_limit_delay < 0:
+        raise ValueError(f"rate_limit_delay must be non-negative, got {rate_limit_delay}")
+    
+    if rate_limit_delay == 0:
+        print("Warning: Rate limiting disabled (rate_limit_delay=0). This may cause 429 errors for large batches.")
     
     base_url = "https://api.todoist.com/rest/v2"
     headers = {
