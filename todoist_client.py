@@ -1,4 +1,10 @@
-"""Todoist API client for creating tasks from articles."""
+"""Todoist API client for creating tasks from articles.
+
+Todoist API Rate Limits:
+- Maximum 1000 requests per 15 minutes (900 seconds) per user
+- Minimum recommended delay: 0.9 seconds between requests
+- API returns 429 (Too Many Requests) when limit exceeded
+"""
 
 import requests
 import time
@@ -129,7 +135,7 @@ def _ensure_label_exists(api_token: str, label_name: str) -> bool:
 def create_todoist_tasks(
     api_token: str,
     articles: List[Dict[str, str]],
-    rate_limit_delay: float = 0.5
+    rate_limit_delay: float = 1.0
 ) -> bool:
     """
     Create Todoist tasks from filtered articles.
@@ -137,7 +143,8 @@ def create_todoist_tasks(
     Args:
         api_token: Todoist API token
         articles: List of relevant articles with title, summary, link, source, categories, and feed_name
-        rate_limit_delay: Delay in seconds between API calls to avoid rate limiting (default: 0.5s)
+        rate_limit_delay: Delay in seconds between API calls to avoid rate limiting (default: 1.0s)
+                         Todoist API limit: 1000 requests per 15 minutes (0.9s minimum delay)
                          Set to 0 to disable rate limiting (not recommended for large batches)
         
     Returns:
@@ -153,6 +160,8 @@ def create_todoist_tasks(
     
     if rate_limit_delay == 0:
         print("Warning: Rate limiting disabled (rate_limit_delay=0). This may cause 429 errors for large batches.")
+    elif rate_limit_delay < 0.9:
+        print(f"Warning: rate_limit_delay={rate_limit_delay}s is below Todoist's recommended minimum of 0.9s (1000 requests/15min limit). May cause 429 errors.")
     
     base_url = "https://api.todoist.com/rest/v2"
     headers = {

@@ -254,12 +254,17 @@ You have two options for automating weekly task creation:
 
 When processing a large number of articles (e.g., 250+ tasks), the application includes built-in protection against API rate limiting:
 
+**Todoist API Rate Limits:**
+- Todoist API allows a maximum of **1000 requests per 15 minutes** per user
+- This translates to approximately 1.11 requests per second maximum
+
+**Built-in Protections:**
 - **Automatic Retry Logic**: If the Todoist API returns a 429 (Too Many Requests) error, the application automatically retries with exponential backoff (1s, 2s, 4s, 8s, 16s).
 - **Respects Retry-After Header**: If the API provides a `Retry-After` header, the application will wait the specified time before retrying.
-- **Rate Limiting Between Calls**: A default 0.5-second delay is added between API calls to prevent hitting rate limits in the first place.
+- **Rate Limiting Between Calls**: A default 1.0-second delay is added between API calls to stay within the 1000 requests/15min limit (0.9s minimum required).
 - **Maximum Retry Attempts**: Up to 5 retry attempts per request to ensure robustness.
 
-These features ensure reliable task creation even when processing hundreds of articles in a single run.
+These features ensure reliable task creation even when processing hundreds of articles in a single run, while respecting Todoist's API rate limits.
 
 ### Automated Weekly Scheduling (Options)
 
