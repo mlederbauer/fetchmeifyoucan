@@ -28,9 +28,9 @@ rss_feeds:
   - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jnprdf"
     name: "ACS Journal of Natural Products"
     filter: true
-  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7"
-    name: "ACS Organic Letters"
-    filter: true
+  # - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7"
+  #   name: "ACS Organic Letters"
+  #   filter: true
   - url: "https://www.nature.com/subjects/machine-learning/natcomputsci.rss"
     name: "Nature CompSci ML"
     filter: true
