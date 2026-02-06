@@ -115,7 +115,7 @@ rss_feeds:
     filter: false
   - url: "https://www.nature.com/commschem.rss"
     name: "Communications Chemistry"
-    filter: false
+    filter: true
   - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jaaucr"
     name: "ACS Au Chemistry"
     filter: false
@@ -136,10 +136,10 @@ rss_feeds:
     filter: false
   - url: "http://feeds.rsc.org/rss/cc"
     name: "RSC Chemical Communications"
-    filter: false
+    filter: true
   - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat"
     name: "ACS Journal of the American Chemical Society"
-    filter: false
+    filter: true
   - url: "http://feeds.rsc.org/rss/qo"
     name: "RSC Org. Chem. Front."
     filter: false
