@@ -118,7 +118,7 @@ rss_feeds:
     filter: true
   - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jaaucr"
     name: "ACS Au Chemistry"
-    filter: false
+    filter: true
   - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jcisd8"
     name: "ACS Journal of Chemical Information and Modeling"
     filter: false
