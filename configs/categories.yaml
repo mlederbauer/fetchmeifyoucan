@@ -57,8 +57,8 @@ categories:
   "active learning chemistry":
     description: "Articles using active learning strategies to efficiently explore chemical space or optimize experiments. Must involve iterative selection of experiments or data points based on model uncertainty, expected improvement, or information gain. Includes Bayesian optimization, query-by-committee, and uncertainty-based sampling applied to molecule discovery, reaction screening, or materials optimization. Must demonstrate closed-loop learning, not just one-shot predictions."
 
-  "materials informatics":
-    description: "Articles applying data science and machine learning to materials discovery, design, or characterization. Must focus on inorganic materials, polymers, or solid-state systems (not small molecules). Includes ML for materials properties, structure-property relationships, phase diagram prediction, or high-throughput computational materials screening. Must involve materials-specific representations (crystal graphs, composition features) and materials science applications."
+  # "materials informatics":
+  #   description: "Articles applying data science and machine learning to materials discovery, design, or characterization. Must focus on inorganic materials, polymers, or solid-state systems (not small molecules). Includes ML for materials properties, structure-property relationships, phase diagram prediction, or high-throughput computational materials screening. Must involve materials-specific representations (crystal graphs, composition features) and materials science applications."
 
   "experimental automation chemistry":
     description: "Articles describing automated or robotic systems for chemical experimentation, synthesis, or analysis. Must involve hardware automation (liquid handlers, robotic synthesizers, automated reactors), laboratory automation workflows, or self-driving laboratories. Includes integration of ML with automated platforms for autonomous experimentation. Excludes purely computational automation; must involve physical experimental automation."
