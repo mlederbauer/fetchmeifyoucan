@@ -76,6 +76,7 @@ detailed_analysis:
     Analyze the provided article thoroughly and provide a comprehensive literature review analysis.
     Be specific and extract concrete information from the article.
     Emphasize technical details, quantitative results, and methodological contributions.
+    Be as concise as possible, as little text butas much information as possible.
 
     Respond ONLY with valid JSON in this exact format:
     {{
