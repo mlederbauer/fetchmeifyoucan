@@ -81,7 +81,6 @@ detailed_analysis:
     Respond ONLY with valid JSON in this exact format:
     {{
       "tldr": "concise technical summary of the article (2-3 sentences, include key quantitative results)",
-      "relevance_to_interests": "explain specifically how this article relates to the user's interests and researcher expertise",
       "contribution_type": "describe whether this is primarily theoretical, conceptual, or empirical, and explain the nature of the contribution",
       "problem_or_purpose": "what technical problem does this article address or what is its purpose",
       "key_findings": "main findings or results from the article, include quantitative metrics where available",
