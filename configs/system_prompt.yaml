@@ -46,7 +46,7 @@ filtering:
     - Assess practical impact and translational potential
     - Filter out incremental work or superficial applications
 
-    Determine if the article is relevant to these interests. Respond ONLY with valid JSON in this exact format:
+    Determine if the article is relevant to these interests. Be very strict with the margin an article needs to reach to be considered for inclusion - we only want few and the best. Respond ONLY with valid JSON in this exact format:
     {{"relevant": true/false, "summary": "brief technical summary if relevant, empty string otherwise", "categories": ["category1", "category2"], "feed_name": "{feed_name}"}}
 
     The 'categories' field should be a list of category names that apply (can be empty if none apply).
