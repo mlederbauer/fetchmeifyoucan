@@ -43,7 +43,6 @@ detailed_analysis:
     Respond ONLY with valid JSON:
     {{
       "tldr": "concise summary",
-      "relevance_to_interests": "how this relates to user interests",
       "contribution_type": "theoretical/conceptual/empirical",
       "problem_or_purpose": "what problem does this address",
       "key_findings": "main findings",

@@ -109,7 +109,6 @@ Be specific and extract concrete information from the article.
 Respond ONLY with valid JSON in this exact format:
 {{
   "tldr": "concise summary of the article (2-3 sentences)",
-  "relevance_to_interests": "explain specifically how this article relates to the user's interests",
   "contribution_type": "describe whether this is primarily theoretical, conceptual, or empirical, and explain",
   "problem_or_purpose": "what problem does this article address or what is its purpose",
   "key_findings": "main findings or results from the article",
@@ -172,15 +171,14 @@ class ArticleRelevance(BaseModel):
 
 class LiteratureReviewMatrix(BaseModel):
     """Pydantic model for detailed article analysis (literature review matrix)."""
-    tldr: str
-    relevance_to_interests: str
-    contribution_type: str  # theoretical/conceptual/empirical
-    problem_or_purpose: str
-    key_findings: str
-    methods_and_evaluations: str
-    data_and_datasets: str
-    broader_implications: str
-    limitations: str
+    tldr: str = "Not available"
+    contribution_type: str = "Not available"  # theoretical/conceptual/empirical
+    problem_or_purpose: str = "Not available"
+    key_findings: str = "Not available"
+    methods_and_evaluations: str = "Not available"
+    data_and_datasets: str = "Not available"
+    broader_implications: str = "Not available"
+    limitations: str = "Not available"
 
 
 def filter_article_huggingface(
@@ -410,7 +408,6 @@ def analyze_article_detailed(
         # Return default analysis on error
         return LiteratureReviewMatrix(
             tldr="Analysis unavailable",
-            relevance_to_interests="Could not analyze relevance",
             contribution_type="Unknown",
             problem_or_purpose="Could not determine",
             key_findings="Analysis failed",
@@ -490,7 +487,6 @@ def analyze_article_detailed_huggingface(
         # Return default analysis on error
         return LiteratureReviewMatrix(
             tldr="Analysis unavailable",
-            relevance_to_interests="Could not analyze relevance",
             contribution_type="Unknown",
             problem_or_purpose="Could not determine",
             key_findings="Analysis failed",

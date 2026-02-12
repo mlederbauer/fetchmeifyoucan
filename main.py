@@ -186,8 +186,6 @@ def main():
 
 **TL;DR:** {analysis.tldr}
 
-**Relevance to Interests:** {analysis.relevance_to_interests}
-
 **Contribution Type:** {analysis.contribution_type}
 
 **Problem/Purpose:** {analysis.problem_or_purpose}
