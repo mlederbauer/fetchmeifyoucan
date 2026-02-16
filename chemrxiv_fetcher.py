@@ -70,9 +70,12 @@ def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]
                 published_date = None
                 if published_str:
                     try:
-                        # Parse ISO format date
-                        published_date = datetime.fromisoformat(published_str.replace('Z', '+00:00'))
+                        # Parse ISO 8601 format date, handling 'Z' suffix
+                        if published_str.endswith('Z'):
+                            published_str = published_str[:-1] + '+00:00'
+                        published_date = datetime.fromisoformat(published_str)
                     except (ValueError, AttributeError):
+                        # If parsing fails, continue without a date
                         pass
 
                 # Format article in the same structure as RSS feed articles
@@ -96,7 +99,7 @@ def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]
             skip += limit
 
         except Exception as e:
-            print(f"Error fetching ChemRxiv: {e}")
+            print(f"Error fetching ChemRxiv (skip={skip}, limit={limit}): {e}")
             break
 
     print(f"  ChemRxiv: fetched {len(papers)} papers")
