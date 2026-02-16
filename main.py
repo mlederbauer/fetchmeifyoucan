@@ -20,12 +20,12 @@ def main():
     """
     Main workflow:
     1. Check last run time
-    2. Fetch RSS feeds
+    2. Fetch articles from RSS feeds and bioRxiv
     3. Filter articles using LLM
     4. Create Todoist tasks with relevant articles
     5. Save current timestamp
     """
-    print("RSS Feed Aggregator with LLM Filtering and Todoist")
+    print("Article Aggregator (RSS + bioRxiv) with LLM Filtering and Todoist")
     print("-" * 60)
     
     # Validate configuration based on provider
