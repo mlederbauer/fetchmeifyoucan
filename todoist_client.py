@@ -91,12 +91,12 @@ def _ensure_label_exists(api_token: str, label_name: str) -> bool:
     Returns:
         True if label exists or was created successfully, False otherwise
     """
-    base_url = "https://api.todoist.com/rest/v2"
+    base_url = "https://api.todoist.com/api/v1"
     headers = {
         "Authorization": f"Bearer {api_token}",
         "Content-Type": "application/json"
     }
-    
+
     # First, check if the label already exists
     try:
         response = _make_api_request_with_retry(
@@ -104,15 +104,17 @@ def _ensure_label_exists(api_token: str, label_name: str) -> bool:
             url=f"{base_url}/labels",
             headers=headers
         )
-        
+
         if response.status_code == 200:
-            labels = response.json()
+            data = response.json()
+            # New API returns paginated results with "results" key
+            labels = data.get("results", data) if isinstance(data, dict) else data
             for label in labels:
                 if label.get("name", "").lower() == label_name.lower():
                     return True
         else:
             print(f"Warning: Could not fetch labels: {response.status_code}")
-        
+
         # Label doesn't exist, create it
         create_response = _make_api_request_with_retry(
             method="POST",
@@ -163,12 +165,12 @@ def create_todoist_tasks(
     elif rate_limit_delay < 0.9:
         print(f"Warning: rate_limit_delay={rate_limit_delay}s is below Todoist's recommended minimum of 0.9s (1000 requests/15min limit). May cause 429 errors.")
     
-    base_url = "https://api.todoist.com/rest/v2"
+    base_url = "https://api.todoist.com/api/v1"
     headers = {
         "Authorization": f"Bearer {api_token}",
         "Content-Type": "application/json"
     }
-    
+
     # Collect all unique labels that will be needed
     all_labels = {"Reading"}  # Always include Reading label
     for article in articles:
@@ -274,12 +276,12 @@ def add_task_comment(api_token: str, task_id: str, comment_text: str) -> bool:
     Returns:
         True if comment added successfully, False otherwise
     """
-    base_url = "https://api.todoist.com/rest/v2"
+    base_url = "https://api.todoist.com/api/v1"
     headers = {
         "Authorization": f"Bearer {api_token}",
         "Content-Type": "application/json"
     }
-    
+
     try:
         comment_data = {
             "task_id": task_id,
