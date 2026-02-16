@@ -1,6 +1,6 @@
 """bioRxiv API fetcher."""
 
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from typing import List, Dict, Optional
 
 import requests
@@ -19,8 +19,8 @@ def fetch_biorxiv_papers(since_date: Optional[datetime] = None) -> List[Dict[str
     API_URL = "https://api.biorxiv.org/details/biorxiv"
     articles = []
     
-    # Try yesterday first, then today if no results
-    # (bioRxiv updates throughout the day)
+    # Try yesterday first (most common case), then today, then 2 days ago
+    # (bioRxiv typically publishes papers with a 1-day delay)
     for days_ago in [1, 0, 2]:
         target_date = (datetime.now() - timedelta(days=days_ago)).strftime("%Y-%m-%d")
         papers = _fetch_date(API_URL, target_date)
@@ -33,7 +33,6 @@ def fetch_biorxiv_papers(since_date: Optional[datetime] = None) -> List[Dict[str
                         published_date = datetime.fromisoformat(paper["published"])
                         # Normalize timezones for comparison
                         if since_date.tzinfo is not None and published_date.tzinfo is None:
-                            from datetime import timezone
                             published_date = published_date.replace(tzinfo=timezone.utc)
                         elif since_date.tzinfo is None and published_date.tzinfo is not None:
                             published_date = published_date.replace(tzinfo=None)
@@ -96,7 +95,7 @@ def _fetch_date(api_url: str, date: str) -> List[Dict[str, str]]:
             cursor += 100
             
         except Exception as e:
-            print(f"Error fetching bioRxiv: {e}")
+            print(f"Error fetching bioRxiv for date {date} at cursor {cursor}: {e}")
             break
     
     return papers
