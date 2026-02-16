@@ -39,9 +39,13 @@ def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]
     while True:
         try:
             # Headers required to avoid 403 Forbidden errors
+            # ChemRxiv API may require these specific headers
             headers = {
                 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
-                'Accept': 'application/json'
+                'Accept': 'application/json',
+                'Accept-Language': 'en-US,en;q=0.9',
+                'Referer': 'https://chemrxiv.org/',
+                'Origin': 'https://chemrxiv.org'
             }
             
             response = requests.get(
