@@ -6,6 +6,12 @@ from typing import List, Dict, Optional
 import requests
 
 
+# ChemRxiv API endpoint
+API_URL = "https://chemrxiv.org/engage/chemrxiv/public-api/v1/items"
+# Request timeout in seconds
+REQUEST_TIMEOUT = 30
+
+
 def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]]:
     """
     Fetch papers from ChemRxiv public API.
@@ -16,7 +22,6 @@ def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]
     Returns:
         List of article dictionaries compatible with the RSS feed format
     """
-    API_URL = "https://chemrxiv.org/engage/chemrxiv/public-api/v1/items"
     papers = []
     skip = 0
     limit = 50
@@ -41,7 +46,7 @@ def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]
                     "limit": limit,
                     "skip": skip,
                 },
-                timeout=30,
+                timeout=REQUEST_TIMEOUT,
             )
             response.raise_for_status()
             data = response.json()
