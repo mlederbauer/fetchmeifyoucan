@@ -4,6 +4,7 @@ import config
 from fetcher import fetch_rss_feeds
 from chemrxiv_fetcher import fetch_chemrxiv
 from biorxiv_fetcher import fetch_biorxiv_papers
+from chemrxiv_fetcher import fetch_chemrxiv
 from llm_client import (
     create_llm_client,
     filter_article,
@@ -54,19 +55,19 @@ def main():
     else:
         print("\nFirst run - fetching all available articles")
     
-    # Step 1: Fetch RSS feeds and ChemRxiv
+    # Step 1: Fetch RSS feeds
     print("\nFetching RSS feeds...")
     articles = fetch_rss_feeds(config.RSS_FEEDS, since_date=last_run)
-    
-    # Fetch ChemRxiv articles
-    print("\nFetching ChemRxiv papers...")
-    chemrxiv_articles = fetch_chemrxiv(since_date=last_run)
-    articles.extend(chemrxiv_articles)
     
     # Fetch bioRxiv articles
     print("Fetching bioRxiv papers...")
     biorxiv_articles = fetch_biorxiv_papers(since_date=last_run)
     articles.extend(biorxiv_articles)
+    
+    # Fetch ChemRxiv articles
+    print("\nFetching ChemRxiv papers...")
+    chemrxiv_articles = fetch_chemrxiv(since_date=last_run)
+    articles.extend(chemrxiv_articles)
     
     if not articles:
         print("No articles fetched. Exiting.")

@@ -6,12 +6,6 @@ from typing import List, Dict, Optional
 import requests
 
 
-# ChemRxiv API endpoint
-API_URL = "https://chemrxiv.org/engage/chemrxiv/public-api/v1/items"
-# Request timeout in seconds
-REQUEST_TIMEOUT = 30
-
-
 def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]]:
     """
     Fetch papers from ChemRxiv public API.
@@ -22,6 +16,7 @@ def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]
     Returns:
         List of article dictionaries compatible with the RSS feed format
     """
+    API_URL = "https://chemrxiv.org/engage/chemrxiv/public-api/v1/items"
     papers = []
     skip = 0
     limit = 50
@@ -38,16 +33,6 @@ def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]
 
     while True:
         try:
-            # Headers required to avoid 403 Forbidden errors
-            # ChemRxiv API may require these specific headers
-            headers = {
-                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
-                'Accept': 'application/json',
-                'Accept-Language': 'en-US,en;q=0.9',
-                'Referer': 'https://chemrxiv.org/',
-                'Origin': 'https://chemrxiv.org'
-            }
-            
             response = requests.get(
                 API_URL,
                 params={
@@ -56,8 +41,7 @@ def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]
                     "limit": limit,
                     "skip": skip,
                 },
-                headers=headers,
-                timeout=REQUEST_TIMEOUT,
+                timeout=30,
             )
             response.raise_for_status()
             data = response.json()
@@ -86,12 +70,9 @@ def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]
                 published_date = None
                 if published_str:
                     try:
-                        # Parse ISO 8601 format date, handling 'Z' suffix
-                        if published_str.endswith('Z'):
-                            published_str = published_str[:-1] + '+00:00'
-                        published_date = datetime.fromisoformat(published_str)
+                        # Parse ISO format date
+                        published_date = datetime.fromisoformat(published_str.replace('Z', '+00:00'))
                     except (ValueError, AttributeError):
-                        # If parsing fails, continue without a date
                         pass
 
                 # Format article in the same structure as RSS feed articles
@@ -115,7 +96,7 @@ def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]
             skip += limit
 
         except Exception as e:
-            print(f"Error fetching ChemRxiv (skip={skip}, limit={limit}): {e}")
+            print(f"Error fetching ChemRxiv: {e}")
             break
 
     print(f"  ChemRxiv: fetched {len(papers)} papers")
