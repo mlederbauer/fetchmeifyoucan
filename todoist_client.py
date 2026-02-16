@@ -194,29 +194,25 @@ def create_todoist_tasks(
     # Ensure all labels exist with rate limiting
     # Track which labels are available (handle 410 errors gracefully)
     available_labels = set()
-    labels_unavailable = False
     
     for i, label in enumerate(all_labels):
         if i > 0:
             time.sleep(rate_limit_delay)  # Rate limit between label creation
         if _ensure_label_exists(api_token, label):
             available_labels.add(label)
-        else:
-            labels_unavailable = True
     
     # If no labels could be created (likely 410 error), warn user but continue
-    if labels_unavailable:
-        if len(available_labels) == 0:
-            print("\nWarning: Unable to use labels (API returned 410 errors).")
-            print("This typically means your Todoist API token doesn't have permission to manage labels,")
-            print("or your Todoist plan doesn't support labels.")
-            print("Tasks will be created WITHOUT labels.")
-            print("To fix this:")
-            print("  1. Get a new API token from: https://todoist.com/app/settings/integrations/developer")
-            print("  2. Ensure your Todoist plan supports labels")
-            print("  3. Check that the token has 'data:read_write' scope\n")
-        else:
-            print(f"\nWarning: Some labels could not be created. Available labels: {len(available_labels)}/{len(all_labels)}\n")
+    if len(available_labels) == 0:
+        print("\nWarning: Unable to use labels (API returned 410 errors).")
+        print("This typically means your Todoist API token doesn't have permission to manage labels,")
+        print("or your Todoist plan doesn't support labels.")
+        print("Tasks will be created WITHOUT labels.")
+        print("To fix this:")
+        print("  1. Get a new API token from: https://todoist.com/app/settings/integrations/developer")
+        print("  2. Ensure your Todoist plan supports labels")
+        print("  3. Check that the token has 'data:read_write' scope\n")
+    elif len(available_labels) < len(all_labels):
+        print(f"\nWarning: Some labels could not be created. Available labels: {len(available_labels)}/{len(all_labels)}\n")
     
     success_count = 0
     failed_count = 0
