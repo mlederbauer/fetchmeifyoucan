@@ -110,6 +110,14 @@ def _ensure_label_exists(api_token: str, label_name: str) -> bool:
             for label in labels:
                 if label.get("name", "").lower() == label_name.lower():
                     return True
+        elif response.status_code == 410:
+            print(f"Warning: Labels API endpoint returned 410 (Gone). This may indicate:")
+            print(f"  - Your Todoist API token doesn't have permission to access labels")
+            print(f"  - The labels endpoint has been deprecated or changed")
+            print(f"  - Your Todoist account plan may not support labels")
+            print(f"  Please check: https://todoist.com/app/settings/integrations/developer")
+            print(f"  Tasks will be created without labels.")
+            return False
         else:
             print(f"Warning: Could not fetch labels: {response.status_code}")
         
@@ -123,6 +131,10 @@ def _ensure_label_exists(api_token: str, label_name: str) -> bool:
         
         if create_response.status_code in [200, 201]:
             return True
+        elif create_response.status_code == 410:
+            print(f"Warning: Cannot create label '{label_name}': Labels API returned 410 (Gone)")
+            print(f"  Tasks will be created without this label.")
+            return False
         else:
             print(f"Failed to create label '{label_name}': {create_response.status_code}")
             return False
@@ -180,10 +192,31 @@ def create_todoist_tasks(
             all_labels.add(category)
     
     # Ensure all labels exist with rate limiting
+    # Track which labels are available (handle 410 errors gracefully)
+    available_labels = set()
+    labels_unavailable = False
+    
     for i, label in enumerate(all_labels):
         if i > 0:
             time.sleep(rate_limit_delay)  # Rate limit between label creation
-        _ensure_label_exists(api_token, label)
+        if _ensure_label_exists(api_token, label):
+            available_labels.add(label)
+        else:
+            labels_unavailable = True
+    
+    # If no labels could be created (likely 410 error), warn user but continue
+    if labels_unavailable:
+        if len(available_labels) == 0:
+            print("\nWarning: Unable to use labels (API returned 410 errors).")
+            print("This typically means your Todoist API token doesn't have permission to manage labels,")
+            print("or your Todoist plan doesn't support labels.")
+            print("Tasks will be created WITHOUT labels.")
+            print("To fix this:")
+            print("  1. Get a new API token from: https://todoist.com/app/settings/integrations/developer")
+            print("  2. Ensure your Todoist plan supports labels")
+            print("  3. Check that the token has 'data:read_write' scope\n")
+        else:
+            print(f"\nWarning: Some labels could not be created. Available labels: {len(available_labels)}/{len(all_labels)}\n")
     
     success_count = 0
     failed_count = 0
@@ -194,16 +227,21 @@ def create_todoist_tasks(
             if i > 0:
                 time.sleep(rate_limit_delay)
             
-            # Build list of labels for this article
-            article_labels = ["Reading"]
+            # Build list of labels for this article (only use available labels)
+            article_labels = []
             
-            # Add feed name as label
-            if article.get("feed_name"):
+            # Add Reading label if available
+            if "Reading" in available_labels:
+                article_labels.append("Reading")
+            
+            # Add feed name as label if available
+            if article.get("feed_name") and article["feed_name"] in available_labels:
                 article_labels.append(article["feed_name"])
             
-            # Add category labels
+            # Add category labels if available
             for category in article.get("categories", []):
-                article_labels.append(category)
+                if category in available_labels:
+                    article_labels.append(category)
             
             # Create task with article title
             # Build description with author if available
@@ -245,6 +283,15 @@ def create_todoist_tasks(
                     # Rate limit before adding comment
                     time.sleep(rate_limit_delay)
                     add_task_comment(api_token, task_id, article["detailed_analysis"])
+            elif response.status_code == 410:
+                failed_count += 1
+                print(f"  Failed to create task: {article['title'][:50]}...")
+                print(f"  Error: 410 (Gone) - The tasks API endpoint may be deprecated or unavailable")
+                print(f"  This typically indicates:")
+                print(f"    - Your Todoist API token is invalid or expired")
+                print(f"    - The API endpoint structure has changed")
+                print(f"    - Your Todoist account may have restrictions")
+                print(f"  Please get a new API token from: https://todoist.com/app/settings/integrations/developer")
             else:
                 failed_count += 1
                 print(f"  Failed to create task: {article['title'][:50]}...")
@@ -295,6 +342,9 @@ def add_task_comment(api_token: str, task_id: str, comment_text: str) -> bool:
         
         if response.status_code in [200, 201]:
             return True
+        elif response.status_code == 410:
+            print(f"  Failed to add comment: 410 (Gone) - Comments API endpoint may be unavailable")
+            return False
         else:
             print(f"  Failed to add comment: {response.status_code}")
             return False
