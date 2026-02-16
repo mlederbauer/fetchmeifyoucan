@@ -2,6 +2,7 @@
 
 import config
 from fetcher import fetch_rss_feeds
+from biorxiv_fetcher import fetch_biorxiv_papers
 from llm_client import (
     create_llm_client,
     filter_article,
@@ -55,6 +56,11 @@ def main():
     # Step 1: Fetch RSS feeds
     print("\nFetching RSS feeds...")
     articles = fetch_rss_feeds(config.RSS_FEEDS, since_date=last_run)
+    
+    # Step 1b: Fetch bioRxiv articles
+    print("Fetching bioRxiv papers...")
+    biorxiv_articles = fetch_biorxiv_papers(since_date=last_run)
+    articles.extend(biorxiv_articles)
     
     if not articles:
         print("No articles fetched. Exiting.")
