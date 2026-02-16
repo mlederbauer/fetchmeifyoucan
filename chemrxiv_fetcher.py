@@ -38,6 +38,12 @@ def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]
 
     while True:
         try:
+            # Headers required to avoid 403 Forbidden errors
+            headers = {
+                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+                'Accept': 'application/json'
+            }
+            
             response = requests.get(
                 API_URL,
                 params={
@@ -46,6 +52,7 @@ def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]
                     "limit": limit,
                     "skip": skip,
                 },
+                headers=headers,
                 timeout=REQUEST_TIMEOUT,
             )
             response.raise_for_status()
