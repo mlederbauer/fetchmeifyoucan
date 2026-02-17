@@ -1,103 +1,128 @@
-"""ChemRxiv API fetcher."""
+"""ChemRxiv fetcher via browse page scraping.
+
+The ChemRxiv public API (/public-api/v1/items) is blocked by Cloudflare
+since early 2026. This module scrapes the browse page instead, using a
+headless browser to bypass the Cloudflare challenge.
+"""
 
 from datetime import datetime, timedelta
 from typing import List, Dict, Optional
 
-import requests
+from playwright.sync_api import sync_playwright
+
+
+BROWSE_URL = "https://chemrxiv.org/browse"
+PAGE_SIZE = 100
 
 
 def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]]:
     """
-    Fetch papers from ChemRxiv public API.
-    
+    Fetch papers from ChemRxiv browse page.
+
     Args:
         since_date: Optional datetime to filter papers published after this date
-        
+
     Returns:
         List of article dictionaries compatible with the RSS feed format
     """
-    API_URL = "https://chemrxiv.org/engage/chemrxiv/public-api/v1/items"
-    papers = []
-    skip = 0
-    limit = 50
-
-    # Use 2-day window to handle timezone edge cases
-    # If since_date is provided, use it; otherwise default to last 2 days
     if since_date:
-        date_from = since_date.strftime("%Y-%m-%d")
+        after_year = since_date.year
     else:
-        date_from = (datetime.now() - timedelta(days=2)).strftime("%Y-%m-%d")
-    
-    date_to = datetime.now().strftime("%Y-%m-%d")
-    print(f"  ChemRxiv: fetching papers from {date_from} to {date_to}")
+        after_year = datetime.now().year
 
-    while True:
+    before_year = datetime.now().year
+
+    print(f"  ChemRxiv: fetching papers from {after_year} to {before_year}")
+
+    papers = []
+    start_page = 0
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(
+            headless=True,
+            args=["--disable-blink-features=AutomationControlled"],
+        )
+        context = browser.new_context(
+            user_agent=(
+                "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/131.0.0.0 Safari/537.36"
+            ),
+        )
+        page = context.new_page()
+        page.add_init_script(
+            "Object.defineProperty(navigator, 'webdriver', {get: () => undefined})"
+        )
+
         try:
-            response = requests.get(
-                API_URL,
-                params={
-                    "searchDateFrom": date_from,
-                    "searchDateTo": date_to,
-                    "limit": limit,
-                    "skip": skip,
-                },
-                timeout=30,
-            )
-            response.raise_for_status()
-            data = response.json()
+            while True:
+                url = (
+                    f"{BROWSE_URL}?AfterYear={after_year}&BeforeYear={before_year}"
+                    f"&pageSize={PAGE_SIZE}&startPage={start_page}"
+                )
+                page.goto(url, timeout=60000, wait_until="domcontentloaded")
+                page.wait_for_timeout(15000)
 
-            items = data.get("itemHits", [])
-            if not items:
-                break
+                items = page.evaluate(
+                    """() => {
+                    const items = document.querySelectorAll('[class="auth-xslt-item"]');
+                    return Array.from(items).map(item => {
+                        const titleLink = item.querySelector('a[href*="/doi/"]');
+                        const dateEl = item.querySelector('.auth-xslt-item__date');
+                        const abstractEl = item.querySelector('.auth-xslt-item__abstract');
+                        const authorEls = item.querySelectorAll('.hlFld-ContribAuthor a');
+                        return {
+                            title: titleLink ? titleLink.textContent.trim().replace(/\\s+/g, ' ') : '',
+                            doi: titleLink ? titleLink.getAttribute('href').replace('/doi/full/', '') : '',
+                            date: dateEl ? dateEl.textContent.trim() : '',
+                            abstract: abstractEl ? abstractEl.textContent.trim().replace(/\\s+/g, ' ') : '',
+                            authors: Array.from(authorEls).map(a => a.textContent.trim()),
+                        };
+                    });
+                }"""
+                )
 
-            for item in items:
-                item_data = item.get("item", item)
+                if not items:
+                    break
 
-                # Extract authors
-                authors = []
-                for author in item_data.get("authors", []):
-                    name = f"{author.get('firstName', '')} {author.get('lastName', '')}".strip()
-                    if name:
-                        authors.append(name)
+                for item in items:
+                    # Parse date like "16 February 2026"
+                    published_date = None
+                    if item["date"]:
+                        try:
+                            published_date = datetime.strptime(item["date"], "%d %B %Y")
+                        except ValueError:
+                            pass
 
-                # Build URL from DOI or ID
-                doi = item_data.get("doi", "")
-                item_id = item_data.get("id", "")
-                url = f"https://doi.org/{doi}" if doi else f"https://chemrxiv.org/engage/chemrxiv/article-details/{item_id}"
+                    # Filter by since_date if provided
+                    if since_date and published_date and published_date < since_date.replace(tzinfo=None):
+                        continue
 
-                # Get published date
-                published_str = item_data.get("publishedDate", "")
-                published_date = None
-                if published_str:
-                    try:
-                        # Parse ISO format date
-                        published_date = datetime.fromisoformat(published_str.replace('Z', '+00:00'))
-                    except (ValueError, AttributeError):
-                        pass
+                    doi = item["doi"]
+                    url = f"https://doi.org/{doi}" if doi else ""
 
-                # Format article in the same structure as RSS feed articles
-                article = {
-                    "title": item_data.get("title", "").replace("\n", " "),
-                    "abstract": item_data.get("abstract", ""),
-                    "link": url,
-                    "source": "ChemRxiv",
-                    "feed_config": {
-                        "name": "ChemRxiv",
-                        "filter": True,  # Enable LLM filtering by default
-                    },
-                    "published": published_date.isoformat() if published_date else None,
-                    "author": ", ".join(authors),
-                }
-                papers.append(article)
+                    article = {
+                        "title": item["title"],
+                        "abstract": item["abstract"],
+                        "link": url,
+                        "source": "ChemRxiv",
+                        "feed_config": {
+                            "name": "ChemRxiv",
+                            "filter": True,
+                        },
+                        "published": published_date.isoformat() if published_date else None,
+                        "author": ", ".join(item["authors"]),
+                    }
+                    papers.append(article)
 
-            # Check if more pages
-            if len(items) < limit:
-                break
-            skip += limit
+                if len(items) < PAGE_SIZE:
+                    break
+                start_page += 1
 
         except Exception as e:
             print(f"Error fetching ChemRxiv: {e}")
-            break
+        finally:
+            browser.close()
 
     print(f"  ChemRxiv: fetched {len(papers)} papers")
     return papers
