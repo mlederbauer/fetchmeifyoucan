@@ -3,7 +3,7 @@
   <br />
   <em>created by Nano Banana 🍌</em>
   <br />
-  For scientists who use ToDoIst. An RSS feed aggregator that uses AI to filter articles based on your interests and creates Todoist tasks for reading. Vibecoded, but made with ❤️.
+  For scientists who use ToDoIst. An article aggregator that fetches from RSS feeds and bioRxiv, uses AI to filter articles based on your interests, and creates Todoist tasks for reading. Vibecoded, but made with ❤️.
 </div>
 
 ## Table of Contents
@@ -54,7 +54,9 @@ uv run main.py
 
 ## Features
 
-- Fetch articles from multiple RSS feeds using feedparser
+- Fetch articles from multiple sources:
+  - Multiple RSS feeds using feedparser
+  - bioRxiv preprints via the bioRxiv API
 - AI-powered filtering using LLM APIs:
   - OpenAI-compatible APIs (OpenAI, DeepSeek, Gemini)
   - Hugging Face Inference API (free tier with 300 requests/hour)
@@ -350,7 +352,10 @@ Note: Ensure your .env file is properly configured with all required credentials
 ## How It Works
 
 1. **Timestamp Tracking**: `timestamp_tracker.py` maintains a `last_run.json` file that stores when tasks were last successfully created
-2. **Fetching**: `fetcher.py` uses `feedparser` to retrieve articles from RSS feeds, filtering for articles published since the last run
+2. **Fetching**: 
+   - `fetcher.py` uses `feedparser` to retrieve articles from RSS feeds
+   - `biorxiv_fetcher.py` fetches preprints from bioRxiv API
+   - Both filter for articles published since the last run
 3. **Filtering (First LLM Pass)**: `llm_client.py` sends article title and abstract to the first LLM with a system prompt that filters based on user interests
 4. **Categorization**: The LLM analyzes the article and assigns appropriate category tags based on the category definitions in `config.py`
 5. **Response Validation**: LLM returns JSON response with relevance, summary, categories, and feed name - validated with Pydantic
