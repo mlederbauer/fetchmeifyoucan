@@ -2,6 +2,7 @@
 
 import config
 from fetcher import fetch_rss_feeds
+from biorxiv_fetcher import fetch_biorxiv_papers
 from llm_client import (
     create_llm_client,
     filter_article,
@@ -19,12 +20,12 @@ def main():
     """
     Main workflow:
     1. Check last run time
-    2. Fetch RSS feeds
+    2. Fetch articles from RSS feeds and bioRxiv
     3. Filter articles using LLM
     4. Create Todoist tasks with relevant articles
     5. Save current timestamp
     """
-    print("RSS Feed Aggregator with LLM Filtering and Todoist")
+    print("Article Aggregator (RSS + bioRxiv) with LLM Filtering and Todoist")
     print("-" * 60)
     
     # Validate configuration based on provider
@@ -55,6 +56,11 @@ def main():
     # Step 1: Fetch RSS feeds
     print("\nFetching RSS feeds...")
     articles = fetch_rss_feeds(config.RSS_FEEDS, since_date=last_run)
+    
+    # Step 1b: Fetch bioRxiv articles
+    print("Fetching bioRxiv papers...")
+    biorxiv_articles = fetch_biorxiv_papers(since_date=last_run)
+    articles.extend(biorxiv_articles)
     
     if not articles:
         print("No articles fetched. Exiting.")
