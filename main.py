@@ -62,9 +62,9 @@ def main():
     biorxiv_articles = fetch_biorxiv_papers(since_date=last_run)
     articles.extend(biorxiv_articles)
 
-    print("\nFetching ChemRxiv papers...")
-    chemrxiv_articles = fetch_chemrxiv(since_date=last_run)
-    articles.extend(chemrxiv_articles)
+    # print("\nFetching ChemRxiv papers...")
+    # chemrxiv_articles = fetch_chemrxiv(since_date=last_run)
+    # articles.extend(chemrxiv_articles)
 
     if not articles:
         print("No articles fetched. Exiting.")
