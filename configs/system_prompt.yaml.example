@@ -42,7 +42,6 @@ detailed_analysis:
 
     Respond ONLY with valid JSON:
     {{
-      "tldr": "concise summary",
       "contribution_type": "theoretical/conceptual/empirical",
       "problem_or_purpose": "what problem does this address",
       "key_findings": "main findings",

@@ -361,7 +361,6 @@ Note: Ensure your .env file is properly configured with all required credentials
 5. **Response Validation**: LLM returns JSON response with relevance, summary, categories, and feed name - validated with Pydantic
 6. **Web Content Fetching**: `web_content_fetcher.py` fetches full article content from the webpage URL for relevant articles
 7. **Detailed Analysis (Second LLM Pass)**: A second LLM (can be a different, more powerful model) performs detailed analysis creating a literature review matrix with:
-   - TL;DR summary
    - Relevance to your specific interests
    - Contribution type (theoretical/conceptual/empirical)
    - Problem or purpose of the research
