@@ -140,9 +140,9 @@ rss_feeds:
   - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat"
     name: "ACS Journal of the American Chemical Society"
     filter: true
-  - url: "http://feeds.rsc.org/rss/qo"
-    name: "RSC Org. Chem. Front."
-    filter: false
+  # - url: "http://feeds.rsc.org/rss/qo"
+  #   name: "RSC Org. Chem. Front."
+  #   filter: false
   - url: "https://www.nature.com/subjects/analytical-chemistry.rss"
     name: "Nature Analytical Chemistry"
     filter: false
