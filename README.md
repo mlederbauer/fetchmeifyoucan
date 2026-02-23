@@ -29,7 +29,6 @@ Before you begin, ensure you have the following:
   - **LLM Provider** (choose one):
     - OpenAI API key from [platform.openai.com](https://platform.openai.com/api-keys)
     - DeepSeek API key from [platform.deepseek.com](https://platform.deepseek.com)
-    - Hugging Face token from [huggingface.co/settings/tokens](https://huggingface.co/settings/tokens) (free tier available)
   - **Todoist API token** from [todoist.com/app/settings/integrations/developer](https://todoist.com/app/settings/integrations/developer)
 
 ## Quick Start
@@ -130,7 +129,7 @@ If you just want to use this tool for yourself:
 
 #### LLM Provider Selection
 
-Choose your LLM provider by setting `LLM_PROVIDER` to either `openai` or `huggingface`.
+Choose your LLM provider by setting `LLM_PROVIDER` to either `openai`.
 
 #### Option 1: OpenAI-Compatible APIs (OpenAI, DeepSeek, Gemini)
 
@@ -150,21 +149,6 @@ Set `LLM_PROVIDER=openai` and configure:
 - **DETAILED_LLM_MODEL**: Model for detailed analysis (defaults to `gpt-4` for better quality analysis)
 
 **Recommendation**: Use a faster, cheaper model like `gpt-3.5-turbo` for initial filtering, and a more powerful model like `gpt-4` for detailed literature review analysis.
-
-#### Option 2: Hugging Face Inference API (Free Tier)
-
-Set `LLM_PROVIDER=huggingface` and configure:
-
-**For Initial Filtering (First LLM):**
-- **HUGGINGFACE_TOKEN**: Your Hugging Face API token
-  - Get it from: https://huggingface.co/settings/tokens
-  - Free tier: 300 requests per hour
-- **HUGGINGFACE_MODEL**: Model name (e.g., `meta-llama/Llama-3.2-3B-Instruct`)
-  - Available models: https://huggingface.co/models?pipeline_tag=text-generation&sort=trending
-
-**For Detailed Analysis (Second LLM - Optional):**
-- **DETAILED_HUGGINGFACE_TOKEN**: Token for detailed analysis (defaults to HUGGINGFACE_TOKEN if not set)
-- **DETAILED_HUGGINGFACE_MODEL**: Model for detailed analysis (defaults to HUGGINGFACE_MODEL if not set)
 
 #### Todoist Configuration
 
@@ -291,7 +275,7 @@ Setup steps:
    - Click **New repository secret** and add the following secrets:
    
    **Required secrets:**
-   - `LLM_PROVIDER`: Your LLM provider (`openai` or `huggingface`)
+   - `LLM_PROVIDER`: Your LLM provider (`openai`)
    - `TODOIST_API_TOKEN`: Your Todoist API token
    
    **For OpenAI/DeepSeek/Gemini (if LLM_PROVIDER=openai):**
@@ -303,14 +287,6 @@ Setup steps:
    - `DETAILED_LLM_API_KEY`: API key for detailed analysis
    - `DETAILED_LLM_BASE_URL`: Base URL for detailed analysis
    - `DETAILED_LLM_MODEL`: Model for detailed analysis (e.g., `gpt-4`)
-   
-   **For Hugging Face (if LLM_PROVIDER=huggingface):**
-   - `HUGGINGFACE_TOKEN`: Your Hugging Face API token
-   - `HUGGINGFACE_MODEL`: Model name (e.g., `meta-llama/Llama-3.2-3B-Instruct`)
-   
-   **Optional - For Hugging Face detailed analysis:**
-   - `DETAILED_HUGGINGFACE_TOKEN`: Token for detailed analysis
-   - `DETAILED_HUGGINGFACE_MODEL`: Model for detailed analysis
 
 3. **Enable GitHub Actions in your fork:**
    - Go to the **Actions** tab in your forked repository

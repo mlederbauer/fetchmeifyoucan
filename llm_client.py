@@ -8,7 +8,6 @@ from typing import List, Tuple, Optional
 import yaml
 from openai import OpenAI
 from pydantic import BaseModel
-from huggingface_hub import InferenceClient
 from cost_tracker import calculate_cost, APICallCost
 
 
@@ -149,7 +148,7 @@ def _extract_token_usage(response) -> tuple:
     Extract token usage from API response.
     
     Args:
-        response: API response object (OpenAI or HuggingFace)
+        response: API response object (OpenAI)
         
     Returns:
         Tuple of (input_tokens, output_tokens)

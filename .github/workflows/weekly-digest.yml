@@ -37,7 +37,7 @@ jobs:
       
       - name: Run RSS aggregator
         env:
-          # LLM Provider selection (openai or huggingface)
+          # LLM Provider selection (openai)
           LLM_PROVIDER: ${{ secrets.LLM_PROVIDER }}
 
           # Filtering LLM Configuration (OpenAI-compatible)
@@ -49,12 +49,6 @@ jobs:
           DETAILED_LLM_API_KEY: ${{ secrets.DETAILED_LLM_API_KEY }}
           DETAILED_LLM_BASE_URL: ${{ secrets.DETAILED_LLM_BASE_URL }}
           DETAILED_LLM_MODEL: ${{ secrets.DETAILED_LLM_MODEL }}
-
-          # Hugging Face Configuration (only if LLM_PROVIDER=huggingface)
-          HUGGINGFACE_TOKEN: ${{ secrets.HUGGINGFACE_TOKEN }}
-          HUGGINGFACE_MODEL: ${{ secrets.HUGGINGFACE_MODEL }}
-          DETAILED_HUGGINGFACE_TOKEN: ${{ secrets.DETAILED_HUGGINGFACE_TOKEN }}
-          DETAILED_HUGGINGFACE_MODEL: ${{ secrets.DETAILED_HUGGINGFACE_MODEL }}
 
           # Todoist Configuration
           TODOIST_API_TOKEN: ${{ secrets.TODOIST_API_TOKEN }}

@@ -30,16 +30,10 @@ def main():
     # Validate configuration based on provider
     provider = config.LLM_PROVIDER.lower()
     
-    if provider == "huggingface":
-        if not config.HUGGINGFACE_TOKEN:
-            print("Error: HUGGINGFACE_TOKEN not set in environment variables")
-            return
-        print(f"Using Hugging Face provider with model: {config.HUGGINGFACE_MODEL}")
-    else:  # Default to openai
-        if not config.LLM_API_KEY:
-            print("Error: LLM_API_KEY not set in environment variables")
-            return
-        print(f"Using OpenAI-compatible provider with model: {config.LLM_MODEL}")
+    if not config.LLM_API_KEY:
+        print("Error: LLM_API_KEY not set in environment variables")
+        return
+    print(f"Using OpenAI-compatible provider with model: {config.LLM_MODEL}")
     
     if not config.TODOIST_API_TOKEN:
         print("Error: TODOIST_API_TOKEN not set in environment variables")
@@ -75,9 +69,7 @@ def main():
     cost_summary = CostSummary()
     
     # Initialize LLM client for OpenAI-compatible providers
-    llm_client = None
-    if provider != "huggingface":
-        llm_client = create_llm_client(config.LLM_API_KEY, config.LLM_BASE_URL)
+    llm_client = create_llm_client(config.LLM_API_KEY, config.LLM_BASE_URL)
     
     relevant_articles = []
     for i, article in enumerate(articles, 1):
@@ -103,18 +95,15 @@ def main():
             continue
         
         # Use appropriate filtering method based on provider
-        if provider == "huggingface":
-            raise NotImplementedError("Filtering with Hugging Face is not implemented yet")
-        else:
-            result, call_cost = filter_article(
-                client=llm_client,
-                model=config.LLM_MODEL,
-                article_title=article["title"],
-                article_abstract=article["abstract"],
-                user_interests=config.USER_INTERESTS,
-                categories=config.CATEGORIES,
-                feed_name=article["source"]
-            )
+        result, call_cost = filter_article(
+            client=llm_client,
+            model=config.LLM_MODEL,
+            article_title=article["title"],
+            article_abstract=article["abstract"],
+            user_interests=config.USER_INTERESTS,
+            categories=config.CATEGORIES,
+            feed_name=article["source"]
+        )
         
         # Track cost if available
         if call_cost:
@@ -142,9 +131,7 @@ def main():
         print(f"\nPerforming detailed analysis on {len(relevant_articles)} relevant articles...")
         
         # Initialize LLM client for detailed analysis
-        detailed_llm_client = None
-        if provider != "huggingface":
-            detailed_llm_client = create_llm_client(config.DETAILED_LLM_API_KEY, config.DETAILED_LLM_BASE_URL)
+        detailed_llm_client = create_llm_client(config.DETAILED_LLM_API_KEY, config.DETAILED_LLM_BASE_URL)
         
         for i, article in enumerate(relevant_articles, 1):
             print(f"Analyzing article {i}/{len(relevant_articles)}: {article['title'][:50]}...")
@@ -158,17 +145,14 @@ def main():
             
             # Perform detailed analysis
             try:
-                if provider == "huggingface":
-                    raise NotImplementedError("Detailed analysis with Hugging Face is not implemented yet")
-                else:
-                    analysis, call_cost = analyze_article_detailed(
-                        client=detailed_llm_client,
-                        model=config.DETAILED_LLM_MODEL,
-                        article_title=article["title"],
-                        article_abstract=article["summary"],
-                        article_content=article_content or "",
-                        user_interests=config.USER_INTERESTS
-                    )
+                analysis, call_cost = analyze_article_detailed(
+                    client=detailed_llm_client,
+                    model=config.DETAILED_LLM_MODEL,
+                    article_title=article["title"],
+                    article_abstract=article["summary"],
+                    article_content=article_content or "",
+                    user_interests=config.USER_INTERESTS
+                )
                 
                 # Track cost if available
                 if call_cost:

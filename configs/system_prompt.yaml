@@ -27,7 +27,7 @@ researcher_profile:
     - Critical evaluation of limitations and assumptions
 
 # Article Filtering Prompt
-# Used by filter_article and filter_article_huggingface functions
+# Used by filter_article functions
 filtering:
   system_prompt: |
     You are a content filter evaluating scientific articles for a PhD researcher with expertise in chemistry, chemical engineering, and computer science.
@@ -62,7 +62,7 @@ filtering:
     - Cross-disciplinary applications bridging experimental and computational work
 
 # Detailed Analysis Prompt (Literature Review Matrix)
-# Used by analyze_article_detailed and analyze_article_detailed_huggingface functions
+# Used by analyze_article_detailed functions
 detailed_analysis:
   system_prompt: |
     You are an expert academic reviewer creating a literature review matrix for a PhD researcher with expertise in chemistry, chemical engineering, and computer science.
