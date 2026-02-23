@@ -7,9 +7,7 @@ from chemrxiv_fetcher import fetch_chemrxiv
 from llm_client import (
     create_llm_client,
     filter_article,
-    filter_article_huggingface,
     analyze_article_detailed,
-    analyze_article_detailed_huggingface
 )
 from todoist_client import create_todoist_tasks
 from timestamp_tracker import get_last_run_time, save_last_run_time
@@ -106,15 +104,7 @@ def main():
         
         # Use appropriate filtering method based on provider
         if provider == "huggingface":
-            result, call_cost = filter_article_huggingface(
-                token=config.HUGGINGFACE_TOKEN,
-                model=config.HUGGINGFACE_MODEL,
-                article_title=article["title"],
-                article_abstract=article["abstract"],
-                user_interests=config.USER_INTERESTS,
-                categories=config.CATEGORIES,
-                feed_name=article["source"]
-            )
+            raise NotImplementedError("Filtering with Hugging Face is not implemented yet")
         else:
             result, call_cost = filter_article(
                 client=llm_client,
@@ -169,14 +159,7 @@ def main():
             # Perform detailed analysis
             try:
                 if provider == "huggingface":
-                    analysis, call_cost = analyze_article_detailed_huggingface(
-                        token=config.DETAILED_HUGGINGFACE_TOKEN,
-                        model=config.DETAILED_HUGGINGFACE_MODEL,
-                        article_title=article["title"],
-                        article_abstract=article["summary"],
-                        article_content=article_content or "",
-                        user_interests=config.USER_INTERESTS
-                    )
+                    raise NotImplementedError("Detailed analysis with Hugging Face is not implemented yet")
                 else:
                     analysis, call_cost = analyze_article_detailed(
                         client=detailed_llm_client,
