@@ -194,8 +194,6 @@ def main():
                 # Format the analysis as a comment
                 comment_text = f"""Literature Review Analysis
 
-**TL;DR:** {analysis.tldr}
-
 **Contribution Type:** {analysis.contribution_type}
 
 **Problem/Purpose:** {analysis.problem_or_purpose}
