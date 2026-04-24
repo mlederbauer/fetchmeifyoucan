@@ -34,6 +34,9 @@ rss_feeds:
   - url: "https://www.nature.com/subjects/machine-learning/natcomputsci.rss"
     name: "Nature CompSci ML"
     filter: true
+  - url: "https://www.nature.com/nmeth.rss"
+    name: "Nature Methods"
+    filter: true
   - url: "http://feeds.rsc.org/rss/fd"
     name: "RSC Faraday Discussions"
     filter: true
