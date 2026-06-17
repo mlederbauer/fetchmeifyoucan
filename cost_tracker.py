@@ -8,7 +8,9 @@ from dataclasses import dataclass, field
 # Last updated: 2026-01
 MODEL_PRICING = {
     # Google Gemini Models
-    "gemini-2.5-flash-lite": {"input": 0.10, "output": 0.40},
+    "gemini-3.1-flash-lite": {"input": 0.25, "output": 1.50},
+    "gemini-3.5-flash": {"input": 1.50, "output": 9.00},
+
 }
 
 
