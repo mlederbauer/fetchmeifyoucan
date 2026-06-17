@@ -3,13 +3,12 @@
 import config
 from fetcher import fetch_rss_feeds
 from biorxiv_fetcher import fetch_biorxiv_papers
-from chemrxiv_fetcher import fetch_chemrxiv
 from llm_client import (
     create_llm_client,
     filter_article,
     analyze_article_detailed,
 )
-from todoist_client import create_todoist_tasks
+from html_generator import generate_html_digest
 from timestamp_tracker import get_last_run_time, save_last_run_time
 from web_content_fetcher import fetch_article_content
 from cost_tracker import CostSummary
@@ -34,10 +33,6 @@ def main():
         print("Error: LLM_API_KEY not set in environment variables")
         return
     print(f"Using OpenAI-compatible provider with model: {config.LLM_MODEL}")
-    
-    if not config.TODOIST_API_TOKEN:
-        print("Error: TODOIST_API_TOKEN not set in environment variables")
-        return
     
     # Check last run time
     last_run = get_last_run_time()
@@ -181,19 +176,11 @@ def main():
             except Exception as e:
                 print(f"  Error during detailed analysis: {str(e)}")
     
-    # Step 4: Create Todoist tasks
-    print("\nCreating Todoist tasks...")
-    success = create_todoist_tasks(
-        api_token=config.TODOIST_API_TOKEN,
-        articles=relevant_articles
-    )
-    
-    if success:
-        # Save timestamp after successful task creation
-        save_last_run_time()
-        print("\nTodoist tasks created successfully!")
-    else:
-        print("\nFailed to create Todoist tasks")
+    # Step 4: Generate HTML digest
+    print("\nGenerating HTML digest...")
+    output_path = generate_html_digest(relevant_articles)
+    save_last_run_time()
+    print(f"\nDigest written to {output_path}")
     
     # Display cost summary
     print(cost_summary.format_summary())

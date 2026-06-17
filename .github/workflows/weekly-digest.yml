@@ -1,14 +1,12 @@
-name: RSS Digest with Todoist
+name: RSS Digest
 
-# This workflow automatically fetches RSS feeds, filters them using AI,
-# and creates Todoist tasks for relevant articles.
+# Fetches RSS feeds + bioRxiv, filters with AI, generates HTML digest to GitHub Pages.
 #
 # IMPORTANT: To use this workflow:
 # 1. Fork this repository (not just clone)
-# 2. Add required secrets in your fork: Settings > Secrets and variables > Actions
-# 3. Enable workflows in your fork: Actions tab > Enable workflows
-#
-# The workflow runs automatically on schedule and can also be triggered manually.
+# 2. Add required secrets: Settings > Secrets and variables > Actions
+# 3. Enable GitHub Pages: Settings > Pages > Source: "Deploy from branch" > branch: main, folder: /docs
+# 4. Enable workflows: Actions tab > Enable workflows
 
 # Schedule to run every Tuesday and Friday at 4:00 AM UTC
 on:
@@ -17,48 +15,38 @@ on:
   workflow_dispatch:  # Allow manual triggering
 
 jobs:
-  create-tasks:
+  generate-digest:
     runs-on: ubuntu-latest
     permissions:
-      contents: write  # Needed to commit last_run.json back to repo
-    
+      contents: write
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      
+
       - name: Install dependencies
-        run: |
-          pip install -r requirements.txt
-      
+        run: pip install -r requirements.txt
+
       - name: Run RSS aggregator
         env:
-          # LLM Provider selection (openai)
           LLM_PROVIDER: ${{ secrets.LLM_PROVIDER }}
-
-          # Filtering LLM Configuration (OpenAI-compatible)
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
-
-          # Detailed Analysis LLM Configuration (can use different/more powerful model)
           DETAILED_LLM_API_KEY: ${{ secrets.DETAILED_LLM_API_KEY }}
           DETAILED_LLM_BASE_URL: ${{ secrets.DETAILED_LLM_BASE_URL }}
           DETAILED_LLM_MODEL: ${{ secrets.DETAILED_LLM_MODEL }}
+        run: python main.py
 
-          # Todoist Configuration
-          TODOIST_API_TOKEN: ${{ secrets.TODOIST_API_TOKEN }}
-        run: |
-          python main.py
-
-      - name: Commit last_run.json
+      - name: Commit digest and timestamp
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add last_run.json
-          git diff --staged --quiet || git commit -m "Update last_run.json [skip ci]"
+          git add docs/index.html last_run.json
+          git diff --staged --quiet || git commit -m "digest: $(date -u +'%Y-%m-%d') [skip ci]"
           git push

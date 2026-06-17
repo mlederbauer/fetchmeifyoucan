@@ -80,7 +80,3 @@ LLM_MODEL = os.getenv("LLM_MODEL", "gpt-3.5-turbo")
 DETAILED_LLM_API_KEY = os.getenv("DETAILED_LLM_API_KEY", LLM_API_KEY)
 DETAILED_LLM_BASE_URL = os.getenv("DETAILED_LLM_BASE_URL", LLM_BASE_URL)
 DETAILED_LLM_MODEL = os.getenv("DETAILED_LLM_MODEL", os.getenv("LLM_MODEL", "gpt-4"))
-
-# Todoist Configuration
-# Get your API token from: https://todoist.com/app/settings/integrations
-TODOIST_API_TOKEN = os.getenv("TODOIST_API_TOKEN")
