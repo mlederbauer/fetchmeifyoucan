@@ -219,8 +219,12 @@ def main():
             except Exception as e:
                 print(f"  Error analyzing article: {str(e)}")
 
+    all_articles = priority_articles + relevant_articles
+    with open("data/articles.json", "w") as f:
+        json.dump(all_articles, f, indent=2)
+
     print("\nGenerating HTML digest...")
-    output_path = generate_html_digest(priority_articles + relevant_articles)
+    output_path = generate_html_digest(all_articles)
     save_last_run_time()
     print(f"\nDigest written to {output_path}")
 
