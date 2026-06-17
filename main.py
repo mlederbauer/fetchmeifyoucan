@@ -79,7 +79,7 @@ def main():
             "categories": [t for t in meta.get("tags", "").split("|") if t],
             "summary": meta.get("summary", ""),
             "detailed_analysis": "",
-            "_priority": meta.get("priority", ""),
+            "_priority": "starred",
         })
     articles = [a for a in articles if a["link"] not in priorities]
     if priority_articles:

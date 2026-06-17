@@ -18,8 +18,6 @@ var PRIORITIES_KEY = 'fmiyc-priorities';
 var PAT_KEY = 'fmiyc-gh-pat';
 var REPO = 'mlederbauer/fetchmeifyoucan';
 var BRANCH = 'main';
-var PRIO_CYCLE = [null, 'read', 'skim', 'backlog'];
-var PRIO_LABEL = { read: 'Read', skim: 'Skim', backlog: 'Backlog' };
 
 function getDismissed() {
   try { return new Set(JSON.parse(localStorage.getItem(DISMISSED_KEY) || '[]')); }
@@ -29,11 +27,11 @@ function saveDismissed(set) {
   localStorage.setItem(DISMISSED_KEY, JSON.stringify(Array.from(set)));
 }
 function getPriorities() {
-  try { return JSON.parse(localStorage.getItem(PRIORITIES_KEY) || '{}'); }
-  catch(e) { return {}; }
+  try { return new Set(JSON.parse(localStorage.getItem(PRIORITIES_KEY) || '[]')); }
+  catch(e) { return new Set(); }
 }
-function savePriorities(obj) {
-  localStorage.setItem(PRIORITIES_KEY, JSON.stringify(obj));
+function savePriorities(set) {
+  localStorage.setItem(PRIORITIES_KEY, JSON.stringify(Array.from(set)));
 }
 function getPAT() { return localStorage.getItem(PAT_KEY) || ''; }
 
@@ -41,39 +39,48 @@ var showingDismissed = false;
 var activeTags = new Set();
 var activeVenues = new Set();
 
-function renderPrioBtn(btn, p) {
-  btn.textContent = p ? PRIO_LABEL[p] : 'o';
-  btn.dataset.p = p || '';
+function renderStarBtn(btn, starred) {
+  btn.textContent = starred ? '★' : '☆';
+  btn.dataset.starred = starred ? '1' : '';
+  btn.title = starred ? 'Prioritized (click to remove)' : 'Prioritize';
 }
 
-function applyCardBorder(card, p) {
-  if (card) card.dataset.priority = p || '';
-}
-
-function initPrioButtons() {
+function initStarButtons() {
   var priorities = getPriorities();
   document.querySelectorAll('.prio-btn').forEach(function(btn) {
     var url = btn.dataset.url;
-    renderPrioBtn(btn, priorities[url] || null);
+    var starred = priorities.has(url);
+    renderStarBtn(btn, starred);
     btn.addEventListener('click', function(e) {
       e.preventDefault();
       var prios = getPriorities();
-      var cur = prios[url] || null;
-      var idx = PRIO_CYCLE.indexOf(cur);
-      var next = PRIO_CYCLE[(idx + 1) % PRIO_CYCLE.length];
-      if (next) prios[url] = next; else delete prios[url];
+      var isStarred = prios.has(url);
+      if (isStarred) prios.delete(url); else prios.add(url);
       savePriorities(prios);
-      renderPrioBtn(btn, next);
-      applyCardBorder(btn.closest('.card'), next);
+      renderStarBtn(btn, !isStarred);
+      var card = btn.closest('.card');
+      if (card) card.dataset.priority = isStarred ? '' : 'starred';
+      reorderCards();
     });
   });
+  // apply on load
   document.querySelectorAll('.card').forEach(function(card) {
     var url = card.dataset.url;
-    var p = getPriorities()[url] || card.dataset.priority || null;
-    applyCardBorder(card, p);
-    var btn = card.querySelector('.prio-btn');
-    if (btn && p) renderPrioBtn(btn, p);
+    if (priorities.has(url)) {
+      card.dataset.priority = 'starred';
+      var btn = card.querySelector('.prio-btn');
+      if (btn) renderStarBtn(btn, true);
+    }
   });
+  reorderCards();
+}
+
+function reorderCards() {
+  var digest = document.getElementById('digest');
+  var cards = Array.from(digest.querySelectorAll('.card'));
+  var starred = cards.filter(function(c) { return c.dataset.priority === 'starred'; });
+  var rest = cards.filter(function(c) { return c.dataset.priority !== 'starred'; });
+  starred.concat(rest).forEach(function(c) { digest.appendChild(c); });
 }
 
 function buildFilters() {
@@ -182,29 +189,26 @@ function syncToGitHub(pat) {
   var ghHeaders = { Authorization: 'token ' + pat, Accept: 'application/vnd.github.v3+json' };
 
   var p1 = fetch('https://api.github.com/repos/' + REPO + '/contents/dismissed.json?ref=' + BRANCH, { headers: ghHeaders })
-    .then(function(r) { return r.ok ? r.json() : null; })
-    .catch(function() { return null; })
+    .then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; })
     .then(function(j) { return j ? JSON.parse(atob(j.content.replace(/\n/g, ''))) : []; });
 
   var p2 = fetch('https://api.github.com/repos/' + REPO + '/contents/priorities.json?ref=' + BRANCH, { headers: ghHeaders })
-    .then(function(r) { return r.ok ? r.json() : null; })
-    .catch(function() { return null; })
+    .then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; })
     .then(function(j) { return j ? JSON.parse(atob(j.content.replace(/\n/g, ''))) : {}; });
 
   return Promise.all([p1, p2]).then(function(results) {
     var existingDismissed = results[0];
-    var existingPrio = results[1];
+    var existingPrioObj = results[1];
 
     var mergedDismissed = Array.from(new Set(existingDismissed.concat(Array.from(dismissed))));
 
+    // Build prioData: {url: {title, source, tags, summary}} for starred cards
     var prioData = {};
     document.querySelectorAll('.card').forEach(function(card) {
       var url = card.dataset.url;
-      var p = priorities[url];
-      if (!p) return;
+      if (!priorities.has(url)) return;
       var tpl = card.querySelector('template');
       prioData[url] = {
-        priority: p,
         title: (card.querySelector('.title a') || {}).textContent || '',
         source: card.dataset.source || '',
         tags: card.dataset.tags || '',
@@ -212,8 +216,11 @@ function syncToGitHub(pat) {
       };
     });
 
-    var mergedPrio = Object.assign({}, existingPrio);
+    // Merge with existing, remove dismissed
+    var mergedPrio = Object.assign({}, existingPrioObj);
     Object.keys(prioData).forEach(function(url) { mergedPrio[url] = prioData[url]; });
+    // Remove un-starred from repo (not in local priorities set and not carried forward)
+    // Keep existing repo entries unless explicitly un-starred this session
     mergedDismissed.forEach(function(url) { delete mergedPrio[url]; });
 
     var msg = 'chore: sync dismissed + priorities [skip ci]';
@@ -256,5 +263,5 @@ document.getElementById('pat-cancel').addEventListener('click', function() {
 });
 
 buildFilters();
-initPrioButtons();
+initStarButtons();
 applyState();
