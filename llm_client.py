@@ -7,7 +7,7 @@ from typing import List, Tuple, Optional
 
 import yaml
 from openai import OpenAI
-from pydantic import BaseModel
+from pydantic import BaseModel, field_validator
 from cost_tracker import calculate_cost, APICallCost
 
 
@@ -109,7 +109,7 @@ Respond ONLY with valid JSON in this exact format:
 {{
   "contribution_type": "describe whether this is primarily theoretical, conceptual, or empirical, and explain",
   "problem_or_purpose": "what problem does this article address or what is its purpose",
-  "key_findings": "main findings or results from the article",
+  "key_findings": "main findings or results from the article as a single string, not a list",
   "methods_and_evaluations": "research methods used and how they were evaluated",
   "data_and_datasets": "datasets or data sources used, including size and characteristics if available",
   "broader_implications": "translational impact, practical applications, or broader implications of this work",
@@ -176,6 +176,13 @@ class LiteratureReviewMatrix(BaseModel):
     data_and_datasets: str = "Not available"
     broader_implications: str = "Not available"
     limitations: str = "Not available"
+
+    @field_validator("key_findings", "methods_and_evaluations", "data_and_datasets", "broader_implications", "limitations", mode="before")
+    @classmethod
+    def coerce_list_to_str(cls, v):
+        if isinstance(v, list):
+            return "\n".join(f"- {item}" for item in v)
+        return v
 
 def filter_article(
     client: OpenAI,
@@ -307,9 +314,13 @@ def analyze_article_detailed(
         )
 
         raw_content = response.choices[0].message.content
-        data = json.loads(raw_content)
+        # Take only first JSON object if LLM returns extra data
+        try:
+            data = json.loads(raw_content)
+        except json.JSONDecodeError:
+            decoder = json.JSONDecoder()
+            data, _ = decoder.raw_decode(raw_content.strip())
 
-        # Validate response with Pydantic
         result = LiteratureReviewMatrix(**data)
 
         # Calculate cost from token usage
