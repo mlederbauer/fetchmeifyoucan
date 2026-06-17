@@ -120,7 +120,7 @@ def generate_html_digest(articles: list, output_path: str = "docs/index.html") -
 <div id="pat-modal">
   <div id="pat-box">
     <h2>GitHub Personal Access Token</h2>
-    <p>Needed once to commit dismissed.json and priorities.json. Generate at github.com/settings/tokens with repo scope. Stored only in your browser.</p>
+    <p>Needed once to commit data/dismissed.json and data/priorities.json. Generate at github.com/settings/tokens with repo scope. Stored only in your browser.</p>
     <input id="pat-input" type="password" placeholder="ghp_...">
     <button id="pat-save">Save &amp; continue</button>
     <button id="pat-cancel" style="margin-left:0.5rem">Cancel</button>

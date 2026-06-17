@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from typing import Optional
 
 
-TIMESTAMP_FILE = "last_run.json"
+TIMESTAMP_FILE = "data/last_run.json"
 
 
 def get_last_run_time() -> Optional[datetime]:

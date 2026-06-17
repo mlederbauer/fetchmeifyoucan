@@ -188,11 +188,11 @@ function syncToGitHub(pat) {
   var priorities = getPriorities();
   var ghHeaders = { Authorization: 'token ' + pat, Accept: 'application/vnd.github.v3+json' };
 
-  var p1 = fetch('https://api.github.com/repos/' + REPO + '/contents/dismissed.json?ref=' + BRANCH, { headers: ghHeaders })
+  var p1 = fetch('https://api.github.com/repos/' + REPO + '/contents/data/dismissed.json?ref=' + BRANCH, { headers: ghHeaders })
     .then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; })
     .then(function(j) { return j ? JSON.parse(atob(j.content.replace(/\n/g, ''))) : []; });
 
-  var p2 = fetch('https://api.github.com/repos/' + REPO + '/contents/priorities.json?ref=' + BRANCH, { headers: ghHeaders })
+  var p2 = fetch('https://api.github.com/repos/' + REPO + '/contents/data/priorities.json?ref=' + BRANCH, { headers: ghHeaders })
     .then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; })
     .then(function(j) { return j ? JSON.parse(atob(j.content.replace(/\n/g, ''))) : {}; });
 
@@ -224,8 +224,8 @@ function syncToGitHub(pat) {
     mergedDismissed.forEach(function(url) { delete mergedPrio[url]; });
 
     var msg = 'chore: sync dismissed + priorities [skip ci]';
-    return ghPut(pat, 'dismissed.json', JSON.stringify(mergedDismissed, null, 2) + '\n', msg)
-      .then(function() { return ghPut(pat, 'priorities.json', JSON.stringify(mergedPrio, null, 2) + '\n', msg); })
+    return ghPut(pat, 'data/dismissed.json', JSON.stringify(mergedDismissed, null, 2) + '\n', msg)
+      .then(function() { return ghPut(pat, 'data/priorities.json', JSON.stringify(mergedPrio, null, 2) + '\n', msg); })
       .then(function() {
         saveDismissed(new Set());
         showingDismissed = false;

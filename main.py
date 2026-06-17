@@ -17,8 +17,8 @@ from timestamp_tracker import get_last_run_time, save_last_run_time
 from web_content_fetcher import fetch_article_content
 from cost_tracker import CostSummary
 
-DISMISSED_PATH = "dismissed.json"
-PRIORITIES_PATH = "priorities.json"
+DISMISSED_PATH = "data/dismissed.json"
+PRIORITIES_PATH = "data/priorities.json"
 
 
 def load_dismissed() -> set:
@@ -79,12 +79,18 @@ def main():
         before = len(articles)
         articles = [a for a in articles if a["link"] not in dismissed]
         print(f"Skipped {before - len(articles)} dismissed articles")
+        # Remove dismissed from priorities so they don't persist across runs
+        removed = [url for url in dismissed if url in priorities]
+        if removed:
+            for url in removed:
+                del priorities[url]
+            with open(PRIORITIES_PATH, "w") as f:
+                json.dump(priorities, f, indent=2)
+            print(f"Removed {len(removed)} dismissed articles from priorities")
 
     # Re-inject prioritized articles at top (pinned across runs)
     priority_articles = []
     for url, meta in priorities.items():
-        if url in dismissed:
-            continue
         priority_articles.append({
             "link": url,
             "title": meta.get("title", url),
