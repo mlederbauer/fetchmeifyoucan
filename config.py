@@ -20,7 +20,8 @@ def _load_feeds_config():
         with open(config_path, 'r') as f:
             feeds_config = yaml.safe_load(f)
             rss_feeds = feeds_config.get('rss_feeds', [])
-            
+            biorxiv_enabled = feeds_config.get('biorxiv', True)
+
             # Build a mapping from feed name to feed config for easy lookup
             feed_configs = {}
             for feed in rss_feeds:
@@ -28,8 +29,8 @@ def _load_feeds_config():
                 if 'filter' not in feed:
                     feed['filter'] = True
                 feed_configs[feed['name']] = feed
-            
-            return rss_feeds, feed_configs
+
+            return rss_feeds, feed_configs, biorxiv_enabled
     except (FileNotFoundError, yaml.YAMLError, PermissionError) as e:
         print(f"Warning: Error loading feeds.yaml: {e}")
         # Fallback to default feed
@@ -38,9 +39,9 @@ def _load_feeds_config():
             'name': 'default',
             'filter': True
         }
-        return [default_feed], {'default': default_feed}
+        return [default_feed], {'default': default_feed}, True
 
-RSS_FEEDS, FEED_CONFIGS = _load_feeds_config()
+RSS_FEEDS, FEED_CONFIGS, BIORXIV_ENABLED = _load_feeds_config()
 
 # Load category definitions from YAML configuration file
 def _load_categories():

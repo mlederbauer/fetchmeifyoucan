@@ -146,5 +146,4 @@ def fetch_rss_feeds(feed_configs: List[Dict], since_date: Optional[datetime] = N
             print(f"Error fetching feed {feed_url}: {str(e)}")
             continue
     
-    print(f"Total articles fetched: {len(articles)}")
     return articles

@@ -51,9 +51,12 @@ def main():
     print("\nFetching RSS feeds...")
     articles = fetch_rss_feeds(config.RSS_FEEDS, since_date=last_run)
 
-    print("Fetching bioRxiv papers...")
-    biorxiv_articles = fetch_biorxiv_papers(since_date=last_run)
-    articles.extend(biorxiv_articles)
+    biorxiv_articles = []
+    if config.BIORXIV_ENABLED:
+        print("Fetching bioRxiv papers...")
+        biorxiv_articles = fetch_biorxiv_papers(since_date=last_run)
+        articles.extend(biorxiv_articles)
+    print(f"Total articles fetched: {len(articles)} (RSS: {len(articles) - len(biorxiv_articles)}, bioRxiv: {len(biorxiv_articles)})")
 
     dismissed = load_dismissed()
     priorities = load_priorities()
