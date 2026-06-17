@@ -1,7 +1,14 @@
 """Generate a static HTML digest page with localStorage-based archiving."""
 
 import html as _html
+import re
 from datetime import datetime
+
+
+def _strip_html(text: str) -> str:
+    # Drop leading <p> blocks that are just publisher metadata (contain doi/Published online)
+    text = re.sub(r"<p>[^<]*(?:doi|Published online)[^<]*(?:<[^>]+>[^<]*</[^>]+>)*[^<]*</p>", "", text)
+    return re.sub(r"<[^>]+>", "", text).strip()
 
 
 def generate_html_digest(articles: list, output_path: str = "docs/index.html") -> str:
@@ -14,8 +21,10 @@ def generate_html_digest(articles: list, output_path: str = "docs/index.html") -
         authors = article.get("author", "") or ""
         source = article.get("source", "")
         categories = article.get("categories", []) or []
-        abstract = article.get("summary", "")
+        abstract = _strip_html(article.get("summary", ""))
         detailed_analysis = article.get("detailed_analysis", "")
+        # Strip "Literature Review Analysis" heading if present
+        detailed_analysis = re.sub(r"^Literature Review Analysis\s*\n+", "", detailed_analysis)
         summary = detailed_analysis if detailed_analysis else abstract
 
         tags_html = "".join(f'<span class="tag">{c}</span>' for c in categories)
