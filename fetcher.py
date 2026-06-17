@@ -1,9 +1,59 @@
 """RSS feed fetcher using feedparser."""
 
+import html
+import re
 import feedparser
 from typing import List, Dict, Optional
 from datetime import datetime, timezone
 import time
+
+
+def _clean_html_abstract(raw_text: str) -> str:
+    """Strip HTML tags and journal metadata boilerplate from RSS abstracts.
+
+    RSC and ACS feeds return HTML-formatted summaries with license text,
+    journal names, DOIs, and TOC images instead of actual abstract text.
+    """
+    if not raw_text:
+        return ""
+
+    text = html.unescape(raw_text)
+    text = re.sub(r'<(script|style)[^>]*>.*?</\1>', '', text, flags=re.DOTALL | re.IGNORECASE)
+    text = re.sub(r'<img[^>]*>', '', text, flags=re.IGNORECASE)
+    text = re.sub(r'<a[^>]*>(.*?)</a>', r'\1', text, flags=re.DOTALL | re.IGNORECASE)
+    text = re.sub(r'<br\s*/?>', '\n', text, flags=re.IGNORECASE)
+    text = re.sub(r'</(?:div|p)>', '\n', text, flags=re.IGNORECASE)
+    text = re.sub(r'<[^>]+>', '', text)
+    text = re.sub(r'\n\s*\n', '\n', text)
+    text = re.sub(r'[ \t]+', ' ', text)
+    text = '\n'.join(line.strip() for line in text.split('\n')).strip()
+
+    skip_patterns = [
+        r'^Digital Discovery,?\s*\d{4}',
+        r'^Chemical Science,?\s*\d{4}',
+        r'^DOI:\s*10\.',
+        r'^Open Access$',
+        r'Creative Commons',
+        r'^This article is licensed',
+        r'^The content of this RSS Feed',
+        r'^To cite this article',
+        r'^Advance Article$',
+        r'^Tutorial Review$',
+        r'^Journal of Chemical Information',
+        r'^Journal of Chemical Theory',
+        r'^Journal of the American Chemical Society$',
+        r'^ACS Central Science$',
+        r'^ACS Catalysis$',
+        r'^Journal of Medicinal Chemistry$',
+        r'^The Journal of Organic Chemistry$',
+        r'^Organic Letters$',
+        r'^J\.\s*(Am\.|Med\.|Org\.)\s*Chem\.',
+    ]
+    lines = [
+        line for line in text.split('\n')
+        if line and not any(re.search(p, line, re.IGNORECASE) for p in skip_patterns)
+    ]
+    return '\n'.join(lines).strip()
 
 
 def _extract_authors(entry) -> str:
@@ -131,9 +181,10 @@ def fetch_rss_feeds(feed_configs: List[Dict], since_date: Optional[datetime] = N
                 # Extract author information from various possible fields
                 author = _extract_authors(entry)
                 
+                raw_abstract = entry.get("summary", entry.get("description", ""))
                 article = {
                     "title": entry.get("title", "No title"),
-                    "abstract": entry.get("summary", entry.get("description", "No description available")),
+                    "abstract": _clean_html_abstract(raw_abstract) or "No description available",
                     "link": entry.get("link", ""),
                     "source": feed_name,  # Use the user-defined feed name
                     "feed_config": feed_config,  # Include full feed config for later use

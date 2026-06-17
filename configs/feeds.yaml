@@ -103,6 +103,55 @@ rss_feeds:
   - url: "https://rss.arxiv.org/rss/stat.AP"
     name: "arxiv-stat-AP"
     filter: true
+  - url: "https://rss.arxiv.org/rss/cs.CV"
+    name: "arxiv-cs-CV"
+    filter: true
+  - url: "https://rss.arxiv.org/rss/q-bio.BM"
+    name: "arxiv-q-bio-BM"
+    filter: true
+  - url: "https://rss.arxiv.org/rss/physics.chem-ph"
+    name: "arxiv-physics-chem-ph"
+    filter: true
+  - url: "https://rss.arxiv.org/rss/cond-mat.mtrl-sci"
+    name: "arxiv-cond-mat-mtrl-sci"
+    filter: true
+  - url: "https://rss.arxiv.org/rss/q-bio.QM"
+    name: "arxiv-q-bio-QM"
+    filter: true
+  # Springer Nature
+  - url: "https://www.nature.com/ncomms.rss"
+    name: "Nature Communications"
+    filter: true
+  - url: "https://www.nature.com/natmachintell.rss"
+    name: "Nature Machine Intelligence"
+    filter: false
+  - url: "https://www.nature.com/nchembio.rss"
+    name: "Nature Chemical Biology"
+    filter: true
+  - url: "https://www.nature.com/nbt.rss"
+    name: "Nature Biotechnology"
+    filter: true
+  - url: "https://www.nature.com/npjcompumats.rss"
+    name: "npj Computational Materials"
+    filter: true
+  # Wiley
+  - url: "https://onlinelibrary.wiley.com/action/showFeed?jc=15213773&type=etoc&feed=rss"
+    name: "Angew. Chem."
+    filter: true
+  # Cell Press
+  - url: "https://www.cell.com/chem/current.rss"
+    name: "Chem (Cell Press)"
+    filter: false
+  - url: "https://www.cell.com/cell-chemical-biology/current.rss"
+    name: "Cell Chemical Biology"
+    filter: true
+  - url: "https://www.cell.com/patterns/current.rss"
+    name: "Patterns"
+    filter: true
+  # AAAS
+  - url: "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv"
+    name: "Science Advances"
+    filter: true
 
 crossref_feeds:
   - issn: "0002-7863"
