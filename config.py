@@ -30,7 +30,13 @@ def _load_feeds_config():
                     feed['filter'] = True
                 feed_configs[feed['name']] = feed
 
-            return rss_feeds, feed_configs, biorxiv_enabled
+            crossref_feeds = feeds_config.get('crossref_feeds', [])
+            for feed in crossref_feeds:
+                if 'filter' not in feed:
+                    feed['filter'] = True
+                feed_configs[feed['name']] = feed
+
+            return rss_feeds, feed_configs, biorxiv_enabled, crossref_feeds
     except (FileNotFoundError, yaml.YAMLError, PermissionError) as e:
         print(f"Warning: Error loading feeds.yaml: {e}")
         # Fallback to default feed
@@ -39,9 +45,9 @@ def _load_feeds_config():
             'name': 'default',
             'filter': True
         }
-        return [default_feed], {'default': default_feed}, True
+        return [default_feed], {'default': default_feed}, True, []
 
-RSS_FEEDS, FEED_CONFIGS, BIORXIV_ENABLED = _load_feeds_config()
+RSS_FEEDS, FEED_CONFIGS, BIORXIV_ENABLED, CROSSREF_FEEDS = _load_feeds_config()
 
 # Load category definitions from YAML configuration file
 def _load_categories():

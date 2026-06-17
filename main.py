@@ -4,6 +4,7 @@ import json
 import os
 import config
 from fetcher import fetch_rss_feeds
+from crossref_fetcher import fetch_crossref_journals
 from biorxiv_fetcher import fetch_biorxiv_papers
 from llm_client import (
     create_llm_client,
@@ -50,6 +51,11 @@ def main():
 
     print("\nFetching RSS feeds...")
     articles = fetch_rss_feeds(config.RSS_FEEDS, since_date=last_run)
+
+    if config.CROSSREF_FEEDS:
+        print("Fetching CrossRef journals...")
+        crossref_articles = fetch_crossref_journals(config.CROSSREF_FEEDS, since_date=last_run)
+        articles.extend(crossref_articles)
 
     biorxiv_articles = []
     if config.BIORXIV_ENABLED:

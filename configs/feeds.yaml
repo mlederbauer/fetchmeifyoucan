@@ -25,6 +25,12 @@ rss_feeds:
   - url: "https://www.nature.com/nmeth.rss"
     name: "Nature Methods"
     filter: true
+  - url: "http://feeds.rsc.org/rss/ja"
+    name: "RSC - J. Anal. At. Spectrom."
+    filter: true
+  - url: "http://feeds.rsc.org/rss/fd"
+    name: "RSC Faraday Discussions"
+    filter: true
   - url: "http://feeds.rsc.org/rss/cy"
     name: "RSC Catalysis Science & Technology"
     filter: true
@@ -52,36 +58,18 @@ rss_feeds:
   - url: "http://feeds.rsc.org/rss/dd"
     name: "RSC Digital Discovery"
     filter: false
-  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=acscii"
-    name: "ACS Central Science"
-    filter: false
   - url: "https://www.science.org/blogs/pipeline/feed"
     name: "In the Pipeline"
     filter: false
   - url: "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science"
     name: "Science Magazine"
     filter: false
-  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=cbehb5"
-    name: "ACS Chem & Bioengineering"
-    filter: false
   - url: "https://feeds.feedburner.com/acs/8euy3j7qexv"
     name: "C&EN News"
-    filter: false
-  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay"
-    name: "ACS Chemical Reviews"
     filter: false
   - url: "https://www.nature.com/commschem.rss"
     name: "Communications Chemistry"
     filter: true
-  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jaaucr"
-    name: "ACS Au Chemistry"
-    filter: true
-  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jcisd8"
-    name: "ACS Journal of Chemical Information and Modeling"
-    filter: false
-  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jamsef"
-    name: "ACS Journal of American Society for Mass Spectrometry"
-    filter: false
   - url: "https://www.nature.com/natchemeng.rss"
     name: "Nature Chemical Engineering"
     filter: false
@@ -94,16 +82,9 @@ rss_feeds:
   - url: "http://feeds.rsc.org/rss/cc"
     name: "RSC Chemical Communications"
     filter: true
-  - url: "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat"
-    name: "ACS Journal of the American Chemical Society"
-    filter: true
-  # - url: "http://feeds.rsc.org/rss/qo"
-  #   name: "RSC Org. Chem. Front."
-  #   filter: false
   - url: "https://www.nature.com/subjects/analytical-chemistry.rss"
     name: "Nature Analytical Chemistry"
     filter: false
-
   - url: "https://rss.arxiv.org/rss/cs.LG"
     name: "arxiv-cs-LG"
     filter: true
@@ -119,3 +100,60 @@ rss_feeds:
   - url: "https://rss.arxiv.org/rss/stat.AP"
     name: "arxiv-stat-AP"
     filter: true
+
+crossref_feeds:
+  - issn: "0002-7863"
+    name: "ACS Journal of the American Chemical Society"
+    filter: true
+  - issn: "0003-2700"
+    name: "ACS Analytical Chemistry"
+    filter: true
+  - issn: "0163-3864"
+    name: "ACS Journal of Natural Products"
+    filter: true
+  - issn: "2155-5435"
+    name: "ACS Catalysis"
+    filter: true
+  - issn: "0001-4842"
+    name: "ACS Accounts of Chemical Research"
+    filter: true
+  - issn: "2643-6728"
+    name: "ACS Accounts of Materials Research"
+    filter: true
+  - issn: "0888-5885"
+    name: "ACS Industrial & Engineering Chemistry Research"
+    filter: true
+  - issn: "0020-1669"
+    name: "ACS Inorganic Chemistry"
+    filter: true
+  - issn: "0021-9584"
+    name: "ACS Journal of Chemical Education"
+    filter: true
+  - issn: "1549-9618"
+    name: "ACS Journal of Chemical Theory and Computation"
+    filter: true
+  - issn: "1083-6160"
+    name: "ACS Organic Process Research & Development"
+    filter: true
+  - issn: "0276-7333"
+    name: "ACS Organometallics"
+    filter: true
+  - issn: "0021-9568"
+    name: "ACS Journal of Chemical & Engineering Data"
+    filter: true
+  - issn: "2374-7943"
+    name: "ACS Central Science"
+    filter: false
+  - issn: "0009-2665"
+    name: "ACS Chemical Reviews"
+    filter: false
+  - issn: "2691-3704"
+    name: "ACS Au Chemistry"
+    filter: true
+  - issn: "1549-9596"
+    name: "ACS Journal of Chemical Information and Modeling"
+    filter: false
+  - issn: "1044-0305"
+    name: "ACS Journal of American Society for Mass Spectrometry"
+    filter: false
+
