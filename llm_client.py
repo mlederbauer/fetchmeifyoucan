@@ -294,6 +294,7 @@ def analyze_article_detailed(
 
     system_prompt = _build_detailed_analysis_prompt(interests_str)
 
+    raw_content = None
     try:
         response = client.chat.completions.create(
             model=model,
@@ -305,8 +306,8 @@ def analyze_article_detailed(
             response_format={"type": "json_object"}
         )
 
-        content = response.choices[0].message.content
-        data = json.loads(content)
+        raw_content = response.choices[0].message.content
+        data = json.loads(raw_content)
 
         # Validate response with Pydantic
         result = LiteratureReviewMatrix(**data)
@@ -323,7 +324,9 @@ def analyze_article_detailed(
         return result, cost
 
     except Exception as e:
-        print(f"Error analyzing article: {str(e)}")
+        print(f"Error analyzing article: {type(e).__name__}: {str(e)}")
+        if raw_content:
+            print(f"Raw response: {raw_content[:500]}")
         # Return default analysis on error
         return LiteratureReviewMatrix(
             contribution_type="Unknown",

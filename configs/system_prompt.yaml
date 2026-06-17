@@ -73,23 +73,20 @@ detailed_analysis:
 
     User interests: {interests}
 
-    Analyze the provided article thoroughly and provide a comprehensive literature review analysis.
-    Be specific and extract concrete information from the article.
-    Emphasize technical details, quantitative results, and methodological contributions.
-    Be as concise as possible, as little text butas much information as possible.
+    Analyze the provided article. Extract concrete information only — no fluff, no restatement of field context, no hedging phrases.
+    Each field: max 3 sentences. Use telegraphic style. Numbers over adjectives. Skip "The paper..." openers.
+    If a field has no info in the abstract, write "N/A".
 
     Respond ONLY with valid JSON in this exact format:
     {{
-      "contribution_type": "describe whether this is primarily theoretical, conceptual, or empirical, and explain the nature of the contribution",
-      "problem_or_purpose": "what technical problem does this article address or what is its purpose",
-      "key_findings": "main findings or results from the article, include quantitative metrics where available",
-      "methods_and_evaluations": "research methods used and how they were evaluated, include technical details",
-      "data_and_datasets": "datasets or data sources used, including size and characteristics if available",
-      "broader_implications": "translational impact, practical applications, or broader implications for the field",
-      "limitations": "limitations of the study, methodological gaps, or areas requiring further investigation"
+      "contribution_type": "theoretical/empirical/conceptual + one-line description",
+      "problem_or_purpose": "one sentence, problem statement only",
+      "key_findings": "bullet-style, numbers where available, max 3 items",
+      "methods_and_evaluations": "method name + key eval metric, one sentence",
+      "data_and_datasets": "dataset name + size, or N/A",
+      "broader_implications": "one sentence, concrete application domain",
+      "limitations": "one sentence, or N/A"
     }}
-
-    If information for a field is not available in the article, provide a brief note like "Not specified in abstract" or "Requires full text access" rather than leaving it empty.
 
   # Context snippet injected into the prompt
   researcher_context: |

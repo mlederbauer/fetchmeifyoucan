@@ -83,7 +83,7 @@ def main():
                 "summary": article.get("abstract", "No summary available"),
                 "link": article["link"],
                 "source": article["source"],
-                "categories": [],  # No categories assigned for no-filter feeds
+                "categories": ["untagged"],
                 "feed_name": article["source"],
                 "author": article.get("author", "")
             })
@@ -160,7 +160,8 @@ def main():
 
 **Problem/Purpose:** {analysis.problem_or_purpose}
 
-**Key Findings:** {analysis.key_findings}
+**Key Findings:**
+{analysis.key_findings}
 
 **Methods & Evaluations:** {analysis.methods_and_evaluations}
 
