@@ -133,17 +133,19 @@ const activeVenues = new Set();
 
 // Build filter buttons from card data
 (function buildFilters() {{
-  const tags = new Set(), venues = new Set();
+  const tagCounts = {{}}, venueCounts = {{}};
   document.querySelectorAll('.card').forEach(c => {{
-    (c.dataset.tags || '').split('|').filter(Boolean).forEach(t => tags.add(t));
-    if (c.dataset.source) venues.add(c.dataset.source);
+    (c.dataset.tags || '').split('|').filter(Boolean).forEach(t => {{
+      tagCounts[t] = (tagCounts[t] || 0) + 1;
+    }});
+    if (c.dataset.source) venueCounts[c.dataset.source] = (venueCounts[c.dataset.source] || 0) + 1;
   }});
 
   const tagRow = document.getElementById('tag-filters');
-  tags.forEach(t => {{
+  Object.entries(tagCounts).forEach(([t, n]) => {{
     const btn = document.createElement('button');
     btn.className = 'filter-btn';
-    btn.textContent = t;
+    btn.textContent = `${{t}} (${{n}})`;
     btn.addEventListener('click', () => {{
       if (activeTags.has(t)) activeTags.delete(t); else activeTags.add(t);
       btn.classList.toggle('active', activeTags.has(t));
@@ -153,10 +155,10 @@ const activeVenues = new Set();
   }});
 
   const venueRow = document.getElementById('venue-filters');
-  venues.forEach(v => {{
+  Object.entries(venueCounts).forEach(([v, n]) => {{
     const btn = document.createElement('button');
     btn.className = 'filter-btn';
-    btn.textContent = v;
+    btn.textContent = `${{v}} (${{n}})`;
     btn.addEventListener('click', () => {{
       if (activeVenues.has(v)) activeVenues.delete(v); else activeVenues.add(v);
       btn.classList.toggle('active', activeVenues.has(v));
