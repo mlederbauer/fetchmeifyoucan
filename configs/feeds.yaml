@@ -7,9 +7,9 @@
 #   - name: A user-defined identifier for the feed
 #   - filter: Set to false to bypass LLM filtering (saves all articles), true or omit to enable filtering
 rss_feeds:
-  - url: "http://feeds.rsc.org/rss/mo"
-    name: "RSC - Mol. Omics"
-    filter: true
+  # - url: "http://feeds.rsc.org/rss/mo"
+  #   name: "RSC - Mol. Omics"
+  #   filter: true
   - url: "http://feeds.rsc.org/rss/re"
     name: "RSC - React. Chem. Eng."
     filter: true
@@ -216,9 +216,9 @@ rss_feeds:
   # - url: "https://www.nature.com/nature.rss"
   #   name: "Nature"
   #   filter: true
-  # - url: "https://www.nature.com/nchem.rss"
-  #   name: "Nature Chemistry"
-  #   filter: false
+  - url: "https://www.nature.com/nchem.rss"
+    name: "Nature Chemistry"
+    filter: false
   # - url: "https://www.nature.com/natcomputsci.rss"
   #   name: "Nature Computational Science"
   #   filter: false
