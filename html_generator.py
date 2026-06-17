@@ -1,5 +1,6 @@
 """Generate a static HTML digest page with localStorage-based archiving."""
 
+import html as _html
 from datetime import datetime
 
 
@@ -17,9 +18,11 @@ def generate_html_digest(articles: list, output_path: str = "docs/index.html") -
 
         tags_html = "".join(f'<span class="tag">{c}</span>' for c in categories)
         meta = f"{authors} &middot; {source}" if authors else source
+        data_tags = "|".join(categories)
+        summary_escaped = _html.escape(summary)
 
         cards += f"""
-    <div class="card" data-url="{url}" id="card-{abs(hash(url))}">
+    <div class="card" data-url="{url}" id="card-{abs(hash(url))}" data-tags="{data_tags}" data-source="{source}">
       <label class="card-check">
         <input type="checkbox" class="archive-cb" data-url="{url}">
         <span class="title"><a href="{url}" target="_blank">{title}</a></span>
@@ -27,7 +30,8 @@ def generate_html_digest(articles: list, output_path: str = "docs/index.html") -
       <div class="meta">{meta} {tags_html}</div>
       <details>
         <summary>Summary</summary>
-        <div class="summary">{summary}</div>
+        <div class="summary" data-md></div>
+        <template>{summary_escaped}</template>
       </details>
     </div>"""
 
@@ -37,6 +41,7 @@ def generate_html_digest(articles: list, output_path: str = "docs/index.html") -
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>fetchmeifyoucan &mdash; {date_str}</title>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 <style>
   body {{ font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 0 1rem; color: #222; }}
   h1 {{ font-size: 1.4rem; margin-bottom: 0.2rem; }}
@@ -53,11 +58,18 @@ def generate_html_digest(articles: list, output_path: str = "docs/index.html") -
   .tag {{ background: #eef; color: #448; border-radius: 3px; padding: 1px 6px; margin-left: 4px; font-size: 0.78rem; }}
   details {{ margin-left: 1.6rem; margin-top: 0.3rem; }}
   summary {{ cursor: pointer; font-size: 0.85rem; color: #555; }}
-  .summary {{ font-size: 0.88rem; line-height: 1.5; margin-top: 0.5rem; white-space: pre-wrap; }}
-  .toolbar {{ display: flex; gap: 0.8rem; margin-bottom: 1.2rem; }}
+  .summary {{ font-size: 0.88rem; line-height: 1.5; margin-top: 0.5rem; }}
+  .summary h1,.summary h2,.summary h3 {{ font-size: 0.95rem; margin: 0.6rem 0 0.2rem; }}
+  .summary p {{ margin: 0.3rem 0; }}
+  .summary ul,.summary ol {{ margin: 0.3rem 0; padding-left: 1.2rem; }}
+  .toolbar {{ display: flex; gap: 0.8rem; margin-bottom: 0.6rem; flex-wrap: wrap; align-items: center; }}
   button {{ padding: 0.4rem 1rem; border-radius: 4px; border: 1px solid #ccc; cursor: pointer; font-size: 0.9rem; background: #fff; }}
   button:hover {{ background: #f5f5f5; }}
   #btn-show-archived {{ color: #888; }}
+  .filter-row {{ display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 0.8rem; }}
+  .filter-btn {{ padding: 0.25rem 0.7rem; border-radius: 12px; border: 1px solid #ccc; cursor: pointer; font-size: 0.8rem; background: #fff; }}
+  .filter-btn.active {{ background: #eef; border-color: #448; color: #448; font-weight: 600; }}
+  .filter-label {{ font-size: 0.78rem; color: #888; align-self: center; margin-right: 0.2rem; }}
 </style>
 </head>
 <body>
@@ -67,10 +79,22 @@ def generate_html_digest(articles: list, output_path: str = "docs/index.html") -
   <button id="btn-archive">Archive selected</button>
   <button id="btn-show-archived">Show archived</button>
 </div>
+<div class="filter-row" id="tag-filters">
+  <span class="filter-label">Tag:</span>
+</div>
+<div class="filter-row" id="venue-filters">
+  <span class="filter-label">Venue:</span>
+</div>
 <div id="digest">
 {cards}
 </div>
 <script>
+// Render markdown summaries
+document.querySelectorAll('.summary[data-md]').forEach(el => {{
+  const tpl = el.nextElementSibling;
+  if (tpl && tpl.tagName === 'TEMPLATE') el.innerHTML = marked.parse(tpl.innerHTML);
+}});
+
 const STORAGE_KEY = 'fmiyc-archived';
 
 function getArchived() {{
@@ -83,6 +107,43 @@ function saveArchived(set) {{
 }}
 
 let showingArchived = false;
+const activeTags = new Set();
+const activeVenues = new Set();
+
+// Build filter buttons from card data
+(function buildFilters() {{
+  const tags = new Set(), venues = new Set();
+  document.querySelectorAll('.card').forEach(c => {{
+    (c.dataset.tags || '').split('|').filter(Boolean).forEach(t => tags.add(t));
+    if (c.dataset.source) venues.add(c.dataset.source);
+  }});
+
+  const tagRow = document.getElementById('tag-filters');
+  tags.forEach(t => {{
+    const btn = document.createElement('button');
+    btn.className = 'filter-btn';
+    btn.textContent = t;
+    btn.addEventListener('click', () => {{
+      if (activeTags.has(t)) activeTags.delete(t); else activeTags.add(t);
+      btn.classList.toggle('active', activeTags.has(t));
+      applyState();
+    }});
+    tagRow.appendChild(btn);
+  }});
+
+  const venueRow = document.getElementById('venue-filters');
+  venues.forEach(v => {{
+    const btn = document.createElement('button');
+    btn.className = 'filter-btn';
+    btn.textContent = v;
+    btn.addEventListener('click', () => {{
+      if (activeVenues.has(v)) activeVenues.delete(v); else activeVenues.add(v);
+      btn.classList.toggle('active', activeVenues.has(v));
+      applyState();
+    }});
+    venueRow.appendChild(btn);
+  }});
+}})();
 
 function applyState() {{
   const archived = getArchived();
@@ -90,10 +151,15 @@ function applyState() {{
   document.querySelectorAll('.card').forEach(card => {{
     const url = card.dataset.url;
     const isArchived = archived.has(url);
+    const tags = (card.dataset.tags || '').split('|');
+    const tagMatch = activeTags.size === 0 || tags.some(t => activeTags.has(t));
+    const venueMatch = activeVenues.size === 0 || activeVenues.has(card.dataset.source);
+    const hidden = !tagMatch || !venueMatch;
+    card.style.display = hidden ? 'none' : '';
     card.classList.toggle('archived', isArchived);
     if (showingArchived) card.classList.add('show-archived');
     else card.classList.remove('show-archived');
-    if (!isArchived) visible++;
+    if (!isArchived && !hidden) visible++;
   }});
   document.getElementById('visible-count').textContent = visible;
   document.getElementById('btn-show-archived').textContent =

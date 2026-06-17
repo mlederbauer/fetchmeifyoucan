@@ -1,4 +1,462 @@
 <!DOCTYPE html>
-<html><head><meta charset="UTF-8"><title>fetchmeifyoucan</title></head>
-<body><p>Digest not yet generated. Check back after next scheduled run.</p></body>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fetchmeifyoucan &mdash; June 17, 2026</title>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 0 1rem; color: #222; }
+  h1 { font-size: 1.4rem; margin-bottom: 0.2rem; }
+  .subtitle { color: #888; font-size: 0.9rem; margin-bottom: 1.5rem; }
+  .card { border: 1px solid #ddd; border-radius: 6px; padding: 0.8rem 1rem; margin-bottom: 0.8rem; transition: opacity 0.2s; }
+  .card.archived { opacity: 0.3; }
+  .card.archived.show-archived { opacity: 0.6; }
+  .card-check { display: flex; align-items: flex-start; gap: 0.6rem; cursor: pointer; }
+  .card-check input { margin-top: 4px; flex-shrink: 0; }
+  .title { font-weight: 600; font-size: 1rem; }
+  .title a { color: inherit; text-decoration: none; }
+  .title a:hover { text-decoration: underline; }
+  .meta { font-size: 0.82rem; color: #666; margin: 0.3rem 0 0.4rem 1.6rem; }
+  .tag { background: #eef; color: #448; border-radius: 3px; padding: 1px 6px; margin-left: 4px; font-size: 0.78rem; }
+  details { margin-left: 1.6rem; margin-top: 0.3rem; }
+  summary { cursor: pointer; font-size: 0.85rem; color: #555; }
+  .summary { font-size: 0.88rem; line-height: 1.5; margin-top: 0.5rem; }
+  .summary h1,.summary h2,.summary h3 { font-size: 0.95rem; margin: 0.6rem 0 0.2rem; }
+  .summary p { margin: 0.3rem 0; }
+  .summary ul,.summary ol { margin: 0.3rem 0; padding-left: 1.2rem; }
+  .toolbar { display: flex; gap: 0.8rem; margin-bottom: 0.6rem; flex-wrap: wrap; align-items: center; }
+  button { padding: 0.4rem 1rem; border-radius: 4px; border: 1px solid #ccc; cursor: pointer; font-size: 0.9rem; background: #fff; }
+  button:hover { background: #f5f5f5; }
+  #btn-show-archived { color: #888; }
+  .filter-row { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 0.8rem; }
+  .filter-btn { padding: 0.25rem 0.7rem; border-radius: 12px; border: 1px solid #ccc; cursor: pointer; font-size: 0.8rem; background: #fff; }
+  .filter-btn.active { background: #eef; border-color: #448; color: #448; font-weight: 600; }
+  .filter-label { font-size: 0.78rem; color: #888; align-self: center; margin-right: 0.2rem; }
+</style>
+</head>
+<body>
+<h1>fetchmeifyoucan</h1>
+<div class="subtitle">June 17, 2026 &mdash; <span id="visible-count"></span> papers</div>
+<div class="toolbar">
+  <button id="btn-archive">Archive selected</button>
+  <button id="btn-show-archived">Show archived</button>
+</div>
+<div class="filter-row" id="tag-filters">
+  <span class="filter-label">Tag:</span>
+</div>
+<div class="filter-row" id="venue-filters">
+  <span class="filter-label">Venue:</span>
+</div>
+<div id="digest">
+
+    <div class="card" data-url="http://pubs.rsc.org/en/Content/ArticleLanding/2026/RE/D6RE00143B" id="card-5100607497815037030" data-tags="reaction prediction, retrosynthesis|reaction discovery, optimization|physics-informed neural networks" data-source="RSC - React. Chem. Eng.">
+      <label class="card-check">
+        <input type="checkbox" class="archive-cb" data-url="http://pubs.rsc.org/en/Content/ArticleLanding/2026/RE/D6RE00143B">
+        <span class="title"><a href="http://pubs.rsc.org/en/Content/ArticleLanding/2026/RE/D6RE00143B" target="_blank">DFT insights into Suzuki–Miyaura cross-coupling: mechanism, metal effects, and computational challenges</a></span>
+      </label>
+      <div class="meta">Dulal Musib &middot; RSC - React. Chem. Eng. <span class="tag">reaction prediction, retrosynthesis</span><span class="tag">reaction discovery, optimization</span><span class="tag">physics-informed neural networks</span></div>
+      <details>
+        <summary>Summary</summary>
+        <div class="summary" data-md></div>
+        <template>Literature Review Analysis
+
+**Contribution Type:** Theoretical and Review. This article provides a comprehensive review of existing theoretical studies using Density Functional Theory (DFT) to understand the Suzuki-Miyaura cross-coupling reaction. It synthesizes information on mechanisms, metal effects, and computational challenges, and discusses advancements in computational methodologies.
+
+**Problem/Purpose:** To provide a critical review of recent developments and theoretical limitations of DFT calculations in the mechanistic elucidation of palladium and other earth-abundant metal-catalyzed Suzuki-Miyaura reactions, highlighting advancements and future directions for accurate catalyst design.
+
+**Key Findings:** DFT is an essential tool for mechanistic elucidation of Suzuki-Miyaura reactions. Accurate characterization of the energy landscape remains challenging due to functional dependence, poor dispersion force treatment, simplified solvation/basis sets, and difficulties in transition metal energetics. Static DFT often fails to capture dynamic effects, branching, and catalyst deactivation. Advancements in dispersion corrections, explicit/combined solvation, conformational sampling, molecular dynamics, and machine learning-based quantum chemical calculations enhance predictive accuracy.
+
+**Methods &amp; Evaluations:** The review critically discusses various DFT methodologies applied to Suzuki-Miyaura coupling. This includes analysis of improved solvation models (explicit and combined), dispersion corrections, conformational sampling, molecular dynamics simulations, and machine learning-based quantum chemical calculations. The evaluation focuses on how these methods enhance predictive accuracy and address limitations of standard DFT approaches for modeling catalytic processes.
+
+**Data &amp; Datasets:** Not specified in abstract. The article reviews theoretical studies and computational data generated from DFT calculations, rather than presenting new experimental data or specific datasets.
+
+**Broader Implications:** The insights gained from advanced DFT calculations and ML integration can directly guide catalyst design for Suzuki-Miyaura cross-coupling reactions, leading to more efficient and selective catalytic systems. This has significant implications for synthetic chemistry and materials science.
+
+**Limitations:** Standard DFT calculations face challenges in accurately describing the energy landscape of Suzuki-Miyaura reactions due to inherent limitations in functional dependence, dispersion forces, solvation models, basis sets, and transition metal energetics. Static DFT calculations often fail to capture crucial dynamic effects and branching pathways. The review highlights these limitations and the need for advanced computational techniques.</template>
+      </details>
+    </div>
+    <div class="card" data-url="http://pubs.rsc.org/en/Content/ArticleLanding/2026/RE/D6RE00086J" id="card-7908078081177205917" data-tags="reaction prediction, retrosynthesis|reaction discovery, optimization|exciting chemistry" data-source="RSC - React. Chem. Eng.">
+      <label class="card-check">
+        <input type="checkbox" class="archive-cb" data-url="http://pubs.rsc.org/en/Content/ArticleLanding/2026/RE/D6RE00086J">
+        <span class="title"><a href="http://pubs.rsc.org/en/Content/ArticleLanding/2026/RE/D6RE00086J" target="_blank">Unprecedented promotion of NH 3 decomposition over Ru via H 2scavenging: a chemical reaction engineering analysis</a></span>
+      </label>
+      <div class="meta">Yi Qiu, Ivan Conti, Enrico  Berretti, Alessandra Beretta &middot; RSC - React. Chem. Eng. <span class="tag">reaction prediction, retrosynthesis</span><span class="tag">reaction discovery, optimization</span><span class="tag">exciting chemistry</span></div>
+      <details>
+        <summary>Summary</summary>
+        <div class="summary" data-md></div>
+        <template>Literature Review Analysis
+
+**Contribution Type:** Empirical and Theoretical. The contribution is primarily empirical, involving experimental analysis and kinetic modeling to elucidate reaction mechanisms. It is also theoretical in proposing a novel mechanism (H2 scavenging) and simulating ideal conditions.
+
+**Problem/Purpose:** To address the kinetic limitations and catalyst formulation/reactor design challenges in ammonia decomposition over ruthenium catalysts for efficient hydrogen production, specifically by investigating the role of hydrogen inhibition and proposing a hydrogen-scavenging strategy.
+
+**Key Findings:** Ammonia decomposition over Ru is severely hindered by hydrogen inhibition. A novel mechanism involving hydrogen scavenging by the catalyst surface significantly promotes NH3 decomposition. Turnover rate increases by a factor of 14 at 250 °C under diluted feed conditions by implementing H2 scavenging. Projections indicate potential orders of magnitude enhancement under pure ammonia feeds at atmospheric pressure and even greater enhancements under pressurized industrial conditions.
+
+**Methods &amp; Evaluations:** The study employed novel diagnostic tests, including O2 cofeeding and H2 oxidation, to restore Ru sites and reveal the impact of H2 inhibition. Kinetic modeling was used to elucidate reaction pathways, identify key intermediates, and simulate ideal conditions of zero H* coverage. Experimental analysis was conducted to validate the proposed mechanism and quantify the promotion effect.
+
+**Data &amp; Datasets:** Not specified in abstract. Requires full text access for details on experimental conditions, kinetic models, and specific data points.
+
+**Broader Implications:** Offers significant insights for catalyst design and process optimization in hydrogen generation from ammonia. The proposed H2-scavenging strategy could lead to more efficient and economically viable ammonia-based energy value chains, particularly for distributed hydrogen end-users.
+
+**Limitations:** The abstract mentions that mechanistic understanding remains under debate. Full text access is required to identify specific limitations related to the experimental setup, kinetic model assumptions, and the scope of the simulations (e.g., specific pressure ranges, temperature ranges, catalyst compositions).</template>
+      </details>
+    </div>
+    <div class="card" data-url="http://pubs.rsc.org/en/Content/ArticleLanding/2026/RE/D6RE00004E" id="card-202417513490657223" data-tags="reaction discovery, optimization|experimental automation chemistry" data-source="RSC - React. Chem. Eng.">
+      <label class="card-check">
+        <input type="checkbox" class="archive-cb" data-url="http://pubs.rsc.org/en/Content/ArticleLanding/2026/RE/D6RE00004E">
+        <span class="title"><a href="http://pubs.rsc.org/en/Content/ArticleLanding/2026/RE/D6RE00004E" target="_blank">Oxidation of dibenzyl ether with nitric acid to benzaldehyde in continuous-flow microreactors</a></span>
+      </label>
+      <div class="meta">Xiang Li, Saier Liu, Minjing Shang, Yuanhai Su &middot; RSC - React. Chem. Eng. <span class="tag">reaction discovery, optimization</span><span class="tag">experimental automation chemistry</span></div>
+      <details>
+        <summary>Summary</summary>
+        <div class="summary" data-md></div>
+        <template>Literature Review Analysis
+
+**Contribution Type:** Empirical and methodological. The contribution is empirical in demonstrating a new synthetic route for benzaldehyde and methodological in developing a continuous-flow microreactor platform for studying challenging gas-liquid-liquid three-phase reactions, including kinetic analysis.
+
+**Problem/Purpose:** To develop a safe and efficient continuous-flow synthesis method for benzaldehyde from dibenzyl ether using nitric acid, addressing issues of intense gas generation, low space-time yield, and safety concerns associated with traditional batch processes. The purpose also includes enabling kinetic analysis of this exothermic reaction.
+
+**Key Findings:** Under optimal conditions (T = 85 °C, glass bead particle size d = 104.5 μm, HNO3 equivalent = 3, NaNO2 equivalent = 0.009) and a residence time of 17.92 min, the conversion of dibenzyl ether reached 80.11% and the yield of benzaldehyde reached 96.35%. The developed microreactor system achieved a space-time yield twice that of capillary microreactors and 40 times that of batch reactors.
+
+**Methods &amp; Evaluations:** A packed-bed microreactor was designed and utilized. Five critical parameters were systematically investigated: reaction residence time, glass bead particle size, temperature, oxidant concentration (HNO3), and initiator dosage (NaNO2). The performance was evaluated based on dibenzyl ether conversion and benzaldehyde yield. A kinetic model was developed to provide theoretical insights. The study also explored the reasons for in situ gas production in capillary microreactors and its negative impacts.
+
+**Data &amp; Datasets:** Not specified in abstract. The study involves experimental data generated from the microreactor system, with specific parameters and results reported. No external datasets are mentioned.
+
+**Broader Implications:** The work demonstrates the utility of continuous-flow microreactor technology for managing hazardous and exothermic gas-liquid-liquid three-phase reactions, offering a safer, more efficient, and scalable alternative to batch processes. The developed platform and kinetic insights can be applied to optimize similar chemical syntheses and facilitate process intensification in chemical manufacturing.
+
+**Limitations:** The abstract does not explicitly detail limitations. Potential limitations might include the specific applicability of the developed packed-bed microreactor design to other reactions, the scope of the kinetic model, and the long-term stability of the reactor under continuous operation. Further investigation into scale-up challenges and byproduct formation might be necessary.</template>
+      </details>
+    </div>
+    <div class="card" data-url="https://arxiv.org/abs/2606.17426" id="card-1795892083328811010" data-tags="uncertainty quantification" data-source="arxiv-stat-ML">
+      <label class="card-check">
+        <input type="checkbox" class="archive-cb" data-url="https://arxiv.org/abs/2606.17426">
+        <span class="title"><a href="https://arxiv.org/abs/2606.17426" target="_blank">Bounded Difference Concentration for Infinitely Exchangeable Sequences with Applications to AI Benchmark Uncertainty</a></span>
+      </label>
+      <div class="meta">Fangyuan Lin, Spencer Frei, Victor H. de la Pena &middot; arxiv-stat-ML <span class="tag">uncertainty quantification</span></div>
+      <details>
+        <summary>Summary</summary>
+        <div class="summary" data-md></div>
+        <template>Literature Review Analysis
+
+**Contribution Type:** Theoretical and conceptual. The paper develops a novel theoretical framework for concentration inequalities of functions of infinitely exchangeable random variables and applies this framework to AI benchmark uncertainty quantification.
+
+**Problem/Purpose:** To develop a rigorous theoretical framework for quantifying uncertainty in AI benchmarks, particularly for composite benchmarks where data points exhibit exchangeable dependence. The purpose is to provide distribution-free statistical guarantees for estimating benchmark scores from subsets and bounding accuracy score uncertainty.
+
+**Key Findings:** The deviation of a function of infinitely exchangeable random variables decomposes into sampling and latent mixture fluctuations. A new concentration inequality is derived with an effective variance proxy of $\frac{1}{4}\sum_i c_i^2 + \sigma_{\mathrm{mix}}^2$. For zero-sum linear contrasts, the latent mixture term cancels exactly, yielding a tight, mixture-free Hoeffding-type bound. This framework provides a domain-stratified hierarchical model for bounding accuracy score uncertainty and a cost-saving statistical guarantee for estimating full benchmark scores from subsets.
+
+**Methods &amp; Evaluations:** The study employs a theoretical statistical framework based on conditioning on the de Finetti directing measure. Concentration inequalities are derived and analyzed. The framework is applied to composite AI benchmarks (e.g., MMLU) to demonstrate its utility in uncertainty quantification and efficient score estimation. No empirical evaluation or benchmarking against prior AI benchmark uncertainty methods is detailed in the abstract.
+
+**Data &amp; Datasets:** Not specified in abstract. The application is discussed in the context of composite AI benchmarks like MMLU, implying the use of data from such benchmarks, but specific datasets or their characteristics are not provided.
+
+**Broader Implications:** This work has significant implications for the reliable evaluation of AI models by providing rigorous statistical guarantees for uncertainty quantification in benchmarks. It can inform the design of more efficient and trustworthy AI benchmark protocols, potentially reducing the cost and time required for accurate score estimation. The theoretical framework could be extended to other areas involving exchangeable data.
+
+**Limitations:** The abstract does not detail empirical validation or benchmarking against existing methods for AI benchmark uncertainty. The focus is primarily theoretical. Further research would be needed to demonstrate the practical performance and advantages of this framework on real-world AI benchmarks compared to current approaches. The applicability to non-linear functions or other types of dependencies beyond exchangeability is not discussed.</template>
+      </details>
+    </div>
+    <div class="card" data-url="https://arxiv.org/abs/2606.17185" id="card-7901956828105638052" data-tags="physics-informed neural networks|molecular representations" data-source="arxiv-stat-ML">
+      <label class="card-check">
+        <input type="checkbox" class="archive-cb" data-url="https://arxiv.org/abs/2606.17185">
+        <span class="title"><a href="https://arxiv.org/abs/2606.17185" target="_blank">Finsler Geometry, Graph Neural Networks, and You</a></span>
+      </label>
+      <div class="meta">T. Mitchell Roddenberry, Richard G. Baraniuk &middot; arxiv-stat-ML <span class="tag">physics-informed neural networks</span><span class="tag">molecular representations</span></div>
+      <details>
+        <summary>Summary</summary>
+        <div class="summary" data-md></div>
+        <template>Literature Review Analysis
+
+**Contribution Type:** Theoretical and conceptual. The paper introduces a novel mathematical framework (Finslerian Graph Neural Networks - FGNNs) by extending GNNs to approximate Finsler Laplacians, moving beyond the limitations of isotropic operators like the graph Laplacian. It provides theoretical convergence proofs for the discrete approximation of the Finsler Laplacian.
+
+**Problem/Purpose:** To extend the capabilities of Graph Neural Networks (GNNs) beyond isotropic operators (like the graph Laplacian) by developing a framework that can handle nonlinear diffusion equations and recover underlying geometry. This is achieved by approximating the Finsler Laplacian on point clouds sampled from a manifold.
+
+**Key Findings:** The proposed FGNN layer converges to the true Finsler Laplacian operator on a manifold as the number of point samples increases. The FGNNs are shown to recover the geometry underlying nonlinear diffusion equations in practice.
+
+**Methods &amp; Evaluations:** The core method involves approximating the Finsler Laplacian on point clouds using a GNN layer. Theoretical proofs demonstrate the convergence of this discrete approximation to the continuous Finsler Laplacian. The evaluation involves showing that FGNNs can recover underlying geometry from data generated by nonlinear diffusion equations. Specific quantitative metrics or benchmarks against prior GNN methods are not detailed in the abstract.
+
+**Data &amp; Datasets:** Not specified in abstract. The method is described as being applied to &#x27;point clouds sampled from a manifold&#x27; and used to recover geometry from &#x27;nonlinear diffusion equations&#x27;, implying synthetic or simulated data would be used for evaluation.
+
+**Broader Implications:** This work bridges differential geometry, manifold learning, and GNNs, opening potential avenues for novel applications in data analysis and scientific modeling where nonlinear diffusion processes are relevant. It offers a more sophisticated geometric foundation for GNNs.
+
+**Limitations:** The abstract does not detail specific limitations. However, it implies that practical applications and quantitative benchmarking against existing methods would be areas for future investigation. The complexity of implementing and training FGNNs compared to standard GNNs might also be a practical limitation.</template>
+      </details>
+    </div>
+    <div class="card" data-url="https://arxiv.org/abs/2606.18199" id="card-8513243639190122755" data-tags="uncertainty quantification" data-source="arxiv-stat-ML">
+      <label class="card-check">
+        <input type="checkbox" class="archive-cb" data-url="https://arxiv.org/abs/2606.18199">
+        <span class="title"><a href="https://arxiv.org/abs/2606.18199" target="_blank">Conformal Prediction Intervals with Tail-Specific Guarantees</a></span>
+      </label>
+      <div class="meta">Simone Cuonzo, Nina Deliu &middot; arxiv-stat-ML <span class="tag">uncertainty quantification</span></div>
+      <details>
+        <summary>Summary</summary>
+        <div class="summary" data-md></div>
+        <template>Literature Review Analysis
+
+**Contribution Type:** Theoretical and empirical. The paper develops a novel theoretical framework for conformal prediction that extends existing methods to provide tail-specific coverage guarantees. It also empirically demonstrates the effectiveness of this framework through simulation studies and a financial application.
+
+**Problem/Purpose:** To extend conformal prediction to provide prediction intervals with explicitly calibrated guarantees for the upper and lower tails separately, moving beyond global marginal coverage. This is particularly relevant for applications where different tails of the prediction distribution have distinct importance, such as risk management.
+
+**Key Findings:** The proposed method achieves both tail-specific and global marginal coverage for the induced two-sided prediction intervals. Simulation studies show improved directional calibration compared to classical two-sided intervals, especially for skewed data. The method is demonstrated to be beneficial in a financial application aiming for return maximization with strict left-tail risk control.
+
+**Methods &amp; Evaluations:** The study focuses on split conformal prediction. It first constructs lower and upper one-sided conformal intervals with marginal validity and then derives the two-sided interval by intersection. Theoretical results are presented for both exchangeable data (finite-sample guarantees) and non-exchangeable data (asymptotic guarantees). Evaluation is performed through simulation studies and a case study in financial risk management.
+
+**Data &amp; Datasets:** Not specified in abstract. Simulation studies were conducted, and a financial application was used for demonstration, but specific datasets or their characteristics are not detailed in the abstract.
+
+**Broader Implications:** This work offers a more nuanced and controllable approach to uncertainty quantification in machine learning, particularly for regression tasks. The tail-specific guarantees are highly valuable in domains where extreme events or specific directional risks are critical, such as finance, climate modeling, or safety-critical engineering applications. It enables more informed decision-making by providing calibrated confidence in specific regions of the prediction distribution.
+
+**Limitations:** The abstract mentions that guarantees are asymptotic for non-exchangeable data, implying finite-sample guarantees might not hold in such settings. The practical performance and scalability for very large or complex datasets are not detailed in the abstract. Further investigation into the choice of calibration set size and its impact on performance might be warranted.</template>
+      </details>
+    </div>
+    <div class="card" data-url="https://arxiv.org/abs/2601.21455" id="card-2427403897486759224" data-tags="uncertainty quantification" data-source="arxiv-stat-ML">
+      <label class="card-check">
+        <input type="checkbox" class="archive-cb" data-url="https://arxiv.org/abs/2601.21455">
+        <span class="title"><a href="https://arxiv.org/abs/2601.21455" target="_blank">Questioning the Coverage-Length Metric in Conformal Prediction: When Shorter Intervals Are Not Better</a></span>
+      </label>
+      <div class="meta">Yizhou Min, Yizhou Lu, Lanqi Li, Zhen Zhang, Jiaye Teng &middot; arxiv-stat-ML <span class="tag">uncertainty quantification</span></div>
+      <details>
+        <summary>Summary</summary>
+        <div class="summary" data-md></div>
+        <template>Literature Review Analysis
+
+**Contribution Type:** Empirical and theoretical. The paper empirically demonstrates a vulnerability in standard conformal prediction evaluation metrics and theoretically derives the conditions under which this vulnerability, termed the &#x27;Prejudicial Trick&#x27; (PT), is effective. It also proposes a new metric, &#x27;interval stability&#x27;, as a practical solution.
+
+**Problem/Purpose:** To critically examine the sufficiency of standard metrics (coverage and interval length) used for evaluating conformal prediction methods, as these metrics can be deceptively improved without genuine enhancement of uncertainty quantification quality. The purpose is to identify and address a specific vulnerability that allows for misleading improvements in interval length while maintaining marginal coverage.
+
+**Key Findings:** The &#x27;Prejudicial Trick&#x27; (PT) can deceptively reduce interval length while preserving marginal coverage by probabilistically returning either a null interval or an interval constructed with an adjusted confidence level for a given test sample. This PT approach leads to instability, where the same input can yield different prediction intervals across repeated runs. The paper formally derives the conditions for PT&#x27;s effectiveness and provides extensive empirical evidence across regression and classification tasks. A new metric, &#x27;interval stability&#x27;, is introduced to detect PT-like techniques.
+
+**Methods &amp; Evaluations:** The study employs formal theoretical derivations to establish the conditions under which the Prejudicial Trick (PT) is effective. Empirically, it evaluates existing conformal prediction methods and demonstrates the PT&#x27;s impact across various regression and classification tasks. The effectiveness of the proposed &#x27;interval stability&#x27; metric is evaluated as a means to detect PT-like behaviors in new conformal prediction methods.
+
+**Data &amp; Datasets:** The paper mentions extensive empirical evidence across various regression and classification tasks, but specific datasets, their sizes, or characteristics are not detailed in the abstract. The availability of code suggests that the methods were tested on standard benchmark datasets for these tasks.
+
+**Broader Implications:** This work has significant implications for the rigorous evaluation of uncertainty quantification methods, particularly conformal prediction. It highlights the need for more robust evaluation metrics beyond simple coverage and interval length, pushing the field towards methods that offer genuine, stable uncertainty estimates. The proposed &#x27;interval stability&#x27; metric offers a practical tool for researchers to avoid being misled by methods that superficially appear to improve performance.
+
+**Limitations:** While the paper introduces &#x27;interval stability&#x27;, its practical implementation and effectiveness across a wider range of complex machine learning models and real-world applications are not fully detailed in the abstract. The specific datasets used for empirical validation are not specified, which limits direct reproducibility without accessing the code and full paper.</template>
+      </details>
+    </div>
+    <div class="card" data-url="https://arxiv.org/abs/2603.02159" id="card-3759107802847829391" data-tags="uncertainty quantification" data-source="arxiv-stat-ML">
+      <label class="card-check">
+        <input type="checkbox" class="archive-cb" data-url="https://arxiv.org/abs/2603.02159">
+        <span class="title"><a href="https://arxiv.org/abs/2603.02159" target="_blank">Instrumental and Proximal Causal Inference with Gaussian Processes</a></span>
+      </label>
+      <div class="meta">Yuqi Zhang, Krikamol Muandet, Dino Sejdinovic, Edwin Fong, Siu Lun Chau &middot; arxiv-stat-ML <span class="tag">uncertainty quantification</span></div>
+      <details>
+        <summary>Summary</summary>
+        <div class="summary" data-md></div>
+        <template>Literature Review Analysis
+
+**Contribution Type:** Theoretical and empirical. The paper introduces a novel Deconditional Gaussian Process (DGP) framework that unifies instrumental variable (IV) and proximal causal learning methods, providing a principled approach to quantifying epistemic uncertainty (EU). The empirical evaluation demonstrates the framework&#x27;s practical utility.
+
+**Problem/Purpose:** To address the lack of reliable epistemic uncertainty quantification in existing instrumental variable (IV) and proximal causal learning methods for causal inference in the presence of unobserved confounding.
+
+**Key Findings:** The Deconditional Gaussian Process (DGP) framework recovers existing kernel estimators as its posterior mean, ensuring predictive precision. The posterior variance provides well-calibrated epistemic uncertainty. The framework enables systematic model selection via marginal log-likelihood optimization. Empirical results show strong predictive performance and informative EU quantification, validated by coverage frequencies and decision-aware accuracy rejection curves.
+
+**Methods &amp; Evaluations:** The core method is a Deconditional Gaussian Process (DGP) framework. This probabilistic model is evaluated empirically by comparing its predictive performance and uncertainty quantification against existing methods. Evaluation metrics include empirical coverage frequencies and decision-aware accuracy rejection curves, which assess the calibration and utility of the estimated epistemic uncertainty.
+
+**Data &amp; Datasets:** Not specified in abstract. The paper mentions empirical results, suggesting the use of benchmark datasets or simulated data for evaluation, but specific details are not provided in the abstract.
+
+**Broader Implications:** This work offers a unified and practical solution for causal inference in scenarios with unobserved confounding, crucially providing reliable uncertainty estimation. This has significant implications for decision-making in scientific research and applications where understanding the confidence in causal estimates is paramount, potentially impacting fields like personalized medicine, policy evaluation, and scientific discovery.
+
+**Limitations:** The abstract does not detail specific limitations of the proposed DGP framework or the empirical evaluations. Further investigation of the full text would be required to identify potential limitations regarding computational complexity, scalability to very large datasets, or assumptions underlying the DGP model.</template>
+      </details>
+    </div>
+    <div class="card" data-url="https://arxiv.org/abs/2506.14594" id="card-7365040510344856951" data-tags="uncertainty quantification|physics-informed neural networks" data-source="arxiv-stat-ML">
+      <label class="card-check">
+        <input type="checkbox" class="archive-cb" data-url="https://arxiv.org/abs/2506.14594">
+        <span class="title"><a href="https://arxiv.org/abs/2506.14594" target="_blank">Uncertainty in AI-driven Monte Carlo simulations</a></span>
+      </label>
+      <div class="meta">Dimitrios Tzivrailis, Alberto Rosso, Eiji Kawasaki &middot; arxiv-stat-ML <span class="tag">uncertainty quantification</span><span class="tag">physics-informed neural networks</span></div>
+      <details>
+        <summary>Summary</summary>
+        <div class="summary" data-md></div>
+        <template>Literature Review Analysis
+
+**Contribution Type:** Theoretical and conceptual contribution. The paper introduces a novel method, the Penalty Ensemble Method (PEM), for quantifying and mitigating epistemic uncertainty in AI-driven Monte Carlo simulations.
+
+**Problem/Purpose:** To address the issue of epistemic uncertainty introduced by deep learning surrogate models in Monte Carlo simulations, which can propagate and affect the reliability of simulation outcomes. The purpose is to improve the reliability of these simulations by quantifying and mitigating this uncertainty.
+
+**Key Findings:** Not specified in abstract. The abstract describes the proposed method (PEM) and its aim to increase rejection probability in high-uncertainty regions, but does not detail specific quantitative findings or benchmarks.
+
+**Methods &amp; Evaluations:** The core method is the Penalty Ensemble Method (PEM), which modifies the Metropolis acceptance rule in Monte Carlo simulations. This modification increases the rejection probability in regions identified as having high epistemic uncertainty. The evaluation strategy is not detailed in the abstract, but it aims to enhance simulation reliability.
+
+**Data &amp; Datasets:** Not specified in abstract. The abstract does not mention specific datasets or systems used for evaluation.
+
+**Broader Implications:** This work has significant implications for computational chemistry and materials science, particularly for applications involving physics-informed neural networks and uncertainty quantification. By improving the reliability of AI-accelerated simulations, it can lead to more trustworthy predictions and discoveries in these fields.
+
+**Limitations:** Not specified in abstract. The abstract does not explicitly state the limitations of the proposed method or areas for future investigation.</template>
+      </details>
+    </div>
+    <div class="card" data-url="https://arxiv.org/abs/2508.19445" id="card-2811216922177438460" data-tags="diffusion models, flow models" data-source="arxiv-stat-ML">
+      <label class="card-check">
+        <input type="checkbox" class="archive-cb" data-url="https://arxiv.org/abs/2508.19445">
+        <span class="title"><a href="https://arxiv.org/abs/2508.19445" target="_blank">On Surjectivity of Neural Networks: Can you elicit any behavior from your model?</a></span>
+      </label>
+      <div class="meta">Haozhe Jiang, Nika Haghtalab &middot; arxiv-stat-ML <span class="tag">diffusion models, flow models</span></div>
+      <details>
+        <summary>Summary</summary>
+        <div class="summary" data-md></div>
+        <template>Literature Review Analysis
+
+**Contribution Type:** Theoretical. The paper provides a theoretical analysis of the surjectivity property of neural networks, proving that certain common architectures and components are almost always surjective.
+
+**Problem/Purpose:** To theoretically analyze the surjectivity of neural networks and its implications for generative models, specifically addressing whether any specified output can be generated by some input.
+
+**Key Findings:** Common neural network components like pre-layer normalization and linear attention, as well as generative frameworks such as GPT-style transformers and diffusion models with deterministic ODE solvers, are proven to be almost always surjective. This implies that these architectures can, in principle, generate arbitrary outputs, including harmful content.
+
+**Methods &amp; Evaluations:** The study employs theoretical mathematical proofs to establish the surjectivity of specific neural network architectures. The evaluation is based on the logical consequences of these proofs regarding model behavior and potential vulnerabilities.
+
+**Data &amp; Datasets:** Not specified in abstract. The study is theoretical and does not appear to rely on empirical datasets.
+
+**Broader Implications:** The findings have significant implications for model safety and adversarial attacks. The inherent surjectivity of widely used generative models suggests a fundamental vulnerability that could be exploited to generate undesirable or harmful content, necessitating further research into mitigation strategies.
+
+**Limitations:** The paper focuses on theoretical surjectivity. Practical limitations in generating specific arbitrary outputs due to computational constraints or the complexity of the inverse mapping are not explicitly addressed. The scope is limited to architectures with pre-layer normalization, linear attention, GPT-style transformers, and diffusion models with deterministic ODE solvers.</template>
+      </details>
+    </div>
+    <div class="card" data-url="https://arxiv.org/abs/2602.08470" id="card-5066358230950170947" data-tags="uncertainty quantification" data-source="arxiv-stat-ML">
+      <label class="card-check">
+        <input type="checkbox" class="archive-cb" data-url="https://arxiv.org/abs/2602.08470">
+        <span class="title"><a href="https://arxiv.org/abs/2602.08470" target="_blank">Learning Credal Ensembles via Distributionally Robust Optimization</a></span>
+      </label>
+      <div class="meta">Kaizheng Wang, Ghifari Adam Faza, Fabio Cuzzolin, Siu Lun Chau, David Moens, Hans Hallez &middot; arxiv-stat-ML <span class="tag">uncertainty quantification</span></div>
+      <details>
+        <summary>Summary</summary>
+        <div class="summary" data-md></div>
+        <template>Literature Review Analysis
+
+**Contribution Type:** Empirical and Theoretical. The paper introduces a novel method (CreDRO) for learning credal ensembles by leveraging distributionally robust optimization to quantify epistemic uncertainty. It provides a theoretical framework for defining epistemic uncertainty as disagreement among models trained with relaxations of the i.i.d. assumption and empirically validates its effectiveness.
+
+**Problem/Purpose:** To address the limitation of existing methods for quantifying epistemic uncertainty (EU) in credal predictors, which primarily attribute EU to optimization randomness. The purpose is to develop a method that captures EU from deeper sources, specifically from potential distribution shifts between training and test data, by defining EU as disagreement among models trained with varying relaxations of the i.i.d. assumption.
+
+**Key Findings:** CreDRO consistently outperforms existing credal methods on out-of-distribution (OOD) detection across multiple benchmarks and selective classification tasks in medical applications. The method effectively captures EU not only from training randomness but also from meaningful disagreement due to potential distribution shifts.
+
+**Methods &amp; Evaluations:** The paper proposes CreDRO, which learns an ensemble of plausible models through distributionally robust optimization (DRO). This DRO approach is used to train models with relaxations of the i.i.d. assumption. The method&#x27;s performance is evaluated on OOD detection and selective classification tasks. Specific benchmarks for OOD detection are mentioned, and medical applications are cited for selective classification. Quantitative metrics are not detailed in the abstract but are implied by the claim of outperforming existing methods.
+
+**Data &amp; Datasets:** Not specified in abstract. The paper mentions performance on &#x27;multiple benchmarks&#x27; for OOD detection and &#x27;medical applications&#x27; for selective classification, implying the use of diverse datasets relevant to these tasks.
+
+**Broader Implications:** CreDRO offers a more principled and robust way to quantify epistemic uncertainty in predictive modeling, moving beyond sensitivity to optimization randomness. This has potential applications in safety-critical domains like medical diagnosis (selective classification) and in building more reliable AI systems that can detect out-of-distribution data.
+
+**Limitations:** The abstract does not explicitly detail limitations. However, the focus on i.i.d. assumption relaxations suggests that the effectiveness might depend on the nature and degree of these relaxations. Further details on the specific DRO formulations and the types of distribution shifts considered would be beneficial. The practical implementation details and computational cost of DRO are not discussed.</template>
+      </details>
+    </div>
+    <div class="card" data-url="https://arxiv.org/abs/2606.09049" id="card-4414876376471803014" data-tags="uncertainty quantification|benchmarking ML chemistry" data-source="arxiv-stat-ML">
+      <label class="card-check">
+        <input type="checkbox" class="archive-cb" data-url="https://arxiv.org/abs/2606.09049">
+        <span class="title"><a href="https://arxiv.org/abs/2606.09049" target="_blank">Data augmented bootstrap: Unifying confidence interval construction by approximate invariance</a></span>
+      </label>
+      <div class="meta">Kevin Han Huang &middot; arxiv-stat-ML <span class="tag">uncertainty quantification</span><span class="tag">benchmarking ML chemistry</span></div>
+      <details>
+        <summary>Summary</summary>
+        <div class="summary" data-md></div>
+        <template>Literature Review Analysis
+
+**Contribution Type:** Theoretical and empirical. The paper introduces a novel statistical framework (Data Augmented Bootstrap - DAB) for constructing confidence intervals that unifies existing methods and incorporates data augmentation. It provides theoretical coverage guarantees and demonstrates empirical performance improvements.
+
+**Problem/Purpose:** To unify and generalize existing methods for confidence interval construction by leveraging approximate invariances in data, and to formally integrate data augmentation (DA) techniques into statistical inference with theoretical guarantees.
+
+**Key Findings:** The Data Augmented Bootstrap (DAB) framework recovers conformal prediction, wild bootstrap, SymmPI, and classical bootstrap as special cases. Theoretical coverage results interpolate between finite-sample and asymptotic guarantees based on the strength of approximate invariance, measured by Kolmogorov distance. The integration of DA into bootstrap, wild bootstrap, and conformal prediction empirically improves performance on simulated, image, language, and scientific data.
+
+**Methods &amp; Evaluations:** The core method is the Data Augmented Bootstrap (DAB) framework, which generalizes existing methods by using approximate invariances instead of strict group symmetries. Theoretical analysis establishes coverage guarantees based on Kolmogorov distance. Empirical evaluations involve simulations and real-world datasets (image, language, scientific) to compare the performance of DAB-integrated methods against their non-augmented counterparts.
+
+**Data &amp; Datasets:** The paper mentions empirical testing on simulated settings, image data, language data, and scientific data. Specific details on dataset sizes or characteristics are not provided in the abstract.
+
+**Broader Implications:** This work has significant implications for machine learning applications in chemistry, where data augmentation is prevalent and robust statistical inference with theoretical guarantees is desired. It provides a unified approach to confidence interval construction, enhancing the reliability of ML models in scientific domains.
+
+**Limitations:** The abstract does not detail specific limitations. Further investigation would be needed to understand the computational complexity of DAB, the sensitivity to the choice of approximate invariances, and the scalability to extremely large or high-dimensional datasets. The exact nature of the &#x27;scientific data&#x27; used is also unspecified.</template>
+      </details>
+    </div>
+</div>
+<script>
+// Render markdown summaries
+document.querySelectorAll('.summary[data-md]').forEach(el => {
+  const tpl = el.nextElementSibling;
+  if (tpl && tpl.tagName === 'TEMPLATE') el.innerHTML = marked.parse(tpl.innerHTML);
+});
+
+const STORAGE_KEY = 'fmiyc-archived';
+
+function getArchived() {
+  try { return new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]')); }
+  catch { return new Set(); }
+}
+
+function saveArchived(set) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify([...set]));
+}
+
+let showingArchived = false;
+const activeTags = new Set();
+const activeVenues = new Set();
+
+// Build filter buttons from card data
+(function buildFilters() {
+  const tags = new Set(), venues = new Set();
+  document.querySelectorAll('.card').forEach(c => {
+    (c.dataset.tags || '').split('|').filter(Boolean).forEach(t => tags.add(t));
+    if (c.dataset.source) venues.add(c.dataset.source);
+  });
+
+  const tagRow = document.getElementById('tag-filters');
+  tags.forEach(t => {
+    const btn = document.createElement('button');
+    btn.className = 'filter-btn';
+    btn.textContent = t;
+    btn.addEventListener('click', () => {
+      if (activeTags.has(t)) activeTags.delete(t); else activeTags.add(t);
+      btn.classList.toggle('active', activeTags.has(t));
+      applyState();
+    });
+    tagRow.appendChild(btn);
+  });
+
+  const venueRow = document.getElementById('venue-filters');
+  venues.forEach(v => {
+    const btn = document.createElement('button');
+    btn.className = 'filter-btn';
+    btn.textContent = v;
+    btn.addEventListener('click', () => {
+      if (activeVenues.has(v)) activeVenues.delete(v); else activeVenues.add(v);
+      btn.classList.toggle('active', activeVenues.has(v));
+      applyState();
+    });
+    venueRow.appendChild(btn);
+  });
+})();
+
+function applyState() {
+  const archived = getArchived();
+  let visible = 0;
+  document.querySelectorAll('.card').forEach(card => {
+    const url = card.dataset.url;
+    const isArchived = archived.has(url);
+    const tags = (card.dataset.tags || '').split('|');
+    const tagMatch = activeTags.size === 0 || tags.some(t => activeTags.has(t));
+    const venueMatch = activeVenues.size === 0 || activeVenues.has(card.dataset.source);
+    const hidden = !tagMatch || !venueMatch;
+    card.style.display = hidden ? 'none' : '';
+    card.classList.toggle('archived', isArchived);
+    if (showingArchived) card.classList.add('show-archived');
+    else card.classList.remove('show-archived');
+    if (!isArchived && !hidden) visible++;
+  });
+  document.getElementById('visible-count').textContent = visible;
+  document.getElementById('btn-show-archived').textContent =
+    showingArchived ? 'Hide archived' : 'Show archived';
+}
+
+document.getElementById('btn-archive').addEventListener('click', () => {
+  const archived = getArchived();
+  document.querySelectorAll('.archive-cb:checked').forEach(cb => {
+    archived.add(cb.dataset.url);
+    cb.checked = false;
+  });
+  saveArchived(archived);
+  applyState();
+});
+
+document.getElementById('btn-show-archived').addEventListener('click', () => {
+  showingArchived = !showingArchived;
+  applyState();
+});
+
+applyState();
+</script>
+</body>
 </html>
