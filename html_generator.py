@@ -14,11 +14,23 @@ def generate_html_digest(articles: list, output_path: str = "docs/index.html") -
         authors = article.get("author", "") or ""
         source = article.get("source", "")
         categories = article.get("categories", []) or []
-        summary = article.get("detailed_analysis", article.get("summary", ""))
+        abstract = article.get("summary", "")
+        detailed_analysis = article.get("detailed_analysis", "")
+        summary = detailed_analysis if detailed_analysis else abstract
 
         tags_html = "".join(f'<span class="tag">{c}</span>' for c in categories)
         meta = f"{authors} &middot; {source}" if authors else source
         data_tags = "|".join(categories)
+
+        abstract_block = ""
+        if abstract and detailed_analysis:
+            abstract_escaped = _html.escape(abstract)
+            abstract_block = f"""
+      <details>
+        <summary>Abstract</summary>
+        <div class="summary">{abstract_escaped}</div>
+      </details>"""
+
         summary_escaped = _html.escape(summary)
 
         cards += f"""
@@ -27,7 +39,7 @@ def generate_html_digest(articles: list, output_path: str = "docs/index.html") -
         <input type="checkbox" class="archive-cb" data-url="{url}">
         <span class="title"><a href="{url}" target="_blank">{title}</a></span>
       </label>
-      <div class="meta">{meta} {tags_html}</div>
+      <div class="meta">{meta} {tags_html}</div>{abstract_block}
       <details>
         <summary>Summary</summary>
         <div class="summary" data-md></div>
