@@ -37,8 +37,12 @@ def _load_feeds_config():
                 feed_configs[feed['name']] = feed
 
             chemrxiv_enabled = feeds_config.get('chemrxiv', True)
+            openreview_venues = feeds_config.get('openreview_venues', [])
+            for v in openreview_venues:
+                if 'filter' not in v:
+                    v['filter'] = True
 
-            return rss_feeds, feed_configs, biorxiv_enabled, crossref_feeds, chemrxiv_enabled
+            return rss_feeds, feed_configs, biorxiv_enabled, crossref_feeds, chemrxiv_enabled, openreview_venues
     except (FileNotFoundError, yaml.YAMLError, PermissionError) as e:
         print(f"Warning: Error loading feeds.yaml: {e}")
         default_feed = {
@@ -46,9 +50,9 @@ def _load_feeds_config():
             'name': 'default',
             'filter': True
         }
-        return [default_feed], {'default': default_feed}, True, [], True
+        return [default_feed], {'default': default_feed}, True, [], True, []
 
-RSS_FEEDS, FEED_CONFIGS, BIORXIV_ENABLED, CROSSREF_FEEDS, CHEMRXIV_ENABLED = _load_feeds_config()
+RSS_FEEDS, FEED_CONFIGS, BIORXIV_ENABLED, CROSSREF_FEEDS, CHEMRXIV_ENABLED, OPENREVIEW_VENUES = _load_feeds_config()
 
 # Load category definitions from YAML configuration file
 def _load_categories():

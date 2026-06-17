@@ -7,6 +7,21 @@ biorxiv: true
 # Whether to fetch ChemRxiv preprints via Crossref API (default: true)
 chemrxiv: true
 
+# OpenReview workshop venues — ONE-SHOT, not daily.
+# Workflow:
+#   1. Run: python openreview_discover.py NeurIPS.cc/2025  (find venue IDs)
+#   2. Add desired venues below
+#   3. Run main.py once manually to pull papers
+#   4. Comment venues back out so daily runs don't re-fetch
+# Requires OPENREVIEW_USERNAME and OPENREVIEW_PASSWORD in .env
+openreview_venues:
+#  - id: "NeurIPS.cc/2024/Workshop/AI4Science"
+#    name: "NeurIPS AI4Science 2024"
+#    filter: true
+#  - id: "ICLR.cc/2025/Workshop/GEM"
+#    name: "ICLR GEM 2025"
+#    filter: true
+
 # List of RSS feeds to monitor
 # Each feed has:
 #   - url: The RSS feed URL

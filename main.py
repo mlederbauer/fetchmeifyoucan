@@ -7,6 +7,7 @@ from fetcher import fetch_rss_feeds
 from crossref_fetcher import fetch_crossref_journals
 from biorxiv_fetcher import fetch_biorxiv_papers
 from chemrxiv_fetcher import fetch_chemrxiv
+from openreview_fetcher import fetch_openreview
 from llm_client import (
     create_llm_client,
     filter_article,
@@ -70,7 +71,13 @@ def main():
         chemrxiv_articles = fetch_chemrxiv(since_date=last_run)
         articles.extend(chemrxiv_articles)
 
-    print(f"Total articles fetched: {len(articles)} (RSS: {len(articles) - len(biorxiv_articles) - len(chemrxiv_articles)}, bioRxiv: {len(biorxiv_articles)}, ChemRxiv: {len(chemrxiv_articles)})")
+    openreview_articles = []
+    if config.OPENREVIEW_VENUES:
+        print("Fetching OpenReview papers...")
+        openreview_articles = fetch_openreview(config.OPENREVIEW_VENUES, since_date=last_run)
+        articles.extend(openreview_articles)
+
+    print(f"Total articles fetched: {len(articles)} (RSS: {len(articles) - len(biorxiv_articles) - len(chemrxiv_articles) - len(openreview_articles)}, bioRxiv: {len(biorxiv_articles)}, ChemRxiv: {len(chemrxiv_articles)}, OpenReview: {len(openreview_articles)})")
 
     dismissed = load_dismissed()
     priorities = load_priorities()
