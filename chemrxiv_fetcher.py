@@ -1,128 +1,132 @@
-"""ChemRxiv fetcher via browse page scraping.
+"""ChemRxiv metadata via Crossref.
 
-The ChemRxiv public API (/public-api/v1/items) is blocked by Cloudflare
-since early 2026. This module scrapes the browse page instead, using a
-headless browser to bypass the Cloudflare challenge.
+ChemRxiv's own API is Cloudflare-gated since Jan 2026 (Wiley migration).
+Crossref indexes every ChemRxiv preprint by DOI prefix 10.26434, no bot
+protection, and — unlike what some sources claim — DOES carry JATS-formatted
+abstracts for ChemRxiv items.
 """
 
+import re
 from datetime import datetime, timedelta
-from typing import List, Dict, Optional
+from typing import Optional, List, Dict
 
-from playwright.sync_api import sync_playwright
-
-
-BROWSE_URL = "https://chemrxiv.org/browse"
-PAGE_SIZE = 100
+import requests
 
 
-def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict[str, str]]:
-    """
-    Fetch papers from ChemRxiv browse page.
+BASE_URL = "https://api.crossref.org/works"
+CHEMRXIV_PREFIX = "10.26434"
+# Polite pool: faster, more reliable. Update email if you want bounce notices.
+USER_AGENT = (
+    "fetchmeifyoucan/0.1 "
+    "(https://github.com/mlederbauer/fetchmeifyoucan; "
+    "mailto:magled@mit.edu)"
+)
+
+_JATS_TAG_RE = re.compile(r"<[^>]+>")
+
+
+def _strip_jats(text: str) -> str:
+    """Strip JATS XML tags and normalize whitespace."""
+    if not text:
+        return ""
+    return re.sub(r"\s+", " ", _JATS_TAG_RE.sub("", text)).strip()
+
+
+def fetch_chemrxiv(since_date: Optional[datetime] = None) -> List[Dict]:
+    """Fetch ChemRxiv preprints via Crossref API.
 
     Args:
-        since_date: Optional datetime to filter papers published after this date
+        since_date: Filter to papers posted on or after this date.
+                    Defaults to 2 days ago.
 
     Returns:
-        List of article dictionaries compatible with the RSS feed format
+        List of article dicts compatible with the rest of the pipeline.
     """
     if since_date:
-        after_year = since_date.year
+        date_from = since_date.strftime("%Y-%m-%d")
     else:
-        after_year = datetime.now().year
+        date_from = (datetime.now() - timedelta(days=2)).strftime("%Y-%m-%d")
+    date_to = datetime.now().strftime("%Y-%m-%d")
 
-    before_year = datetime.now().year
-
-    print(f"  ChemRxiv: fetching papers from {after_year} to {before_year}")
+    print(f"  ChemRxiv: fetching papers {date_from} → {date_to} via Crossref")
 
     papers = []
-    start_page = 0
-
-    with sync_playwright() as p:
-        browser = p.chromium.launch(
-            headless=True,
-            args=["--disable-blink-features=AutomationControlled"],
-        )
-        context = browser.new_context(
-            user_agent=(
-                "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-                "AppleWebKit/537.36 (KHTML, like Gecko) "
-                "Chrome/131.0.0.0 Safari/537.36"
-            ),
-        )
-        page = context.new_page()
-        page.add_init_script(
-            "Object.defineProperty(navigator, 'webdriver', {get: () => undefined})"
-        )
-
+    cursor = "*"
+    while True:
         try:
-            while True:
-                url = (
-                    f"{BROWSE_URL}?AfterYear={after_year}&BeforeYear={before_year}"
-                    f"&pageSize={PAGE_SIZE}&startPage={start_page}"
-                )
-                page.goto(url, timeout=60000, wait_until="domcontentloaded")
-                page.wait_for_timeout(15000)
+            response = requests.get(
+                BASE_URL,
+                params={
+                    "filter": (
+                        f"prefix:{CHEMRXIV_PREFIX},"
+                        f"from-posted-date:{date_from},"
+                        f"until-posted-date:{date_to}"
+                    ),
+                    "rows": 1000,
+                    "cursor": cursor,
+                    "select": "DOI,title,author,posted,URL,abstract,subject",
+                },
+                headers={"User-Agent": USER_AGENT},
+                timeout=30,
+            )
+            response.raise_for_status()
+            data = response.json().get("message", {})
+            items = data.get("items", [])
+            if not items:
+                break
 
-                items = page.evaluate(
-                    """() => {
-                    const items = document.querySelectorAll('[class="auth-xslt-item"]');
-                    return Array.from(items).map(item => {
-                        const titleLink = item.querySelector('a[href*="/doi/"]');
-                        const dateEl = item.querySelector('.auth-xslt-item__date');
-                        const abstractEl = item.querySelector('.auth-xslt-item__abstract');
-                        const authorEls = item.querySelectorAll('.hlFld-ContribAuthor a');
-                        return {
-                            title: titleLink ? titleLink.textContent.trim().replace(/\\s+/g, ' ') : '',
-                            doi: titleLink ? titleLink.getAttribute('href').replace('/doi/full/', '') : '',
-                            date: dateEl ? dateEl.textContent.trim() : '',
-                            abstract: abstractEl ? abstractEl.textContent.trim().replace(/\\s+/g, ' ') : '',
-                            authors: Array.from(authorEls).map(a => a.textContent.trim()),
-                        };
-                    });
-                }"""
-                )
+            for item in items:
+                paper = _item_to_article(item)
+                if paper:
+                    papers.append(paper)
 
-                if not items:
-                    break
-
-                for item in items:
-                    # Parse date like "16 February 2026"
-                    published_date = None
-                    if item["date"]:
-                        try:
-                            published_date = datetime.strptime(item["date"], "%d %B %Y")
-                        except ValueError:
-                            pass
-
-                    # Filter by since_date if provided
-                    if since_date and published_date and published_date < since_date.replace(tzinfo=None):
-                        continue
-
-                    doi = item["doi"]
-                    url = f"https://doi.org/{doi}" if doi else ""
-
-                    article = {
-                        "title": item["title"],
-                        "abstract": item["abstract"],
-                        "link": url,
-                        "source": "ChemRxiv",
-                        "feed_config": {
-                            "name": "ChemRxiv",
-                            "filter": True,
-                        },
-                        "published": published_date.isoformat() if published_date else None,
-                        "author": ", ".join(item["authors"]),
-                    }
-                    papers.append(article)
-
-                if len(items) < PAGE_SIZE:
-                    break
-                start_page += 1
+            next_cursor = data.get("next-cursor")
+            if not next_cursor or next_cursor == cursor:
+                break
+            cursor = next_cursor
 
         except Exception as e:
-            print(f"Error fetching ChemRxiv: {e}")
-        finally:
-            browser.close()
+            print(f"  Error fetching ChemRxiv: {e}")
+            break
 
     print(f"  ChemRxiv: fetched {len(papers)} papers")
     return papers
+
+
+def _item_to_article(item: dict) -> Optional[Dict]:
+    title_list = item.get("title") or []
+    title = title_list[0].replace("\n", " ").strip() if title_list else ""
+    if not title:
+        return None
+
+    authors = []
+    for a in item.get("author", []):
+        name = f"{a.get('given', '')} {a.get('family', '')}".strip()
+        if name:
+            authors.append(name)
+
+    url = item.get("URL") or f"https://doi.org/{item.get('DOI', '')}"
+
+    # date-parts: [[2026, 5, 3]] → "2026-05-03"
+    date_parts = ((item.get("posted") or {}).get("date-parts") or [[]])[0]
+    if date_parts:
+        published = "-".join(
+            f"{p:02d}" if i > 0 else str(p) for i, p in enumerate(date_parts)
+        )
+    else:
+        published = ""
+
+    abstract = _strip_jats(item.get("abstract", ""))
+
+    return {
+        "title": title,
+        "abstract": abstract,
+        "link": url,
+        "source": "ChemRxiv",
+        "feed_config": {
+            "name": "ChemRxiv",
+            "filter": True,
+        },
+        "published": published,
+        "author": ", ".join(authors),
+    }

@@ -6,6 +6,7 @@ import config
 from fetcher import fetch_rss_feeds
 from crossref_fetcher import fetch_crossref_journals
 from biorxiv_fetcher import fetch_biorxiv_papers
+from chemrxiv_fetcher import fetch_chemrxiv
 from llm_client import (
     create_llm_client,
     filter_article,
@@ -62,7 +63,14 @@ def main():
         print("Fetching bioRxiv papers...")
         biorxiv_articles = fetch_biorxiv_papers(since_date=last_run)
         articles.extend(biorxiv_articles)
-    print(f"Total articles fetched: {len(articles)} (RSS: {len(articles) - len(biorxiv_articles)}, bioRxiv: {len(biorxiv_articles)})")
+
+    chemrxiv_articles = []
+    if config.CHEMRXIV_ENABLED:
+        print("Fetching ChemRxiv papers...")
+        chemrxiv_articles = fetch_chemrxiv(since_date=last_run)
+        articles.extend(chemrxiv_articles)
+
+    print(f"Total articles fetched: {len(articles)} (RSS: {len(articles) - len(biorxiv_articles) - len(chemrxiv_articles)}, bioRxiv: {len(biorxiv_articles)}, ChemRxiv: {len(chemrxiv_articles)})")
 
     dismissed = load_dismissed()
     priorities = load_priorities()

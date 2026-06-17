@@ -36,18 +36,19 @@ def _load_feeds_config():
                     feed['filter'] = True
                 feed_configs[feed['name']] = feed
 
-            return rss_feeds, feed_configs, biorxiv_enabled, crossref_feeds
+            chemrxiv_enabled = feeds_config.get('chemrxiv', True)
+
+            return rss_feeds, feed_configs, biorxiv_enabled, crossref_feeds, chemrxiv_enabled
     except (FileNotFoundError, yaml.YAMLError, PermissionError) as e:
         print(f"Warning: Error loading feeds.yaml: {e}")
-        # Fallback to default feed
         default_feed = {
             'url': "https://www.nature.com/subjects/chemistry/natcomputsci.rss",
             'name': 'default',
             'filter': True
         }
-        return [default_feed], {'default': default_feed}, True, []
+        return [default_feed], {'default': default_feed}, True, [], True
 
-RSS_FEEDS, FEED_CONFIGS, BIORXIV_ENABLED, CROSSREF_FEEDS = _load_feeds_config()
+RSS_FEEDS, FEED_CONFIGS, BIORXIV_ENABLED, CROSSREF_FEEDS, CHEMRXIV_ENABLED = _load_feeds_config()
 
 # Load category definitions from YAML configuration file
 def _load_categories():

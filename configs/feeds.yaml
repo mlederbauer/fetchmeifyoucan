@@ -4,6 +4,9 @@
 # Whether to fetch bioRxiv preprints (default: true)
 biorxiv: true
 
+# Whether to fetch ChemRxiv preprints via Crossref API (default: true)
+chemrxiv: true
+
 # List of RSS feeds to monitor
 # Each feed has:
 #   - url: The RSS feed URL
