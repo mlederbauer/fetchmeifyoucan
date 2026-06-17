@@ -4,16 +4,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>fetchmeifyoucan &mdash; June 17, 2026</title>
-<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 <style>
   body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 0 1rem; color: #222; }
   h1 { font-size: 1.4rem; margin-bottom: 0.2rem; }
   .subtitle { color: #888; font-size: 0.9rem; margin-bottom: 1.5rem; }
-  .card { border: 1px solid #ddd; border-radius: 6px; padding: 0.8rem 1rem; margin-bottom: 0.8rem; transition: opacity 0.2s; }
-  .card.archived { opacity: 0.3; }
-  .card.archived.show-archived { opacity: 0.6; }
-  .card-check { display: flex; align-items: flex-start; gap: 0.6rem; cursor: pointer; }
+  .card { border: 1px solid #ddd; border-left: 4px solid transparent; border-radius: 6px; padding: 0.8rem 1rem; margin-bottom: 0.8rem; transition: border-color 0.15s; }
+  .card[data-priority="read"] { border-left-color: #e44; }
+  .card[data-priority="skim"] { border-left-color: #e90; }
+  .card[data-priority="backlog"] { border-left-color: #48c; }
+  .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.4rem; }
+  .card-check { display: flex; align-items: flex-start; gap: 0.6rem; flex: 1; min-width: 0; }
   .card-check input { margin-top: 4px; flex-shrink: 0; }
+  .prio-btn { flex-shrink: 0; font-size: 0.75rem; padding: 0.15rem 0.5rem; border-radius: 10px; border: 1px solid #ccc; background: #fafafa; color: #666; cursor: pointer; white-space: nowrap; }
+  .prio-btn:hover { background: #f0f0f0; }
+  .prio-btn[data-p="read"] { background: #ffeaea; border-color: #e44; color: #c00; }
+  .prio-btn[data-p="skim"] { background: #fff8e0; border-color: #e90; color: #960; }
+  .prio-btn[data-p="backlog"] { background: #e8f4ff; border-color: #48c; color: #248; }
   .title { font-weight: 600; font-size: 1rem; }
   .title a { color: inherit; text-decoration: none; }
   .title a:hover { text-decoration: underline; }
@@ -28,19 +34,40 @@
   .toolbar { display: flex; gap: 0.8rem; margin-bottom: 0.6rem; flex-wrap: wrap; align-items: center; }
   button { padding: 0.4rem 1rem; border-radius: 4px; border: 1px solid #ccc; cursor: pointer; font-size: 0.9rem; background: #fff; }
   button:hover { background: #f5f5f5; }
-  #btn-show-archived { color: #888; }
+  #btn-show-dismissed { color: #888; }
+  #btn-sync { background: #448; color: #fff; border-color: #448; }
+  #btn-sync:hover { background: #336; }
+  #btn-sync:disabled { opacity: 0.5; cursor: default; }
+  .restore-btn { font-size: 0.75rem; padding: 0.2rem 0.6rem; margin-left: 0.5rem; color: #448; border-color: #448; }
   .filter-row { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 0.8rem; }
   .filter-btn { padding: 0.25rem 0.7rem; border-radius: 12px; border: 1px solid #ccc; cursor: pointer; font-size: 0.8rem; background: #fff; }
   .filter-btn.active { background: #eef; border-color: #448; color: #448; font-weight: 600; }
   .filter-label { font-size: 0.78rem; color: #888; align-self: center; margin-right: 0.2rem; }
+  #pat-modal { display:none; position:fixed; inset:0; background:rgba(0,0,0,.4); z-index:100; align-items:center; justify-content:center; }
+  #pat-modal.open { display:flex; }
+  #pat-box { background:#fff; border-radius:8px; padding:1.5rem; max-width:420px; width:90%; }
+  #pat-box h2 { font-size:1rem; margin:0 0 0.5rem; }
+  #pat-box p { font-size:0.85rem; color:#555; margin:0 0 0.8rem; }
+  #pat-input { width:100%; box-sizing:border-box; padding:0.4rem; font-size:0.9rem; border:1px solid #ccc; border-radius:4px; margin-bottom:0.8rem; }
+  #pat-save { background:#448; color:#fff; border:none; }
 </style>
 </head>
 <body>
 <h1>fetchmeifyoucan</h1>
 <div class="subtitle">June 17, 2026 &mdash; <span id="visible-count"></span> papers</div>
 <div class="toolbar">
-  <button id="btn-archive">Archive selected</button>
-  <button id="btn-show-archived">Show archived</button>
+  <button id="btn-dismiss">Dismiss selected</button>
+  <button id="btn-show-dismissed">Show dismissed</button>
+  <button id="btn-sync" title="Commit dismissed + priorities to GitHub">Sync to GitHub</button>
+</div>
+<div id="pat-modal">
+  <div id="pat-box">
+    <h2>GitHub Personal Access Token</h2>
+    <p>Needed once to commit dismissed.json and priorities.json. Generate at github.com/settings/tokens with repo scope. Stored only in your browser.</p>
+    <input id="pat-input" type="password" placeholder="ghp_...">
+    <button id="pat-save">Save &amp; continue</button>
+    <button id="pat-cancel" style="margin-left:0.5rem">Cancel</button>
+  </div>
 </div>
 <div class="filter-row" id="tag-filters">
   <span class="filter-label">Tag:</span>
@@ -50,281 +77,7 @@
 </div>
 <div id="digest">
 
-    <div class="card" data-url="https://www.nature.com/articles/s41557-026-02184-9" id="card-3451506765290546815" data-tags="untagged" data-source="Nature Chemistry">
-      <label class="card-check">
-        <input type="checkbox" class="archive-cb" data-url="https://www.nature.com/articles/s41557-026-02184-9">
-        <span class="title"><a href="https://www.nature.com/articles/s41557-026-02184-9" target="_blank">Discovery and characterization of a nickel enzyme family that catalyses intermolecular hydride shuttling</a></span>
-      </label>
-      <div class="meta">Zoë L. Semersky, Conor G. Raymond, John M. Rossi, Heike Hofstetter, Pranav Rao, Monica E. Neugebauer &middot; Nature Chemistry <span class="tag">untagged</span></div>
-      <details>
-        <summary>Abstract</summary>
-        <div class="summary">There is limited understanding of nickel-catalysed chemistry in nature. Now a bioinformatic pipeline reveals a structurally distinct family of nickel pincer nucleotide-dependent enzymes. Nickel pincer hydride transferase (NphT) was found to catalyse intermolecular hydride transfer by characterizing its crystal structure, conducting structure-guided mutagenesis and measuring its capacity to disproportionate sugars.</div>
-      </details>
-      <details>
-        <summary>Summary</summary>
-        <div class="summary" data-md></div>
-        <template>**Contribution Type:** empirical + discovery, structural characterization, and mechanistic elucidation of a novel nickel pincer-dependent enzyme family
-
-**Problem/Purpose:** The scarcity of known biological nickel enzymes limits the understanding of natural nickel-catalyzed chemistry and the development of sustainable synthetic catalysts.
-
-**Key Findings:** - Discovered a family of 798 putative nickel pincer-dependent enzymes within the aldo-keto reductase superfamily using a custom bioinformatic pipeline.
-- Characterized NphT, demonstrating it catalyzes unprecedented intermolecular hydride transfer (sugar disproportionation) with over 1,600 turnovers.
-- Solved the 1.3-Å resolution crystal structure of NPMN-bound NphT, revealing a TIM barrel fold distinct from known LarA scaffolds.
-
-**Methods &amp; Evaluations:** Bioinformatic genome mining combined with in vitro reconstitution, 13C NMR, and X-ray crystallography evaluated by structural resolution (1.3 Å) and catalytic turnover (&gt;1,600).
-
-**Data &amp; Datasets:** UniProt/InterPro databases (IPR002822, PF00248) yielding 11,067 LarC and 19,356 AKR sequences, and PDB accession 9YEB.
-
-**Broader Implications:** Enables the discovery and engineering of sustainable nickel-based biocatalysts for synthetic chemistry by expanding metalloenzyme search pipelines to NAD(P)(H)-dependent superfamilies.
-
-**Limitations:** The exact physiological substrate of NphT remains unknown, and the enzyme exhibits low catalytic efficiency (k_cat/K_M of 1.1 to 10 M^-1 s^-1) on the tested promiscuous sugar substrates.</template>
-      </details>
-    </div>
-    <div class="card" data-url="https://arxiv.org/abs/2606.17185" id="card-1965012601520131004" data-tags="physics-informed neural networks" data-source="arxiv-stat-ML">
-      <label class="card-check">
-        <input type="checkbox" class="archive-cb" data-url="https://arxiv.org/abs/2606.17185">
-        <span class="title"><a href="https://arxiv.org/abs/2606.17185" target="_blank">Finsler Geometry, Graph Neural Networks, and You</a></span>
-      </label>
-      <div class="meta">T. Mitchell Roddenberry, Richard G. Baraniuk &middot; arxiv-stat-ML <span class="tag">physics-informed neural networks</span></div>
-      <details>
-        <summary>Abstract</summary>
-        <div class="summary">This paper introduces a novel graph neural network architecture based on the Finsler Laplacian, providing a nonlinear alternative to standard graph Laplacian-based GNNs. By approximating the Finsler-Beltrami operator on point clouds, the authors establish a theoretical convergence to the manifold operator and demonstrate that this formulation can be implemented as a GNN layer. This approach is particularly relevant for modeling anisotropic diffusion processes and complex geometric structures in chemical systems, offering a physics-informed inductive bias for GNNs.</div>
-      </details>
-      <details>
-        <summary>Summary</summary>
-        <div class="summary" data-md></div>
-        <template>**Contribution Type:** theoretical/empirical: formulation of a Finsler Laplacian-based GNN with proven manifold convergence.
-
-**Problem/Purpose:** Standard graph Laplacian GNNs are restricted to isotropic operators, failing to model anisotropic diffusion and nonlinear geometric structures.
-
-**Key Findings:** - Proved discrete Finsler Laplacian estimates on point clouds converge to the true manifold operator as sample size increases.
-- Formulated the Finsler Laplacian as a mathematically rigorous GNN layer.
-- Demonstrated empirical recovery of the underlying geometry in nonlinear diffusion processes.
-
-**Methods &amp; Evaluations:** Finslerian Graph Neural Network evaluated via geometric recovery performance on simulated nonlinear diffusion equations.
-
-**Data &amp; Datasets:** Synthetic point clouds sampled from manifolds (exact size unspecified)
-
-**Broader Implications:** Enables physics-informed modeling of anisotropic transport, directional molecular diffusion, and complex geometric structures in chemical and materials systems.
-
-**Limitations:** Computational scaling and overhead of calculating the nonlinear Finsler Laplacian on large-scale molecular graphs are not quantified.</template>
-      </details>
-    </div>
-    <div class="card" data-url="https://arxiv.org/abs/2601.21455" id="card-4825929726178139901" data-tags="uncertainty quantification" data-source="arxiv-stat-ML">
-      <label class="card-check">
-        <input type="checkbox" class="archive-cb" data-url="https://arxiv.org/abs/2601.21455">
-        <span class="title"><a href="https://arxiv.org/abs/2601.21455" target="_blank">Questioning the Coverage-Length Metric in Conformal Prediction: When Shorter Intervals Are Not Better</a></span>
-      </label>
-      <div class="meta">Yizhou Min, Yizhou Lu, Lanqi Li, Zhen Zhang, Jiaye Teng &middot; arxiv-stat-ML <span class="tag">uncertainty quantification</span></div>
-      <details>
-        <summary>Abstract</summary>
-        <div class="summary">This paper identifies a critical vulnerability in standard conformal prediction (CP) evaluation metrics, specifically how interval length can be artificially minimized using a &#x27;Prejudicial Trick&#x27; (PT) that maintains marginal coverage but sacrifices prediction stability. The authors introduce &#x27;interval stability&#x27; as a necessary metric to detect such artifacts, which is highly relevant for the researcher&#x27;s interest in robust uncertainty quantification for chemical and materials property prediction models.</div>
-      </details>
-      <details>
-        <summary>Summary</summary>
-        <div class="summary" data-md></div>
-        <template>**Contribution Type:** Unknown
-
-**Problem/Purpose:** Could not determine
-
-**Key Findings:** Analysis failed
-
-**Methods &amp; Evaluations:** Could not extract methods
-
-**Data &amp; Datasets:** Could not extract data information
-
-**Broader Implications:** Analysis unavailable
-
-**Limitations:** Could not identify</template>
-      </details>
-    </div>
-    <div class="card" data-url="https://arxiv.org/abs/2506.14594" id="card-4600720853443037460" data-tags="uncertainty quantification|physics-informed neural networks" data-source="arxiv-stat-ML">
-      <label class="card-check">
-        <input type="checkbox" class="archive-cb" data-url="https://arxiv.org/abs/2506.14594">
-        <span class="title"><a href="https://arxiv.org/abs/2506.14594" target="_blank">Uncertainty in AI-driven Monte Carlo simulations</a></span>
-      </label>
-      <div class="meta">Dimitrios Tzivrailis, Alberto Rosso, Eiji Kawasaki &middot; arxiv-stat-ML <span class="tag">uncertainty quantification</span><span class="tag">physics-informed neural networks</span></div>
-      <details>
-        <summary>Abstract</summary>
-        <div class="summary">The paper introduces the Penalty Ensemble Method (PEM) to address epistemic uncertainty in AI-accelerated Monte Carlo simulations. By modifying the Metropolis acceptance criterion to incorporate uncertainty estimates from an ensemble of surrogate models, the approach penalizes transitions into high-uncertainty regions of the potential energy surface, thereby improving the reliability of macroscopic observables in molecular simulations.</div>
-      </details>
-      <details>
-        <summary>Summary</summary>
-        <div class="summary" data-md></div>
-        <template>**Contribution Type:** Methodological. Introduces Penalty Ensemble Method (PEM) to modify Metropolis acceptance criteria using surrogate model uncertainty.
-
-**Problem/Purpose:** Epistemic uncertainty in deep learning surrogate models propagates through Monte Carlo sampling, distorting simulated macroscopic observables.
-
-**Key Findings:** - Developed Penalty Ensemble Method (PEM) to quantify and mitigate epistemic uncertainty.
-- Modified Metropolis acceptance rule to increase rejection probability in high-uncertainty energy regions.
-- Improved reliability of simulated macroscopic observables.
-
-**Methods &amp; Evaluations:** Penalty Ensemble Method (PEM) evaluated via sampling reliability of macroscopic observables on potential energy surfaces.
-
-**Data &amp; Datasets:** N/A
-
-**Broader Implications:** Accelerates molecular simulations and thermodynamic property prediction in computational chemistry using uncertainty-penalized neural network potentials.
-
-**Limitations:** N/A</template>
-      </details>
-    </div>
-    <div class="card" data-url="https://arxiv.org/abs/2602.08470" id="card-8716559824385664775" data-tags="uncertainty quantification" data-source="arxiv-stat-ML">
-      <label class="card-check">
-        <input type="checkbox" class="archive-cb" data-url="https://arxiv.org/abs/2602.08470">
-        <span class="title"><a href="https://arxiv.org/abs/2602.08470" target="_blank">Learning Credal Ensembles via Distributionally Robust Optimization</a></span>
-      </label>
-      <div class="meta">Kaizheng Wang, Ghifari Adam Faza, Fabio Cuzzolin, Siu Lun Chau, David Moens, Hans Hallez &middot; arxiv-stat-ML <span class="tag">uncertainty quantification</span></div>
-      <details>
-        <summary>Abstract</summary>
-        <div class="summary">The paper introduces CreDRO, a framework for learning credal ensembles via distributionally robust optimization (DRO). By training models under varying relaxations of the i.i.d. assumption, the method captures epistemic uncertainty stemming from potential distribution shifts rather than just optimization randomness. This approach is highly relevant for robust predictive modeling in chemical and materials science, where out-of-distribution performance and reliable uncertainty quantification are critical for active learning and experimental design.</div>
-      </details>
-      <details>
-        <summary>Summary</summary>
-        <div class="summary" data-md></div>
-        <template>**Contribution Type:** theoretical/empirical: A distributionally robust optimization framework (CreDRO) for training credal ensembles to capture epistemic uncertainty from distribution shifts.
-
-**Problem/Purpose:** Existing credal predictors quantify epistemic uncertainty based on optimization randomness from random initializations rather than true distribution shifts.
-
-**Key Findings:** - CreDRO captures epistemic uncertainty by training ensembles under varying relaxations of the i.i.d. assumption.
-- Outperforms existing credal methods on out-of-distribution detection benchmarks.
-- Improves selective classification performance in medical applications.
-
-**Methods &amp; Evaluations:** CreDRO framework evaluated using out-of-distribution detection accuracy and selective classification error rates.
-
-**Data &amp; Datasets:** Multiple out-of-distribution detection benchmarks and medical selective classification datasets (specific names and sizes not provided in text).
-
-**Broader Implications:** Enables robust active learning and experimental design in chemical and materials sciences by providing reliable uncertainty quantification under out-of-distribution conditions.
-
-**Limitations:** N/A</template>
-      </details>
-    </div>
-    <div class="card" data-url="https://arxiv.org/abs/2606.09049" id="card-5222263399010622823" data-tags="uncertainty quantification" data-source="arxiv-stat-ML">
-      <label class="card-check">
-        <input type="checkbox" class="archive-cb" data-url="https://arxiv.org/abs/2606.09049">
-        <span class="title"><a href="https://arxiv.org/abs/2606.09049" target="_blank">Data augmented bootstrap: Unifying confidence interval construction by approximate invariance</a></span>
-      </label>
-      <div class="meta">Kevin Han Huang &middot; arxiv-stat-ML <span class="tag">uncertainty quantification</span></div>
-      <details>
-        <summary>Abstract</summary>
-        <div class="summary">The paper introduces Data Augmented Bootstrap (DAB), a framework for confidence interval construction that leverages approximate data invariances. It provides a unified theoretical treatment for methods like conformal prediction and bootstrap, allowing the integration of data augmentation heuristics into statistical inference. This is highly relevant for uncertainty quantification in machine learning models applied to scientific data.</div>
-      </details>
-      <details>
-        <summary>Summary</summary>
-        <div class="summary" data-md></div>
-        <template>**Contribution Type:** theoretical and empirical framework unifying confidence interval construction under approximate data invariance
-
-**Problem/Purpose:** Existing confidence interval methods lack a unified mathematical framework to rigorously integrate machine learning data augmentation heuristics and approximate data invariances.
-
-**Key Findings:** - Unifies conformal prediction, wild bootstrap, SymmPI, and classical bootstrap under a single framework.
-- Establishes coverage guarantees interpolating between finite-sample and asymptotic regimes based on Kolmogorov distance.
-- Reduces approximate invariance verification to conditional mean and variance matching under Gaussian universality.
-
-**Methods &amp; Evaluations:** Data Augmented Bootstrap (DAB) evaluated using empirical coverage probability and interval width.
-
-**Data &amp; Datasets:** Simulated, image, language, and scientific datasets (exact sizes N/A).
-
-**Broader Implications:** Provides rigorous uncertainty quantification for machine learning models in scientific automation and chemical property prediction workflows.
-
-**Limitations:** Requires estimating Kolmogorov distance or verifying Gaussian universality, which can be computationally expensive for complex models.</template>
-      </details>
-    </div>
 </div>
-<script>
-// Render markdown summaries
-document.querySelectorAll('.summary[data-md]').forEach(el => {
-  const tpl = el.nextElementSibling;
-  if (tpl && tpl.tagName === 'TEMPLATE') el.innerHTML = marked.parse(tpl.innerHTML);
-});
-
-const STORAGE_KEY = 'fmiyc-archived';
-
-function getArchived() {
-  try { return new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]')); }
-  catch { return new Set(); }
-}
-
-function saveArchived(set) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify([...set]));
-}
-
-let showingArchived = false;
-const activeTags = new Set();
-const activeVenues = new Set();
-
-// Build filter buttons from card data
-(function buildFilters() {
-  const tagCounts = {}, venueCounts = {};
-  document.querySelectorAll('.card').forEach(c => {
-    (c.dataset.tags || '').split('|').filter(Boolean).forEach(t => {
-      tagCounts[t] = (tagCounts[t] || 0) + 1;
-    });
-    if (c.dataset.source) venueCounts[c.dataset.source] = (venueCounts[c.dataset.source] || 0) + 1;
-  });
-
-  const tagRow = document.getElementById('tag-filters');
-  Object.entries(tagCounts).forEach(([t, n]) => {
-    const btn = document.createElement('button');
-    btn.className = 'filter-btn';
-    btn.textContent = `${t} (${n})`;
-    btn.addEventListener('click', () => {
-      if (activeTags.has(t)) activeTags.delete(t); else activeTags.add(t);
-      btn.classList.toggle('active', activeTags.has(t));
-      applyState();
-    });
-    tagRow.appendChild(btn);
-  });
-
-  const venueRow = document.getElementById('venue-filters');
-  Object.entries(venueCounts).forEach(([v, n]) => {
-    const btn = document.createElement('button');
-    btn.className = 'filter-btn';
-    btn.textContent = `${v} (${n})`;
-    btn.addEventListener('click', () => {
-      if (activeVenues.has(v)) activeVenues.delete(v); else activeVenues.add(v);
-      btn.classList.toggle('active', activeVenues.has(v));
-      applyState();
-    });
-    venueRow.appendChild(btn);
-  });
-})();
-
-function applyState() {
-  const archived = getArchived();
-  let visible = 0;
-  document.querySelectorAll('.card').forEach(card => {
-    const url = card.dataset.url;
-    const isArchived = archived.has(url);
-    const tags = (card.dataset.tags || '').split('|');
-    const tagMatch = activeTags.size === 0 || tags.some(t => activeTags.has(t));
-    const venueMatch = activeVenues.size === 0 || activeVenues.has(card.dataset.source);
-    const hidden = !tagMatch || !venueMatch;
-    card.style.display = hidden ? 'none' : '';
-    card.classList.toggle('archived', isArchived);
-    if (showingArchived) card.classList.add('show-archived');
-    else card.classList.remove('show-archived');
-    if (!isArchived && !hidden) visible++;
-  });
-  document.getElementById('visible-count').textContent = visible;
-  document.getElementById('btn-show-archived').textContent =
-    showingArchived ? 'Hide archived' : 'Show archived';
-}
-
-document.getElementById('btn-archive').addEventListener('click', () => {
-  const archived = getArchived();
-  document.querySelectorAll('.archive-cb:checked').forEach(cb => {
-    archived.add(cb.dataset.url);
-    cb.checked = false;
-  });
-  saveArchived(archived);
-  applyState();
-});
-
-document.getElementById('btn-show-archived').addEventListener('click', () => {
-  showingArchived = !showingArchived;
-  applyState();
-});
-
-applyState();
-</script>
+<script src="digest.js"></script>
 </body>
 </html>
