@@ -3,9 +3,24 @@
 import html
 import re
 import feedparser
+import requests
 from typing import List, Dict, Optional
 from datetime import datetime, timezone
 import time
+
+_SESSION = requests.Session()
+_SESSION.headers.update({"User-Agent": "Mozilla/5.0 (compatible; fetchmeifyoucan/1.0)"})
+
+
+def _fetch_feed(url: str):
+    """Fetch feed via requests (handles cookies/redirects) then parse with feedparser."""
+    try:
+        resp = _SESSION.get(url, timeout=30, allow_redirects=True)
+        resp.raise_for_status()
+        return feedparser.parse(resp.content)
+    except requests.RequestException:
+        # Fall back to feedparser's own fetching
+        return feedparser.parse(url)
 
 
 def _clean_html_abstract(raw_text: str) -> str:
@@ -158,7 +173,7 @@ def fetch_rss_feeds(feed_configs: List[Dict], since_date: Optional[datetime] = N
         
         try:
             print(f"Fetching feed: {feed_url} (name: {feed_name})")
-            feed = feedparser.parse(feed_url)
+            feed = _fetch_feed(feed_url)
             
             # Check for parse errors or empty feeds
             if feed.bozo:
