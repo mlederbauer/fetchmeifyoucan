@@ -20,7 +20,7 @@ function buildCard(article) {
   var authors = article.author || '';
   var source = article.source || '';
   var categories = article.categories || [];
-  var rawSummary = article.summary || '';
+  var rawSummary = (article.summary || '').replace(/^[^.!?]*(?:,\s*[A-Z][a-z]+\s+[A-Z]+[^.!?]*){2,}[\n\r]+/, '');
   var detailedAnalysis = (article.detailed_analysis || '').replace(/^Literature Review Analysis\s*\n+/, '');
   var summary = detailedAnalysis || rawSummary;
   var priority = article._priority || '';
