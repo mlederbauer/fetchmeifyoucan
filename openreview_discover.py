@@ -12,6 +12,7 @@ Usage:
 
 import os
 import sys
+import time
 
 import openreview
 from dotenv import load_dotenv
@@ -25,11 +26,20 @@ def get_client() -> openreview.api.OpenReviewClient:
     if not username or not password:
         print("Error: set OPENREVIEW_USERNAME and OPENREVIEW_PASSWORD in .env")
         sys.exit(1)
-    return openreview.api.OpenReviewClient(
-        baseurl="https://api2.openreview.net",
-        username=username,
-        password=password,
-    )
+    for attempt in range(5):
+        try:
+            return openreview.api.OpenReviewClient(
+                baseurl="https://api2.openreview.net",
+                username=username,
+                password=password,
+            )
+        except openreview.openreview.OpenReviewException as e:
+            if "RateLimitError" in str(e) and attempt < 4:
+                wait = 30 * (attempt + 1)
+                print(f"Rate limited, waiting {wait}s...")
+                time.sleep(wait)
+            else:
+                raise
 
 
 def discover(venue_prefix: str) -> None:

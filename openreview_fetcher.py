@@ -64,9 +64,7 @@ def fetch_openreview(
             notes = client.get_all_notes(content={"venueid": venue_id})
             count = 0
             for note in notes:
-                # Date filter: cdate is epoch milliseconds
-                if since_ms and note.cdate and note.cdate < since_ms:
-                    continue
+                # ponytail: no date filter — OpenReview is one-shot, DB dedup handles re-runs
 
                 content = note.content or {}
                 title = (content.get("title") or {}).get("value", "")
