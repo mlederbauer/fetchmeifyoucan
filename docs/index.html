@@ -14,6 +14,9 @@
 .card-actions { display: flex; align-items: center; gap: 0.1rem; flex-shrink: 0; }
   .open-btn { flex-shrink: 0; font-size: 0.85rem; padding: 0.1rem 0.4rem; color: #bbb; text-decoration: none; line-height: 1; }
   .open-btn:hover { color: #48f; }
+  .eye-btn { flex-shrink: 0; font-size: 0.85rem; padding: 0.1rem 0.4rem; border: none; background: none; color: #bbb; cursor: pointer; line-height: 1; filter: grayscale(1) opacity(0.5); }
+  .eye-btn:hover, .eye-btn.active { filter: none; }
+  .summary-section { margin: 0.3rem 0 0.2rem 0; }
   .prio-btn { flex-shrink: 0; font-size: 1rem; padding: 0.1rem 0.4rem; border: none; background: none; color: #bbb; cursor: pointer; line-height: 1; }
   .prio-btn:hover { color: #c90; }
   .prio-btn[data-starred="1"] { color: #c90; }
@@ -25,9 +28,7 @@
   .meta { font-size: 0.82rem; color: #666; margin: 0.3rem 0 0.4rem 1.6rem; }
   .tag { background: #eef; color: #448; border-radius: 3px; padding: 1px 6px; margin-left: 4px; font-size: 0.78rem; }
   .venue { background: #def; color: #246; border-radius: 3px; padding: 1px 6px; font-size: 0.78rem; }
-  details { margin-left: 1.6rem; margin-top: 0.3rem; }
-  summary { cursor: pointer; font-size: 0.85rem; color: #555; }
-  .summary { font-size: 0.88rem; line-height: 1.5; margin-top: 0.5rem; }
+  .summary { font-size: 0.88rem; line-height: 1.5; margin-top: 0.5rem; margin-left: 1.6rem; }
   .summary h1,.summary h2,.summary h3 { font-size: 0.95rem; margin: 0.6rem 0 0.2rem; }
   .summary p { margin: 0.3rem 0; }
   .summary ul,.summary ol { margin: 0.3rem 0; padding-left: 1.2rem; }

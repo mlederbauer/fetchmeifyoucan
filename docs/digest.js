@@ -31,9 +31,16 @@ function buildCard(article) {
   var dataTags = categories.join('|');
   var priorityAttr = priority ? ' data-priority="' + esc(priority) + '"' : '';
 
+  var hasContent = !!(rawSummary || detailedAnalysis);
   var abstractHtml = rawSummary ? '<p class="abstract">' + esc(rawSummary) + '</p>' : '';
-  var detailsSection = detailedAnalysis
-    ? '<details><summary>Summary</summary><div class="summary" data-md></div><template>' + esc(detailedAnalysis) + '</template></details>'
+  var analysisHtml = detailedAnalysis
+    ? '<div class="summary" data-md></div><template>' + esc(detailedAnalysis) + '</template>'
+    : '';
+  var summarySection = hasContent
+    ? '<div class="summary-section" hidden>' + abstractHtml + analysisHtml + '</div>'
+    : '';
+  var eyeBtn = hasContent
+    ? '<button class="eye-btn" title="Toggle summary">👁</button>'
     : '';
 
   var div = document.createElement('div');
@@ -49,17 +56,26 @@ function buildCard(article) {
       '<span class="title"><a href="' + esc(url) + '" target="_blank">' + esc(title) + '</a></span>' +
       '<div class="card-actions">' +
         '<a class="open-btn" href="' + esc(url) + '" target="_blank" rel="noopener" title="Open paper">↗</a>' +
+        eyeBtn +
         '<button class="prio-btn" data-url="' + esc(url) + '" title="Set priority"></button>' +
         '<button class="dismiss-btn" data-url="' + esc(url) + '" title="Dismiss">✕</button>' +
       '</div>' +
     '</div>' +
     '<div class="meta">' + meta + ' ' + tagsHtml + '</div>' +
-    abstractHtml +
-    detailsSection;
+    summarySection;
 
   var mdEl = div.querySelector('.summary[data-md]');
   var tpl = div.querySelector('template');
   if (mdEl && tpl) mdEl.innerHTML = mdToHtml(tpl.innerHTML);
+
+  if (hasContent) {
+    div.querySelector('.eye-btn').addEventListener('click', function() {
+      var sec = div.querySelector('.summary-section');
+      var open = sec.hidden;
+      sec.hidden = !open;
+      this.classList.toggle('active', open);
+    });
+  }
 
   div.querySelector('.dismiss-btn').addEventListener('click', function() {
     var d = getDismissed(); d.add(url); saveDismissed(d);
