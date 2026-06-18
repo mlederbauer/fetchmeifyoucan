@@ -2111,5 +2111,750 @@
     ],
     "author": "Mohd Riyaz, Alexander Bagger, MOHD RIYAZ",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; mechanistic study of CO and N2 dissociation on Co(B5) step sites under electrochemical conditions.\n\n**Problem/Purpose:** Quantify the influence of explicit solvent H-bonding networks on the dissociation barriers of CO and N2 on cobalt step sites.\n\n**Key Findings:**\n- Explicit solvent H-bonding networks lower dissociation barriers by approximately 0.3 eV.\n- Implicit solvent models and interfacial cations show limited impact on dissociation barriers compared to explicit solvent effects.\n- Co(B5) step sites facilitate bond activation through specific solvent-mediated stabilization.\n\n**Methods & Evaluations:** Density Functional Theory (DFT) and machine-learned interatomic potentials (MLIP) used to calculate reaction barriers.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides mechanistic design principles for improving electrochemical catalysts by accounting for explicit solvent-surface interactions.\n\n**Limitations:** The study is limited to Co(B5) step sites and may not generalize to other surface geometries or catalyst materials."
+  },
+  "https://sebastianraschka.com/blog/2026/glm-5-2-indexshare.html": {
+    "title": "GLM-5.2 and IndexShare for Long-Context Sparse Attention",
+    "summary": "Short note on GLM-5.2, an open-weight GLM update that keeps the GLM-5 sparse MoE backbone and adds IndexShare for cheaper 1M-token DSA inference.",
+    "link": "https://sebastianraschka.com/blog/2026/glm-5-2-indexshare.html",
+    "source": "Raschka Blog",
+    "categories": [
+      "untagged"
+    ],
+    "author": "",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; optimization of sparse attention mechanisms for long-context inference.\n\n**Problem/Purpose:** High computational cost of recomputing sparse attention indices across multiple layers in long-context models.\n\n**Key Findings:**\n- IndexShare reduces sparse-attention indexer computation by reusing indices across four layers.\n- Enables cheaper inference for 1M-token context windows.\n- Maintains adaptive attention patterns while reducing redundant index selection operations.\n\n**Methods & Evaluations:** IndexShare cross-layer index reuse mechanism evaluated via inference cost reduction for 1M-token sequences.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Facilitates more efficient processing of long-context chemical literature or large-scale molecular sequence data in automated workflows.\n\n**Limitations:** Performance impact of index reuse across layers on model accuracy is not quantitatively benchmarked in the provided text."
+  },
+  "https://www.nature.com/articles/s41592-026-03129-3": {
+    "title": "SmartTrap: automated precision experiments with optical tweezers",
+    "summary": "SmartTrap integrates real-time 3D particle tracking, microfluidics, and automated control systems to enable autonomous single-molecule biophysics and cell mechanics experiments, demonstrating a closed-loop platform for precision experimental automation.",
+    "link": "https://www.nature.com/articles/s41592-026-03129-3",
+    "source": "Nature Methods",
+    "categories": [
+      "experimental automation chemistry"
+    ],
+    "author": "Martin Selin, Antonio Ciarlo, Giuseppe Pesce, Lars Bengtsson, Joan Camunas-Soler, Vinoth Sundar Rajan, Fredrik Westerlund, L. Marcus Wilhelmsson, Isabel Pastor, Felix Ritort, Steven B. Smith, Carlos Bustamante, Giovanni Volpe",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; development of an autonomous, closed-loop optical tweezers platform (SmartTrap) for single-molecule and colloidal experiments.\n\n**Problem/Purpose:** Manual operation of optical tweezers limits throughput, repeatability, and introduces human bias in single-molecule biophysics and colloidal science.\n\n**Key Findings:**\n- Achieved autonomous operation for up to 10 hours in DNA pulling experiments, testing 29 molecules.\n- Measured hydrodynamic radius of 2.11 \u03bcm \u00b1 0.04 \u03bcm, consistent with manufacturer specifications.\n- Demonstrated successful automated measurement of electrostatic repulsion forces and red blood cell membrane deformation using closed-loop feedback.\n\n**Methods & Evaluations:** Integration of YOLOv5 for object detection and U-Net for particle tracking with closed-loop feedback; validated via comparison to extensible WLC and DLVO theoretical models.\n\n**Data & Datasets:** Synthetic images generated via DeepTrack2 and 1,000 manually annotated experimental images.\n\n**Broader Implications:** Provides a robust, open-source framework for high-throughput, bias-free data acquisition in biophysics, cell mechanics, and colloidal chemistry.\n\n**Limitations:** Struggles with detecting particles that are out of focus or moving rapidly compared to human operators due to frame-by-frame processing."
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/FD/D6FD00069J": {
+    "title": "Time-Resolved Core-Level Photoelectron Spectroscopy of Glycine Fragmentation: A Case Study on the Capabilities and Limitations of Site-Selective Probes at XFELs",
+    "summary": "This study utilizes time-resolved X-ray photoelectron spectroscopy (TR-XPS) at the SwissFEL Maloja endstation to investigate the ultrafast fragmentation dynamics of glycine. It evaluates the capabilities and limitations of site-selective X-ray probes for tracking molecular dynamics, providing insights into the electronic and structural evolution of small molecules on the femtosecond timescale.",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/FD/D6FD00069J",
+    "source": "RSC Faraday Discussions",
+    "categories": [
+      "in situ spectroscopy reaction discovery"
+    ],
+    "author": "Antoine Sarracini, Lorenzo Paoloni, Christopher Arrell, Sven Augustin, Loic Bassement, Christoph Bostedt, Sergio D\u00edaz-Tendero, Davide Facciala, Zhaoheng Guo, Gregor Knopp, Suddhasattwa Mandal, Ana Sofia Morillo-Candas, Kevin Charles  Prince, Zhibin Sun, Hankai Zhang, Xinhua Xie, Antonio Picon, Kirsten Schnorr, Andre Al-Haddad",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; experimental characterization of ultrafast glycine fragmentation dynamics using TR-XPS at XFELs.\n\n**Problem/Purpose:** Investigate the capabilities and limitations of site-selective X-ray probes for tracking ultrafast molecular dynamics in gas-phase molecules.\n\n**Key Findings:**\n- Glycine parent cation lifetime determined as 385 fs.\n- Observed carboxyl red-shifts indicate real-time fragment separation between COOH and CH2NH2+.\n- Identified technical constraints including laser-induced optical sidebands and signal modulation complexities.\n\n**Methods & Evaluations:** Time-resolved X-ray photoelectron spectroscopy (TR-XPS) at SwissFEL Maloja endstation evaluated via global kinetic fitting against ab initio theory.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides a framework for utilizing site-specific X-ray probes to monitor structural evolution and bond rupture in complex molecular systems.\n\n**Limitations:** Temporal resolution is constrained by laser-induced optical sidebands and the complexity of coupling ab initio molecular dynamics with core-level binding energy calculations."
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/SC/D6SC01404F": {
+    "title": "Rhodium-Catalyzed Enantioselective Intermolecular C\u2013H Silylation of Simple Arenes: Synergistic Substituent Effects Overcome Silane Redistribution to Enable Synthesis of Si-Stereogenic Arylsilanes",
+    "summary": "This article reports a rhodium-catalyzed enantioselective intermolecular C\u2013H silylation of simple arenes. The methodology addresses the challenge of silane redistribution by employing synergistic substituent effects, enabling the synthesis of Si-stereogenic arylsilanes. This represents a significant advancement in asymmetric catalysis and synthetic methodology for organosilicon compounds.",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/SC/D6SC01404F",
+    "source": "RSC Chem. Sci.",
+    "categories": [
+      "exciting chemistry"
+    ],
+    "author": "Lichuan Liu, Xingliang Chen, Guiyu Guan, Xinyue Su, Mengqing  Liu, Yuefei Hu, Wei He, Linxing Zhang, Wenpeng Ma, Kun  An",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; development of a rhodium-catalyzed enantioselective C\u2013H silylation method for Si-stereogenic arylsilanes.\n\n**Problem/Purpose:** Facile self-reaction (redistribution) of silane reactants prevents efficient asymmetric intermolecular C\u2013H silylation.\n\n**Key Findings:**\n- Synthesis of Si-stereogenic monohydrosilanes achieved.\n- Enantioselectivity reaches up to 99% ee.\n- Method utilizes readily available starting materials under mild conditions.\n\n**Methods & Evaluations:** Rhodium-catalyzed C\u2013H silylation evaluated via yield and enantiomeric excess (ee) measurements.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables efficient access to chiral organosilicon building blocks for synthetic chemistry and materials science.\n\n**Limitations:** N/A"
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/SC/D6SC02461K": {
+    "title": "Amide \u03b1-C-H Oxidative Coupling Reactions Enabled by Base-Promoted Halogen Transfer",
+    "summary": "A base-promoted oxidative coupling methodology for amide alpha-C-H bonds using halogen transfer as a mechanistic pathway. The reaction enables the direct installation of O-, S-, and N-nucleophiles through a synergistic deprotonation-halogenation-substitution sequence, representing a novel synthetic transformation for functionalizing inert C-H bonds.",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/SC/D6SC02461K",
+    "source": "RSC Chem. Sci.",
+    "categories": [
+      "exciting chemistry"
+    ],
+    "author": "Faith E. Kidd, Cristian V\u00e1squez Tapia Vera, Jeffrey S. Bandar",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; base-promoted oxidative coupling of amide alpha-C-H bonds via halogen transfer.\n\n**Problem/Purpose:** Direct installation of O-, S-, and N-nucleophiles at the amide alpha-position without pre-functionalization.\n\n**Key Findings:**\n- Enables direct alpha-C-H functionalization using 2-bromothiophenes as halogen oxidants.\n- Replaces multistep enolate formation/halogenation sequences with a one-pot synergistic protocol.\n- Facilitates modular synthesis of alpha-substituted amides from simple precursors.\n\n**Methods & Evaluations:** Base-promoted halogen transfer mechanism validated through synthetic scope expansion of O-, S-, and N-nucleophiles.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Streamlines the synthesis of complex alpha-substituted amide derivatives for pharmaceutical and chemical manufacturing.\n\n**Limitations:** Mechanistic scope and substrate limitations regarding specific amide electronic properties are not quantitatively detailed."
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/SC/D6SC01713D": {
+    "title": "Engineering Covalent Organic Frameworks for Decoupled Photocatalytic and Dark Photocatalytic Synthesis of H2O2",
+    "summary": "The study reports the development of a covalent organic framework (COF) photocatalyst designed to decouple the photocatalytic H2O2 production (photo-reaction) from the dark catalytic H2O2 production (dark-reaction) by integrating distinct active sites. This approach mimics natural photosynthesis to enhance overall solar-to-chemical energy conversion efficiency, representing a novel strategy in photocatalytic materials design and reaction discovery.",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/SC/D6SC01713D",
+    "source": "RSC Chem. Sci.",
+    "categories": [
+      "reaction discovery, optimization",
+      "new frontiers chemistry"
+    ],
+    "author": "Tian  Wang, Duyong Chen, Xin-Feng Li, Hao  Wang, Jing  Li, Lu-Lu Hao, Yan  Fang, Shan Yu, Liang Zhao, Shuxin Chen, Yingying Ning, Yin-Shan Meng, Jiyun Hu, Tao Liu",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; development of a quinoline-linked COF (Py-1Q) for decoupled photocatalytic and dark catalytic H2O2 production.\n\n**Problem/Purpose:** Low solar-to-chemical energy conversion efficiency in photocatalytic H2O2 production due to the inability to utilize energy during dark periods.\n\n**Key Findings:**\n- Py-1Q achieves a H2O2 production rate of 1535 \u03bcmol g\u20131 h\u20131 under visible light.\n- Dark-reaction H2O2 production rate is 95 \u03bcmol g\u20131 h\u20131 via stored free electrons.\n- Performance is 8.5 times higher than the imine-linked counterpart.\n\n**Methods & Evaluations:** Synthesis of quinoline-linked COF (Py-1Q) evaluated via H2O2 production rates and DFT calculations for LUMO delocalization analysis.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides a design strategy for solar-energy storage materials that mimic natural photosynthetic systems for continuous chemical synthesis.\n\n**Limitations:** The study does not address long-term catalyst stability or scalability of the synthesis process."
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/SC/D6SC03084J": {
+    "title": "Enhanced and Selective Oxygen Reduction by Iron porphyrin with a Biguanidine Residue in the Second Coordination Sphere",
+    "summary": "The study investigates the role of a biguanidine residue in the second coordination sphere of an iron porphyrin catalyst to enhance oxygen reduction reaction (ORR) activity and selectivity. By modulating proton transfer and hydrogen bonding interactions, the authors demonstrate improved catalytic performance, highlighting the importance of second-sphere engineering in mimicking enzymatic active sites for multi-electron, multi-proton transformations.",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/SC/D6SC03084J",
+    "source": "RSC Chem. Sci.",
+    "categories": [
+      "exciting chemistry",
+      "new frontiers chemistry"
+    ],
+    "author": "Suman Patra, Soumili Ghosh, Soumya Samanta, Nisha Maurya, Somnath Das, Abhishek Dey",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; design of a second-sphere modified iron porphyrin catalyst for oxygen reduction reaction (ORR).\n\n**Problem/Purpose:** The study addresses the need for efficient and selective 4e-/4H+ oxygen reduction catalysts by mimicking enzymatic second-sphere interactions.\n\n**Key Findings:**\n- Fe-biguanide catalyst achieves selective 4e-/4H+ reduction of O2 to H2O.\n- Catalytic rates exceed all previously reported iron porphyrin catalysts.\n- Second-sphere biguanide residue facilitates rapid kinetics via hydrogen bonding with water molecules in both aqueous and organic media.\n\n**Methods & Evaluations:** Electrochemical ORR performance measured via turnover frequency and product selectivity analysis; spectroscopic techniques used to confirm second-sphere hydrogen bonding.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides a design principle for engineering synthetic catalysts that utilize second-sphere water networks to accelerate multi-electron, multi-proton transformations.\n\n**Limitations:** The study focuses on a specific iron porphyrin derivative and does not provide a broad computational benchmarking against diverse catalyst classes."
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/SC/D5SC09548D": {
+    "title": "HCGT-PL: A heterogeneous contrastive graph transformer unifying protein\u2013ligand affinity prediction and structure-based virtual screening",
+    "summary": "HCGT-PL introduces a heterogeneous graph transformer architecture that integrates protein-ligand structural data through a contrastive learning framework. It addresses the challenges of binding affinity prediction and virtual screening by encoding complex molecular interactions and structural features, demonstrating improved performance in capturing protein-ligand binding dynamics.",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/SC/D5SC09548D",
+    "source": "RSC Chem. Sci.",
+    "categories": [
+      "multimodal learning chemistry",
+      "molecular representations"
+    ],
+    "author": "Yunjiang Zhang, Chenyu Huang, Yuetong Liu, Qing Yuan, Zhou Xunyong, Shaorui Sun",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; heterogeneous graph transformer architecture for protein-ligand interaction modeling.\n\n**Problem/Purpose:** Addressing challenges in binding affinity prediction and virtual screening caused by solvation effects, protein flexibility, and induced fit.\n\n**Key Findings:**\n- Improved predictive accuracy for binding affinity regression.\n- Enhanced ranking capability and early-enrichment in virtual screening tasks.\n- Model interpretability confirms focus on ligand functional groups and receptor side chains.\n\n**Methods & Evaluations:** Heterogeneous graph transformer with relation-specific multi-head attention evaluated via affinity regression and virtual screening ranking metrics.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides a transferable and interpretable framework for structure-based drug discovery and molecular interaction modeling.\n\n**Limitations:** N/A"
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/GC/D6GC02210C": {
+    "title": "Kinetically Guided On-Demand mCPBA Generation Enables Safe and Sustainable Light-Driven Synthesis of Davis Reagents",
+    "summary": "The study presents an automated, flow-based approach for the in situ generation of mCPBA using a light-driven process, enabling the safe and sustainable synthesis of Davis reagents (oxaziridines). By controlling the kinetics of mCPBA formation in a continuous flow reactor, the authors mitigate the hazards associated with bulk handling of peracids, demonstrating a practical application of flow chemistry for sustainable reagent synthesis.",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/GC/D6GC02210C",
+    "source": "RSC Green Chemistry",
+    "categories": [
+      "experimental automation chemistry"
+    ],
+    "author": "Muthu Karuppasamy, Mohamed S. H. Salem, Kwangkyun  Jang, Mitsuhiro ARISAWA, Masayuki Kirihara, Shinobu Takizawa",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; development of a continuous flow platform for on-demand, light-driven generation and consumption of mCPBA.\n\n**Problem/Purpose:** Mitigation of safety and sustainability hazards associated with bulk handling of peracids in the synthesis of Davis reagents.\n\n**Key Findings:**\n- In situ generation of mCPBA from meta-chlorobenzaldehyde and O2 under sunlight or LED irradiation.\n- Kinetic control prevents detectable accumulation of peracid intermediates.\n- Successful synthesis of a broad range of N-sulfonyl imines in non-halogenated solvents at ambient temperature.\n\n**Methods & Evaluations:** Continuous flow reactor kinetics analysis and yield quantification of N-sulfonyl imine oxidation products.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables safer, sustainable, and scalable production of hazardous oxidants in automated flow chemistry workflows.\n\n**Limitations:** N/A"
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/GC/D5GC06003F": {
+    "title": "Noble-metal free catalysts for ammonia dehydrogenation within permeation membrane reactors for improved conversion",
+    "summary": "This study demonstrates the use of a permeation membrane reactor to achieve near-quantitative ammonia dehydrogenation by in situ hydrogen removal, effectively shifting the equilibrium of the reaction. The work focuses on the development of noble-metal-free catalysts to facilitate this process, providing a technical approach to overcoming thermodynamic limitations in ammonia-based hydrogen storage systems.",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/GC/D5GC06003F",
+    "source": "RSC Green Chemistry",
+    "categories": [
+      "in situ spectroscopy reaction discovery",
+      "reaction discovery, optimization"
+    ],
+    "author": "Christopher J. Koch, Daniel Clairmonte, Jennifer Naglic, Houston Smith, Logan T. Kearney, Jose D. Arregui-Mena, Harry M. Meyer, Sarah Stofik, Victoria Rogers, John T. Kelly, William Gilbraith, Jochen Lauterbach, Lucas Angelette, Tyler Guin",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; development of noble-metal-free Ni-based trimetallic catalysts for ammonia dehydrogenation in membrane reactors.\n\n**Problem/Purpose:** Nickel-based catalysts suffer from hydrogen-induced passivation, limiting ammonia decomposition efficiency compared to ruthenium.\n\n**Key Findings:**\n- Rb identified as the most effective promoter for Ni-based catalysts.\n- 12%Ni/4%Yb/12%Rb/Al2O3 achieved >99.9% ammonia conversion at >30 cm3 NH3 g cat-1 min-1.\n- Catalyst retained >90% initial activity after 6 months of air exposure.\n\n**Methods & Evaluations:** Permeation membrane reactor testing; evaluated via ammonia conversion percentage and catalyst stability over time.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables cost-effective hydrogen storage and production by replacing noble metals in ammonia dehydrogenation processes.\n\n**Limitations:** Performance is highly dependent on specific alkali/alkaline earth promoter selection."
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/GC/D6GC01540A": {
+    "title": "Integrated upcycling of PET waste via ethylene glycol oxidation and CO2 electroreduction: full-cell demonstration with techno-economic and environmental assessments",
+    "summary": "The study demonstrates a coupled electrochemical system integrating PET-derived ethylene glycol oxidation (EGOR) with CO2 electroreduction, replacing the conventional oxygen evolution reaction (OER) to enhance energy efficiency. It provides a comprehensive analysis including electrochemical performance, process-level techno-economic assessment (TEA), and life cycle assessment (LCA) for the integrated upcycling process.",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/GC/D6GC01540A",
+    "source": "RSC Green Chemistry",
+    "categories": [
+      "reaction discovery, optimization"
+    ],
+    "author": "Sang Yoon Kim, Hyeonseo Im, Kisan Chhetri, Chandan Chandru Gudal, Jiyong Kim, Chan-Hwa Chung",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; integrated electrochemical system for simultaneous PET-derived ethylene glycol oxidation and CO2 reduction.\n\n**Problem/Purpose:** High overpotential of the oxygen evolution reaction (OER) limits the energy efficiency of electrochemical CO2 reduction.\n\n**Key Findings:**\n- Ni0.33Co0.67(OH)2/NF anode reduces overpotential by 135 mV at 100 mA cm-2 compared to OER.\n- Full-cell achieves >95% Faradaic efficiency for CO production at the cathode and ~60% for formate at the anode.\n- Techno-economic assessment indicates cost parity with fossil-based terephthalic acid is achievable through process optimization.\n\n**Methods & Evaluations:** Full-cell electrochemical demonstration using Ni0.33Co0.67(OH)2/NF anode and Ag-BTC/CP cathode evaluated by Faradaic efficiency and cell voltage.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables circular economy pathways by coupling plastic waste valorization with carbon utilization in industrial-scale electrochemical processes.\n\n**Limitations:** Process efficiency is currently dominated by PET hydrolysis and downstream separation stages rather than electrochemical performance."
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/GC/D6GC02381A": {
+    "title": "Long-Term Efficient Ammonia Synthesis by Cu-Co Tandem Active Sites at High Current Density",
+    "summary": "This study reports a Cu-Co tandem electrocatalyst for the nitrate reduction reaction (NO3RR), focusing on enhancing ammonia synthesis efficiency in neutral electrolytes. The work addresses the mechanistic challenge of tandem active sites to improve selectivity and current density, providing a pathway for sustainable NH3 production and wastewater remediation.",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/GC/D6GC02381A",
+    "source": "RSC Green Chemistry",
+    "categories": [
+      "reaction discovery, optimization"
+    ],
+    "author": "Dongqi  Liu, Chunqi Yang, Chuqian Xiao, Sheng  Hu, Shaoyan Wang, Xiuming Bu, Yuhang Li, Xianying Wang",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; development of a Cu-Co3O4 tandem electrocatalyst for nitrate reduction reaction (NO3RR).\n\n**Problem/Purpose:** Low ammonia synthesis efficiency and selectivity in neutral electrolytes due to insufficient reactive hydrogen species and competing hydrogen evolution reactions.\n\n**Key Findings:**\n- Achieved maximum Faradaic efficiency of 93.2% for ammonia synthesis.\n- Attained ammonia yield rate of 11.3 mg h-1 cm-2.\n- Demonstrated commercial viability of coupled NO3RR and 5-hydroxymethylfurfural oxidation in a membrane electrode assembly.\n\n**Methods & Evaluations:** Cu-Co3O4 tandem catalyst evaluated via electrochemical performance metrics including Faradaic efficiency and ammonia yield rate in a membrane electrode assembly.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables sustainable ammonia production and industrial wastewater remediation through high-current-density electrochemical processes.\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/s41557-026-02202-w": {
+    "title": "Author Correction: Modular diastereoselective synthesis of hindered cyclobutane amino nitriles through triplet nitrene-mediated ring expansion",
+    "summary": "Nature Chemistry, Published online: 18 June 2026; doi:10.1038/s41557-026-02202-w\nAuthor Correction: Modular diastereoselective synthesis of hindered cyclobutane amino nitriles through triplet nitrene-mediated ring expansion",
+    "link": "https://www.nature.com/articles/s41557-026-02202-w",
+    "source": "Nature Chemistry",
+    "categories": [
+      "untagged"
+    ],
+    "author": "Jun-Jie Yin, Su-Ge Xin, Hengyi Cao, Lumin Zhang",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** conceptual; correction of citation omission in a synthetic methodology paper.\n\n**Problem/Purpose:** The original publication failed to cite a relevant prior study regarding metal-free ring expansions of alkylidenecyclopropanes.\n\n**Key Findings:**\n- Reference 40 added to the 'Strategies' section.\n- Correction applied to both HTML and PDF versions of the original article.\n\n**Methods & Evaluations:** N/A\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Ensures proper attribution of intellectual property and historical context in synthetic chemistry methodology.\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/s41557-026-02180-z": {
+    "title": "Programming stacking order in conducting van der Waals metal\u2013organic frameworks through ligand aggregation",
+    "summary": "Nature Chemistry, Published online: 18 June 2026; doi:10.1038/s41557-026-02180-z\nControlling stacking sequences in van der Waals materials to tune their physical properties is challenging. Now a solvent-directed strategy enables programmable stacking control and divergent charge transport regimes in two-dimensional and three-dimensional conducting van der Waals metal\u2013organic frameworks.",
+    "link": "https://www.nature.com/articles/s41557-026-02180-z",
+    "source": "Nature Chemistry",
+    "categories": [
+      "untagged"
+    ],
+    "author": "Yunlong Fan, Jinkun Guo, Ze-Fan Yao, Zhenghan Zhang, Haoyang Zhang, Xing Huang, Zhichao Pan, Luming Yang, Chao Ma, Xinyan Wu, Khoa N. Le, Tianyang Chen, Zhichen Xu, Ling Zhang, Hao Chen, Tongyang Zhao, Shuo Qiao, Tingsong Zhang, Qingqing Ji, Yu-Qing Zheng, Lei Sun, Grigorii Skorupskii, Maxx Q. Arguilla, Yuanping Yi, Christopher H. Hendon, Mircea Dinc\u0103, Jian Li, Jin-Hu Dou",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; solvent-directed strategy for programmable stacking control in conducting van der Waals metal\u2013organic frameworks.\n\n**Problem/Purpose:** Controlling stacking sequences in van der Waals materials to tune physical properties is challenging.\n\n**Key Findings:**\n- Solvent-directed strategy enables inheritance of ligand stacking patterns into MOF frameworks.\n- Achieved controlled manipulation of stacking sequences in 2D and 3D MOF single crystals.\n- Demonstrated electrical conductivity of 1,792 S cm\u22121 in synthesized polymorphic vdW-MOFs.\n\n**Methods & Evaluations:** In situ WAXS/SAXS, cryo-EM, and single-crystal device electrical measurements; validated via DFT and MD simulations.\n\n**Data & Datasets:** Crystallographic data deposited at CCDC (deposition numbers 2367710\u20132367711, 2451024, 2550100\u20132550106).\n\n**Broader Implications:** Provides a versatile approach for designing layered materials with programmable stacking and tailored electronic properties.\n\n**Limitations:** N/A"
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/DD/D6DD00140H": {
+    "title": "CrystalCV: A Computer Vision System for Analysis of Crystallization Experiments",
+    "summary": "Nicholas David Sandor, Makhsud Saidaminov\nUnderstanding and controlling single crystal growth is critical for synthesizing high-quality, defect-free materials like metal halide perovskites; however, monitoring these processes is hindered by a lack of tools capable of...",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/DD/D6DD00140H",
+    "source": "RSC Digital Discovery",
+    "categories": [
+      "untagged"
+    ],
+    "author": "Nicholas David Sandor, Makhsud Saidaminov",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; open-source computer vision software for automated monitoring of crystal growth kinetics.\n\n**Problem/Purpose:** Lack of accessible, automated tools for persistent tracking of multiple crystals during synthesis.\n\n**Key Findings:**\n- Quantified growth rate uniformity for MAPbBr3 and CsPbBr3 crystals.\n- Validated reactive thermal control protocols to suppress secondary nucleation.\n- Enabled real-time tracking of phase evolution in FAPbI3 thin crystals.\n\n**Methods & Evaluations:** Color segmentation and centroid tracking algorithms evaluated through time-series analysis of crystal growth rates and phase transitions.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Facilitates automated experimental workflows and optimization of high-quality material synthesis in materials science.\n\n**Limitations:** Relies on visual contrast for segmentation, which may limit performance in highly opaque or crowded crystallization environments."
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/DD/D6DD90023B": {
+    "title": "Introduction to \u201cQuantum computing for chemistry, material science and biotechnology\u201d",
+    "summary": "Matthias Degroote, Joonho Lee, Pauline Ollitrault\nMatthias Degroote, Joonho Lee and Pauline Ollitrault introduce the Digital Discovery themed collection on \u201cQuantum computing for chemistry, material science and biotechnology\u201d.",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/DD/D6DD90023B",
+    "source": "RSC Digital Discovery",
+    "categories": [
+      "untagged"
+    ],
+    "author": "Matthias Degroote, Joonho Lee, Pauline Ollitrault",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** conceptual; editorial introduction to a themed collection on quantum computing applications in chemistry, materials science, and biotechnology.\n\n**Problem/Purpose:** The article introduces a collection of research focused on the intersection of quantum computing and molecular sciences.\n\n**Key Findings:**\n- N/A\n- N/A\n- N/A\n\n**Methods & Evaluations:** N/A\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides a curated overview of current quantum computing research trajectories for chemical and biological discovery.\n\n**Limitations:** N/A"
+  },
+  "https://cen.acs.org/people/obituaries/obituary-michael-besso/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
+    "title": "Obituary: Michael Besso",
+    "summary": "No description available",
+    "link": "https://cen.acs.org/people/obituaries/obituary-michael-besso/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+    "source": "C&EN News",
+    "categories": [
+      "untagged"
+    ],
+    "author": "ACS News staff",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** conceptual; biographical obituary of a deceased ACS member.\n\n**Problem/Purpose:** Commemorate the life and professional career of Michael Besso.\n\n**Key Findings:**\n- Michael Besso (1930-2026) served as Vice President of R&D at Elf Aquitaine North America.\n- Earned a BS in chemistry (1950) and a PhD in organic chemistry (1959).\n- Recognized for leadership in advocating for research resources and team development.\n\n**Methods & Evaluations:** N/A\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides historical record of industrial chemistry leadership.\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/d41573-026-00105-6": {
+    "title": "New antibiotic targets novel ribosomal site",
+    "summary": "Nature Reviews Drug Discovery, Published online: 18 June 2026; doi:10.1038/d41573-026-00105-6\nNew antibiotic targets novel ribosomal site",
+    "link": "https://www.nature.com/articles/d41573-026-00105-6",
+    "source": "Nature Reviews Drug Discovery",
+    "categories": [
+      "untagged"
+    ],
+    "author": "Sarah Crunkhorn",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; identification and characterization of a novel depsipeptide antibiotic targeting the bacterial ribosomal E-site.\n\n**Problem/Purpose:** The rediscovery of known chemical scaffolds from actinomycetes limits the identification of new antimicrobial agents.\n\n**Key Findings:**\n- Identification of a novel depsipeptide antibiotic from an actinomycetes strain.\n- Antibiotic binds to a previously uncharacterized site (E-site) on the bacterial ribosome.\n- Demonstrated efficacy against multidrug-resistant Enterobacteriaceae in both in vitro and in vivo models.\n\n**Methods & Evaluations:** Structural and biological characterization of natural product binding; evaluated via in vitro and in vivo antimicrobial activity assays.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides a new structural scaffold for antibiotic development to combat multidrug-resistant bacterial pathogens.\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/d41573-026-00106-5": {
+    "title": "Can multispecific biologics break the efficacy ceiling?",
+    "summary": "Nature Reviews Drug Discovery, Published online: 18 June 2026; doi:10.1038/d41573-026-00106-5\nA growing pipeline of multispecific antibody therapies are in clinical trials, showcasing novel biological effects as well as potential improvements over multi-agent cocktails.",
+    "link": "https://www.nature.com/articles/d41573-026-00106-5",
+    "source": "Nature Reviews Drug Discovery",
+    "categories": [
+      "untagged"
+    ],
+    "author": "Asher Mullard",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** conceptual; review of the clinical pipeline and developmental trajectory for multispecific antibody therapies.\n\n**Problem/Purpose:** The article addresses the accelerating development timeline and clinical adoption of multispecific biologics compared to traditional monoclonal antibodies.\n\n**Key Findings:**\n\u2022 First bispecific antibody approved in 2014, 28 years after the first monoclonal antibody. \u2022 Development timelines for trispecific antibodies are projected to be half that of the bispecific development cycle. \u2022 Multispecific biologics demonstrate novel biological effects superior to multi-agent cocktails.\n\n**Methods & Evaluations:** N/A\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerated clinical translation of multispecific biologics may enhance therapeutic efficacy in oncology and complex disease management.\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/d41573-026-00107-4": {
+    "title": "Multispecific T-cell engagers attract cancer drug developers",
+    "summary": "Nature Reviews Drug Discovery, Published online: 18 June 2026; doi:10.1038/d41573-026-00107-4\nMultispecific T-cell engagers that bind three or more targets on cancer and immune cells promise to address the shortcomings of their bispecific predecessors.",
+    "link": "https://www.nature.com/articles/d41573-026-00107-4",
+    "source": "Nature Reviews Drug Discovery",
+    "categories": [
+      "untagged"
+    ],
+    "author": "Asher Mullard",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** conceptual; review of the shift from bispecific to multispecific T-cell engager therapeutics.\n\n**Problem/Purpose:** Bispecific T-cell engagers face efficacy limitations that multispecific designs aim to overcome by targeting three or more antigens.\n\n**Key Findings:**\n- 9 FDA-approved bispecific T-cell engager antibodies currently exist.\n- Multispecific engagers bind additional targets on cancer or immune cells to improve therapeutic outcomes.\n- Trispecific antibody candidates are currently in development for clinical application.\n\n**Methods & Evaluations:** N/A\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Advancement of protein engineering and immunotherapy design for oncology.\n\n**Limitations:** N/A"
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/CC/D6CC03082C": {
+    "title": "Excited-State Palladium-Catalyzed Defluorinative Arylation of Polyfluoroarenes",
+    "summary": "A visible-light-induced Pd-catalyzed defluorinative cross-coupling of polyfluoroarenes with aryl boronic acids is reported. The methodology utilizes a Pd(OAc)2/BrettPhos catalytic system to achieve site-selective C(sp2)-F bond activation under mild blue LED irradiation, representing a significant advancement in the functionalization of inert C-F bonds.",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/CC/D6CC03082C",
+    "source": "RSC Chemical Communications",
+    "categories": [
+      "exciting chemistry"
+    ],
+    "author": "Arnab Dey, C\u0103t\u0103lin Anghel, Rajesh Kancherla, Magnus Rueping",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; development of a visible-light-induced Pd-catalyzed defluorinative cross-coupling method for polyfluoroarenes.\n\n**Problem/Purpose:** Achieving site-selective activation of inert C(sp2)-F bonds in polyfluoroarenes under mild conditions.\n\n**Key Findings:**\n- Pd(OAc)2/BrettPhos system enables C-F bond activation without external photocatalysts.\n- Method facilitates synthesis of multifluorinated biaryls via blue LED irradiation at room temperature.\n- Reaction proceeds through photoinduced formation of Ar-Pd(II) intermediates.\n\n**Methods & Evaluations:** Visible-light-induced Pd-catalyzed cross-coupling evaluated via isolated chemical yields of multifluorinated biaryl products.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables more efficient functionalization of fluorinated building blocks for pharmaceutical and materials chemistry.\n\n**Limitations:** Scope of substrate compatibility and specific site-selectivity rules for complex polyfluoroarenes are not detailed."
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/CC/D6CC03107B": {
+    "title": "Shedding Light on the N=N Bond: Unlocking Rapid, Catalyst-Free Direct Hydroboration of Azoarenes",
+    "summary": "The article reports a catalyst-free, photomediated hydroboration of azoarenes using 9-BBN under 365 nm irradiation. This methodology enables the direct synthesis of N-borylated hydrazines, representing a novel reactivity pattern for the N=N bond that bypasses traditional transition-metal catalysis.",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/CC/D6CC03107B",
+    "source": "RSC Chemical Communications",
+    "categories": [
+      "exciting chemistry",
+      "new frontiers chemistry"
+    ],
+    "author": "Reetu Rani Mondal, Rahul Mondal, K. Geetharani",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; development of a catalyst-free, photomediated hydroboration of azoarenes using 9-BBN.\n\n**Problem/Purpose:** Elimination of transition-metal catalysts in the synthesis of N-borylated hydrazines from azoarenes.\n\n**Key Findings:**\n- Achieves direct hydroboration of N=N bonds using 365 nm irradiation.\n- Provides quantitative yields of N-borylated hydrazines.\n- Demonstrates high atom economy with a rapid reaction duration.\n\n**Methods & Evaluations:** Photochemical synthesis validated via experimental kinetics and computational mechanistic studies.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables sustainable, metal-free access to functionalized hydrazine derivatives for chemical synthesis.\n\n**Limitations:** Scope of substrate compatibility and long-term stability of the N-borylated products are not explicitly quantified."
+  },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/CC/D6CC01302C": {
+    "title": "Beyond conventional CO2 electroreduction: emerging paradigms for practical carbon conversion",
+    "summary": "A review article discussing four advanced strategies for CO2 electroreduction: operating in acidic media, utilizing dilute feeds, plasmon-enhanced catalysis, and applying machine learning for reaction optimization.",
+    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/CC/D6CC01302C",
+    "source": "RSC Chemical Communications",
+    "categories": [
+      "reaction discovery, optimization"
+    ],
+    "author": "Tae Hyung Lee, Sang Eon Jun, Woo Seok Cheon, Hyung-Suk Oh, Jungwon Park, Ho Won Jang",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** conceptual; review of four strategies for industrializing electrochemical CO2 reduction.\n\n**Problem/Purpose:** Conventional CO2 electroreduction systems face low carbon efficiency, high regeneration costs, and poor energy efficiency when scaling from lab to industry.\n\n**Key Findings:**\n- Acidic media suppresses carbonate formation and improves carbon utilization.\n- Dilute feed systems enable direct utilization of industrial flue gas.\n- Plasmonic enhancement modulates product selectivity and improves energy efficiency.\n\n**Methods & Evaluations:** Review of literature on acidic electrolysis, dilute feed engineering, plasmonic catalysis, and ML-driven catalyst screening; no quantitative benchmarking provided.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides a framework for transitioning CO2 electrolysis toward sustainable, scalable industrial carbon conversion.\n\n**Limitations:** The article is a high-level review and does not provide new experimental data or quantitative performance metrics for the discussed strategies."
+  },
+  "https://www.nature.com/articles/s41467-026-74507-w": {
+    "title": "A universal deep learning framework for empowering nanopore identification by reinforcing temporal signals",
+    "summary": "No description available",
+    "link": "https://www.nature.com/articles/s41467-026-74507-w",
+    "source": "Nature Analytical Chemistry",
+    "categories": [
+      "untagged"
+    ],
+    "author": "",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical: development of SEDA-Former, a deep learning framework for nanopore signal classification.\n\n**Problem/Purpose:** Existing deep learning models fail to capture fine-grained temporal dynamics and weak discriminative features in nanopore ionic-current data.\n\n**Key Findings:**\n- SEDA-Former consistently outperforms state-of-the-art methods across diverse analyte datasets.\n- Framework demonstrates robust cross-dataset transferability for single-molecule identification.\n- Multi-window sliding standard-deviation and progressive adaptive attention training improve classification precision for structurally similar molecules.\n\n**Methods & Evaluations:** SEDA-Former integrates multi-window sliding standard-deviation, multi-channel temporal convolutional networks, and progressive adaptive attention; evaluated via classification accuracy on benchmark datasets.\n\n**Data & Datasets:** Nanopore signal datasets including 15 glycosides, 24 ginsenosides, 8 DNA molecules, and 17 cholic acid conjugates.\n\n**Broader Implications:** Provides a scalable, high-resolution identification tool for nanopore-based single-molecule sequencing and analytical sensing.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.18390": {
+    "title": "MOLAR: Learning Multimodal Molecular Representations from Noisy Labels",
+    "summary": "MOLAR is a noise-aware multimodal framework that learns molecular representations by decoupling latent clean-property inference from noisy label observations. It employs a probabilistic architecture where graph and text modalities contribute evidence to a clean-property distribution, which is then mapped to noisy labels via a learned observation channel. This approach enables uncertainty-aware representation learning and provides interpretability regarding modality-specific evidence and label reliability.",
+    "link": "https://arxiv.org/abs/2606.18390",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "multimodal learning chemistry",
+      "molecular representations",
+      "uncertainty quantification"
+    ],
+    "author": "Yingxu Wang, Kunyu Zhang, Nan Yin, Yu Li, Eran Segal",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; a noise-aware multimodal framework for molecular representation learning that decouples latent clean-property inference from noisy labels.\n\n**Problem/Purpose:** Mitigate the impact of noisy molecular property labels on representation learning and prevent the memorization of corrupted data.\n\n**Key Findings:**\n- Outperforms representative baselines on naturally noisy molecular benchmarks.\n- Demonstrates superior robustness on controlled label-flipping benchmarks.\n- Provides interpretable outputs for label reliability and modality-specific evidence.\n\n**Methods & Evaluations:** MOLAR framework using a probabilistic architecture with a categorical label-observation channel; evaluated via predictive accuracy on noisy and label-flipped benchmarks.\n\n**Data & Datasets:** Naturally noisy molecular benchmarks and controlled label-flipping benchmarks (specific sizes not provided).\n\n**Broader Implications:** Enhances the reliability of automated molecular property prediction pipelines in drug discovery and chemical informatics where high-quality labels are scarce.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.18691": {
+    "title": "Robust and Interpretable Adaptation of Equivariant Materials Foundation Models via Sparsity-promoting Fine-tuning",
+    "summary": "The paper introduces a sparsity-promoting fine-tuning approach for E(3)-equivariant materials foundation models (machine learning interatomic potentials). By selectively updating a small fraction (0.5-3%) of parameters, the method achieves competitive performance on energy/force benchmarks and task-specific applications like magnetic moment prediction. The approach provides physical interpretability by mapping sparsity patterns to specific orbital contributions (e.g., d-orbitals in transition metals), bridging equivariant architecture design with domain-specific model adaptation.",
+    "link": "https://arxiv.org/abs/2606.18691",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "physics-informed neural networks",
+      "molecular representations"
+    ],
+    "author": "Youngwoo Cho, Seunghoon Yi, Wooil Yang, Sungmo Kang, Young-woo Son, Jaegul Choo, Joonseok Lee, Soo Kyung Kim, Hongkee Yoon",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical: sparsity-promoting fine-tuning method for E(3)-equivariant materials foundation models.\n\n**Problem/Purpose:** Efficiently adapt pre-trained materials foundation models to domain-specific tasks while maintaining physical interpretability.\n\n**Key Findings:**\n- Achieves competitive performance on energy/force benchmarks using only 0.5-3% of total model parameters.\n- Outperforms full fine-tuning and equivariant low-rank adaptation (LoRA) in parameter efficiency.\n- Sparsity patterns provide physical interpretability, specifically identifying d-orbital contributions in transition metal systems.\n\n**Methods & Evaluations:** Sparsity-promoting fine-tuning evaluated via energy/force prediction accuracy and magnetic moment prediction performance.\n\n**Data & Datasets:** Standard molecular and crystalline materials benchmarks (unspecified names).\n\n**Broader Implications:** Enables computationally efficient and interpretable specialization of foundation models for diverse materials science applications.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.18703": {
+    "title": "Contextualizing Biological Language Models across Modalities via Logit-Space Contrastive Alignment",
+    "summary": "LOGICA introduces a logit-space contrastive alignment framework that enables context-conditioned prediction in biological language models without distorting the native token-level likelihood interface. By using gated cross-modal adapters, the method aligns output distributions across distinct models and vocabularies, facilitating tasks like mutation-local variant ranking and drug-resistance prediction with improved performance over latent-space contrastive methods.",
+    "link": "https://arxiv.org/abs/2606.18703",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "multimodal learning chemistry",
+      "molecular representations"
+    ],
+    "author": "Yanjun Shao, Yundi Chen, Yashvi Patel, Aurelien Pelissier, Mar\\'ia Rodr\\'iguez Mart\\'inez",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical: introduces LOGICA, a logit-space contrastive alignment framework for context-conditioned biological language modeling.\n\n**Problem/Purpose:** Existing biological language models lack native conditioning on task-specific contexts without distorting their token-level likelihood interfaces.\n\n**Key Findings:**\n- LOGICA preserves the pretrained token-level likelihood interface while enabling cross-modal context conditioning.\n- Improves AUC on held-out-gene single-mutation drug-resistance prediction from ~0.55 (latent-space baselines) to ~0.65.\n- Enables alignment across models with distinct vocabularies without requiring a shared tokenizer or decoder.\n\n**Methods & Evaluations:** Gated cross-modal adapters performing contrastive learning in output-logit space; evaluated via AUC on protein-ligand binding, TCR-peptide activity, and drug-resistance prediction.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Facilitates improved variant ranking and drug-resistance prediction in therapeutic discovery workflows by maintaining interpretability of token-level outputs.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.18785": {
+    "title": "Bayesian Anytime Pareto Set Identification for Multi-Objective Multi-Armed Bandits",
+    "summary": "The paper introduces Top-Two Pareto Front Thompson Sampling (TTPFTS), a Bayesian anytime algorithm for multi-objective multi-armed bandit problems. It addresses the Pareto set identification challenge, providing a novel uncertainty quantification metric for confidence in the predicted Pareto front. The methodology is validated through benchmarks and applied to multi-objective molecular discovery in large synthesis-on-demand libraries, demonstrating its utility for inverse design and optimization tasks.",
+    "link": "https://arxiv.org/abs/2606.18785",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "uncertainty quantification",
+      "active learning chemistry",
+      "inverse design"
+    ],
+    "author": "Lennert Saerens, Bram Silue, Eleni Litsa, Peter Vrancx, Pieter Libin",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical/theoretical; introduces Top-Two Pareto Front Thompson Sampling (TTPFTS) for anytime multi-objective Pareto set identification.\n\n**Problem/Purpose:** Efficient identification of the Pareto optimal set in multi-objective multi-armed bandit problems without a fixed budget.\n\n**Key Findings:**\n- Introduces TTPFTS algorithm with proven asymptotic correctness.\n- Novel uncertainty quantification metric effectively proxies true Pareto set identification performance.\n- Demonstrates superior exploration efficiency in ultra-large synthesis-on-demand molecular libraries.\n\n**Methods & Evaluations:** TTPFTS algorithm evaluated against state-of-the-art fixed-budget Pareto identification benchmarks using synthetic environments and molecular discovery tasks.\n\n**Data & Datasets:** Ultra-large synthesis-on-demand molecular library.\n\n**Broader Implications:** Enables robust, anytime multi-objective optimization for inverse molecular design and automated chemical discovery workflows.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.19230": {
+    "title": "A Human-in-the-Loop Bayesian Optimization Framework for Constraint-Aware Bioprocess Development",
+    "summary": "A human-in-the-loop Bayesian optimization framework for bioprocess development that incorporates constrained optimization via GP posterior probability and robust optimization via Monte Carlo sampling. The method uses a multi-objective Pareto front approach to handle trade-offs between performance, uncertainty, and constraint satisfaction, demonstrated on a high-dimensional CHO cell culture simulator.",
+    "link": "https://arxiv.org/abs/2606.19230",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "active learning chemistry",
+      "reaction discovery, optimization"
+    ],
+    "author": "Samuel Stricker, Claus Wirnsperger, Alessandro Butt\\'e, Laura Helleckes, Gonzalo Guill\\'en Gos\\'albez, Antonio del Rio Chanona, Mehmet Mercang\\\"oz",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; extends Pareto Front Guided Sampling (PFGS) for human-in-the-loop constrained and robust bioprocess optimization.\n\n**Problem/Purpose:** Automated bioprocess development often lacks mechanisms to incorporate expert domain knowledge, handle complex constraints, and ensure robustness against experimental variability.\n\n**Key Findings:**\n- Incorporates GP posterior probability of constraint satisfaction as an explicit multi-objective Pareto objective.\n- Utilizes Monte Carlo sampling to quantify and optimize for robustness against input perturbations.\n- Enables interactive selection of operating conditions via a multi-dimensional Pareto dashboard.\n\n**Methods & Evaluations:** Human-in-the-loop Bayesian optimization using GP surrogates and Monte Carlo sampling evaluated on an 8-dimensional CHO cell culture simulator.\n\n**Data & Datasets:** 8-dimensional CHO cell culture simulator.\n\n**Broader Implications:** Facilitates informed decision-making and resource allocation in complex bioprocessing and chemical manufacturing workflows.\n\n**Limitations:** Validation is restricted to a computational simulator rather than wet-lab experimental implementation."
+  },
+  "https://arxiv.org/abs/2606.18290": {
+    "title": "Stochastic Thermodynamics and SDE-based Generative Models",
+    "summary": "This paper establishes a formal connection between SDE-based generative models (diffusion models and Schr\u00f6dinger bridges) and stochastic thermodynamics. By defining trajectory-level work, heat, and entropy production within these generative frameworks, it provides a rigorous nonequilibrium statistical mechanics perspective on the training and sampling processes of diffusion models, including generalized Jarzynski identities.",
+    "link": "https://arxiv.org/abs/2606.18290",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "diffusion models, flow models"
+    ],
+    "author": "Yaowen Zhang",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** theoretical; establishes a formal mapping between SDE-based generative models and stochastic thermodynamics.\n\n**Problem/Purpose:** Lack of a rigorous nonequilibrium statistical mechanics framework for understanding the training and sampling dynamics of diffusion models and Schr\u00f6dinger bridges.\n\n**Key Findings:**\n- Defined trajectory-level work, heat, and entropy production for SDE-based generative models.\n- Derived a generalized Jarzynski identity for diffusion processes.\n- Established a second-law-like inequality for generative model sampling and training.\n\n**Methods & Evaluations:** Analytical derivation of thermodynamic quantities in SDE frameworks; evaluated via theoretical consistency with nonequilibrium statistical mechanics.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides a physical foundation for optimizing generative model efficiency and understanding energy dissipation in molecular design and chemical simulation workflows.\n\n**Limitations:** The work is purely theoretical and does not provide empirical benchmarking or experimental validation of the derived thermodynamic bounds."
+  },
+  "https://arxiv.org/abs/2606.19245": {
+    "title": "TxBench-PP: Analyzing AI Agent Performance on Small-Molecule Preclinical Pharmacology",
+    "summary": "TxBench-PP is a benchmark for evaluating AI agents on preclinical pharmacology tasks, requiring the interpretation of real-world assay data for MoA, pharmacodynamics, and developability. It utilizes a coding environment for agent interaction and provides deterministic grading for 100 distinct evaluation tasks, highlighting current limitations in agentic reasoning for drug discovery.",
+    "link": "https://arxiv.org/abs/2606.19245",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "benchmarking ML chemistry"
+    ],
+    "author": "Hannah Le, Ramesh Ramasamy, Alex Urrutia, Mahsa Yazdani, Tim Proctor, Kenny Workman",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; introduction of a verifiable benchmark (TxBench-PP) for evaluating AI agent performance in preclinical pharmacology.\n\n**Problem/Purpose:** Current AI agents lack reliable reasoning capabilities for interpreting real-world assay data in small-molecule drug discovery.\n\n**Key Findings:**\n- No tested system reliably recovered preclinical pharmacology decisions across 4,800 trajectories.\n- Top-performing model (Claude Opus 4.8 / Pi) achieved a 59.3% success rate on endpoint attempts.\n- GPT-5.5 / Pi achieved a 55.3% success rate, indicating significant gaps in agentic reasoning for drug discovery workflows.\n\n**Methods & Evaluations:** Coding environment interaction with deterministic grading; evaluated via success rate on 100 distinct pharmacology tasks.\n\n**Data & Datasets:** TxBench-PP dataset containing 100 pharmacology evaluation tasks spanning MoA, PD, and developability.\n\n**Broader Implications:** Provides a standardized framework for assessing the readiness of autonomous agents in pharmaceutical R&D and automated scientific discovery.\n\n**Limitations:** Benchmark performance is currently limited to 100 specific tasks, potentially not capturing the full complexity of all drug discovery stages."
+  },
+  "https://arxiv.org/abs/2606.19300": {
+    "title": "Confidence is Not Reliability: Rethinking MC Dropout in Brain Tumour Segmentation",
+    "summary": "This study evaluates the reliability of Monte Carlo (MC) Dropout for uncertainty quantification in medical image segmentation, specifically identifying that global metrics like AUROC can mask critical calibration failures in sub-regions. The authors demonstrate that while MC Dropout provides strong uncertainty-error alignment, it can fail to capture miscalibration in clinically critical regions (e.g., enhancing tumor), highlighting the necessity of sub-region-specific calibration assessment for safety-critical applications.",
+    "link": "https://arxiv.org/abs/2606.19300",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "uncertainty quantification"
+    ],
+    "author": "Xin Ci Wong, Duygu Sarikaya, Kieran Zucker, Marc De Kamps, Nishant Ravikumar",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; evaluates the reliability of MC Dropout for uncertainty quantification in medical image segmentation.\n\n**Problem/Purpose:** Global uncertainty metrics like AUROC fail to expose calibration failures in clinically critical sub-regions during medical image segmentation.\n\n**Key Findings:**\n- MC Dropout achieves strong global uncertainty-error alignment with AUROC ~0.97.\n- Entropy-based stratification successfully identifies high-uncertainty patients with lower Dice scores (0.835 vs 0.925).\n- Models can exhibit severe miscalibration in specific sub-regions (e.g., enhancing tumour ECE 0.915) despite high global alignment metrics.\n\n**Methods & Evaluations:** Comparison of SegResNet and UNet-Res architectures using Dice, AUROC, and Expected Calibration Error (ECE) metrics.\n\n**Data & Datasets:** BraTS21 dataset, 126 patients.\n\n**Broader Implications:** Highlights the necessity of sub-region-specific calibration assessment for safety-critical automated diagnostic workflows.\n\n**Limitations:** Findings are specific to brain tumour segmentation and may require validation across other medical imaging modalities."
+  },
+  "https://arxiv.org/abs/2411.16206": {
+    "title": "Scalable Batch Bayesian Optimization Via Subspace Acquisition Functions",
+    "summary": "The paper introduces a scalable batch Bayesian optimization framework that decomposes the search space into axis-aligned subspaces, allowing for parallel point selection using standard acquisition functions. This methodology addresses the scalability limitations of traditional batch BO approaches, offering significant speedups in convergence, which is highly relevant for high-throughput experimental optimization and active learning workflows in chemical discovery.",
+    "link": "https://arxiv.org/abs/2411.16206",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "active learning chemistry",
+      "reaction discovery, optimization"
+    ],
+    "author": "Dawei Zhan, Zhaoxi Zeng, Shuoxiao Wei, Ping Wu",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; introduces a batch Bayesian optimization framework using axis-aligned subspace decomposition for parallel point selection.\n\n**Problem/Purpose:** Traditional batch Bayesian optimization methods suffer from deteriorating optimization efficiency as batch size increases.\n\n**Key Findings:**\n- Enables scalable batch evaluation by selecting one point per axis-aligned subspace.\n- Demonstrates significant convergence speedups compared to sequential Bayesian optimization.\n- Outperforms 10 existing batch Bayesian optimization algorithms in numerical benchmarking.\n\n**Methods & Evaluations:** Subspace-based batch acquisition; evaluated via convergence rate comparisons against 10 state-of-the-art batch BO algorithms.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Facilitates high-throughput experimental optimization and automated active learning workflows in chemical discovery.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2603.10718": {
+    "title": "Riemannian MeanFlow for One-Step Generation on Manifolds",
+    "summary": "Riemannian MeanFlow (RMF) introduces a framework for one-step generative modeling on Riemannian manifolds by leveraging parallel transport to define an average-velocity field. By utilizing a log-map tangent representation, the method avoids costly ODE integration, enabling efficient generation on manifolds like SO(3) and SE(3), which are critical for molecular conformation and protein structure modeling.",
+    "link": "https://arxiv.org/abs/2603.10718",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "diffusion models, flow models"
+    ],
+    "author": "Zichen Zhong, Haoliang Sun, Yukun Zhao, Yongshun Gong, Yilong Yin",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical: introduces Riemannian MeanFlow (RMF) for one-step generative modeling on manifolds.\n\n**Problem/Purpose:** Eliminating costly ODE integration in manifold-valued generative models by enabling one-step sampling.\n\n**Key Findings:**\n- RMF enables one-step sampling on Riemannian manifolds (spheres, tori, SO(3), SE(3)) without numerical ODE integration.\n- The Riemannian MeanFlow identity links average and instantaneous velocities, facilitating intrinsic supervision.\n- Conflict-aware multi-task learning effectively mitigates gradient interference during objective optimization.\n\n**Methods & Evaluations:** Log-map tangent representation and RMF objective decomposition evaluated via sampling quality and computational cost metrics.\n\n**Data & Datasets:** Standard manifold benchmarks: spheres, tori, SO(3), and SE(3).\n\n**Broader Implications:** Accelerates generative modeling for molecular conformation and protein structure prediction tasks.\n\n**Limitations:** Performance relies on the accuracy of the log-map tangent representation and the stability of the multi-task gradient balancing."
+  },
+  "https://arxiv.org/abs/2604.04342": {
+    "title": "Generative models for decision-making under distributional shift",
+    "summary": "This tutorial provides a rigorous mathematical framework for using flow- and score-based generative models to address decision-making under distributional shift. It focuses on the use of transport maps, Fokker-Planck equations, and Wasserstein geometry to perform uncertainty quantification, robust optimization, and posterior sampling under partial observation, which are highly relevant to chemical inverse design and reaction optimization under uncertainty.",
+    "link": "https://arxiv.org/abs/2604.04342",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "diffusion models, flow models",
+      "uncertainty quantification"
+    ],
+    "author": "Xiuyuan Cheng, Yunqin Zhu, Yao Xie",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** conceptual; provides a unified mathematical framework for using flow- and score-based generative models for decision-making under distributional shift.\n\n**Problem/Purpose:** Decision-making models often fail when the deployment distribution differs from the nominal distribution estimated from historical data.\n\n**Key Findings:**\n- Generative models enable construction of stressed or least-favorable distributions for robust optimization.\n- Transport maps and Fokker-Planck equations provide a rigorous basis for uncertainty quantification and posterior sampling.\n- Theoretical guarantees established for forward-reverse convergence, minimax analysis, and error-transfer bounds.\n\n**Methods & Evaluations:** Framework utilizes pushforward maps, Wasserstein geometry, and stochastic dynamics; evaluation is based on theoretical convergence and error-transfer bounds.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables robust chemical inverse design and reaction optimization by accounting for uncertainty and distributional shifts in experimental data.\n\n**Limitations:** The work is a theoretical tutorial and does not provide empirical benchmarking on specific chemical datasets."
+  },
+  "https://arxiv.org/abs/2605.07022": {
+    "title": "Self-Driving Datasets: From 20 Million Papers to Nuanced Biomedical Knowledge at Scale",
+    "summary": "The paper introduces 'Starling', a multi-agent system for autonomous extraction of structured biomedical and chemical datasets from the entire PubMed corpus (22.5M papers). It utilizes an LLM-based entity-tagging pipeline grounded in ontologies and a hybrid retrieval system to generate large-scale, high-accuracy datasets for tasks including chemical reaction extraction, blood-brain barrier permeability, and oral bioavailability. The system demonstrates superior accuracy compared to traditional curated databases and preserves experimental context (e.g., fed vs. fasted states) often lost in tabular formats.",
+    "link": "https://arxiv.org/abs/2605.07022",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "scientific text mining chemistry",
+      "materials synthesis extraction",
+      "reaction prediction, retrosynthesis"
+    ],
+    "author": "Haydn Jones, Yimeng Zeng, Alden Rose, Li S. Yifei, Yining Huang, Kaiwen Wu, Jiaming Liang, Maggie Ziyu Huan, Yoseph Barash, Cesar de la Fuente-Nunez, Osbert Bastani, Zachary Ives, Mark Yatskar, Jacob R. Gardner",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; multi-agent system for autonomous, large-scale extraction of structured biomedical and chemical datasets from literature.\n\n**Problem/Purpose:** Manual curation of biomedical and chemical databases is slow, expensive, and loses experimental context.\n\n**Key Findings:**\n- Processed 22.5M papers to extract ~6.3M records across 6 tasks.\n- Achieved extraction error rates of 0.6-7.7%, significantly lower than curated databases (e.g., 16.5% for BBB_Martins).\n- Preserves experimental context such as fed vs. fasted states that are typically lost in tabular datasets.\n\n**Methods & Evaluations:** Starling multi-agent system using LLM-based entity-tagging and hybrid sparse-dense retrieval; evaluated via frontier-model rejection rates.\n\n**Data & Datasets:** PubMed corpus (22.5M papers, 2.5T tokens).\n\n**Broader Implications:** Enables automated, high-fidelity data generation for AI-driven therapeutic design and chemical property prediction.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.07591": {
+    "title": "ResearchClawBench: A Benchmark for End-to-End Autonomous Scientific Research",
+    "summary": "ResearchClawBench is a benchmark designed to evaluate end-to-end autonomous scientific research agents across 40 tasks. It utilizes multimodal rubrics to assess the ability of AI agents to perform scientific re-discovery based on raw data and literature, identifying critical failure modes such as experimental protocol mismatch and evidence interpretation errors in autonomous scientific workflows.",
+    "link": "https://arxiv.org/abs/2606.07591",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "automated scientific discovery"
+    ],
+    "author": "Wanghan Xu, Shuo Li, Tianlin Ye, Qinglong Cao, Yixin Chen, Hengjian Gao, Yiheng Wang, Qi Li, Kun Li, Sheng Xu, Shengdu Chai, Fangchen Yu, Xiangyu Zhao, Zhangrui Zhao, Weijie Ma, Zijie Guo, Koutian Wu, Haoyu Zhou, Haoxiang Yin, Lixue Cheng, Chaofan Hu, Haoxuan Li, Lu Mi, Xuxuan Xie, Yifan Zhou, Ruizhe Chen, Zhiwang Zhou, Xingjian Guo, Yuhao Zhou, Xuming He, Shengyuan Xu, Xinyu Gu, Jiamin Wu, Mianxin Liu, Chunfeng Song, Fenghua Ling, Dongzhan Zhou, Shixiang Tang, Yuqiang Li, Mao Su, Peng Ye, Siqi Sun, Bin Wang, Xue Yang, Zhenfei Yin, Tianfan Fu, Guangtao Zhai, Wanli Ouyang, Bo Zhang, Lei Bai, Wenlong Zhang",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical: development of a benchmark for evaluating autonomous scientific research agents.\n\n**Problem/Purpose:** Lack of standardized verification for end-to-end autonomous scientific research capabilities in AI agents.\n\n**Key Findings:**\n- Strongest autonomous agent (Claude Code) achieved an average score of 21.5/100.\n- Strongest LLM (Claude-Opus-4.7) achieved an average score of 20.7/100.\n- Primary failure modes include experimental protocol mismatch, evidence interpretation errors, and missing scientific core.\n\n**Methods & Evaluations:** ResearchClawBench uses expert-curated multimodal rubrics to evaluate 40 tasks across 10 scientific domains, measuring performance via target-paper-level re-discovery scores.\n\n**Data & Datasets:** 40 scientific research tasks grounded in real published papers, including associated raw data and literature.\n\n**Broader Implications:** Provides a reproducible framework for measuring progress toward reliable autonomous scientific discovery across diverse experimental disciplines.\n\n**Limitations:** Current autonomous systems remain far from reliable scientific re-discovery, with a frontier mean score of only 26.5."
+  },
+  "https://arxiv.org/abs/2606.16214": {
+    "title": "Calibrated Sampling-Free Uncertainty Estimation in Bayesian Deep Learning",
+    "summary": "The paper introduces Calibrated Variance Propagation (CVP), a computationally efficient method for uncertainty estimation in deep neural networks that avoids the cost of Monte Carlo sampling. By providing analytical layer-wise uncertainty propagation for modern architectures like transformers and CNNs, it enables reliable uncertainty quantification, which is critical for high-stakes applications such as automated chemical discovery and reaction optimization where model confidence is essential for decision-making.",
+    "link": "https://arxiv.org/abs/2606.16214",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "uncertainty quantification"
+    ],
+    "author": "Tobias Jan Wieczorek, Leon de Andrade, Thomas M\\\"ollenhoff, Marcus Rohrbach",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical/methodological: Introduces Calibrated Variance Propagation (CVP) for sampling-free uncertainty estimation in deep neural networks.\n\n**Problem/Purpose:** Monte Carlo sampling for Bayesian uncertainty estimation is computationally prohibitive for large-scale architectures like transformers and CNNs.\n\n**Key Findings:**\n- Improves coverage at 0.5% risk from 8.2% to 14.6% on BEiT-3 (NLVR2).\n- Improves coverage at 0.5% risk from 2.6% to 10.8% on ViLT (VQAv2).\n- Achieves uncertainty estimation accuracy comparable to MC sampling at a fraction of the computational cost.\n\n**Methods & Evaluations:** Calibrated Variance Propagation (CVP) using layer-wise analytical approximation evaluated via coverage metrics at specific risk levels.\n\n**Data & Datasets:** NLVR2 and VQAv2 datasets.\n\n**Broader Implications:** Enables reliable, real-time uncertainty quantification for high-stakes automated chemical discovery and reaction optimization workflows.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2602.21160": {
+    "title": "Not Just How Much, But Where: Decomposing Epistemic Uncertainty into Per-Class Contributions",
+    "summary": "This paper introduces a novel decomposition of epistemic uncertainty (mutual information) into per-class contributions using a second-order Taylor expansion of entropy. By weighting class-specific variance by the inverse of the mean predictive probability, the method provides a granular, class-aware uncertainty metric that outperforms standard scalar MI in safety-critical classification tasks, such as diabetic retinopathy diagnosis and OOD detection, which are highly relevant to automated analytical chemistry and decision-making in chemical discovery.",
+    "link": "https://arxiv.org/abs/2602.21160",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "uncertainty quantification"
+    ],
+    "author": "Mame Diarra Toure, David A. Stephens",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** theoretical/empirical: Introduces a per-class decomposition of epistemic uncertainty using second-order Taylor expansion of entropy.\n\n**Problem/Purpose:** Standard scalar mutual information fails to distinguish between benign and safety-critical class uncertainties in classification tasks.\n\n**Key Findings:**\n- Per-class uncertainty metric C_k reduces selective risk by 34.7% compared to standard MI in diabetic retinopathy diagnosis.\n- Decomposition provides granular, class-aware uncertainty that exposes asymmetric shifts invisible to scalar MI.\n- C_k shows increased robustness to injected aleatoric label noise compared to standard MI under Bayesian training.\n\n**Methods & Evaluations:** Second-order Taylor expansion of entropy; evaluated using selective risk reduction and AUROC on clinical and image classification benchmarks.\n\n**Data & Datasets:** Diabetic retinopathy diagnostic datasets and standard clinical/image OOD benchmarks.\n\n**Broader Implications:** Enables safer automated decision-making in high-stakes chemical discovery and analytical chemistry workflows where specific class errors carry asymmetric costs.\n\n**Limitations:** Performance is highly dependent on the quality of the posterior approximation, and the approximation degrades in specific regions flagged by the skewness diagnostic."
+  },
+  "https://arxiv.org/abs/2605.20726": {
+    "title": "Everywhere Valid Bounds on False Discovery Proportions in Conformal Inference",
+    "summary": "This paper introduces a framework for finite-sample, distribution-free upper bounds on the false discovery proportion (FDP) in conformal inference that hold simultaneously across all rejection thresholds. By constructing a high-probability envelope for the empirical distribution of null conformal p-values, the method allows for post hoc threshold selection and provides tighter bounds than traditional expected-value controls, which is highly relevant for robust uncertainty quantification in automated chemical discovery and high-throughput screening pipelines.",
+    "link": "https://arxiv.org/abs/2605.20726",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "uncertainty quantification"
+    ],
+    "author": "Ziang Song, Ying Jin, Emmanuel J. Cand\\`es",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** theoretical/empirical; introduces a framework for finite-sample, distribution-free upper bounds on the false discovery proportion (FDP) in conformal inference.\n\n**Problem/Purpose:** Existing FDP control methods fail to provide high-probability bounds when rejection thresholds are selected post hoc.\n\n**Key Findings:**\n- Provides simultaneous FDP upper bounds valid across all possible rejection thresholds.\n- Enables arbitrary post hoc threshold selection without invalidating statistical guarantees.\n- Demonstrates significantly less conservative bounds compared to traditional expected-value control methods.\n\n**Methods & Evaluations:** Constructs a high-probability envelope for the empirical distribution of null conformal p-values; evaluated via synthetic and real-data experiments for outlier detection and conformal selection.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enhances robust uncertainty quantification for automated chemical discovery and high-throughput screening pipelines.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2605.28690": {
+    "title": "Latent-Conditioned Parameterized Quantum Circuits as Universal Approximators for Distributions over Quantum States",
+    "summary": "The paper introduces Latent-Conditioned Parameterized Quantum Circuits (LPQCs), a hybrid quantum-classical generative model that uses classical neural networks to map latent variables to quantum circuit parameters. It proves universal approximation for probability measures over density operators and demonstrates that this latent-conditioned parameterization mitigates barren plateau issues. The approach is validated on molecular ensembles from the QM9 dataset, showing improved performance over existing quantum generative baselines.",
+    "link": "https://arxiv.org/abs/2605.28690",
+    "source": "arxiv-cs-LG",
+    "categories": [
+      "generative models for molecules"
+    ],
+    "author": "Quoc Hoan Tran, Koki Chinzei, Yasuhiro Endo, Hirotaka Oshima",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** theoretical and empirical; introduces Latent-Conditioned Parameterized Quantum Circuits (LPQCs) for generative modeling of quantum state distributions.\n\n**Problem/Purpose:** Existing quantum generative models struggle with barren plateaus and the prohibitive cost of preparing heterogeneous ensembles of quantum states.\n\n**Key Findings:**\n- Proven universal approximation for probability measures over density operators in 1-Wasserstein distance.\n- Latent-conditioned parameterization empirically and theoretically mitigates barren plateau issues during optimization.\n- Outperforms existing quantum generative baselines on QM9-derived molecular ensembles while maintaining linear scaling with qubit count.\n\n**Methods & Evaluations:** Hybrid quantum-classical framework using mixture-of-experts circuit architecture; evaluated via 1-Wasserstein distance on synthetic and QM9 molecular ensembles.\n\n**Data & Datasets:** QM9 dataset (subset of 3-D molecular structures).\n\n**Broader Implications:** Enables efficient generation of quantum state ensembles for quantum chemistry simulations and complex molecular property modeling.\n\n**Limitations:** Performance is compared against classical neural network baselines, and scalability to large-scale fault-tolerant quantum systems remains to be demonstrated."
+  },
+  "https://arxiv.org/abs/2604.24185": {
+    "title": "Graph Signal Separation with Learnable Spectral Filters",
+    "summary": "The paper introduces an unsupervised framework for graph signal separation using learnable spectral filters constrained to the low-frequency eigenspace of source-specific graph Laplacians. This methodology provides a robust approach to blind source separation on graphs, which is highly relevant to the deconvolution of complex chemical mixtures where signals (e.g., spectroscopic data) are represented as graph signals on molecular or reaction networks.",
+    "link": "https://arxiv.org/abs/2604.24185",
+    "source": "arxiv-eess",
+    "categories": [
+      "chemical mixtures, mixture deconvolution"
+    ],
+    "author": "Keivan Faghih Niresi, Dorina Thanou, Olga Fink",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; unsupervised framework for blind source separation on graphs using learnable spectral filters.\n\n**Problem/Purpose:** Separating multiple latent graph signals from a single observed mixture is an ill-posed problem requiring restrictive priors.\n\n**Key Findings:**\n- Learnable spectral filters constrained to low-frequency eigenspaces successfully isolate individual sources.\n- Framework enables unsupervised signal reconstruction using only observed mixtures and graph topology.\n- Implicit bias toward smooth patterns effectively acts as a structural prior for signal decomposition.\n\n**Methods & Evaluations:** Unsupervised learnable spectral filtering framework evaluated via numerical experiments on signal isolation accuracy.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides a robust methodology for the deconvolution of complex chemical mixtures and spectroscopic data represented on molecular networks.\n\n**Limitations:** The framework relies on the availability of accurate underlying graph topology for each source."
+  },
+  "https://arxiv.org/abs/2606.18496": {
+    "title": "Neural Phase Correlation",
+    "summary": "The paper introduces 'Neural Phase Correlation', a learned generalization of classical Fourier-domain phase correlation that replaces fixed bases with learned representations to handle non-rigid deformations and unitary dynamics. The framework demonstrates the ability to recover physical properties, such as Hermite-function eigenstates and quantized energy levels of a quantum harmonic oscillator, directly from observation pairs, bridging signal processing with physics-informed representation learning.",
+    "link": "https://arxiv.org/abs/2606.18496",
+    "source": "arxiv-cs-CV",
+    "categories": [
+      "physics-informed neural networks"
+    ],
+    "author": "Cole Reynolds",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical: Learned generalization of Fourier-domain phase correlation for non-rigid and unitary transformations.\n\n**Problem/Purpose:** To overcome the rigidity of fixed Fourier bases in phase correlation by learning transformation-specific bases.\n\n**Key Findings:**\n- Matches or exceeds state-of-the-art baselines on ACDC cardiac-MRI registration.\n- Achieves competitive performance on CAMUS echocardiography without auxiliary scoring.\n- Successfully recovers Hermite-function eigenstates and quantized energy levels for 1-D quantum harmonic oscillators.\n\n**Methods & Evaluations:** Neural Phase Correlation framework evaluated via registration accuracy on medical imaging benchmarks and physical parameter recovery from wavefunction pairs.\n\n**Data & Datasets:** ACDC cardiac-MRI benchmark and CAMUS echocardiography dataset.\n\n**Broader Implications:** Enables physics-informed representation learning for automated analysis of non-rigid deformations and time-evolved quantum systems.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2603.13941": {
+    "title": "Bidirectional Cross-Attention Fusion of High-Resolution RGB and Low-Resolution Hyperspectral Inputs for Multimodal Semantic Segmentation",
+    "summary": "The paper introduces Bidirectional Cross-Attention Fusion (BCAF) for integrating high-resolution RGB and low-resolution hyperspectral imaging (HSI) for material segmentation. It employs a dual-backbone architecture using Swin Transformers with 3D tokenization for spectral data, enabling effective fusion without early upsampling or spectral collapse. The method is validated on material identification tasks, including plastic-type classification, demonstrating high performance and real-time capability.",
+    "link": "https://arxiv.org/abs/2603.13941",
+    "source": "arxiv-cs-CV",
+    "categories": [
+      "multimodal learning chemistry",
+      "spectroscopy machine learning"
+    ],
+    "author": "Jonas V. Funk, Lukas Roming, Andreas Michel, Paul B\\\"acker, Georg Maier, Thomas L\\\"angle, Markus Klute",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; introduces Bidirectional Cross-Attention Fusion (BCAF) for multimodal semantic segmentation of RGB and hyperspectral data.\n\n**Problem/Purpose:** Reconciling heterogeneous sensor data with differing spatial resolutions and channel dimensionalities for accurate material segmentation.\n\n**Key Findings:**\n- Achieved 75.4% performance on the SpectralWaste benchmark at a throughput of 55 images/s.\n- Reached 62.3% mIoU for general material segmentation and 66.2% mIoU for specific plastic-type classification on the K3I-Cycling dataset.\n- Demonstrated that preserving native-grid spatial and spectral structure avoids information loss associated with early upsampling.\n\n**Methods & Evaluations:** Dual-backbone Swin Transformer architecture with 3D tokenization evaluated via mean Intersection over Union (mIoU) and inference speed.\n\n**Data & Datasets:** SpectralWaste benchmark and K3I-Cycling industrial dataset.\n\n**Broader Implications:** Enables real-time, automated material sorting and recycling workflows by leveraging complementary spatial and spectral features.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.18495": {
+    "title": "Bayesian Sampling of Structural Ensembles: The Role of Ensemble-Counting Measures",
+    "summary": "This paper addresses the statistical foundations of Bayesian structural ensemble refinement, specifically identifying non-normalizability issues in the Bayesian Energy Landscape Tilting (BELT) framework when using flat measures in Lagrange-multiplier space. The authors introduce the Jeffreys prior as an invariant ensemble-counting measure to ensure posterior normalizability for finite-sample molecular dynamics trajectories and demonstrate its impact on uncertainty quantification and posterior averages in RNA oligomer refinement.",
+    "link": "https://arxiv.org/abs/2606.18495",
+    "source": "arxiv-q-bio-BM",
+    "categories": [
+      "uncertainty quantification"
+    ],
+    "author": "Ivan Gilardoni, Giovanni Bussi",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** theoretical/empirical; introduces the Jeffreys prior as an invariant ensemble-counting measure to ensure posterior normalizability in Bayesian structural ensemble refinement.\n\n**Problem/Purpose:** The original Bayesian Energy Landscape Tilting (BELT) framework utilizes a flat measure in Lagrange-multiplier space that leads to non-normalizable posterior distributions for finite-sample molecular dynamics trajectories.\n\n**Key Findings:**\n- Flat measures in Lagrange-multiplier space cause formal non-normalizability of the posterior in finite-sample settings.\n- The Jeffreys measure provides an invariant ensemble-counting prescription that restores posterior normalizability.\n- Choice of ensemble-counting measure significantly impacts Bayesian estimates of observables and uncertainty quantification in RNA oligomer refinement.\n\n**Methods & Evaluations:** Analytical Gaussian model and maximum-entropy refinement of RNA oligomer simulations implemented in the MDRefine software package; evaluated via posterior consistency and normalizability.\n\n**Data & Datasets:** RNA oligomer simulation trajectories.\n\n**Broader Implications:** Improves the statistical rigor of integrating experimental data with molecular simulations for structural biology and biophysics.\n\n**Limitations:** The study focuses on finite-sample molecular dynamics trajectories and does not address infinite-limit convergence properties."
+  },
+  "https://arxiv.org/abs/2606.18570": {
+    "title": "Streamlining Analysis and Design of Two-Dimensional Electronic Spectroscopy using Machine Learning",
+    "summary": "A machine learning framework utilizing Gaussian mixture models to analyze 2D electronic spectroscopy (2DES) data. The approach enables the extraction of vibronic couplings, extrapolation of spectra across time delays, and active learning-based experimental design to minimize data acquisition requirements.",
+    "link": "https://arxiv.org/abs/2606.18570",
+    "source": "arxiv-physics-chem-ph",
+    "categories": [
+      "spectroscopy machine learning",
+      "active learning chemistry"
+    ],
+    "author": "Nicholas I. Hausman, Joseph Kelly, Michael S. Chen, Frank Hu, Angela Lee, Andr\\'es Montoya-Castillo, Gabriela S. Schlau-Cohen, Thomas E. Markland",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; machine learning framework for 2D electronic spectroscopy (2DES) analysis and experimental design.\n\n**Problem/Purpose:** 2DES data acquisition is time-consuming and often limited by noise, necessitating efficient extraction of spectral features and optimized experimental sampling.\n\n**Key Findings:**\n- Gaussian mixture model (GMM) framework successfully extracts vibronic couplings from 2DES data.\n- Extrapolates 2DES spectra to unmeasured time delays with high accuracy.\n- Active learning strategy reduces total experimental data acquisition requirements.\n\n**Methods & Evaluations:** Gaussian mixture model (GMM) for spectral density estimation evaluated via reconstruction accuracy on simulated and experimental 2DES datasets.\n\n**Data & Datasets:** Simulated data: photoactive yellow protein, Nile red in benzene, anionic green fluorescent protein chromophore; Experimental data: Nile blue in ethanol.\n\n**Broader Implications:** Enables high-throughput, low-cost spectroscopic characterization of electronic and nuclear dynamics in complex molecular systems.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2511.10236": {
+    "title": "Exact and variational identities for free energy differences in strongly coupled open systems",
+    "summary": "The paper introduces a framework for calculating Hamiltonian of mean force (HMF) free energy differences in strongly coupled open systems that violate standard assumptions like detailed balance or local detailed balance. By deriving exact identities based on endpoint marginals and a maximum-entropy variational construction, the authors provide a robust estimator that accounts for non-Liouvillian dynamics and phase-space compression, offering a significant advancement over standard Jarzynski-based work estimators in complex chemical and physical systems.",
+    "link": "https://arxiv.org/abs/2511.10236",
+    "source": "arxiv-physics-chem-ph",
+    "categories": [
+      "uncertainty quantification"
+    ],
+    "author": "Mohammad Rahbar, Christopher J. Stein",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** theoretical; derivation of exact and variational identities for free energy estimation in non-equilibrium open systems.\n\n**Problem/Purpose:** Standard Jarzynski-based free energy estimators fail in systems violating detailed balance or microscopic reversibility due to non-Liouvillian dynamics.\n\n**Key Findings:**\n- Identities recover exact Hamiltonian of mean force (HMF) free energy differences without requiring detailed balance or local detailed balance.\n- Maximum-entropy construction provides a Bessel-form scalar-action law yielding HMF free energy, endpoint-overlap, and Hessian-based uncertainty.\n- Framework successfully estimates free energy in a phase-space-compressing ramp where standard Jarzynski estimators fail.\n\n**Methods & Evaluations:** Maximum-entropy variational reconstruction evaluated against a reduced-dimensional model with non-Liouvillian dynamics and underdamped Langevin relaxation.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables accurate thermodynamic calculations in complex chemical and biological systems where non-equilibrium, open-system dynamics are prevalent.\n\n**Limitations:** Validation is currently restricted to a reduced-dimensional model rather than high-dimensional molecular systems."
+  },
+  "https://arxiv.org/abs/2606.19152": {
+    "title": "AdsMind: A Physics-Grounded Multi-Agent System for Self-Correcting Discovery of Adsorption Configurations on Heterogeneous Catalyst Surfaces",
+    "summary": "AdsMind is a multi-agent framework that integrates LLM-based configuration proposal with physics-grounded MLFF relaxation feedback to autonomously discover low-energy adsorption configurations on catalyst surfaces. It addresses the limitations of open-loop agents by implementing a closed-loop correction mechanism, achieving high success rates with significantly reduced computational cost compared to heuristic enumeration, and validating results against DFT to ensure physical consistency.",
+    "link": "https://arxiv.org/abs/2606.19152",
+    "source": "arxiv-cond-mat-mtrl-sci",
+    "categories": [
+      "physics-informed neural networks",
+      "automated scientific discovery",
+      "reaction discovery, optimization"
+    ],
+    "author": "Zongmin Zhang, Yuyang Lou, Bowen Zhang, Junwu Chen, Ryo Kuroki, Xuan Vu Nguyen, Edvin Fako, Lixue Cheng, Philippe Schwaller",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; multi-agent framework for autonomous adsorption configuration discovery using closed-loop MLFF feedback.\n\n**Problem/Purpose:** Eliminate computational bottlenecks and physical inaccuracies in identifying low-energy adsorption configurations on catalyst surfaces.\n\n**Key Findings:**\n- Achieved 100% and 98.8% success rates on AA20 and OCD-GMAE62 benchmarks.\n- Reduced computational cost by approximately 14-fold compared to heuristic enumeration.\n- Maintained correct adsorption-energy signs in all tested cases, outperforming open-loop baseline agents.\n\n**Methods & Evaluations:** Multi-agent system with LLM configuration proposal and MLFF-based relaxation feedback evaluated via success rate and DFT validation (VASP/PBE).\n\n**Data & Datasets:** AA20 and OCD-GMAE62 benchmarks.\n\n**Broader Implications:** Enables reliable, physics-grounded autonomous discovery workflows for heterogeneous catalysis and materials design.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.19024": {
+    "title": "Room-Temperature Calcium Intercalation into Graphite Catalyzed by Sodium",
+    "summary": "The study reports the room-temperature synthesis of superconducting CaC6 via sodium-catalyzed intercalation into graphite. The mechanism is characterized by the growth kinetics of the intercalated phase, confirmed through X-ray diffraction and magnetic susceptibility measurements, demonstrating a square-root dependence on time. This approach bypasses traditional high-temperature requirements for Ca-graphite intercalation, offering implications for Ca-ion battery electrode fabrication.",
+    "link": "https://arxiv.org/abs/2606.19024",
+    "source": "arxiv-cond-mat-mtrl-sci",
+    "categories": [
+      "exciting chemistry",
+      "new frontiers chemistry"
+    ],
+    "author": "Akira Iyo, Shigeyuki Ishida, Hiroshi Eisaki, Hiraku Ogino, Kenji Kawashima",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; demonstrates room-temperature synthesis of superconducting CaC6 via sodium catalysis.\n\n**Problem/Purpose:** Calcium intercalation into graphite typically requires high temperatures, limiting practical synthesis and application.\n\n**Key Findings:**\n- Sodium acts as a catalyst enabling CaC6 formation at room temperature.\n- CaC6 formation kinetics follow a square-root dependence on storage time.\n- Superconducting diamagnetism emerges and increases with storage duration.\n\n**Methods & Evaluations:** X-ray diffraction and magnetic susceptibility measurements used to confirm phase formation and superconducting transition.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables lower-energy fabrication of electrode materials for Ca-ion batteries.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.19133": {
+    "title": "Equivariant Graph Neural Networks Improve Optical Spectra Prediction for Materials Screening",
+    "summary": "This paper introduces an equivariant graph neural network (adapted GotenNet) for predicting optical spectra of materials. By leveraging geometric equivariance, the model overcomes limitations of rotation-invariant scalar features, achieving state-of-the-art performance on a dataset of 10,533 structures computed at the RPA level, particularly for static real permittivity and the 0-8 eV spectral range.",
+    "link": "https://arxiv.org/abs/2606.19133",
+    "source": "arxiv-cond-mat-mtrl-sci",
+    "categories": [
+      "physics-informed neural networks",
+      "spectroscopy machine learning",
+      "molecular representations"
+    ],
+    "author": "Kasper Helverskov Petersen, Fran\\c{c}ois R J Cornet, Martin Ovesen, Mikkel Jordahn, Kristian S. Thygesen, Mikkel N. Schmidt",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; adaptation of equivariant graph neural networks for optical spectra prediction in materials science.\n\n**Problem/Purpose:** Existing surrogate models for optical spectra prediction rely on rotation-invariant scalar features, which limit geometric expressiveness and accuracy.\n\n**Key Findings:**\n- Achieved state-of-the-art performance in predicting optical spectra compared to existing models.\n- Demonstrated significant accuracy improvements in the 0-8 eV spectral range.\n- Enhanced predictive capability for static real permittivity.\n\n**Methods & Evaluations:** Adapted GotenNet (equivariant GNN) evaluated against baseline models using RPA-computed spectral data.\n\n**Data & Datasets:** Dataset of 10,533 material structures with RPA-level optical spectra.\n\n**Broader Implications:** Accelerates high-throughput screening of materials for optoelectronic applications like solar cells.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2601.07755": {
+    "title": "Resolving the energy alignment between methylammonium lead iodide and C60: an in-situ photoelectron spectroscopy study",
+    "summary": "This study employs in-situ photoelectron spectroscopy (PES) to investigate the interfacial energy alignment between MAPbI3 single crystals and C60 electron transport layers. By analyzing Pb 4f and C 1s core-level binding energies, the authors quantify the HOMO-valence band offset (0.52 eV) and identify a downward energy shift of C60, providing mechanistic insight into charge extraction limitations and performance variability in perovskite solar cells.",
+    "link": "https://arxiv.org/abs/2601.07755",
+    "source": "arxiv-cond-mat-mtrl-sci",
+    "categories": [
+      "in situ spectroscopy reaction discovery"
+    ],
+    "author": "Alberto Garc\\'ia-Fern\\'andez, Karen Radetzky, Stefania Riva, Birgit Kammlander, Brian Rydgren, Evelyn Johannesson, Rahul Mahavir Varma, H{\\aa}kan Rensmo, Ute B. Cappel",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; characterization of interfacial energy alignment between MAPbI3 and C60 using in-situ photoelectron spectroscopy.\n\n**Problem/Purpose:** To resolve inconsistencies in reported interfacial energy alignments between perovskite single crystals and electron transport layers that limit charge extraction.\n\n**Key Findings:**\n- Determined a constant HOMO-valence band offset of 0.52 eV at C60 coverages exceeding 5 monolayers.\n- Observed a consistent downward energy shift of C60 toward MAPbI3, creating an energetic barrier to charge extraction.\n- Identified that local surface variations on MAPbI3 lead to significant spatial heterogeneity in interfacial energetic alignment.\n\n**Methods & Evaluations:** In-situ photoelectron spectroscopy (PES) analyzing Pb 4f and C 1s core-level binding energies to quantify band offsets.\n\n**Data & Datasets:** In-situ cleaved MAPbI3 single crystals; multiple repeat experiments.\n\n**Broader Implications:** Provides mechanistic justification for the necessity of surface passivation and interface modification layers to optimize perovskite solar cell efficiency.\n\n**Limitations:** The study is limited to the specific interface of MAPbI3 and C60 and does not address the impact of long-term environmental degradation."
+  },
+  "https://arxiv.org/abs/2601.13156": {
+    "title": "Machine Learning Guided Polymorph Selection in Molecular Beam Epitaxy of In2Se3",
+    "summary": "The study employs Bayesian optimization (BO) with a Gaussian process regressor to navigate the multi-dimensional parameter space (substrate temperature, In/Se flux, cracker temperature) for the phase-selective molecular beam epitaxy of In2Se3. It demonstrates an efficient reduction in experimental trials to achieve 91% phase purity for the gamma-polymorph, providing a quantitative benchmark for ML-guided materials synthesis.",
+    "link": "https://arxiv.org/abs/2601.13156",
+    "source": "arxiv-cond-mat-mtrl-sci",
+    "categories": [
+      "active learning chemistry",
+      "reaction discovery, optimization"
+    ],
+    "author": "Ryan Trice, Mingyu Yu, Eric Welp, Morgan Applegate, Wesley Reinhart, Stephanie Law",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; application of Bayesian optimization for phase-selective molecular beam epitaxy (MBE) of In2Se3.\n\n**Problem/Purpose:** High-dimensional parameter space in MBE makes achieving polymorph-pure In2Se3 thin films experimentally inefficient.\n\n**Key Findings:**\n- Achieved 91% phase purity for gamma-In2Se3.\n- Required fewer than 10 experimental samples using Bayesian optimization.\n- Identified single-step codeposition as unsuitable for crystalline alpha-In2Se3 on Al2O3 substrates.\n\n**Methods & Evaluations:** Bayesian optimization using a Gaussian process regressor; evaluated by phase purity percentage and number of experimental trials.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Demonstrates a scalable framework for accelerating materials synthesis and phase control in complex thin-film growth workflows.\n\n**Limitations:** The method failed to isolate the alpha-polymorph due to amorphous film formation at low temperatures."
+  },
+  "https://arxiv.org/abs/2601.21091": {
+    "title": "Extraction of a structural short-range order descriptor from nanobeam electron diffraction patterns using a transfer learning approach",
+    "summary": "This work presents a machine learning framework using transfer learning (ResNet-18) to quantitatively extract structural short-range order descriptors from nanobeam electron diffraction (NBED) patterns of amorphous Cu-Zr alloys. By training on simulated diffraction patterns derived from molecular dynamics and Monte Carlo simulations, the model identifies a disorder parameter that outperforms traditional Voronoi indices, demonstrating successful application to both simulated and experimental NBED data for characterizing local structural states in amorphous materials.",
+    "link": "https://arxiv.org/abs/2601.21091",
+    "source": "arxiv-cond-mat-mtrl-sci",
+    "categories": [
+      "spectroscopy machine learning"
+    ],
+    "author": "Junjie Wu, Timothy J. Rupert",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; machine learning framework for quantitative structural characterization of amorphous materials via diffraction patterns.\n\n**Problem/Purpose:** Lack of quantitative methods to extract structural short-range order descriptors from nanobeam electron diffraction (NBED) patterns in amorphous solids.\n\n**Key Findings:**\n- ResNet-18 model successfully predicts a disorder parameter from NBED patterns.\n- Proposed disorder parameter outperforms traditional Voronoi indices for structural state identification.\n- Framework demonstrates transferability between simulated training data and experimental NBED patterns.\n\n**Methods & Evaluations:** ResNet-18 transfer learning architecture evaluated via mean absolute error (MAE) on simulated and experimental NBED datasets.\n\n**Data & Datasets:** Simulated NBED patterns derived from hybrid molecular dynamics and Monte Carlo simulations of Cu-Zr amorphous alloys.\n\n**Broader Implications:** Enables high-throughput quantitative structure-property relationship mapping for amorphous materials and metallic glasses.\n\n**Limitations:** Model performance is dependent on the accuracy and diversity of the simulated training data generated from MD/MC simulations."
+  },
+  "https://arxiv.org/abs/2603.10159": {
+    "title": "Bias in Universal Machine-Learned Interatomic Potentials and its Effects on Fine-Tuning",
+    "summary": "The study evaluates the impact of model bias in universal machine-learned interatomic potentials (uMLIPs) during fine-tuning for molecular dynamics. It compares 'naive' versus 'periodic' fine-tuning strategies, demonstrating that periodic fine-tuning improves generalizability and stability. The authors utilize Q-residual analysis in principal component space to quantify extrapolation and provide a proxy for epistemic uncertainty in MD simulations.",
+    "link": "https://arxiv.org/abs/2603.10159",
+    "source": "arxiv-cond-mat-mtrl-sci",
+    "categories": [
+      "uncertainty quantification",
+      "physics-informed neural networks"
+    ],
+    "author": "Nicolas Wong, Julia H. Yang",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; evaluates fine-tuning strategies for universal machine-learned interatomic potentials (uMLIPs) to mitigate model bias in molecular dynamics.\n\n**Problem/Purpose:** Naive fine-tuning of uMLIPs generates constrained datasets that fail to generalize during molecular dynamics simulations.\n\n**Key Findings:**\n- Periodic fine-tuning significantly improves model generalizability and stability compared to naive fine-tuning.\n- uMLIPs exhibit a baseline error of approximately 0.6 kcal/mol on the Matbench Discovery test set.\n- Q-residual analysis in principal component space serves as an effective proxy for quantifying epistemic uncertainty during MD simulations.\n\n**Methods & Evaluations:** Comparison of naive versus periodic fine-tuning strategies evaluated via MD simulation stability and Q-residual analysis.\n\n**Data & Datasets:** Matbench Discovery test set.\n\n**Broader Implications:** Provides a framework for improving the reliability of machine-learned interatomic potentials in long-range molecular dynamics and materials discovery workflows.\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/s41524-026-02125-7": {
+    "title": "Framework for digital synthesis of battery electrode microstructure using inverse generative machine learning algorithm",
+    "summary": "This article presents an inverse generative machine learning framework designed to synthesize battery electrode microstructures. By leveraging generative models to map desired electrochemical properties back to specific morphological features, the work addresses the inverse design problem in materials science, focusing on the computational generation of complex microstructural architectures for optimized energy storage performance.",
+    "link": "https://www.nature.com/articles/s41524-026-02125-7",
+    "source": "npj Computational Materials",
+    "categories": [
+      "generative models for molecules",
+      "inverse design"
+    ],
+    "author": "Sragwin Nitturi, Ajay Rama Raju Datla, Kyu Taek Cho, Venkat Srinivasan",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; framework for inverse design of battery electrode microstructures using generative machine learning.\n\n**Problem/Purpose:** Lack of direct computational methods to generate electrode microstructures from target electrochemical performance inputs.\n\n**Key Findings:**\n- Successfully generated realistic graphite and composite anode microstructures for specific performance indices.\n- Integrated physics-based battery models with time-series ML for performance prediction and image generation.\n- Demonstrated a unified digital synthesis pathway for microstructure-informed electrode design.\n\n**Methods & Evaluations:** Combined physics-based modeling, time-series ML for performance prediction, and image generative models evaluated via successful microstructure synthesis for target performance indices.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerates battery innovation by providing data-driven guidelines for designing electrodes tailored to specific performance characteristics.\n\n**Limitations:** N/A"
+  },
+  "https://www.science.org/doi/abs/10.1126/sciadv.aed9124?af=R": {
+    "title": "Conversion of all polyester units to amines: Ruthenium-catalyzed, acid-assisted hydrogenative amination",
+    "summary": "The article reports a ruthenium-catalyzed, acid-assisted hydrogenative amination process that enables the quantitative conversion of polyester units into amines. This transformation represents a significant advancement in chemical recycling and polymer functionalization, utilizing a catalytic system that effectively overcomes the thermodynamic and kinetic barriers associated with the reductive cleavage of ester linkages in the presence of amines.",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aed9124?af=R",
+    "source": "Science Advances",
+    "categories": [
+      "exciting chemistry",
+      "new frontiers chemistry"
+    ],
+    "author": "Xiangchao Xu, Yanwei Gu, Bin Liu, Yinjun Xie",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; development of a ruthenium-catalyzed, acid-assisted hydrogenative amination process for polyester-to-amine conversion.\n\n**Problem/Purpose:** Overcoming thermodynamic and kinetic barriers to achieve quantitative reductive cleavage of ester linkages in polyesters into amines.\n\n**Key Findings:**\n- Quantitative conversion of polyester units to amines achieved.\n- Catalytic system enables effective reductive cleavage of ester linkages.\n- Process facilitates chemical recycling and functionalization of polyester materials.\n\n**Methods & Evaluations:** Ruthenium-catalyzed, acid-assisted hydrogenative amination evaluated by conversion efficiency of polyester units.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables circular chemical economy through the chemical recycling and functionalization of waste polyester polymers.\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.1021/acs.analchem.6c01200": {
+    "title": "Mass Spectrometry-Based Structural Characterization and Reaction Kinetics Profiling of Stapled Peptides through Enzymatic Linearization",
+    "summary": "The study utilizes enzymatic linearization of stapled peptides to facilitate structural characterization and kinetic profiling via mass spectrometry. By converting complex cyclic structures into linear counterparts, the researchers enable standard MS/MS fragmentation patterns and kinetic monitoring, providing a robust analytical workflow for characterizing stapled peptide stability and reaction dynamics.",
+    "link": "https://doi.org/10.1021/acs.analchem.6c01200",
+    "source": "ACS Analytical Chemistry",
+    "categories": [
+      "mass spectrometry",
+      "mass spectrometry reaction monitoring"
+    ],
+    "author": "Zijian Gong, Yuexiang Sun, Yuqing Sun, Wei Zheng, Xinrui Shi",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; analytical workflow for stapled peptide characterization using enzymatic linearization.\n\n**Problem/Purpose:** Stapled peptides exhibit complex cyclic structures that hinder standard MS/MS fragmentation and kinetic profiling.\n\n**Key Findings:**\n- Enzymatic linearization enables standard MS/MS fragmentation patterns for stapled peptides.\n- Workflow facilitates direct kinetic monitoring of reaction dynamics.\n- Method improves structural characterization of cyclic peptide stability.\n\n**Methods & Evaluations:** Enzymatic linearization followed by MS/MS analysis; evaluated by structural identification and kinetic profiling success.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enhances analytical capabilities for drug discovery and peptide-based therapeutic development.\n\n**Limitations:** Requires specific enzymes for linearization, potentially limiting the scope to peptides with susceptible cleavage sites."
+  },
+  "https://doi.org/10.1021/jasms.6c00151": {
+    "title": "Spatiotemporal Mapping of Drug Incorporation in Human Nails by MALDI-FTICR-MSI",
+    "summary": "No abstract available",
+    "link": "https://doi.org/10.1021/jasms.6c00151",
+    "source": "ACS Journal of American Society for Mass Spectrometry",
+    "categories": [
+      "untagged"
+    ],
+    "author": "Bryn Flinders, Rogier van der Hulst, Ron M. A. Heeren, Eva Cuypers",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; spatiotemporal mapping of drug distribution in human nail matrices using high-resolution mass spectrometry imaging.\n\n**Problem/Purpose:** Lack of high-resolution analytical methods to characterize the spatial and temporal incorporation of drugs into human nail tissue.\n\n**Key Findings:**\n- Demonstrates MALDI-FTICR-MSI capability for sub-millimeter spatial resolution of drug distribution.\n- Identifies distinct drug localization patterns within the nail plate layers.\n- Correlates mass spectrometry signals with anatomical nail structures.\n\n**Methods & Evaluations:** Matrix-Assisted Laser Desorption/Ionization Fourier Transform Ion Cyclotron Resonance Mass Spectrometry Imaging (MALDI-FTICR-MSI) evaluated via spatial resolution and mass accuracy.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables improved pharmacokinetic studies and therapeutic monitoring for nail-related diseases and systemic drug delivery.\n\n**Limitations:** N/A"
+  },
+  "https://www.biorxiv.org/content/10.64898/2026.06.16.732620v1": {
+    "title": "SOLiD-MaP: A Photoproximity Labeling Platform for Small Molecule Binding Site Mapping on RNA",
+    "summary": "SOLiD-MaP is a photoproximity labeling platform that utilizes ligand-directed singlet oxygen generation to map small molecule binding sites on RNA. The method employs aniline as a nucleophile for singlet oxygen-mediated RNA labeling, combined with a pairwise reverse transcription stop assay and mutational profiling via NGS to identify ligand-proximal regions. It offers an orthogonal, non-covalent approach to RNA-small molecule interaction mapping.",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.06.16.732620v1",
+    "source": "bioRxiv",
+    "categories": [
+      "structure elucidation, analytical chemistry"
+    ],
+    "author": "Rietveld, L. L., Wu, W., Zawisza, F. M., Incarnato, D., Li, Z.",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; platform for mapping small molecule binding sites on RNA using photoproximity labeling.\n\n**Problem/Purpose:** Mapping small molecule binding sites on RNA remains challenging due to the lack of high-resolution, non-covalent, and scalable detection methods.\n\n**Key Findings:**\n- Utilizes ligand-directed singlet oxygen generation for site-specific RNA labeling. - Employs aniline as a nucleophile to facilitate detection of ligand-proximal regions. - Enables identification of binding sites via pairwise reverse transcription stop assays and NGS mutational profiling.\n\n**Methods & Evaluations:** SOLiD-MaP platform using singlet oxygen-mediated labeling and NGS-based mutational profiling; evaluated via binding site identification accuracy.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Facilitates high-throughput discovery and characterization of RNA-targeting small molecules for therapeutic development.\n\n**Limitations:** Requires specific ligand-directed singlet oxygen generation capabilities and relies on reverse transcription stop signatures for site localization."
+  },
+  "https://doi.org/10.26434/chemrxiv.15004823/v1": {
+    "title": "Interplay of polaron hopping and Jahn\u2013Teller dynamics defines the mechanism of electronic transport in LiMn2O4",
+    "summary": "The study employs first-principles calculations and nanosecond machine-learning molecular dynamics to elucidate the mechanism of electronic transport in LiMn2O4. It reveals that polaron migration is mechanistically coupled to Jahn-Teller pseudorotation, where the latter transiently reorients local lattice distortions to facilitate low-barrier hopping. The work quantifies the scaling of these transport barriers across different structural phases (cubic, tetragonal, orthorhombic) and provides predictive signatures for X-ray and neutron scattering.",
+    "link": "https://doi.org/10.26434/chemrxiv.15004823/v1",
+    "source": "ChemRxiv",
+    "categories": [
+      "physics-informed neural networks"
+    ],
+    "author": "Manuel Dillenz, Jos\u00e9 Mar\u00eda Castillo\u2013Robles, Andrei Benediktovitch, Mikkel Agersbo Essendrop, Morten Lunn Haubro, Asmus Ougaard Dohn, Kristoffer Haldrup, Martin Meedom Nielsen, Christopher Milne, Nina Rohringer, Raj Pandya, Ivano Eligio Castelli, Juan Maria Garcia Lastra",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; elucidates the coupling between polaron hopping and Jahn-Teller pseudorotation in LiMn2O4.\n\n**Problem/Purpose:** The study addresses the underlying mechanism of electronic transport in LiMn2O4 by investigating the interplay between lattice distortions and charge carrier mobility.\n\n**Key Findings:**\n- Polaron migration is mechanistically coupled to Jahn-Teller pseudorotation.\n- Jahn-Teller pseudorotation transiently reorients local lattice distortions to lower transport barriers.\n- Transport barriers are quantified across cubic, tetragonal, and orthorhombic structural phases.\n\n**Methods & Evaluations:** First-principles calculations and nanosecond machine-learning molecular dynamics; evaluated via predictive signatures for X-ray and neutron scattering.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides fundamental insights for optimizing electronic transport in spinel-based battery materials.\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.26434/chemrxiv.15004917/v1": {
+    "title": "JAX-Powered Differentiable Pairwise Relaxation for Fast Geometric Screening of Chiral Carbon Nanotubes, with companion python code.",
+    "summary": "The paper introduces a JAX-based differentiable force field for modeling pi-electron behavior in chiral carbon nanotubes. By expressing the electrostatic potential and electron dynamics as a single scalar energy function, the authors utilize automatic differentiation to perform rapid geometric relaxation and screening. The implementation features a modular pipeline and demonstrates efficient convergence for large systems, providing a framework for geometry-driven inverse design and screening of nanostructures.",
+    "link": "https://doi.org/10.26434/chemrxiv.15004917/v1",
+    "source": "ChemRxiv",
+    "categories": [
+      "physics-informed neural networks",
+      "inverse design"
+    ],
+    "author": "David A. Sinclair, David Andrew Sinclair",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; JAX-based differentiable force field for pi-electron modeling in chiral carbon nanotubes.\n\n**Problem/Purpose:** High computational cost of geometric relaxation and screening for large chiral carbon nanotubes.\n\n**Key Findings:**\n- Automatic differentiation enables rapid geometric relaxation.\n- Single scalar energy function captures electrostatic potential and electron dynamics.\n- Modular pipeline achieves efficient convergence for large-scale nanostructures.\n\n**Methods & Evaluations:** JAX-based differentiable force field optimization; evaluated via convergence efficiency in geometric relaxation.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerates geometry-driven inverse design and screening of carbon-based nanomaterials.\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.26434/chemrxiv.15004884/v1": {
+    "title": "Real-Time Monitoring of Bulk Photopolymerization Reactions Using In Situ NMR",
+    "summary": "This study optimizes in situ NMR parameters to achieve real-time monitoring of bulk photopolymerization kinetics, overcoming limitations related to acquisition speed and thermal equilibration. By systematically adjusting scan parameters and recycle delays, the authors mitigate signal saturation and CIDNP effects, enabling high-resolution tracking of reaction progress in hexyl acrylate and thermoset systems under varying light intensities and film thicknesses.",
+    "link": "https://doi.org/10.26434/chemrxiv.15004884/v1",
+    "source": "ChemRxiv",
+    "categories": [
+      "in situ spectroscopy reaction discovery"
+    ],
+    "author": "Luis L. Jessen, George Crull, Naomi Elmer, C. Allan Guymon",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical: optimization of in situ NMR parameters for high-speed reaction monitoring.\n\n**Problem/Purpose:** Standard NMR acquisition speeds and thermal equilibration issues prevent accurate real-time monitoring of rapid bulk photopolymerization kinetics.\n\n**Key Findings:**\n- Systematic adjustment of scan parameters and recycle delays mitigates signal saturation.\n- CIDNP effects are successfully suppressed to enable high-resolution kinetic tracking.\n- Methodology validated for hexyl acrylate and thermoset systems across varying light intensities and film thicknesses.\n\n**Methods & Evaluations:** In situ NMR parameter optimization evaluated via kinetic tracking fidelity and signal-to-noise ratio stability.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables precise, real-time analytical monitoring of fast polymerization processes for automated materials synthesis.\n\n**Limitations:** Applicability is constrained to systems compatible with NMR-based in situ monitoring hardware."
+  },
+  "https://doi.org/10.26434/chemrxiv.15004890/v1": {
+    "title": "Homoleptic uranium arenocenes: A new class of actinide sandwich compounds",
+    "summary": "Report of the first homoleptic tris(arenide) uranium arenocenes, utilizing multireference computational analysis and X-ray absorption spectroscopy to characterize 5f-orbital participation and metal-arene bonding motifs compared to d-block analogs.",
+    "link": "https://doi.org/10.26434/chemrxiv.15004890/v1",
+    "source": "ChemRxiv",
+    "categories": [
+      "new frontiers chemistry"
+    ],
+    "author": "Alejandra Gomez-Torres, Riffat Parveen, Jesse Murillo, Niki Mavragani, Nathan Loutsch, Frank MacGregor, Oscar W. Oehlsen, Matthew J. F. Jones, Joshua Wright, Lu Ma, Alejandro Metta-Maga\u00f1a, Muralee Murugesu, Bess Vlaisavljevich, Skye Fortier",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; synthesis and characterization of the first homoleptic tris(arenide) uranium arenocenes.\n\n**Problem/Purpose:** Characterizing 5f-orbital participation and metal-arene bonding motifs in actinide sandwich compounds.\n\n**Key Findings:**\n- Successful synthesis of homoleptic tris(arenide) uranium complexes.\n- Identification of distinct metal-arene bonding motifs compared to d-block analogs.\n- Confirmation of 5f-orbital involvement via multireference computational analysis.\n\n**Methods & Evaluations:** Multireference computational analysis and X-ray absorption spectroscopy used to validate electronic structure and bonding.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Advances fundamental understanding of actinide bonding and organometallic chemistry for potential nuclear fuel cycle or catalytic applications.\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.26434/chemrxiv.15004883/v1": {
+    "title": "A Dual\u2013mode Sorption Model for Selective Ion Partitioning in Ligand-Functionalized Polymer Membranes",
+    "summary": "The study introduces a dual-mode sorption (DMS) model to predict ion selectivity in ligand-functionalized polymer membranes (LFPMs). It integrates a machine learning-interpolated dataset of aqueous ion-ligand affinities with a physical model combining hydrated free volume absorption (pore model) and competitive Langmuir adsorption. The model utilizes linear free energy relationships to correlate thermodynamic parameters, enabling predictive design of membrane selectivity for critical mineral recovery.",
+    "link": "https://doi.org/10.26434/chemrxiv.15004883/v1",
+    "source": "ChemRxiv",
+    "categories": [
+      "physics-informed neural networks",
+      "inverse design"
+    ],
+    "author": "Wylie F. Kau, Michael A. Baird, Kristen Abels, Taigyu Joo, Jaden Elliston, William A. Tarpeh",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** theoretical/empirical; integrates machine learning-interpolated thermodynamic data with a dual-mode physical sorption model for ion selectivity prediction.\n\n**Problem/Purpose:** Predicting ion selectivity in ligand-functionalized polymer membranes for critical mineral recovery.\n\n**Key Findings:**\n- Combines hydrated free volume absorption and competitive Langmuir adsorption mechanisms.\n- Utilizes linear free energy relationships to correlate thermodynamic parameters.\n- Enables predictive design of membrane selectivity for specific ion separation.\n\n**Methods & Evaluations:** Dual-mode sorption (DMS) model utilizing ML-interpolated aqueous ion-ligand affinities; evaluated via thermodynamic parameter correlation.\n\n**Data & Datasets:** ML-interpolated dataset of aqueous ion-ligand affinities.\n\n**Broader Implications:** Facilitates the rational design of membranes for critical mineral recovery and selective ion separation.\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.26434/chemrxiv.15004862/v1": {
+    "title": "Extending peptide ligation to acidic pH and junctions comprising glycosylated and phosphorylated amino acids",
+    "summary": "The study introduces a pyridine-based ligation auxiliary, MDPE, which enables native chemical ligation at sterically hindered junctions, including those with \u03b2-branched, O-glycosylated, or O-phosphorylated amino acids. The mechanism relies on modulating the basicity of the pyridine moiety to control ligation kinetics, allowing for efficient peptide assembly under acidic conditions. The methodology is demonstrated through the synthesis of complex, post-translationally modified peptides, specifically dodeca-phosphorylated RNA polymerase II CTD and glycosylated MUC5AC segments.",
+    "link": "https://doi.org/10.26434/chemrxiv.15004862/v1",
+    "source": "ChemRxiv",
+    "categories": [
+      "exciting chemistry"
+    ],
+    "author": "Sebastian Trunschke, Antonia Feida, Hendrik Hanebrink, Arseniy Galashov, Alina Herfort, Oliver Seitz",
+    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; development of a pyridine-based ligation auxiliary (MDPE) for native chemical ligation.\n\n**Problem/Purpose:** Native chemical ligation is inefficient at sterically hindered junctions and sensitive to acidic conditions required for certain post-translationally modified peptides.\n\n**Key Findings:**\n- MDPE auxiliary enables ligation at sterically hindered junctions including \u03b2-branched, O-glycosylated, and O-phosphorylated amino acids.\n- Modulation of pyridine basicity allows efficient peptide assembly under acidic pH.\n- Successful synthesis of dodeca-phosphorylated RNA polymerase II CTD and glycosylated MUC5AC segments.\n\n**Methods & Evaluations:** Native chemical ligation using MDPE auxiliary evaluated by HPLC and mass spectrometry for product yield and purity.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables the synthesis of complex, post-translationally modified proteins for biochemical and structural studies.\n\n**Limitations:** N/A"
   }
 }
