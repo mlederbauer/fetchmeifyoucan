@@ -56,8 +56,8 @@ function buildCard(article) {
       '<span class="title"><a href="' + esc(url) + '" target="_blank">' + esc(title) + '</a></span>' +
       '<div class="card-actions">' +
         '<a class="open-btn" href="' + esc(url) + '" target="_blank" rel="noopener" title="Open paper">↗</a>' +
-        eyeBtn +
         '<button class="prio-btn" data-url="' + esc(url) + '" title="Set priority"></button>' +
+        eyeBtn +
         '<button class="dismiss-btn" data-url="' + esc(url) + '" title="Dismiss">✕</button>' +
       '</div>' +
     '</div>' +
