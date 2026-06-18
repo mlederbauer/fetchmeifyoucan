@@ -36,10 +36,10 @@ function buildCard(article) {
   var analysisHtml = detailedAnalysis
     ? '<div class="summary" data-md></div><template>' + esc(detailedAnalysis) + '</template>'
     : '';
-  var summarySection = hasContent
-    ? '<div class="summary-section" hidden>' + abstractHtml + analysisHtml + '</div>'
+  var summarySection = detailedAnalysis
+    ? '<div class="summary-section" hidden>' + analysisHtml + '</div>'
     : '';
-  var eyeBtn = hasContent
+  var eyeBtn = detailedAnalysis
     ? '<button class="eye-btn" title="Toggle summary">👁</button>'
     : '';
 
@@ -62,13 +62,14 @@ function buildCard(article) {
       '</div>' +
     '</div>' +
     '<div class="meta">' + meta + ' ' + tagsHtml + '</div>' +
+    abstractHtml +
     summarySection;
 
   var mdEl = div.querySelector('.summary[data-md]');
   var tpl = div.querySelector('template');
   if (mdEl && tpl) mdEl.innerHTML = mdToHtml(tpl.innerHTML);
 
-  if (hasContent) {
+  if (detailedAnalysis) {
     div.querySelector('.eye-btn').addEventListener('click', function() {
       var sec = div.querySelector('.summary-section');
       var open = sec.hidden;
