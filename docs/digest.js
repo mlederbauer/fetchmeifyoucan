@@ -4,8 +4,10 @@ function mdToHtml(s) {
     .replace(/\*(.+?)\*/g, '<em>$1</em>')
     .replace(/`(.+?)`/g, '<code>$1</code>')
     .replace(/^[-*] (.+)$/gm, '<li>$1</li>')
-    .replace(/\n\n/g, '<br><br>')
-    .replace(/\n/g, '<br>');
+    .replace(/\n+/g, '<br>')
+    .replace(/(<br>)+(<li>)/g, '$2')
+    .replace(/(<\/li>)(<br>)+/g, '$1')
+    .replace(/(<li>.*<\/li>)+/g, '<ul style="margin:0.2rem 0;padding-left:1.2rem">$&</ul>');
 }
 
 function esc(s) {
