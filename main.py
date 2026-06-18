@@ -1,8 +1,16 @@
-"""Main orchestration script for RSS feed aggregator."""
+"""Main orchestration script for RSS feed aggregator.
 
+Usage:
+    python main.py                   # fetch + analyze + build HTML (full run)
+    python main.py --fetch-analyze   # fetch new articles, run LLM, update DB
+    python main.py --build-html      # verify DB state (HTML is static, fetches JSON at runtime)
+"""
+
+import argparse
 import json
 import os
 import config
+import db
 from fetcher import fetch_rss_feeds
 from crossref_fetcher import fetch_crossref_journals
 from biorxiv_fetcher import fetch_biorxiv_papers
@@ -13,7 +21,6 @@ from llm_client import (
     filter_article,
     analyze_article_detailed,
 )
-from html_generator import generate_html_digest
 from timestamp_tracker import get_last_run_time, save_last_run_time
 from web_content_fetcher import fetch_article_content
 from cost_tracker import CostSummary
@@ -36,108 +43,97 @@ def load_priorities() -> dict:
         return json.load(f)
 
 
-def main():
-    print("Article Aggregator (RSS + bioRxiv) with LLM Filtering")
-    print("-" * 60)
+# ---------------------------------------------------------------------------
+# Step 1: fetch raw articles from all sources
+# ---------------------------------------------------------------------------
 
-    if not config.LLM_API_KEY:
-        print("Error: LLM_API_KEY not set in environment variables")
-        return
-    print(f"Using OpenAI-compatible provider with model: {config.LLM_MODEL}")
-
-    last_run = get_last_run_time()
-    if last_run:
-        print(f"\nLast run: {last_run.strftime('%Y-%m-%d %H:%M:%S')}")
-    else:
-        print("\nFirst run - fetching all available articles")
-
+def fetch_all(since_date) -> list:
     print("\nFetching RSS feeds...")
-    articles = fetch_rss_feeds(config.RSS_FEEDS, since_date=last_run)
+    articles = fetch_rss_feeds(config.RSS_FEEDS, since_date=since_date)
 
     if config.CROSSREF_FEEDS:
         print("Fetching CrossRef journals...")
-        crossref_articles = fetch_crossref_journals(config.CROSSREF_FEEDS, since_date=last_run)
-        articles.extend(crossref_articles)
+        articles.extend(fetch_crossref_journals(config.CROSSREF_FEEDS, since_date=since_date))
 
-    biorxiv_articles = []
+    biorxiv, chemrxiv_arts, openreview_arts = [], [], []
     if config.BIORXIV_ENABLED:
         print("Fetching bioRxiv papers...")
-        biorxiv_articles = fetch_biorxiv_papers(since_date=last_run)
-        articles.extend(biorxiv_articles)
+        biorxiv = fetch_biorxiv_papers(since_date=since_date)
+        articles.extend(biorxiv)
 
-    chemrxiv_articles = []
     if config.CHEMRXIV_ENABLED:
         print("Fetching ChemRxiv papers...")
-        chemrxiv_articles = fetch_chemrxiv(since_date=last_run)
-        articles.extend(chemrxiv_articles)
+        chemrxiv_arts = fetch_chemrxiv(since_date=since_date)
+        articles.extend(chemrxiv_arts)
 
-    openreview_articles = []
     if config.OPENREVIEW_VENUES:
         print("Fetching OpenReview papers...")
-        openreview_articles = fetch_openreview(config.OPENREVIEW_VENUES, since_date=last_run)
-        articles.extend(openreview_articles)
+        openreview_arts = fetch_openreview(config.OPENREVIEW_VENUES, since_date=since_date)
+        articles.extend(openreview_arts)
 
-    print(f"Total articles fetched: {len(articles)} (RSS: {len(articles) - len(biorxiv_articles) - len(chemrxiv_articles) - len(openreview_articles)}, bioRxiv: {len(biorxiv_articles)}, ChemRxiv: {len(chemrxiv_articles)}, OpenReview: {len(openreview_articles)})")
+    print(f"Total fetched: {len(articles)} "
+          f"(bioRxiv: {len(biorxiv)}, ChemRxiv: {len(chemrxiv_arts)}, OpenReview: {len(openreview_arts)})")
+    return articles
+
+
+# ---------------------------------------------------------------------------
+# Step 2: LLM filter + analyze, persist to DB
+# ---------------------------------------------------------------------------
+
+def fetch_and_analyze():
+    if not config.LLM_API_KEY:
+        print("Error: LLM_API_KEY not set")
+        return
+
+    print(f"Model: {config.LLM_MODEL}")
+    last_run = get_last_run_time()
+    print(f"Last run: {last_run.strftime('%Y-%m-%d %H:%M:%S') if last_run else 'first run'}")
+
+    raw_articles = fetch_all(since_date=last_run)
 
     dismissed = load_dismissed()
     priorities = load_priorities()
 
     if dismissed:
-        before = len(articles)
-        articles = [a for a in articles if a["link"] not in dismissed]
-        print(f"Skipped {before - len(articles)} dismissed articles")
-        # Remove dismissed from priorities so they don't persist across runs
+        before = len(raw_articles)
+        raw_articles = [a for a in raw_articles if a["link"] not in dismissed]
+        print(f"Skipped {before - len(raw_articles)} dismissed articles")
         removed = [url for url in dismissed if url in priorities]
         if removed:
             for url in removed:
                 del priorities[url]
             with open(PRIORITIES_PATH, "w") as f:
                 json.dump(priorities, f, indent=2)
-            print(f"Removed {len(removed)} dismissed articles from priorities")
 
-    # Re-inject prioritized articles at top (pinned across runs)
-    priority_articles = []
-    for url, meta in priorities.items():
-        priority_articles.append({
-            "link": url,
-            "title": meta.get("title", url),
-            "source": meta.get("source", ""),
-            "author": meta.get("author", ""),
-            "categories": [t for t in meta.get("tags", "").split("|") if t],
-            "summary": meta.get("summary", ""),
-            "detailed_analysis": "",
-            "_priority": "starred",
-        })
-    articles = [a for a in articles if a["link"] not in priorities]
-    if priority_articles:
-        print(f"Carrying forward {len(priority_articles)} prioritized articles")
+    article_db = db.load()
 
-    if not articles and not priority_articles:
-        print("No articles fetched. Exiting.")
-        return
+    # Remove dismissed from DB
+    for url in dismissed:
+        article_db.pop(url, None)
 
-    print(f"\nFiltering {len(articles)} articles using LLM...")
+    new_articles, skipped = db.upsert(article_db, raw_articles)
+    print(f"New articles to process: {len(new_articles)} (skipped {skipped} already in DB)")
+
     cost_summary = CostSummary()
     llm_client = create_llm_client(config.LLM_API_KEY, config.LLM_BASE_URL)
 
-    relevant_articles = []
-    for i, article in enumerate(articles, 1):
-        print(f"Processing article {i}/{len(articles)}: {article['title'][:50]}...")
+    relevant_new = []
+    for i, article in enumerate(new_articles, 1):
+        print(f"Filtering {i}/{len(new_articles)}: {article['title'][:60]}...")
 
         feed_config = article.get("feed_config", {})
-        should_filter = feed_config.get("filter", True)
-
-        if not should_filter:
-            print(f"  Auto-saved (no-filter feed: {article['source']})")
-            relevant_articles.append({
+        if not feed_config.get("filter", True):
+            print(f"  Auto-saved (no-filter feed)")
+            entry = {
                 "title": article["title"],
-                "summary": article.get("abstract", "No summary available"),
+                "summary": article.get("abstract", ""),
                 "link": article["link"],
                 "source": article["source"],
                 "categories": ["untagged"],
-                "feed_name": article["source"],
-                "author": article.get("author", "")
-            })
+                "author": article.get("author", ""),
+            }
+            article_db[article["link"]] = entry
+            relevant_new.append(entry)
             continue
 
         result, call_cost = filter_article(
@@ -147,56 +143,53 @@ def main():
             article_abstract=article["abstract"],
             user_interests=config.USER_INTERESTS,
             categories=config.CATEGORIES,
-            feed_name=article["source"]
+            feed_name=article["source"],
         )
-
         if call_cost:
             cost_summary.add_call(call_cost)
 
         if result.relevant:
-            relevant_articles.append({
+            entry = {
                 "title": article["title"],
                 "summary": result.summary,
                 "link": article["link"],
                 "source": article["source"],
                 "categories": result.categories,
-                "feed_name": result.feed_name,
-                "author": article.get("author", "")
-            })
-            cat_str = ", ".join(result.categories) if result.categories else "none"
-            print(f"  Relevant (categories: {cat_str})")
+                "author": article.get("author", ""),
+            }
+            article_db[article["link"]] = entry
+            relevant_new.append(entry)
+            print(f"  Relevant: {', '.join(result.categories)}")
         else:
+            # Not relevant — remove from DB if it was tentatively added
+            article_db.pop(article["link"], None)
             print(f"  Not relevant")
 
-    print(f"\nFound {len(relevant_articles)} relevant articles out of {len(articles)}")
+    print(f"\nRelevant new articles: {len(relevant_new)}")
 
-    if relevant_articles:
-        print(f"\nPerforming detailed analysis on {len(relevant_articles)} relevant articles...")
-        detailed_llm_client = create_llm_client(config.DETAILED_LLM_API_KEY, config.DETAILED_LLM_BASE_URL)
+    if relevant_new:
+        print(f"Detailed analysis on {len(relevant_new)} articles...")
+        detailed_client = create_llm_client(config.DETAILED_LLM_API_KEY, config.DETAILED_LLM_BASE_URL)
 
-        for i, article in enumerate(relevant_articles, 1):
-            print(f"Analyzing article {i}/{len(relevant_articles)}: {article['title'][:50]}...")
-
-            article_content = fetch_article_content(article['link'])
-            if article_content:
-                print(f"  Fetched full article content ({len(article_content)} chars)")
-            else:
-                print(f"  Could not fetch full content, using abstract only")
+        for i, article in enumerate(relevant_new, 1):
+            print(f"Analyzing {i}/{len(relevant_new)}: {article['title'][:60]}...")
+            content = fetch_article_content(article["link"])
+            if content:
+                print(f"  Fetched full content ({len(content)} chars)")
 
             try:
                 analysis, call_cost = analyze_article_detailed(
-                    client=detailed_llm_client,
+                    client=detailed_client,
                     model=config.DETAILED_LLM_MODEL,
                     article_title=article["title"],
                     article_abstract=article["summary"],
-                    article_content=article_content or "",
-                    user_interests=config.USER_INTERESTS
+                    article_content=content or "",
+                    user_interests=config.USER_INTERESTS,
                 )
-
                 if call_cost:
                     cost_summary.add_call(call_cost)
 
-                comment_text = f"""Literature Review Analysis
+                article["detailed_analysis"] = f"""Literature Review Analysis
 
 **Contribution Type:** {analysis.contribution_type}
 
@@ -212,23 +205,45 @@ def main():
 **Broader Implications:** {analysis.broader_implications}
 
 **Limitations:** {analysis.limitations}"""
-
-                article["detailed_analysis"] = comment_text
-                print(f"  Detailed analysis completed")
-
+                article_db[article["link"]] = article
+                print(f"  Done")
             except Exception as e:
-                print(f"  Error analyzing article: {str(e)}")
+                print(f"  Error: {e}")
 
-    all_articles = priority_articles + relevant_articles
-    with open("data/articles.json", "w") as f:
-        json.dump(all_articles, f, indent=2)
-
-    print("\nGenerating HTML digest...")
-    output_path = generate_html_digest(all_articles)
+    db.save(article_db)
     save_last_run_time()
-    print(f"\nDigest written to {output_path}")
-
+    print(f"\nDB updated: {len(article_db)} total articles")
     print(cost_summary.format_summary())
+
+
+# ---------------------------------------------------------------------------
+# Step 3: build HTML from DB
+# ---------------------------------------------------------------------------
+
+def build_html():
+    # HTML is now a static shell (docs/index.html) that fetches docs/data/articles.json at runtime.
+    # "Building HTML" just means the DB JSON is up to date — nothing to generate.
+    article_db = db.load()
+    print(f"docs/data/articles.json ready ({len(article_db)} articles) — HTML fetches it at runtime.")
+
+
+# ---------------------------------------------------------------------------
+# Entry point
+# ---------------------------------------------------------------------------
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--fetch-analyze", action="store_true", help="Fetch + LLM analyze, update DB")
+    parser.add_argument("--build-html", action="store_true", help="Regenerate HTML from DB only")
+    args = parser.parse_args()
+
+    if args.build_html:
+        build_html()
+    elif args.fetch_analyze:
+        fetch_and_analyze()
+    else:
+        fetch_and_analyze()
+        build_html()
 
 
 if __name__ == "__main__":

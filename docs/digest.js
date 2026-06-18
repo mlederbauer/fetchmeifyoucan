@@ -8,10 +8,70 @@ function mdToHtml(s) {
     .replace(/\n/g, '<br>');
 }
 
-document.querySelectorAll('.summary[data-md]').forEach(function(el) {
-  var tpl = el.nextElementSibling;
-  if (tpl && tpl.tagName === 'TEMPLATE') el.innerHTML = mdToHtml(tpl.innerHTML);
-});
+function esc(s) {
+  return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function buildCard(article) {
+  var url = article.link || '';
+  var title = article.title || '';
+  var authors = article.author || '';
+  var source = article.source || '';
+  var categories = article.categories || [];
+  var rawSummary = article.summary || '';
+  var detailedAnalysis = (article.detailed_analysis || '').replace(/^Literature Review Analysis\s*\n+/, '');
+  var summary = detailedAnalysis || rawSummary;
+  var priority = article._priority || '';
+
+  var tagsHtml = categories.map(function(c) { return '<span class="tag">' + esc(c) + '</span>'; }).join('');
+  var venueHtml = source ? '<span class="venue">' + esc(source) + '</span>' : '';
+  var meta = authors ? esc(authors) + ' &middot; ' + venueHtml : venueHtml;
+  var dataTags = categories.join('|');
+  var priorityAttr = priority ? ' data-priority="' + esc(priority) + '"' : '';
+
+  var abstractSection = '';
+  if (rawSummary && detailedAnalysis) {
+    abstractSection = '<p class="abstract">' + esc(rawSummary) + '</p><hr class="abstr-sep">';
+  }
+
+  var div = document.createElement('div');
+  div.className = 'card';
+  div.dataset.url = url;
+  div.id = 'card-' + Math.abs(hashCode(url));
+  div.dataset.tags = dataTags;
+  div.dataset.source = source;
+  if (priority) div.dataset.priority = priority;
+
+  div.innerHTML =
+    '<div class="card-top">' +
+      '<label class="card-check">' +
+        '<input type="checkbox" class="dismiss-cb" data-url="' + esc(url) + '">' +
+        '<span class="title"><a href="' + esc(url) + '" target="_blank">' + esc(title) + '</a></span>' +
+      '</label>' +
+      '<button class="prio-btn" data-url="' + esc(url) + '" title="Set priority"></button>' +
+    '</div>' +
+    '<div class="meta">' + meta + ' ' + tagsHtml + '</div>' +
+    '<details>' +
+      '<summary>Summary</summary>' +
+      abstractSection +
+      '<div class="summary" data-md></div>' +
+      '<template>' + esc(summary) + '</template>' +
+    '</details>';
+
+  // render markdown in summary
+  var mdEl = div.querySelector('.summary[data-md]');
+  var tpl = div.querySelector('template');
+  if (mdEl && tpl) mdEl.innerHTML = mdToHtml(tpl.innerHTML);
+
+  return div;
+}
+
+// djb2-ish hash for stable card ids (matches Python's rough id scheme)
+function hashCode(s) {
+  var h = 0;
+  for (var i = 0; i < s.length; i++) h = (Math.imul(31, h) + s.charCodeAt(i)) | 0;
+  return h;
+}
 
 var DISMISSED_KEY = 'fmiyc-dismissed';
 var PRIORITIES_KEY = 'fmiyc-priorities';
@@ -63,7 +123,6 @@ function initStarButtons() {
       reorderCards();
     });
   });
-  // apply on load
   document.querySelectorAll('.card').forEach(function(card) {
     var url = card.dataset.url;
     if (priorities.has(url)) {
@@ -91,7 +150,10 @@ function buildFilters() {
     });
     if (c.dataset.source) venueCounts[c.dataset.source] = (venueCounts[c.dataset.source] || 0) + 1;
   });
+
+  // clear and rebuild (in case of re-render)
   var tagRow = document.getElementById('tag-filters');
+  tagRow.innerHTML = '<span class="filter-label">Tag:</span>';
   Object.entries(tagCounts).forEach(function(entry) {
     var t = entry[0], n = entry[1];
     var btn = document.createElement('button');
@@ -104,7 +166,9 @@ function buildFilters() {
     });
     tagRow.appendChild(btn);
   });
+
   var venueRow = document.getElementById('venue-filters');
+  venueRow.innerHTML = '<span class="filter-label">Venue:</span>';
   Object.entries(venueCounts).forEach(function(entry) {
     var v = entry[0], n = entry[1];
     var btn = document.createElement('button');
@@ -202,7 +266,6 @@ function syncToGitHub(pat) {
 
     var mergedDismissed = Array.from(new Set(existingDismissed.concat(Array.from(dismissed))));
 
-    // Build prioData: {url: {title, source, tags, summary}} for starred cards
     var prioData = {};
     document.querySelectorAll('.card').forEach(function(card) {
       var url = card.dataset.url;
@@ -216,11 +279,8 @@ function syncToGitHub(pat) {
       };
     });
 
-    // Merge with existing, remove dismissed
     var mergedPrio = Object.assign({}, existingPrioObj);
     Object.keys(prioData).forEach(function(url) { mergedPrio[url] = prioData[url]; });
-    // Remove un-starred from repo (not in local priorities set and not carried forward)
-    // Keep existing repo entries unless explicitly un-starred this session
     mergedDismissed.forEach(function(url) { delete mergedPrio[url]; });
 
     var msg = 'chore: sync dismissed + priorities [skip ci]';
@@ -262,6 +322,31 @@ document.getElementById('pat-cancel').addEventListener('click', function() {
   document.getElementById('pat-modal').classList.remove('open');
 });
 
-buildFilters();
-initStarButtons();
-applyState();
+// Load articles from JSON and render
+fetch('data/articles.json')
+  .then(function(r) {
+    if (!r.ok) throw new Error('Failed to load articles.json: ' + r.status);
+    return r.json();
+  })
+  .then(function(data) {
+    // support both dict {url: article} and legacy list formats
+    var articles = Array.isArray(data) ? data : Object.values(data);
+
+    var digest = document.getElementById('digest');
+    digest.innerHTML = '';
+
+    articles.forEach(function(article) {
+      digest.appendChild(buildCard(article));
+    });
+
+    // set date from newest article or today
+    var dateEl = document.getElementById('digest-date');
+    if (dateEl) dateEl.textContent = new Date().toLocaleDateString('en-US', {year:'numeric', month:'long', day:'numeric'});
+
+    buildFilters();
+    initStarButtons();
+    applyState();
+  })
+  .catch(function(e) {
+    document.getElementById('digest').innerHTML = '<p style="color:#c00">Error loading articles: ' + e.message + '</p>';
+  });
