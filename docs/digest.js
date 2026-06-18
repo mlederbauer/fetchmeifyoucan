@@ -63,6 +63,12 @@ function buildCard(article) {
   var tpl = div.querySelector('template');
   if (mdEl && tpl) mdEl.innerHTML = mdToHtml(tpl.innerHTML);
 
+  div.querySelector('.dismiss-cb').addEventListener('change', function() {
+    if (!this.checked) return;
+    var d = getDismissed(); d.add(url); saveDismissed(d);
+    applyState();
+  });
+
   return div;
 }
 
