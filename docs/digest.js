@@ -29,10 +29,10 @@ function buildCard(article) {
   var dataTags = categories.join('|');
   var priorityAttr = priority ? ' data-priority="' + esc(priority) + '"' : '';
 
-  var abstractSection = '';
-  if (rawSummary && detailedAnalysis) {
-    abstractSection = '<p class="abstract">' + esc(rawSummary) + '</p><hr class="abstr-sep">';
-  }
+  var abstractHtml = rawSummary ? '<p class="abstract">' + esc(rawSummary) + '</p>' : '';
+  var detailsSection = detailedAnalysis
+    ? '<details><summary>Summary</summary><div class="summary" data-md></div><template>' + esc(detailedAnalysis) + '</template></details>'
+    : '';
 
   var div = document.createElement('div');
   div.className = 'card';
@@ -51,14 +51,9 @@ function buildCard(article) {
       '<button class="prio-btn" data-url="' + esc(url) + '" title="Set priority"></button>' +
     '</div>' +
     '<div class="meta">' + meta + ' ' + tagsHtml + '</div>' +
-    '<details>' +
-      '<summary>Summary</summary>' +
-      abstractSection +
-      '<div class="summary" data-md></div>' +
-      '<template>' + esc(summary) + '</template>' +
-    '</details>';
+    abstractHtml +
+    detailsSection;
 
-  // render markdown in summary
   var mdEl = div.querySelector('.summary[data-md]');
   var tpl = div.querySelector('template');
   if (mdEl && tpl) mdEl.innerHTML = mdToHtml(tpl.innerHTML);
