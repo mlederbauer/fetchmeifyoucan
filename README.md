@@ -36,7 +36,15 @@ git clone https://github.com/mlederbauer/fetchmeifyoucan.git
 cd fetchmeifyoucan
 uv sync
 cp .env.example .env   # fill in your keys
-uv run python main.py  # generates digest.html
+uv run python main.py  # fetch + analyze + update DB (full run)
+```
+
+### Run options
+
+```bash
+uv run python main.py                 # full run: fetch, LLM-filter, analyze, update DB
+uv run python main.py --fetch-analyze # same as above (explicit)
+uv run python main.py --build-html    # verify DB state (HTML is static, fetches JSON at runtime)
 ```
 
 ---
@@ -114,10 +122,10 @@ Each run:
 1. Reads `last_run.json` to know the cutoff date
 2. Fetches all enabled sources since that date
 3. LLM-filters articles, performs detailed analysis on relevant ones
-4. Writes `digest.html`
+4. Updates `docs/data/articles.json` (the DB)
 5. Updates `last_run.json`
 
-Open `digest.html` in a browser. Use the UI to star (pin across runs) or dismiss (never show again) articles.
+Open `docs/index.html` in a browser (or serve via GitHub Pages). The static HTML fetches `docs/data/articles.json` at runtime. Use the UI to star (pin across runs) or dismiss (never show again) articles.
 
 ### GitHub Actions alternative
 
@@ -181,7 +189,9 @@ main.py
   ├── skip dismissed / inject starred (data/dismissed.json, data/priorities.json)
   ├── LLM filter pass (llm_client.py) — fast model, title + abstract
   ├── detailed analysis pass (llm_client.py) — better model, full content
-  └── generate digest.html (html_generator.py)
+  └── update docs/data/articles.json (db.py)
+
+docs/index.html  — static shell, fetches articles.json at runtime
 ```
 
 **Cost:** Each article that goes through LLM filtering costs ~$0.001–0.005 depending on model. Detailed analysis (full content fetch) costs more. Use `filter: false` for feeds where everything is relevant.
