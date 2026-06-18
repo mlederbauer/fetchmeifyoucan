@@ -46,11 +46,11 @@ function buildCard(article) {
 
   div.innerHTML =
     '<div class="card-top">' +
-      '<label class="card-check">' +
-        '<input type="checkbox" class="dismiss-cb" data-url="' + esc(url) + '">' +
-        '<span class="title"><a href="' + esc(url) + '" target="_blank">' + esc(title) + '</a></span>' +
-      '</label>' +
-      '<button class="prio-btn" data-url="' + esc(url) + '" title="Set priority"></button>' +
+      '<span class="title"><a href="' + esc(url) + '" target="_blank">' + esc(title) + '</a></span>' +
+      '<div class="card-actions">' +
+        '<button class="prio-btn" data-url="' + esc(url) + '" title="Set priority"></button>' +
+        '<button class="dismiss-btn" data-url="' + esc(url) + '" title="Dismiss">✕</button>' +
+      '</div>' +
     '</div>' +
     '<div class="meta">' + meta + ' ' + tagsHtml + '</div>' +
     abstractHtml +
@@ -60,8 +60,7 @@ function buildCard(article) {
   var tpl = div.querySelector('template');
   if (mdEl && tpl) mdEl.innerHTML = mdToHtml(tpl.innerHTML);
 
-  div.querySelector('.dismiss-cb').addEventListener('change', function() {
-    if (!this.checked) return;
+  div.querySelector('.dismiss-btn').addEventListener('click', function() {
     var d = getDismissed(); d.add(url); saveDismissed(d);
     applyState();
   });
@@ -99,6 +98,7 @@ function savePriorities(set) {
 function getPAT() { return localStorage.getItem(PAT_KEY) || ''; }
 
 var showingDismissed = false;
+var showingStarred = false;
 var activeTags = new Set();
 var activeVenues = new Set();
 
@@ -207,30 +207,34 @@ function applyState() {
         rb.addEventListener('click', function() {
           var d = getDismissed(); d.delete(url); saveDismissed(d); applyState();
         });
-        card.querySelector('.card-check').appendChild(rb);
+        card.querySelector('.title').appendChild(rb);
       }
+    } else if (showingStarred) {
+      var isStarred = card.dataset.priority === 'starred';
+      card.style.display = isStarred ? '' : 'none';
+      if (isStarred) visible++;
     } else {
       card.style.display = (isDismissed || filteredOut) ? 'none' : '';
       if (!isDismissed && !filteredOut) visible++;
     }
   });
-  document.getElementById('visible-count').textContent = showingDismissed ? '' : visible;
+  document.getElementById('visible-count').textContent = visible;
   document.getElementById('btn-show-dismissed').textContent =
     showingDismissed ? 'Show active' : 'Show dismissed (' + getDismissed().size + ')';
+  document.getElementById('btn-show-starred').textContent =
+    showingStarred ? 'Show all' : 'Show starred';
 }
 
-document.getElementById('btn-dismiss').addEventListener('click', function() {
-  var dismissed = getDismissed();
-  document.querySelectorAll('.dismiss-cb:checked').forEach(function(cb) {
-    dismissed.add(cb.dataset.url);
-    cb.checked = false;
-  });
-  saveDismissed(dismissed);
-  applyState();
-});
 
 document.getElementById('btn-show-dismissed').addEventListener('click', function() {
   showingDismissed = !showingDismissed;
+  if (showingDismissed) showingStarred = false;
+  applyState();
+});
+
+document.getElementById('btn-show-starred').addEventListener('click', function() {
+  showingStarred = !showingStarred;
+  if (showingStarred) showingDismissed = false;
   applyState();
 });
 
