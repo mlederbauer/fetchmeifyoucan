@@ -31,16 +31,11 @@ def generate_html_digest(articles: list, output_path: str = "docs/index.html") -
         priority = article.get("_priority", "")
         priority_attr = f' data-priority="{priority}"' if priority else ''
 
-        abstract_block = ""
+        summary_escaped = _html.escape(summary)
+        abstract_section = ""
         if abstract and detailed_analysis:
             abstract_escaped = _html.escape(abstract)
-            abstract_block = f"""
-      <details>
-        <summary>Abstract</summary>
-        <div class="summary">{abstract_escaped}</div>
-      </details>"""
-
-        summary_escaped = _html.escape(summary)
+            abstract_section = f'<p class="abstract">{abstract_escaped}</p><hr class="abstr-sep">'
 
         cards += f"""
     <div class="card" data-url="{url}" id="card-{abs(hash(url))}" data-tags="{data_tags}" data-source="{source}"{priority_attr}>
@@ -51,10 +46,10 @@ def generate_html_digest(articles: list, output_path: str = "docs/index.html") -
         </label>
         <button class="prio-btn" data-url="{url}" title="Set priority"></button>
       </div>
-      <div class="meta">{meta} {tags_html}</div>{abstract_block}
+      <div class="meta">{meta} {tags_html}</div>
       <details>
         <summary>Summary</summary>
-        <div class="summary" data-md></div>
+        {abstract_section}<div class="summary" data-md></div>
         <template>{summary_escaped}</template>
       </details>
     </div>"""
@@ -88,6 +83,8 @@ def generate_html_digest(articles: list, output_path: str = "docs/index.html") -
   .summary h1,.summary h2,.summary h3 {{ font-size: 0.95rem; margin: 0.6rem 0 0.2rem; }}
   .summary p {{ margin: 0.3rem 0; }}
   .summary ul,.summary ol {{ margin: 0.3rem 0; padding-left: 1.2rem; }}
+  .abstract {{ font-size: 0.88rem; line-height: 1.5; color: #555; margin: 0.5rem 0 0; }}
+  .abstr-sep {{ border: none; border-top: 1px solid #ddd; margin: 0.6rem 0; }}
   .toolbar {{ display: flex; gap: 0.8rem; margin-bottom: 0.6rem; flex-wrap: wrap; align-items: center; }}
   button {{ padding: 0.4rem 1rem; border-radius: 4px; border: 1px solid #ccc; cursor: pointer; font-size: 0.9rem; background: #fff; }}
   button:hover {{ background: #f5f5f5; }}
