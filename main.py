@@ -91,6 +91,28 @@ def fetch_and_analyze():
 
     raw_articles = fetch_all(since_date=last_run)
 
+    # Dedup by link (arxiv papers appear once per category feed)
+    seen_links: dict = {}
+    for a in raw_articles:
+        link = a["link"]
+        if link not in seen_links:
+            seen_links[link] = a
+        else:
+            # Merge: keep existing, append source name so we know all categories
+            existing = seen_links[link]
+            if a["source"] not in existing["source"]:
+                existing["source"] = existing["source"] + ", " + a["source"]
+    deduped = list(seen_links.values())
+    if len(deduped) < len(raw_articles):
+        print(f"Deduped {len(raw_articles) - len(deduped)} duplicate articles (same link, multiple feeds)")
+    raw_articles = deduped
+
+    # Filter obituaries (C&EN and similar)
+    before_obit = len(raw_articles)
+    raw_articles = [a for a in raw_articles if not a["title"].startswith("Obituary:")]
+    if len(raw_articles) < before_obit:
+        print(f"Filtered {before_obit - len(raw_articles)} obituary articles")
+
     dismissed = load_dismissed()
     priorities = load_priorities()
 
