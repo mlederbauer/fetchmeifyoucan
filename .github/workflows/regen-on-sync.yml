@@ -6,7 +6,7 @@ on:
     paths:
       - 'data/dismissed.json'
       - 'data/priorities.json'
-      - 'data/papers.json'
+      - 'data/notes.json'
 
 jobs:
   regen:

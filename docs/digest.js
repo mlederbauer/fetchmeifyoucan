@@ -387,17 +387,22 @@ document.getElementById('btn-dismiss-all').addEventListener('click', function() 
 function ghPut(pat, file, content, message) {
   var headers = { Authorization: 'token ' + pat, Accept: 'application/vnd.github.v3+json', 'Content-Type': 'application/json' };
   var apiUrl = 'https://api.github.com/repos/' + REPO + '/contents/' + file;
-  return fetch(apiUrl + '?ref=' + BRANCH, { headers: headers })
-    .then(function(r) { return r.ok ? r.json() : null; })
-    .catch(function() { return null; })
-    .then(function(j) {
-      var body = { message: message, content: btoa(unescape(encodeURIComponent(content))), branch: BRANCH };
-      if (j) body.sha = j.sha;
-      return fetch(apiUrl, { method: 'PUT', headers: headers, body: JSON.stringify(body) });
-    })
-    .then(function(res) {
-      if (!res.ok) return res.text().then(function(t) { throw new Error(file + ': GitHub ' + res.status + ' - ' + t); });
+  function doput() {
+    return fetch(apiUrl + '?ref=' + BRANCH, { headers: headers })
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .catch(function() { return null; })
+      .then(function(j) {
+        var body = { message: message, content: btoa(unescape(encodeURIComponent(content))), branch: BRANCH };
+        if (j) body.sha = j.sha;
+        return fetch(apiUrl, { method: 'PUT', headers: headers, body: JSON.stringify(body) });
+      });
+  }
+  return doput().then(function(res) {
+    if (res.status === 409) return doput().then(function(res2) {
+      if (!res2.ok) return res2.text().then(function(t) { throw new Error(file + ': GitHub ' + res2.status + ' - ' + t); });
     });
+    if (!res.ok) return res.text().then(function(t) { throw new Error(file + ': GitHub ' + res.status + ' - ' + t); });
+  });
 }
 
 function syncToGitHub(pat) {
@@ -450,7 +455,7 @@ function syncToGitHub(pat) {
       .then(function() { return ghPut(pat, 'data/priorities.json', JSON.stringify(mergedPrio, null, 2) + '\n', msg); })
       .then(function() { return ghPut(pat, 'data/notes.json', JSON.stringify(mergedNotes, null, 2) + '\n', msg); })
       .then(function() {
-        saveDismissed(new Set(mergedDismissed));
+        saveDismissed(new Set());
         saveNotes(mergedNotes);
         showingDismissed = false;
         applyState();
@@ -509,11 +514,6 @@ fetch('data/articles.json')
 
     buildFilters();
     initStarButtons();
-
-    var cardUrls = new Set(Array.from(document.querySelectorAll('.card')).map(function(c) { return c.dataset.url; }));
-    var d = getDismissed();
-    var pruned = new Set(Array.from(d).filter(function(url) { return cardUrls.has(url); }));
-    if (pruned.size !== d.size) saveDismissed(pruned);
 
     applyState();
 
