@@ -271,7 +271,11 @@ function renderFilterBtns(row, counts, activeSet, sortAlpha, onToggleSort) {
   row.appendChild(toggle);
 
   var entries = Object.entries(counts);
-  if (sortAlpha) entries.sort(function(a, b) { return a[0].localeCompare(b[0]); });
+  if (sortAlpha) entries.sort(function(a, b) {
+    var ua = a[0] === 'universal', ub = b[0] === 'universal';
+    if (ua !== ub) return ua ? -1 : 1;
+    return a[0].localeCompare(b[0]);
+  });
   else entries.sort(function(a, b) { return b[1] - a[1]; });
 
   entries.forEach(function(entry) {
