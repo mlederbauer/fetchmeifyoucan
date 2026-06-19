@@ -17,12 +17,6 @@
     "tags": "automated scientific discovery|experimental automation chemistry",
     "summary": "**Contribution Type:** empirical; autonomous agentic framework for end-to-end design, fabrication, and analysis of microfluidic devices.\n\n**Problem/Purpose:** Manual integration of design, fabrication, and experimental analysis in microfluidics is slow and lacks closed-loop automation.\n\n**Key Findings:**\n- LLM-based agents successfully automate the iterative design-fabricate-analyze loop.\n- Computer vision integration enables autonomous interpretation of experimental microwell results.\n- System bridges computational design parameters with physical experimental execution.\n\n**Methods &amp; Evaluations:** Agentic framework utilizing multimodal LLMs and computer vision; evaluation based on iterative design refinement success.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Accelerates microfluidic device development and experimental throughput in automated analytical chemistry workflows.\n\n**Limitations:** Specific performance metrics and experimental success rates are not detailed in the provided text."
   },
-  "https://openreview.net/forum?id=QdBrwbojaA": {
-    "title": "Improving the univariate calibration approach with Bayesian modeling for IR reaction monitoring",
-    "source": "AI4X 2026",
-    "tags": "uncertainty quantification|spectroscopy machine learning|automated analytical chemistry",
-    "summary": "**Contribution Type:** empirical; Bayesian framework for univariate IR calibration\n\n**Problem/Purpose:** Improve robustness of concentration predictions in IR-based reaction monitoring by addressing spectral deconvolution challenges.\n\n**Key Findings:**\n- Incorporation of prior knowledge improves regression parameter estimation.\n- Quantification of uncertainty enhances reliability of concentration predictions.\n- Framework addresses common limitations in univariate calibration for complex reaction mixtures.\n\n**Methods &amp; Evaluations:** Bayesian regression modeling evaluated via concentration prediction accuracy in reaction mixtures.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Enhances automated analytical chemistry workflows and in situ reaction monitoring reliability.\n\n**Limitations:** N/A"
-  },
   "https://openreview.net/forum?id=DyAqDSbgON": {
     "title": "Eliminating Cryogenic Constraints in Ipsenol Synthesis through Real-Time Reaction Landscape Mapping",
     "source": "AI4X 2026",
@@ -166,12 +160,6 @@
     "source": "AI4X 2026",
     "tags": "experimental automation chemistry|automated analytical chemistry|reaction discovery, optimization",
     "summary": "**Contribution Type:** empirical; integrated automated platform for small molecule scale-up.\n\n**Problem/Purpose:** Bridging the gap between small-scale chemical discovery and pilot-scale manufacturing.\n\n**Key Findings:**\n- Integration of high-throughput experimentation (HTE) with automated analytical workflows.\n- Systematic data collection enables optimization of reaction conditions and process parameters.\n- Platform facilitates transition from discovery to pilot-scale production.\n\n**Methods &amp; Evaluations:** Automated HTE platform combined with automated analytical workflows evaluated via process parameter optimization.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Accelerates process development and scale-up workflows in pharmaceutical and fine chemical manufacturing.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=19Rj599XwN": {
-    "title": "Selective and Sustainable Oxidation of Allyl Alcohol in Water Using a TS-1 Catalyst in Continuous Flow: A Machine-Learning-Driven Approach",
-    "source": "AI4X 2026",
-    "tags": "reaction discovery, optimization|experimental automation chemistry",
-    "summary": "**Contribution Type:** empirical; integration of machine-learning-driven optimization with continuous flow reactor technology for selective oxidation.\n\n**Problem/Purpose:** The study addresses the challenge of optimizing selective oxidation of allyl alcohol to glycidol in aqueous media using TS-1 catalysts.\n\n**Key Findings:**\n- Achieved optimized reaction parameters for temperature, flow rate, and concentration.\n- Demonstrated enhanced selectivity for glycidol while minimizing byproduct formation.\n- Validated the synergy between continuous flow processing and ML-guided optimization for sustainable synthesis.\n\n**Methods &amp; Evaluations:** ML-driven optimization framework evaluated via yield and byproduct formation metrics in a continuous flow reactor.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Provides a scalable framework for sustainable, automated chemical synthesis in aqueous environments.\n\n**Limitations:** N/A"
   },
   "https://cen.acs.org/biological-chemistry/synthetic-biology/growth-coupled-selection-rebuild-metabolism/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
     "title": "How growth-coupled selection could rebuild metabolism",
