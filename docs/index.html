@@ -38,6 +38,8 @@
   button { padding: 0.4rem 1rem; border-radius: 4px; border: 1px solid #ccc; cursor: pointer; font-size: 0.9rem; background: #fff; }
   button:hover { background: #f5f5f5; }
   #btn-show-dismissed { color: #888; }
+  #btn-dismiss-all { color: #a44; border-color: #c88; }
+  #btn-dismiss-all:hover { background: #fff0f0; }
   #btn-sync { background: #448; color: #fff; border-color: #448; }
   #btn-sync:hover { background: #336; }
   #btn-sync:disabled { opacity: 0.5; cursor: default; }
@@ -57,7 +59,7 @@
 </style>
 </head>
 <body>
-<img src="assets/banner.png" alt="fetchmeifyoucan" style="max-width:100%;max-height:500px;width:auto;display:block;margin:0 auto 1rem;">
+<img src="assets/banner.png" alt="fetchmeifyoucan" style="max-width:100%;max-height:200px;width:auto;display:block;margin:0 auto 1rem;">
 <div class="how-it-works" style="font-size:0.88rem;color:#555;background:#f7f7fa;border-radius:6px;padding:0.75rem 1rem;margin-bottom:1.2rem;line-height:1.6;">
   Every Tuesday and Friday, a GitHub Action fetches papers from arXiv, bioRxiv, ChemRxiv, OpenReview, and journal RSS feeds, then runs them through an LLM filter for relevance.
   Star (★) or dismiss (✕) papers to sort your feed — these save locally in your browser cache. Filter by tag or venue.
@@ -68,6 +70,7 @@
 <div class="toolbar">
   <button id="btn-show-dismissed">Show dismissed</button>
   <button id="btn-show-starred">Show starred</button>
+  <button id="btn-dismiss-all" title="Dismiss all non-starred visible papers">Dismiss non-starred</button>
   <button id="btn-sync" title="Commit dismissed + priorities to GitHub">Sync to GitHub</button>
 </div>
 <div id="pat-modal">

@@ -291,6 +291,21 @@ document.getElementById('btn-show-starred').addEventListener('click', function()
   applyState();
 });
 
+document.getElementById('btn-dismiss-all').addEventListener('click', function() {
+  if (!confirm('Dismiss all non-starred papers? (Cmd+Z undoes one at a time)')) return;
+  var d = getDismissed();
+  var p = getPriorities();
+  document.querySelectorAll('.card').forEach(function(card) {
+    var url = card.dataset.url;
+    if (url && !p.has(url) && !d.has(url)) {
+      pushUndo('dismiss', url);
+      d.add(url);
+    }
+  });
+  saveDismissed(d);
+  applyState();
+});
+
 function ghPut(pat, file, content, message) {
   var headers = { Authorization: 'token ' + pat, Accept: 'application/vnd.github.v3+json', 'Content-Type': 'application/json' };
   var apiUrl = 'https://api.github.com/repos/' + REPO + '/contents/' + file;
