@@ -496,30 +496,5 @@
     ],
     "author": "Charlotte Smith",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; optimization of ipsenol synthesis via in situ monitoring and kinetic analysis.\n\n**Problem/Purpose:** Elimination of cryogenic temperature requirements in ipsenol synthesis by identifying and mitigating kinetic bottlenecks.\n\n**Key Findings:**\n- Identification of specific kinetic bottlenecks in ipsenol synthesis.\n- Optimization of reagent addition protocols to enable ambient temperature processing.\n- Successful removal of cryogenic constraints through real-time reaction landscape mapping.\n\n**Methods & Evaluations:** In situ IR spectroscopy and Reaction Progress Kinetic Analysis (RPKA) used to map reaction landscapes and validate process improvements.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Facilitates more sustainable and scalable chemical manufacturing by reducing energy-intensive cooling requirements in flow chemistry.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=19Rj599XwN": {
-    "title": "Selective and Sustainable Oxidation of Allyl Alcohol in Water Using a TS-1 Catalyst in Continuous Flow: A Machine-Learning-Driven Approach",
-    "summary": "This study employs a machine-learning-driven optimization framework to enhance the selective oxidation of allyl alcohol to glycidol over TS-1 catalysts in a continuous flow reactor. The methodology integrates experimental data with ML-based optimization to navigate the parameter space (temperature, flow rate, concentration) in an aqueous medium, focusing on maximizing yield while minimizing byproduct formation. The work demonstrates the synergy between continuous flow processing and ML-guided reaction optimization for sustainable chemical synthesis.",
-    "link": "https://openreview.net/forum?id=19Rj599XwN",
-    "source": "AI4X 2026",
-    "categories": [
-      "reaction discovery, optimization",
-      "experimental automation chemistry"
-    ],
-    "author": "Kallum Hiten Mehta, Riko I Made, Stefanos Agrotis, Ivan Parkin, Gopinathan Sankar, Albertus Denny Handoko",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; integration of machine-learning-driven optimization with continuous flow reactor technology for selective oxidation.\n\n**Problem/Purpose:** The study addresses the challenge of optimizing selective oxidation of allyl alcohol to glycidol in aqueous media using TS-1 catalysts.\n\n**Key Findings:**\n- Achieved optimized reaction parameters for temperature, flow rate, and concentration.\n- Demonstrated enhanced selectivity for glycidol while minimizing byproduct formation.\n- Validated the synergy between continuous flow processing and ML-guided optimization for sustainable synthesis.\n\n**Methods & Evaluations:** ML-driven optimization framework evaluated via yield and byproduct formation metrics in a continuous flow reactor.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides a scalable framework for sustainable, automated chemical synthesis in aqueous environments.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=QdBrwbojaA": {
-    "title": "Improving the univariate calibration approach with Bayesian modeling for IR reaction monitoring",
-    "summary": "This paper introduces a Bayesian framework to enhance univariate calibration for IR-based reaction monitoring. By incorporating prior knowledge and quantifying uncertainty in the regression parameters, the model improves the robustness of concentration predictions in reaction mixtures, addressing common challenges in spectral deconvolution and quantitative analysis.",
-    "link": "https://openreview.net/forum?id=QdBrwbojaA",
-    "source": "AI4X 2026",
-    "categories": [
-      "uncertainty quantification",
-      "spectroscopy machine learning",
-      "automated analytical chemistry"
-    ],
-    "author": "Jiayu Zhang",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; Bayesian framework for univariate IR calibration\n\n**Problem/Purpose:** Improve robustness of concentration predictions in IR-based reaction monitoring by addressing spectral deconvolution challenges.\n\n**Key Findings:**\n- Incorporation of prior knowledge improves regression parameter estimation.\n- Quantification of uncertainty enhances reliability of concentration predictions.\n- Framework addresses common limitations in univariate calibration for complex reaction mixtures.\n\n**Methods & Evaluations:** Bayesian regression modeling evaluated via concentration prediction accuracy in reaction mixtures.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enhances automated analytical chemistry workflows and in situ reaction monitoring reliability.\n\n**Limitations:** N/A"
   }
 }
