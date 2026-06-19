@@ -362,10 +362,9 @@ function syncToGitHub(pat) {
     return ghPut(pat, 'data/dismissed.json', JSON.stringify(mergedDismissed, null, 2) + '\n', msg)
       .then(function() { return ghPut(pat, 'data/priorities.json', JSON.stringify(mergedPrio, null, 2) + '\n', msg); })
       .then(function() {
-        saveDismissed(new Set());
         showingDismissed = false;
         applyState();
-        alert('Synced! ' + mergedDismissed.length + ' dismissed, ' + Object.keys(mergedPrio).length + ' prioritized.');
+        alert('Synced! ' + mergedDismissed.length + ' dismissed, ' + Object.keys(mergedPrio).length + ' prioritized. Page will update after GitHub regenerates (~1 min).');
       });
   });
 }

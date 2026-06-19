@@ -176,7 +176,7 @@
   "https://cen.acs.org/biological-chemistry/synthetic-biology/growth-coupled-selection-rebuild-metabolism/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
     "title": "How growth-coupled selection could rebuild metabolism",
     "source": "C&EN News",
-    "tags": "untagged",
+    "tags": "universal",
     "summary": "**Contribution Type:** conceptual; review of a modular, thermodynamics-based framework for synthetic metabolic engineering using growth-coupled selection.\n\n**Problem/Purpose:** Conventional metabolic engineering is limited by fixed natural pathways and the difficulty of installing synthetic designs into organisms that resist non-native metabolic activity.\n\n**Key Findings:**\n- Thermodynamic constraints, specifically the Haldane relationship, allow for the design of 'plausible chemistry' and novel metabolic pathways.\n- Modular decomposition of metabolic networks enables parallel optimization and the construction of synthetic pathways like the reductive glycine pathway and the TaCo pathway.\n- Growth-coupled selection forces microbial evolution to align with synthetic metabolic goals by linking pathway success to cellular survival.\n\n**Methods &amp; Evaluations:** Growth-coupled selection via targeted genomic deletions and mutations in E. coli; evaluated by successful conversion of non-native carbon sources (formate, methanol) and improved photosynthetic carbon uptake.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Accelerating the development of circular bioeconomies by enabling the design of organisms that utilize CO2 and renewable energy sources for chemical production.\n\n**Limitations:** The design process requires deep, expert-level familiarity with metabolic thermodynamics and complex strain engineering."
   },
   "https://arxiv.org/abs/2503.04507": {
@@ -188,7 +188,7 @@
   "https://doi.org/10.1021/acs.chemrev.5c01081": {
     "title": "Organic Chemistry as a Catalyst for AI Innovation: Challenges, Methods, and Emerging Paradigms",
     "source": "ACS Chemical Reviews",
-    "tags": "untagged",
+    "tags": "universal",
     "summary": "**Contribution Type:** Conceptual; review of the intersection between organic chemistry and artificial intelligence.\n\n**Problem/Purpose:** N/A\n\n**Key Findings:**\n- N/A\n\n**Methods &amp; Evaluations:** N/A\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** N/A\n\n**Limitations:** N/A"
   },
   "https://doi.org/10.1021/jacs.6c05959": {
@@ -218,7 +218,7 @@
   "https://doi.org/10.1021/jasms.6c00151": {
     "title": "Spatiotemporal Mapping of Drug Incorporation in Human Nails by MALDI-FTICR-MSI",
     "source": "ACS Journal of American Society for Mass Spectrometry",
-    "tags": "untagged",
+    "tags": "universal",
     "summary": "**Contribution Type:** empirical; spatiotemporal mapping of drug distribution in human nail matrices using high-resolution mass spectrometry imaging.\n\n**Problem/Purpose:** Lack of high-resolution analytical methods to characterize the spatial and temporal incorporation of drugs into human nail tissue.\n\n**Key Findings:**\n- Demonstrates MALDI-FTICR-MSI capability for sub-millimeter spatial resolution of drug distribution.\n- Identifies distinct drug localization patterns within the nail plate layers.\n- Correlates mass spectrometry signals with anatomical nail structures.\n\n**Methods &amp; Evaluations:** Matrix-Assisted Laser Desorption/Ionization Fourier Transform Ion Cyclotron Resonance Mass Spectrometry Imaging (MALDI-FTICR-MSI) evaluated via spatial resolution and mass accuracy.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Enables improved pharmacokinetic studies and therapeutic monitoring for nail-related diseases and systemic drug delivery.\n\n**Limitations:** N/A"
   },
   "https://arxiv.org/abs/2606.19133": {

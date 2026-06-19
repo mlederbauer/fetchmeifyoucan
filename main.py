@@ -151,7 +151,7 @@ def fetch_and_analyze():
                 "summary": article.get("abstract", ""),
                 "link": article["link"],
                 "source": article["source"],
-                "categories": ["untagged"],
+                "categories": ["universal"],
                 "author": article.get("author", ""),
             }
             article_db[article["link"]] = entry
