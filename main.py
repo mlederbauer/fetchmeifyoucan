@@ -257,7 +257,10 @@ def build_html():
             with open(NOTES_PATH, "w") as f:
                 json.dump(cleaned, f, indent=2)
 
-    print(f"docs/data/articles.json ready ({len(article_db)} articles, {len(dismissed)} dismissed hidden client-side) — HTML fetches it at runtime.")
+    with open(DISMISSED_PATH, "w") as f:
+        json.dump([], f)
+
+    print(f"docs/data/articles.json ready ({len(article_db)} articles, {len(dismissed)} dismissed purged from DB and dismissed.json) — HTML fetches it at runtime.")
 
 
 # ---------------------------------------------------------------------------
