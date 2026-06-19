@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 221.5 131.5">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #1f417a;
+      }
+
+      .cls-1, .cls-2 {
+        fill-rule: evenodd;
+      }
+
+      .cls-2 {
+        fill: #8facda;
+      }
+    </style>
+  </defs>
+  <g id="die_line" data-name="die line">
+    <polygon class="cls-1" points="64.5 25.62 170.25 25.62 170.25 0 221.5 51.25 170.25 102.5 170.25 76.88 64.5 76.88 64.5 25.62"/>
+    <polygon class="cls-2" points="157 105.88 51.25 105.88 51.25 131.5 0 80.25 51.25 29 51.25 54.62 157 54.62 157 105.88"/>
+  </g>
+</svg>
