@@ -25,7 +25,7 @@ from timestamp_tracker import get_last_run_time, save_last_run_time
 from web_content_fetcher import fetch_article_content
 from cost_tracker import CostSummary
 
-DISMISSED_PATH = "data/dismissed.json"
+DISMISSED_PATH = "data/sync_queue.json"
 PRIORITIES_PATH = "data/priorities.json"
 NOTES_PATH = "data/notes.json"
 
@@ -272,7 +272,7 @@ def build_html():
     with open(DISMISSED_PATH, "w") as f:
         json.dump([], f)
 
-    print(f"docs/data/articles.json ready ({len(article_db)} articles, {len(dismissed)} dismissed purged from DB and dismissed.json) — HTML fetches it at runtime.")
+    print(f"docs/data/articles.json ready ({len(article_db)} articles, {len(dismissed)} dismissed purged from DB and sync_queue.json) — HTML fetches it at runtime.")
 
 
 # ---------------------------------------------------------------------------
