@@ -429,18 +429,8 @@ function syncToGitHub(pat) {
     .then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; })
     .then(function(j) { return j ? JSON.parse(atob(j.content.replace(/\n/g, ''))) : []; });
 
-  var p2 = fetch('https://api.github.com/repos/' + REPO + '/contents/data/priorities.json?ref=' + BRANCH, { headers: ghHeaders })
-    .then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; })
-    .then(function(j) { return j ? JSON.parse(atob(j.content.replace(/\n/g, ''))) : {}; });
-
-  var p3 = fetch('https://api.github.com/repos/' + REPO + '/contents/data/notes.json?ref=' + BRANCH, { headers: ghHeaders })
-    .then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; })
-    .then(function(j) { return j ? JSON.parse(atob(j.content.replace(/\n/g, ''))) : {}; });
-
-  return Promise.all([p1, p2, p3]).then(function(results) {
+  return Promise.all([p1]).then(function(results) {
     var existingDismissed = results[0];
-    var existingPrioObj = results[1];
-    var existingNotes = results[2];
 
     var mergedDismissed = Array.from(new Set(existingDismissed.concat(Array.from(dismissed))));
 
@@ -457,11 +447,12 @@ function syncToGitHub(pat) {
       };
     });
 
-    var mergedPrio = Object.assign({}, existingPrioObj);
-    Object.keys(prioData).forEach(function(url) { mergedPrio[url] = prioData[url]; });
+    // priorities: local is source of truth (reflects unstar), dismissed entries purged
+    var mergedPrio = prioData;
     mergedDismissed.forEach(function(url) { delete mergedPrio[url]; });
 
-    var mergedNotes = Object.assign({}, existingNotes, localNotes);
+    // notes: local is source of truth (reflects deletions), dismissed entries purged
+    var mergedNotes = Object.assign({}, localNotes);
     mergedDismissed.forEach(function(url) { delete mergedNotes[url]; });
 
     var msg = 'chore: sync dismissed + priorities';
