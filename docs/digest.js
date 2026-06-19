@@ -253,6 +253,41 @@ function reorderCards() {
   starred.concat(rest).forEach(function(c) { digest.appendChild(c); });
 }
 
+var tagSortAlpha = false, venueSortAlpha = false;
+
+function renderFilterBtns(row, counts, activeSet, sortAlpha, onToggleSort) {
+  row.innerHTML = '';
+  var label = row.id === 'tag-filters' ? 'Tag:' : 'Venue:';
+  var labelEl = document.createElement('span');
+  labelEl.className = 'filter-label';
+  labelEl.textContent = label;
+  row.appendChild(labelEl);
+
+  var toggle = document.createElement('button');
+  toggle.className = 'sort-toggle';
+  toggle.textContent = sortAlpha ? 'A→Z' : '#';
+  toggle.title = sortAlpha ? 'Sort: alphabetical (click for count)' : 'Sort: count (click for A→Z)';
+  toggle.addEventListener('click', onToggleSort);
+  row.appendChild(toggle);
+
+  var entries = Object.entries(counts);
+  if (sortAlpha) entries.sort(function(a, b) { return a[0].localeCompare(b[0]); });
+  else entries.sort(function(a, b) { return b[1] - a[1]; });
+
+  entries.forEach(function(entry) {
+    var key = entry[0], n = entry[1];
+    var btn = document.createElement('button');
+    btn.className = 'filter-btn' + (activeSet.has(key) ? ' active' : '');
+    btn.textContent = key + ' (' + n + ')';
+    btn.addEventListener('click', function() {
+      if (activeSet.has(key)) activeSet.delete(key); else activeSet.add(key);
+      btn.classList.toggle('active', activeSet.has(key));
+      applyState();
+    });
+    row.appendChild(btn);
+  });
+}
+
 function buildFilters() {
   var tagCounts = {}, venueCounts = {};
   document.querySelectorAll('.card').forEach(function(c) {
@@ -262,35 +297,16 @@ function buildFilters() {
     if (c.dataset.source) venueCounts[c.dataset.source] = (venueCounts[c.dataset.source] || 0) + 1;
   });
 
-  // clear and rebuild (in case of re-render)
   var tagRow = document.getElementById('tag-filters');
-  tagRow.innerHTML = '<span class="filter-label">Tag:</span>';
-  Object.entries(tagCounts).forEach(function(entry) {
-    var t = entry[0], n = entry[1];
-    var btn = document.createElement('button');
-    btn.className = 'filter-btn';
-    btn.textContent = t + ' (' + n + ')';
-    btn.addEventListener('click', function() {
-      if (activeTags.has(t)) activeTags.delete(t); else activeTags.add(t);
-      btn.classList.toggle('active', activeTags.has(t));
-      applyState();
-    });
-    tagRow.appendChild(btn);
-  });
-
   var venueRow = document.getElementById('venue-filters');
-  venueRow.innerHTML = '<span class="filter-label">Venue:</span>';
-  Object.entries(venueCounts).forEach(function(entry) {
-    var v = entry[0], n = entry[1];
-    var btn = document.createElement('button');
-    btn.className = 'filter-btn';
-    btn.textContent = v + ' (' + n + ')';
-    btn.addEventListener('click', function() {
-      if (activeVenues.has(v)) activeVenues.delete(v); else activeVenues.add(v);
-      btn.classList.toggle('active', activeVenues.has(v));
-      applyState();
-    });
-    venueRow.appendChild(btn);
+
+  renderFilterBtns(tagRow, tagCounts, activeTags, tagSortAlpha, function() {
+    tagSortAlpha = !tagSortAlpha;
+    renderFilterBtns(tagRow, tagCounts, activeTags, tagSortAlpha, arguments.callee);
+  });
+  renderFilterBtns(venueRow, venueCounts, activeVenues, venueSortAlpha, function() {
+    venueSortAlpha = !venueSortAlpha;
+    renderFilterBtns(venueRow, venueCounts, activeVenues, venueSortAlpha, arguments.callee);
   });
 }
 
