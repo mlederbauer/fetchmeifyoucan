@@ -257,6 +257,14 @@ def build_html():
             with open(NOTES_PATH, "w") as f:
                 json.dump(cleaned, f, indent=2)
 
+    if os.path.exists(PRIORITIES_PATH):
+        with open(PRIORITIES_PATH) as f:
+            priorities = json.load(f)
+        cleaned_prio = {url: v for url, v in priorities.items() if url not in dismissed}
+        if len(cleaned_prio) != len(priorities):
+            with open(PRIORITIES_PATH, "w") as f:
+                json.dump(cleaned_prio, f, indent=2)
+
     with open(DISMISSED_PATH, "w") as f:
         json.dump([], f)
 
