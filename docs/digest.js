@@ -79,6 +79,7 @@ function buildCard(article) {
   }
 
   div.querySelector('.dismiss-btn').addEventListener('click', function() {
+    pushUndo('dismiss', url);
     var d = getDismissed(); d.add(url); saveDismissed(d);
     applyState();
   });
@@ -115,6 +116,39 @@ function savePriorities(set) {
 }
 function getPAT() { return localStorage.getItem(PAT_KEY) || ''; }
 
+var undoStack = [];
+
+function pushUndo(type, url) {
+  undoStack.push({type: type, url: url});
+  if (undoStack.length > 50) undoStack.shift();
+}
+
+function undoLast() {
+  var op = undoStack.pop();
+  if (!op) return;
+  if (op.type === 'dismiss') {
+    var d = getDismissed(); d.delete(op.url); saveDismissed(d);
+    applyState();
+  } else if (op.type === 'star') {
+    var p = getPriorities(); p.add(op.url); savePriorities(p);
+    var btn = document.querySelector('.prio-btn[data-url="' + op.url + '"]');
+    if (btn) { renderStarBtn(btn, true); var card = btn.closest('.card'); if (card) card.dataset.priority = 'starred'; }
+    reorderCards();
+  } else if (op.type === 'unstar') {
+    var p = getPriorities(); p.delete(op.url); savePriorities(p);
+    var btn = document.querySelector('.prio-btn[data-url="' + op.url + '"]');
+    if (btn) { renderStarBtn(btn, false); var card = btn.closest('.card'); if (card) card.dataset.priority = ''; }
+    reorderCards();
+  }
+}
+
+document.addEventListener('keydown', function(e) {
+  if ((e.metaKey || e.ctrlKey) && e.key === 'z') {
+    e.preventDefault();
+    undoLast();
+  }
+});
+
 var showingDismissed = false;
 var showingStarred = false;
 var activeTags = new Set();
@@ -136,6 +170,7 @@ function initStarButtons() {
       e.preventDefault();
       var prios = getPriorities();
       var isStarred = prios.has(url);
+      pushUndo(isStarred ? 'unstar' : 'star', url);
       if (isStarred) prios.delete(url); else prios.add(url);
       savePriorities(prios);
       renderStarBtn(btn, !isStarred);
