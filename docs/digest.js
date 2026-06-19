@@ -384,35 +384,37 @@ document.getElementById('btn-dismiss-all').addEventListener('click', function() 
   applyState();
 });
 
-function ghPut(pat, file, content, message) {
+function ghCommitFiles(pat, files, message) {
+  // files: [{path, content}] — creates a single commit for all files
+  var base = 'https://api.github.com/repos/' + REPO;
   var headers = { Authorization: 'token ' + pat, Accept: 'application/vnd.github.v3+json', 'Content-Type': 'application/json' };
-  var apiUrl = 'https://api.github.com/repos/' + REPO + '/contents/' + file;
-  var encodedContent = btoa(unescape(encodeURIComponent(content)));
+  function api(path, body) {
+    return fetch(base + path, { method: body ? 'POST' : 'GET', headers: headers, body: body ? JSON.stringify(body) : undefined })
+      .then(function(r) { return r.json().then(function(j) { if (!r.ok) throw new Error(j.message || r.status); return j; }); });
+  }
 
-  return fetch(apiUrl + '?ref=' + BRANCH, { headers: headers })
-    .then(function(r) { return r.ok ? r.json() : null; })
-    .catch(function() { return null; })
-    .then(function(j) {
-      // skip if content unchanged
-      if (j && j.content && j.content.replace(/\n/g, '') === encodedContent.replace(/\n/g, '')) return null;
-      var body = { message: message, content: encodedContent, branch: BRANCH };
-      if (j) body.sha = j.sha;
-      return fetch(apiUrl, { method: 'PUT', headers: headers, body: JSON.stringify(body) })
-        .then(function(res) {
-          if (res.status === 409) {
-            return fetch(apiUrl + '?ref=' + BRANCH, { headers: headers })
-              .then(function(r) { return r.ok ? r.json() : null; })
-              .catch(function() { return null; })
-              .then(function(j2) {
-                var body2 = { message: message, content: encodedContent, branch: BRANCH };
-                if (j2) body2.sha = j2.sha;
-                return fetch(apiUrl, { method: 'PUT', headers: headers, body: JSON.stringify(body2) });
-              })
-              .then(function(res2) {
-                if (!res2.ok) return res2.text().then(function(t) { throw new Error(file + ': GitHub ' + res2.status + ' - ' + t); });
-              });
-          }
-          if (!res.ok) return res.text().then(function(t) { throw new Error(file + ': GitHub ' + res.status + ' - ' + t); });
+  return api('/git/refs/heads/' + BRANCH)
+    .then(function(ref) {
+      var parentSha = ref.object.sha;
+      return api('/git/commits/' + parentSha)
+        .then(function(commit) {
+          var treeSha = commit.tree.sha;
+          var blobs = files.map(function(f) {
+            return api('/git/blobs', { content: f.content, encoding: 'utf-8' })
+              .then(function(b) { return { path: f.path, mode: '100644', type: 'blob', sha: b.sha }; });
+          });
+          return Promise.all(blobs).then(function(treeItems) {
+            return api('/git/trees', { base_tree: treeSha, tree: treeItems });
+          }).then(function(newTree) {
+            if (newTree.sha === treeSha) return null; // nothing changed
+            return api('/git/commits', { message: message, tree: newTree.sha, parents: [parentSha] });
+          }).then(function(newCommit) {
+            if (!newCommit) return; // nothing changed
+            return fetch(base + '/git/refs/heads/' + BRANCH, {
+              method: 'PATCH', headers: headers,
+              body: JSON.stringify({ sha: newCommit.sha })
+            }).then(function(r) { if (!r.ok) return r.json().then(function(j) { throw new Error(j.message || r.status); }); });
+          });
         });
     });
 }
@@ -463,10 +465,11 @@ function syncToGitHub(pat) {
     mergedDismissed.forEach(function(url) { delete mergedNotes[url]; });
 
     var msg = 'chore: sync dismissed + priorities';
-    return ghPut(pat, 'data/dismissed.json', JSON.stringify(mergedDismissed, null, 2) + '\n', msg)
-      .then(function() { return ghPut(pat, 'data/priorities.json', JSON.stringify(mergedPrio, null, 2) + '\n', msg); })
-      .then(function() { return ghPut(pat, 'data/notes.json', JSON.stringify(mergedNotes, null, 2) + '\n', msg); })
-      .then(function() {
+    return ghCommitFiles(pat, [
+      { path: 'data/dismissed.json', content: JSON.stringify(mergedDismissed, null, 2) + '\n' },
+      { path: 'data/priorities.json', content: JSON.stringify(mergedPrio, null, 2) + '\n' },
+      { path: 'data/notes.json', content: JSON.stringify(mergedNotes, null, 2) + '\n' }
+    ], msg).then(function() {
         saveDismissed(new Set());
         saveNotes(mergedNotes);
         showingDismissed = false;
