@@ -387,22 +387,34 @@ document.getElementById('btn-dismiss-all').addEventListener('click', function() 
 function ghPut(pat, file, content, message) {
   var headers = { Authorization: 'token ' + pat, Accept: 'application/vnd.github.v3+json', 'Content-Type': 'application/json' };
   var apiUrl = 'https://api.github.com/repos/' + REPO + '/contents/' + file;
-  function doput() {
-    return fetch(apiUrl + '?ref=' + BRANCH, { headers: headers })
-      .then(function(r) { return r.ok ? r.json() : null; })
-      .catch(function() { return null; })
-      .then(function(j) {
-        var body = { message: message, content: btoa(unescape(encodeURIComponent(content))), branch: BRANCH };
-        if (j) body.sha = j.sha;
-        return fetch(apiUrl, { method: 'PUT', headers: headers, body: JSON.stringify(body) });
-      });
-  }
-  return doput().then(function(res) {
-    if (res.status === 409) return doput().then(function(res2) {
-      if (!res2.ok) return res2.text().then(function(t) { throw new Error(file + ': GitHub ' + res2.status + ' - ' + t); });
+  var encodedContent = btoa(unescape(encodeURIComponent(content)));
+
+  return fetch(apiUrl + '?ref=' + BRANCH, { headers: headers })
+    .then(function(r) { return r.ok ? r.json() : null; })
+    .catch(function() { return null; })
+    .then(function(j) {
+      // skip if content unchanged
+      if (j && j.content && j.content.replace(/\n/g, '') === encodedContent.replace(/\n/g, '')) return null;
+      var body = { message: message, content: encodedContent, branch: BRANCH };
+      if (j) body.sha = j.sha;
+      return fetch(apiUrl, { method: 'PUT', headers: headers, body: JSON.stringify(body) })
+        .then(function(res) {
+          if (res.status === 409) {
+            return fetch(apiUrl + '?ref=' + BRANCH, { headers: headers })
+              .then(function(r) { return r.ok ? r.json() : null; })
+              .catch(function() { return null; })
+              .then(function(j2) {
+                var body2 = { message: message, content: encodedContent, branch: BRANCH };
+                if (j2) body2.sha = j2.sha;
+                return fetch(apiUrl, { method: 'PUT', headers: headers, body: JSON.stringify(body2) });
+              })
+              .then(function(res2) {
+                if (!res2.ok) return res2.text().then(function(t) { throw new Error(file + ': GitHub ' + res2.status + ' - ' + t); });
+              });
+          }
+          if (!res.ok) return res.text().then(function(t) { throw new Error(file + ': GitHub ' + res.status + ' - ' + t); });
+        });
     });
-    if (!res.ok) return res.text().then(function(t) { throw new Error(file + ': GitHub ' + res.status + ' - ' + t); });
-  });
 }
 
 function syncToGitHub(pat) {
@@ -450,7 +462,7 @@ function syncToGitHub(pat) {
     var mergedNotes = Object.assign({}, existingNotes, localNotes);
     mergedDismissed.forEach(function(url) { delete mergedNotes[url]; });
 
-    var msg = 'chore: sync dismissed + priorities [skip ci]';
+    var msg = 'chore: sync dismissed + priorities';
     return ghPut(pat, 'data/dismissed.json', JSON.stringify(mergedDismissed, null, 2) + '\n', msg)
       .then(function() { return ghPut(pat, 'data/priorities.json', JSON.stringify(mergedPrio, null, 2) + '\n', msg); })
       .then(function() { return ghPut(pat, 'data/notes.json', JSON.stringify(mergedNotes, null, 2) + '\n', msg); })

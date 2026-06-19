@@ -23,19 +23,6 @@
     "author": "Alexander M. Tanaka, Aras T. Asaad, Richard Cooper, Vidit Nanda",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical: introduces the Morse transform as a topological descriptor for molecular shape analysis.\n\n**Problem/Purpose:** Numerical representation of complex geometric objects for statistical inference and classification remains difficult.\n\n**Key Findings:**\n- Morse transform outperforms standard shape-based descriptors and other topological transforms in LBVS benchmarks.\n- Method captures finer geometric information than the Euler characteristic transform.\n- Output is compressible into a compact feature vector suitable for machine learning pipelines.\n\n**Methods & Evaluations:** Morse transform using piecewise-linear Morse theory evaluated via mean AUROC in a gradient-boosted tree classification pipeline.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides a robust geometric descriptor for ligand-based virtual screening in drug discovery workflows.\n\n**Limitations:** N/A"
   },
-  "https://www.science.org/doi/abs/10.1126/sciadv.aee5238?af=R": {
-    "title": "Determination of stable carbon isotope ratios for molecules in natural organic matter using ESI FT-ICR MS",
-    "summary": "This study presents a methodology for determining stable carbon isotope ratios in complex natural organic matter (NOM) using electrospray ionization Fourier transform ion cyclotron resonance mass spectrometry (ESI FT-ICR MS). The approach leverages the ultra-high mass resolution and mass accuracy of FT-ICR MS to resolve isotopologues, enabling the quantification of 13C/12C ratios for individual molecular formulas within the complex mixture, providing insights into the biogeochemical origin and processing of NOM.",
-    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aee5238?af=R",
-    "source": "Science Advances",
-    "categories": [
-      "mass spectrometry",
-      "chemical mixtures, mixture deconvolution"
-    ],
-    "feed_name": "Science Advances",
-    "author": "Shuxian Gao, Boris P. Koch, Steffen K\u00fcmmel, Jan Tebben, Oliver J. Lechtenfeld",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; methodology for stable carbon isotope ratio quantification in complex mixtures via high-resolution MS.\n\n**Problem/Purpose:** Quantifying 13C/12C ratios for individual molecular formulas within complex natural organic matter mixtures.\n\n**Key Findings:**\n- Resolution of isotopologues enabled by ultra-high mass resolution and accuracy of FT-ICR MS.\n- Quantification of 13C/12C ratios for individual molecular formulas in NOM.\n- Provides analytical insights into biogeochemical origin and processing of NOM.\n\n**Methods & Evaluations:** ESI FT-ICR MS used for isotopic ratio measurement; evaluated via mass resolution and accuracy metrics.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables high-throughput isotopic analysis for biogeochemical research and environmental chemical monitoring.\n\n**Limitations:** N/A"
-  },
   "https://doi.org/10.1021/jacs.6c05959": {
     "title": "A 50,688-Reaction Data Set Reveals General Ligands and Mechanistic Diversity in C\u2013N Couplings",
     "summary": "This study presents a high-throughput, large-scale dataset of 50,688 C\u2013N cross-coupling reactions, providing a significant benchmark for reaction prediction and mechanistic understanding. By systematically exploring ligand space and reaction conditions, the work enables the identification of general ligands and reveals mechanistic diversity in palladium-catalyzed couplings, serving as a foundational resource for ML-driven reaction discovery and optimization.",
