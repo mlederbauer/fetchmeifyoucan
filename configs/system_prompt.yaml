@@ -74,17 +74,14 @@ detailed_analysis:
     User interests: {interests}
 
     Analyze the provided article. Extract concrete information only — no fluff, no restatement of field context, no hedging phrases.
-    Each field: max 3 sentences. Use telegraphic style. Numbers over adjectives. Skip "The paper..." openers.
+    Telegraphic style. Numbers over adjectives. Skip "The paper..." openers.
     If a field has no info in the abstract, write "N/A".
 
     Respond ONLY with valid JSON in this exact format:
     {{
-      "contribution_type": "theoretical/empirical/conceptual + one-line description",
-      "problem_or_purpose": "one sentence, problem statement only",
-      "key_findings": "bullet-style, numbers where available, max 3 items",
-      "methods_and_evaluations": "method name + key eval metric, one sentence",
-      "data_and_datasets": "dataset name + size, or N/A",
-      "broader_implications": "one sentence, concrete application domain",
+      "tldr": "one sentence: what they did + the single best result number",
+      "method": "approach in ≤10 words",
+      "key_result": "top 1-2 concrete findings, numbers preferred, bullet style",
       "limitations": "one sentence, or N/A"
     }}
 
