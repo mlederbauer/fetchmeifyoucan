@@ -487,6 +487,22 @@ fetch('data/articles.json')
     buildFilters();
     initStarButtons();
     applyState();
+
+    var pat = getPAT();
+    if (pat) {
+      var ghHeaders = { Authorization: 'token ' + pat, Accept: 'application/vnd.github.v3+json' };
+      fetch('https://api.github.com/repos/' + REPO + '/contents/data/notes.json?ref=' + BRANCH, { headers: ghHeaders })
+        .then(function(r) { return r.ok ? r.json() : null; })
+        .then(function(j) {
+          if (!j) return;
+          var ghNotes = JSON.parse(atob(j.content.replace(/\n/g, '')));
+          var local = getNotes();
+          var merged = Object.assign({}, ghNotes, local);
+          saveNotes(merged);
+          applyState();
+        })
+        .catch(function() {});
+    }
   })
   .catch(function(e) {
     document.getElementById('digest').innerHTML = '<p style="color:#c00">Error loading articles: ' + e.message + '</p>';
