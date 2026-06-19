@@ -58,6 +58,7 @@ function buildCard(article) {
         '<a class="open-btn" href="' + esc(url) + '" target="_blank" rel="noopener" title="Open paper">↗</a>' +
         '<button class="prio-btn" data-url="' + esc(url) + '" title="Set priority"></button>' +
         eyeBtn +
+        '<button class="note-btn" data-url="' + esc(url) + '" title="Add note">✎</button>' +
         '<button class="dismiss-btn" data-url="' + esc(url) + '" title="Dismiss">✕</button>' +
       '</div>' +
     '</div>' +
@@ -84,6 +85,52 @@ function buildCard(article) {
     applyState();
   });
 
+  var noteBtn = div.querySelector('.note-btn');
+  var existingNote = (getNotes()[url] || '');
+  if (existingNote) noteBtn.classList.add('has-note');
+
+  function renderNoteDisplay() {
+    var existing = div.querySelector('.note-display');
+    if (existing) existing.remove();
+    var noteArea = div.querySelector('.note-area');
+    if (noteArea) return; // textarea open, skip display
+    var note = getNotes()[url] || '';
+    if (!note) return;
+    var d2 = document.createElement('div');
+    d2.className = 'note-display';
+    d2.textContent = note;
+    d2.title = 'Click to edit';
+    d2.addEventListener('click', function() { openNoteEditor(); });
+    div.appendChild(d2);
+  }
+
+  function openNoteEditor() {
+    var existing = div.querySelector('.note-area');
+    if (existing) { existing.querySelector('textarea').focus(); return; }
+    var display = div.querySelector('.note-display');
+    if (display) display.remove();
+    var area = document.createElement('div');
+    area.className = 'note-area';
+    var ta = document.createElement('textarea');
+    ta.value = getNotes()[url] || '';
+    ta.placeholder = 'Quick note...';
+    area.appendChild(ta);
+    div.appendChild(area);
+    ta.focus();
+    ta.addEventListener('blur', function() {
+      var notes = getNotes();
+      var val = ta.value.trim();
+      if (val) { notes[url] = val; noteBtn.classList.add('has-note'); }
+      else { delete notes[url]; noteBtn.classList.remove('has-note'); }
+      saveNotes(notes);
+      area.remove();
+      renderNoteDisplay();
+    });
+  }
+
+  noteBtn.addEventListener('click', function() { openNoteEditor(); });
+  renderNoteDisplay();
+
   return div;
 }
 
@@ -96,6 +143,7 @@ function hashCode(s) {
 
 var DISMISSED_KEY = 'fmiyc-dismissed';
 var PRIORITIES_KEY = 'fmiyc-priorities';
+var NOTES_KEY = 'fmiyc-notes';
 var PAT_KEY = 'fmiyc-gh-pat';
 var REPO = 'mlederbauer/fetchmeifyoucan';
 var BRANCH = 'main';
@@ -113,6 +161,13 @@ function getPriorities() {
 }
 function savePriorities(set) {
   localStorage.setItem(PRIORITIES_KEY, JSON.stringify(Array.from(set)));
+}
+function getNotes() {
+  try { return JSON.parse(localStorage.getItem(NOTES_KEY) || '{}'); }
+  catch(e) { return {}; }
+}
+function saveNotes(obj) {
+  localStorage.setItem(NOTES_KEY, JSON.stringify(obj));
 }
 function getPAT() { return localStorage.getItem(PAT_KEY) || ''; }
 
@@ -325,6 +380,7 @@ function ghPut(pat, file, content, message) {
 function syncToGitHub(pat) {
   var dismissed = getDismissed();
   var priorities = getPriorities();
+  var localNotes = getNotes();
   var ghHeaders = { Authorization: 'token ' + pat, Accept: 'application/vnd.github.v3+json' };
 
   var p1 = fetch('https://api.github.com/repos/' + REPO + '/contents/data/dismissed.json?ref=' + BRANCH, { headers: ghHeaders })
@@ -335,9 +391,14 @@ function syncToGitHub(pat) {
     .then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; })
     .then(function(j) { return j ? JSON.parse(atob(j.content.replace(/\n/g, ''))) : {}; });
 
-  return Promise.all([p1, p2]).then(function(results) {
+  var p3 = fetch('https://api.github.com/repos/' + REPO + '/contents/data/notes.json?ref=' + BRANCH, { headers: ghHeaders })
+    .then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; })
+    .then(function(j) { return j ? JSON.parse(atob(j.content.replace(/\n/g, ''))) : {}; });
+
+  return Promise.all([p1, p2, p3]).then(function(results) {
     var existingDismissed = results[0];
     var existingPrioObj = results[1];
+    var existingNotes = results[2];
 
     var mergedDismissed = Array.from(new Set(existingDismissed.concat(Array.from(dismissed))));
 
@@ -358,14 +419,19 @@ function syncToGitHub(pat) {
     Object.keys(prioData).forEach(function(url) { mergedPrio[url] = prioData[url]; });
     mergedDismissed.forEach(function(url) { delete mergedPrio[url]; });
 
+    var mergedNotes = Object.assign({}, existingNotes, localNotes);
+    mergedDismissed.forEach(function(url) { delete mergedNotes[url]; });
+
     var msg = 'chore: sync dismissed + priorities [skip ci]';
     return ghPut(pat, 'data/dismissed.json', JSON.stringify(mergedDismissed, null, 2) + '\n', msg)
       .then(function() { return ghPut(pat, 'data/priorities.json', JSON.stringify(mergedPrio, null, 2) + '\n', msg); })
+      .then(function() { return ghPut(pat, 'data/notes.json', JSON.stringify(mergedNotes, null, 2) + '\n', msg); })
       .then(function() {
         saveDismissed(new Set(mergedDismissed));
+        saveNotes(mergedNotes);
         showingDismissed = false;
         applyState();
-        alert('Synced! ' + mergedDismissed.length + ' dismissed, ' + Object.keys(mergedPrio).length + ' prioritized. Page will update after GitHub regenerates (~1 min).');
+        alert('Synced! ' + mergedDismissed.length + ' dismissed, ' + Object.keys(mergedPrio).length + ' prioritized, ' + Object.keys(mergedNotes).length + ' notes.');
       });
   });
 }
