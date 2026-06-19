@@ -155,12 +155,6 @@
     "tags": "reaction prediction machine learning|benchmarking ML chemistry",
     "summary": "**Contribution Type:** empirical; framework for yield prediction using positive-unlabeled learning to address selection bias in literature-mined datasets.\n\n**Problem/Purpose:** Literature-mined reaction datasets suffer from selection bias due to the overrepresentation of successful reactions, hindering accurate yield prediction.\n\n**Key Findings:**\n- PU learning mitigates selection bias in chemical reaction datasets.\n- Improved predictive performance on reaction outcomes and yields compared to standard supervised learning.\n- Provides a more robust framework for reaction optimization and discovery.\n\n**Methods &amp; Evaluations:** Positive-unlabeled (PU) learning framework evaluated against standard supervised learning baselines using predictive accuracy metrics.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Enhances the reliability of automated reaction optimization and discovery workflows by accounting for reporting biases in chemical literature.\n\n**Limitations:** N/A"
   },
-  "https://openreview.net/forum?id=za4lpuV7Cx": {
-    "title": "Accelerating Ammonia Decomposition Catalyst Discovery with AI",
-    "source": "AI4X 2026",
-    "tags": "reaction discovery, optimization|active learning chemistry|experimental automation chemistry|automated scientific discovery",
-    "summary": "**Contribution Type:** empirical; autonomous platform integrating high-throughput experimentation with Bayesian optimization for catalyst discovery.\n\n**Problem/Purpose:** The need to accelerate the discovery of low-cost, synthesizable catalysts for ammonia decomposition that exceed industrial performance benchmarks.\n\n**Key Findings:**\n- Autonomous platform successfully navigates multi-metallic compositional space.\n- Bayesian optimization loop minimizes experimental overhead during catalyst search.\n- Identified catalysts outperform existing industrial benchmarks.\n\n**Methods &amp; Evaluations:** Bayesian optimization using Gaussian process surrogate models evaluated by high-throughput experimental synthesis and testing.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Accelerates materials discovery workflows in heterogeneous catalysis through closed-loop experimental automation.\n\n**Limitations:** N/A"
-  },
   "https://openreview.net/forum?id=0mgb3ushZ3": {
     "title": "An Automated, Calibration-Free Platform for High-Throughput Reaction Screening and Data Analysis",
     "source": "AI4X 2026",
