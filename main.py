@@ -246,7 +246,11 @@ def build_html():
     # HTML is now a static shell (docs/index.html) that fetches docs/data/articles.json at runtime.
     # "Building HTML" just means the DB JSON is up to date — nothing to generate.
     article_db = db.load()
-    print(f"docs/data/articles.json ready ({len(article_db)} articles) — HTML fetches it at runtime.")
+    dismissed = load_dismissed()
+    for url in dismissed:
+        article_db.pop(url, None)
+    db.save(article_db)
+    print(f"docs/data/articles.json ready ({len(article_db)} articles, {len(dismissed)} dismissed excluded) — HTML fetches it at runtime.")
 
 
 # ---------------------------------------------------------------------------
