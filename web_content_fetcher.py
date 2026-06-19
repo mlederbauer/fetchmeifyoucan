@@ -5,6 +5,17 @@ from bs4 import BeautifulSoup
 from typing import Optional
 from urllib.parse import urlparse
 
+# Domains that block scraping — skip silently, abstract-only analysis still works.
+_BLOCKED_DOMAINS = {
+    "chemrxiv.org",
+    "pubs.acs.org",
+    "www.science.org",
+    "www.nature.com",
+    "onlinelibrary.wiley.com",
+    "pubs.rsc.org",
+    "link.springer.com",
+}
+
 
 def fetch_article_content(url: str, timeout: int = 15) -> Optional[str]:
     """
@@ -24,6 +35,10 @@ def fetch_article_content(url: str, timeout: int = 15) -> Optional[str]:
             print(f"Error: Invalid URL scheme '{parsed_url.scheme}' for {url}")
             return None
         
+        # Skip domains that block scraping (403) — abstract-only analysis still works.
+        if parsed_url.hostname and parsed_url.hostname.lower() in _BLOCKED_DOMAINS:
+            return None
+
         # Block requests to private/internal IP ranges
         if parsed_url.hostname:
             hostname_lower = parsed_url.hostname.lower()
@@ -44,6 +59,12 @@ def fetch_article_content(url: str, timeout: int = 15) -> Optional[str]:
         }
         
         response = requests.get(url, headers=headers, timeout=timeout)
+        if response.status_code == 403:
+            return None
+        # Also check final URL after redirects against blocked domains.
+        final_host = urlparse(response.url).hostname or ""
+        if final_host.lower() in _BLOCKED_DOMAINS:
+            return None
         response.raise_for_status()
         
         # Parse HTML content
