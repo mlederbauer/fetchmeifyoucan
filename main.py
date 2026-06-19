@@ -248,20 +248,16 @@ def build_html():
     # "Building HTML" just means the DB JSON is up to date — nothing to generate.
     article_db = db.load()
     dismissed = load_dismissed()
-    before = len(article_db)
-    for url in dismissed:
-        article_db.pop(url, None)
-    db.save(article_db)
 
     if os.path.exists(NOTES_PATH):
         with open(NOTES_PATH) as f:
             notes = json.load(f)
-        for url in dismissed:
-            notes.pop(url, None)
-        with open(NOTES_PATH, "w") as f:
-            json.dump(notes, f, indent=2)
+        cleaned = {url: note for url, note in notes.items() if url not in dismissed}
+        if len(cleaned) != len(notes):
+            with open(NOTES_PATH, "w") as f:
+                json.dump(cleaned, f, indent=2)
 
-    print(f"docs/data/articles.json ready ({len(article_db)} articles, {before - len(article_db)} dismissed removed) — HTML fetches it at runtime.")
+    print(f"docs/data/articles.json ready ({len(article_db)} articles, {len(dismissed)} dismissed hidden client-side) — HTML fetches it at runtime.")
 
 
 # ---------------------------------------------------------------------------

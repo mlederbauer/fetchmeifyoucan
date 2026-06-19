@@ -347,8 +347,11 @@ function applyState() {
     }
   });
   document.getElementById('visible-count').textContent = visible;
-  document.getElementById('btn-show-dismissed').textContent =
-    showingDismissed ? 'Show active' : 'Show dismissed (' + getDismissed().size + ')';
+  var dismissedSet = getDismissed();
+  var dismissedInDom = Array.from(document.querySelectorAll('.card')).filter(function(c) { return dismissedSet.has(c.dataset.url); }).length;
+  var showDismissedBtn = document.getElementById('btn-show-dismissed');
+  showDismissedBtn.textContent = showingDismissed ? 'Show active' : 'Show dismissed (' + dismissedInDom + ')';
+  showDismissedBtn.style.display = dismissedInDom === 0 && !showingDismissed ? 'none' : '';
   document.getElementById('btn-show-starred').textContent =
     showingStarred ? 'Show all' : 'Show starred';
 }
@@ -506,6 +509,12 @@ fetch('data/articles.json')
 
     buildFilters();
     initStarButtons();
+
+    var cardUrls = new Set(Array.from(document.querySelectorAll('.card')).map(function(c) { return c.dataset.url; }));
+    var d = getDismissed();
+    var pruned = new Set(Array.from(d).filter(function(url) { return cardUrls.has(url); }));
+    if (pruned.size !== d.size) saveDismissed(pruned);
+
     applyState();
 
     var pat = getPAT();
