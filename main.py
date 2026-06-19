@@ -265,6 +265,10 @@ def build_html():
             with open(PRIORITIES_PATH, "w") as f:
                 json.dump(cleaned_prio, f, indent=2)
 
+    for url in dismissed:
+        article_db.pop(url, None)
+    db.save(article_db)
+
     with open(DISMISSED_PATH, "w") as f:
         json.dump([], f)
 
