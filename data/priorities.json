@@ -293,6 +293,12 @@
     "tags": "automated scientific discovery|benchmarking ML chemistry",
     "summary": "**TL;DR:** Formalized null result gap (Δ) and demonstrated that AI scientist pipelines can amplify existing publication bias by 2.18x.\n\n**Method:** Mathematical modeling of publication bias and pipeline amplification.\n\n**Key Results:**\n- Quantified null result gap (Δ): 0.60 (drug discovery), 0.56 (psychology), 0.35 (cancer biology). - Standard three-stage AI pipeline amplifies corpus distortion by 2.18x.\n\n**Limitations:** The analysis relies on first-order estimates of bias amplification rather than empirical evaluation of specific AI scientist system outputs."
   },
+  "https://openreview.net/forum?id=ABHGQLinun": {
+    "title": "MatDeplot: Agent-Ready Materials-Curve Understanding for Scientific Reasoning",
+    "source": "ICML AI4Science 2026",
+    "tags": "materials synthesis extraction|scientific text mining chemistry",
+    "summary": "**TL;DR:** MatDeplot extracts calibrated (x, y) curves from scientific plots, achieving 45.8% IoU success and reducing LLM reasoning error from 54.3% to 4.2%.\n\n**Method:** Local pipeline for axis-calibrated curve extraction from line plots.\n\n**Key Results:**\n- 38x improvement in curve-level IoU over hosted VLMs (45.8% vs 1.2%)\n- Reduces LLM median relative error on scientific reasoning tasks from 54.3% to 4.2%\n\n**Limitations:** Performance relies on the accuracy of axis calibration and curve segmentation within the local pipeline."
+  },
   "https://openreview.net/forum?id=Ciew5Vsq23": {
     "title": "From Literature to Experimental Conditions:  Large Language Models for Co-Crystal Synthesis Design",
     "source": "ICML AI4Science 2026",
@@ -347,11 +353,11 @@
     "tags": "automated analytical chemistry|scientific text mining chemistry",
     "summary": "**TL;DR:** Developed an LLM-based multi-agent system to autonomously recommend liquid chromatography conditions for complex chemical reaction mixtures.\n\n**Method:** Multi-agent LLM system for literature search and reasoning.\n\n**Key Results:**\n- Successfully proposed LC conditions for organic electronic material reaction components.\n- Enabled automated detection of multiple reactants and products in a single analytical run.\n\n**Limitations:** Performance evaluation is limited to a single case study on organic electronic materials."
   },
-  "https://openreview.net/forum?id=ABHGQLinun": {
-    "title": "MatDeplot: Agent-Ready Materials-Curve Understanding for Scientific Reasoning",
-    "source": "ICML AI4Science 2026",
-    "tags": "materials synthesis extraction|scientific text mining chemistry",
-    "summary": "**TL;DR:** MatDeplot extracts calibrated (x, y) curves from scientific plots, achieving 45.8% IoU success and reducing LLM reasoning error from 54.3% to 4.2%.\n\n**Method:** Local pipeline for axis-calibrated curve extraction from line plots.\n\n**Key Results:**\n- 38x improvement in curve-level IoU over hosted VLMs (45.8% vs 1.2%)\n- Reduces LLM median relative error on scientific reasoning tasks from 54.3% to 4.2%\n\n**Limitations:** Performance relies on the accuracy of axis calibration and curve segmentation within the local pipeline."
+  "https://openreview.net/forum?id=dkhI073wYu": {
+    "title": "Coder as Editor: Code-driven Interpretable Molecular Editing",
+    "source": "ICML GenBio 2026",
+    "tags": "generative models for molecules|inverse design",
+    "summary": "**TL;DR:** MECo framework uses code generation to translate molecular editing intentions into structural modifications, achieving 98% accuracy in reproducing chemical edits.\n\n**Method:** Cascaded LLM framework generating executable code for molecular editing.\n\n**Key Results:**\n- 98% accuracy in reproducing held-out realistic chemical edits.\n- 38-86 percentage point improvement in property consistency, reaching 90%+ success rates.\n\n**Limitations:** Relies on the availability of robust, domain-specific code libraries for executing structural molecular modifications."
   },
   "https://openreview.net/forum?id=nNi95bUe37": {
     "title": "SMDD-Bench: Can LLMs Solve Real-World Small Molecule Drug Design Tasks?",
@@ -370,12 +376,6 @@
     "source": "ICML GenBio 2026",
     "tags": "benchmarking ML chemistry|molecular representations",
     "summary": "**TL;DR:** Proposes 'misaligned baselines' to detect spurious feature learning in AIDD models, demonstrating that simple heuristics often match complex model performance.\n\n**Method:** Systematic evaluation using purposely misaligned input signals/heuristics.\n\n**Key Results:**\n- Misaligned baselines consistently expose failure modes where models rely on dataset biases rather than chemical/biological features.\n- Competitive performance of reductionist baselines indicates lack of genuine model generalizability.\n\n**Limitations:** Provides a diagnostic framework rather than a specific algorithmic solution to eliminate learned biases."
-  },
-  "https://openreview.net/forum?id=dkhI073wYu": {
-    "title": "Coder as Editor: Code-driven Interpretable Molecular Editing",
-    "source": "ICML GenBio 2026",
-    "tags": "generative models for molecules|inverse design",
-    "summary": "**TL;DR:** MECo framework uses code generation to translate molecular editing intentions into structural modifications, achieving 98% accuracy in reproducing chemical edits.\n\n**Method:** Cascaded LLM framework generating executable code for molecular editing.\n\n**Key Results:**\n- 98% accuracy in reproducing held-out realistic chemical edits.\n- 38-86 percentage point improvement in property consistency, reaching 90%+ success rates.\n\n**Limitations:** Relies on the availability of robust, domain-specific code libraries for executing structural molecular modifications."
   },
   "https://openreview.net/forum?id=yyEEwEAa5a": {
     "title": "Can AI Scientists Discover Neural Mechanisms? Evaluating Agentic Biological Discovery in a Digital Fly.",
