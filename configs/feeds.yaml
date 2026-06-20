@@ -40,6 +40,9 @@ rss_feeds:
   - url: "https://patwalters.github.io/feed.xml"
     name: "Pat Walters Blog"
     filter: false
+  - url: "https://iwatobipen.wordpress.com/feed/"
+    name: "iwatobipen Blog"
+    filter: false
   - url: "https://www.nature.com/nmeth.rss"
     name: "Nature Methods"
     filter: true
