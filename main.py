@@ -150,6 +150,7 @@ def fetch_and_analyze():
             entry = {
                 "title": article["title"],
                 "summary": article.get("abstract", ""),
+                "abstract": article.get("abstract", ""),
                 "link": article["link"],
                 "source": article["source"],
                 "categories": ["universal"],
@@ -175,6 +176,7 @@ def fetch_and_analyze():
             entry = {
                 "title": article["title"],
                 "summary": result.summary,
+                "abstract": article.get("abstract", ""),
                 "link": article["link"],
                 "source": article["source"],
                 "categories": result.categories,
@@ -205,27 +207,19 @@ def fetch_and_analyze():
                     client=detailed_client,
                     model=config.DETAILED_LLM_MODEL,
                     article_title=article["title"],
-                    article_abstract=article["summary"],
+                    article_abstract=article.get("abstract") or article["summary"],
                     article_content=content or "",
                     user_interests=config.USER_INTERESTS,
                 )
                 if call_cost:
                     cost_summary.add_call(call_cost)
 
-                article["detailed_analysis"] = f"""Literature Review Analysis
+                article["detailed_analysis"] = f"""**TL;DR:** {analysis.tldr}
 
-**Contribution Type:** {analysis.contribution_type}
+**Method:** {analysis.method}
 
-**Problem/Purpose:** {analysis.problem_or_purpose}
-
-**Key Findings:**
-{analysis.key_findings}
-
-**Methods & Evaluations:** {analysis.methods_and_evaluations}
-
-**Data & Datasets:** {analysis.data_and_datasets}
-
-**Broader Implications:** {analysis.broader_implications}
+**Key Results:**
+{analysis.key_result}
 
 **Limitations:** {analysis.limitations}"""
                 article_db[article["link"]] = article

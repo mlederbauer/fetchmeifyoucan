@@ -102,21 +102,16 @@ def _build_detailed_analysis_prompt(interests_str: str, config: dict = None) -> 
     return f"""You are an expert academic reviewer creating a literature review matrix.
 User interests: {interests_str}
 
-Analyze the provided article thoroughly and provide a comprehensive literature review analysis.
-Be specific and extract concrete information from the article.
+Analyze the provided article. Extract concrete information only — no fluff, no hedging phrases.
+Telegraphic style. Numbers over adjectives. If a field has no info, write "N/A".
 
 Respond ONLY with valid JSON in this exact format:
 {{
-  "contribution_type": "describe whether this is primarily theoretical, conceptual, or empirical, and explain",
-  "problem_or_purpose": "what problem does this article address or what is its purpose",
-  "key_findings": "main findings or results from the article as a single string, not a list",
-  "methods_and_evaluations": "research methods used and how they were evaluated",
-  "data_and_datasets": "datasets or data sources used, including size and characteristics if available",
-  "broader_implications": "translational impact, practical applications, or broader implications of this work",
-  "limitations": "limitations of the study or gaps identified"
-}}
-
-If information for a field is not available in the article, provide a brief note like "Not specified in abstract" or "Requires full text access" rather than leaving it empty."""
+  "tldr": "one sentence: what they did + the single best result number",
+  "method": "approach in 10 words or less",
+  "key_result": "top 1-2 concrete findings, numbers preferred, bullet style",
+  "limitations": "one sentence, or N/A"
+}}"""
 
 
 def _extract_json_from_response(content: str) -> str:
@@ -169,15 +164,12 @@ class ArticleRelevance(BaseModel):
 
 class LiteratureReviewMatrix(BaseModel):
     """Pydantic model for detailed article analysis (literature review matrix)."""
-    contribution_type: str = "Not available"  # theoretical/conceptual/empirical
-    problem_or_purpose: str = "Not available"
-    key_findings: str = "Not available"
-    methods_and_evaluations: str = "Not available"
-    data_and_datasets: str = "Not available"
-    broader_implications: str = "Not available"
+    tldr: str = "Not available"
+    method: str = "Not available"
+    key_result: str = "Not available"
     limitations: str = "Not available"
 
-    @field_validator("key_findings", "methods_and_evaluations", "data_and_datasets", "broader_implications", "limitations", mode="before")
+    @field_validator("key_result", mode="before")
     @classmethod
     def coerce_list_to_str(cls, v):
         if isinstance(v, list):
@@ -340,11 +332,8 @@ def analyze_article_detailed(
             print(f"Raw response: {raw_content[:500]}")
         # Return default analysis on error
         return LiteratureReviewMatrix(
-            contribution_type="Unknown",
-            problem_or_purpose="Could not determine",
-            key_findings="Analysis failed",
-            methods_and_evaluations="Could not extract methods",
-            data_and_datasets="Could not extract data information",
-            broader_implications="Analysis unavailable",
-            limitations="Could not identify"
+            tldr="Analysis failed",
+            method="N/A",
+            key_result="N/A",
+            limitations="N/A"
         ), None
