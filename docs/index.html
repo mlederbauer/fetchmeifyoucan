@@ -46,6 +46,8 @@
   #btn-show-dismissed { color: #888; }
   #btn-dismiss-all { color: #a44; border-color: #c88; }
   #btn-dismiss-all:hover { background: #fff0f0; }
+  #btn-notes-panel { color: #c06080; border-color: #d090a8; }
+  #btn-notes-panel:hover { background: #fff5f8; }
   #btn-sync { background: #448; color: #fff; border-color: #448; }
   #btn-sync:hover { background: #336; }
   #btn-sync:disabled { opacity: 0.5; cursor: default; }
@@ -58,6 +60,20 @@
   .sort-toggle:hover { background: #eef; border-color: #448; color: #448; }
   #pat-modal { display:none; position:fixed; inset:0; background:rgba(0,0,0,.4); z-index:100; align-items:center; justify-content:center; }
   #pat-modal.open { display:flex; }
+  #notes-panel { position:fixed; top:0; right:-340px; width:320px; height:100vh; background:#fff; border-left:1px solid #e0c8d0; box-shadow:-2px 0 12px rgba(0,0,0,.08); z-index:90; transition:right .2s ease; display:flex; flex-direction:column; }
+  #notes-panel.open { right:0; }
+  #notes-panel-header { padding:0.8rem 1rem; border-bottom:1px solid #eee; display:flex; align-items:center; justify-content:space-between; }
+  #notes-panel-header h2 { margin:0; font-size:0.95rem; color:#5a2a3a; }
+  #notes-panel-close { background:none; border:none; font-size:1.1rem; color:#bbb; cursor:pointer; padding:0.2rem 0.4rem; }
+  #notes-panel-close:hover { color:#888; }
+  #notes-panel-list { overflow-y:auto; flex:1; padding:0.5rem 0; }
+  .notes-panel-item { padding:0.6rem 1rem; cursor:pointer; border-bottom:1px solid #f5eaee; }
+  .notes-panel-item:hover { background:#fff5f8; }
+  .notes-panel-item-title { font-size:0.8rem; font-weight:600; color:#333; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-bottom:0.25rem; }
+  .notes-panel-item-note { font-size:0.75rem; color:#7a3a50; white-space:pre-wrap; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+  .notes-panel-empty { padding:1.5rem 1rem; font-size:0.85rem; color:#aaa; text-align:center; }
+  @keyframes card-flash { 0%,100%{background:transparent} 30%{background:#fff0f5} }
+  .card-highlight { animation: card-flash 1.2s ease; }
   #pat-box { background:#fff; border-radius:8px; padding:1.5rem; max-width:420px; width:90%; }
   #pat-box h2 { font-size:1rem; margin:0 0 0.5rem; }
   #pat-box p { font-size:0.85rem; color:#555; margin:0 0 0.8rem; }
@@ -80,6 +96,14 @@
   <button id="btn-show-starred">Show starred</button>
   <button id="btn-dismiss-all" title="Dismiss all non-starred visible papers">Dismiss non-starred</button>
   <button id="btn-sync" title="Commit dismissed + priorities to GitHub">Sync to GitHub</button>
+  <button id="btn-notes-panel" title="View all notes">✎ Notes</button>
+</div>
+<div id="notes-panel">
+  <div id="notes-panel-header">
+    <h2>My Notes</h2>
+    <button id="notes-panel-close">✕</button>
+  </div>
+  <div id="notes-panel-list"></div>
 </div>
 <div id="pat-modal">
   <div id="pat-box">

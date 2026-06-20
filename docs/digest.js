@@ -125,6 +125,7 @@ function buildCard(article) {
       saveNotes(notes);
       area.remove();
       renderNoteDisplay();
+      if (typeof refreshNotesPanel === 'function') refreshNotesPanel();
     });
   }
 
@@ -547,3 +548,52 @@ fetch('data/articles.json')
   .catch(function(e) {
     document.getElementById('digest').innerHTML = '<p style="color:#c00">Error loading articles: ' + e.message + '</p>';
   });
+
+// Notes panel
+function refreshNotesPanel() {
+  var notes = getNotes();
+  var list = document.getElementById('notes-panel-list');
+  list.innerHTML = '';
+  var entries = Object.keys(notes);
+  if (!entries.length) {
+    list.innerHTML = '<div class="notes-panel-empty">No notes yet.</div>';
+    return;
+  }
+  entries.forEach(function(url) {
+    var cardId = 'card-' + Math.abs(hashCode(url));
+    var card = document.getElementById(cardId);
+    var title = card ? (card.querySelector('.title a') || {}).textContent : url;
+    var item = document.createElement('div');
+    item.className = 'notes-panel-item';
+    item.innerHTML =
+      '<div class="notes-panel-item-title" title="' + esc(title) + '">' + esc(title) + '</div>' +
+      '<div class="notes-panel-item-note">' + esc(notes[url]) + '</div>';
+    item.addEventListener('click', function() {
+      var target = document.getElementById(cardId);
+      if (!target) return;
+      closeNotesPanel();
+      target.scrollIntoView({behavior: 'smooth', block: 'center'});
+      target.classList.remove('card-highlight');
+      void target.offsetWidth;
+      target.classList.add('card-highlight');
+      target.addEventListener('animationend', function() { target.classList.remove('card-highlight'); }, {once: true});
+    });
+    list.appendChild(item);
+  });
+}
+
+function openNotesPanel() {
+  refreshNotesPanel();
+  document.getElementById('notes-panel').classList.add('open');
+}
+
+function closeNotesPanel() {
+  document.getElementById('notes-panel').classList.remove('open');
+}
+
+document.getElementById('btn-notes-panel').addEventListener('click', function() {
+  var panel = document.getElementById('notes-panel');
+  if (panel.classList.contains('open')) closeNotesPanel();
+  else openNotesPanel();
+});
+document.getElementById('notes-panel-close').addEventListener('click', closeNotesPanel);
