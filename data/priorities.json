@@ -293,11 +293,47 @@
     "tags": "automated scientific discovery|benchmarking ML chemistry",
     "summary": "**TL;DR:** Formalized null result gap (Δ) and demonstrated that AI scientist pipelines can amplify existing publication bias by 2.18x.\n\n**Method:** Mathematical modeling of publication bias and pipeline amplification.\n\n**Key Results:**\n- Quantified null result gap (Δ): 0.60 (drug discovery), 0.56 (psychology), 0.35 (cancer biology). - Standard three-stage AI pipeline amplifies corpus distortion by 2.18x.\n\n**Limitations:** The analysis relies on first-order estimates of bias amplification rather than empirical evaluation of specific AI scientist system outputs."
   },
+  "https://openreview.net/forum?id=Ciew5Vsq23": {
+    "title": "From Literature to Experimental Conditions:  Large Language Models for Co-Crystal Synthesis Design",
+    "source": "ICML AI4Science 2026",
+    "tags": "materials synthesis extraction|scientific text mining chemistry",
+    "summary": "**TL;DR:** CoSyn framework uses LLMs to extract experimental synthesis conditions from literature, achieving 82% accuracy in procedure record extraction.\n\n**Method:** LLM-based information extraction and tool-augmented synthesis recommendation.\n\n**Key Results:**\n- 82% extraction accuracy for synthesis parameters from unstructured text.\n- Enables automated condition recommendation for novel co-crystal pairs.\n\n**Limitations:** Performance relies on the quality and density of existing literature reporting specific synthesis conditions."
+  },
+  "https://openreview.net/forum?id=XJ2YJDCVCN": {
+    "title": "Evaluating the Progression of Large Language Model Capabilities for Small-Molecule Drug Design",
+    "source": "ICML AI4Science 2026",
+    "tags": "generative models for molecules|benchmarking ML chemistry",
+    "summary": "**TL;DR:** Introduced a suite of RL-based chemical benchmarks for LLMs, demonstrating that targeted post-training enables smaller models to match frontier model performance.\n\n**Method:** RL-based post-training on molecular property and design tasks.\n\n**Key Results:**\n- RL-based post-training closes performance gaps between small models and frontier LLMs.\n- Frontier models show proficiency in chemical tasks but struggle in low-data experimental settings.\n\n**Limitations:** The study focuses on specific benchmark tasks which may not fully capture the complexity of real-world drug discovery workflows."
+  },
+  "https://openreview.net/forum?id=lSOR7AUNCM": {
+    "title": "RSI for Science: A Verifier-First Framework for AI Scientists",
+    "source": "ICML AI4Science 2026",
+    "tags": "automated scientific discovery|experimental automation chemistry",
+    "summary": "**TL;DR:** Proposed VGRSR framework establishes four mandatory evaluation gates for AI-driven recursive scientific discovery to ensure empirical validity and cost-accounted progress.\n\n**Method:** Verifier-governed recursive scientific refinement (VGRSR) standard\n\n**Key Results:**\n- Defined four requirements: external disconfirmation, per-cycle provenance, path-sensitive stability metrics, and verifier-efficiency accounting.\n- Introduced risk-based metrics for scientific search: sensitivity, maximum drawdown, and drawdown CVaR.\n\n**Limitations:** The framework provides a conceptual evaluation standard rather than a specific algorithmic implementation for chemical or materials discovery."
+  },
+  "https://openreview.net/forum?id=j0TN7jU14o": {
+    "title": "Dynamic large language model representations for multi-objective chemical reaction optimisation",
+    "source": "ICML AI4Science 2026",
+    "tags": "reaction discovery, optimization|active learning chemistry|molecular representations|reaction prediction machine learning",
+    "summary": "**TL;DR:** Introduced a multi-objective Bayesian optimization framework using fine-tuned LLM embeddings for reaction conditions, achieving faster convergence than descriptor-based baselines.\n\n**Method:** Jointly optimized LLM embeddings with Gaussian process surrogates.\n\n**Key Results:**\n- Outperformed fixed descriptor libraries and one-hot encodings in sequential low-data cross-coupling optimization.\n- Achieved practical convergence thresholds in fewer iterations across nickel- and palladium-catalyzed reactions and 96-well HTE regimes.\n\n**Limitations:** Requires initial fine-tuning of the language model on chemical text data."
+  },
+  "https://openreview.net/forum?id=AqtQc7KO77": {
+    "title": "Retro-Forge: A Multi-Step Pairwise Retrosynthesis Framework for Solid-State Materials Synthesis",
+    "source": "ICML AI4Science 2026",
+    "tags": "reaction prediction, retrosynthesis|materials synthesis extraction",
+    "summary": "**TL;DR:** Retro-Forge models solid-state retrosynthesis as a sequence of pairwise reactions using tree search, achieving performance parity with state-of-the-art single-step precursor prediction models.\n\n**Method:** Recursive tree search over learned pairwise solid-state reactions.\n\n**Key Results:**\n- Matches state-of-the-art precursor prediction performance under contamination-free protocols.\n- Utilizes a curated 6k-entry Pairwise Reaction Dataset (PRD) with synthetic augmentation.\n\n**Limitations:** Performance is constrained by the accuracy of the underlying pairwise reactant prediction model."
+  },
   "https://openreview.net/forum?id=OIt6X5vPVY": {
     "title": "Recursive Flow Matching",
     "source": "ICML AI4Science 2026",
     "tags": "diffusion models, flow models",
     "summary": "**TL;DR:** Recursive Flow Matching enforces trajectory self-consistency to achieve high-fidelity spatiotemporal forecasting in 1-4 steps with a 20x speedup over diffusion models.\n\n**Method:** Self-consistent flow matching across discretization scales.\n\n**Key Results:**\n- Up to 20x speedup compared to diffusion-based emulators.\n- Over 15% reduction in mean squared error versus vanilla flow matching.\n\n**Limitations:** N/A"
+  },
+  "https://openreview.net/forum?id=GvyXc6bCSs": {
+    "title": "Does Verbal Self-Reflection Transfer to Long-Horizon Scientific Discovery?",
+    "source": "ICML AI4Science 2026",
+    "tags": "automated scientific discovery|active learning chemistry",
+    "summary": "**TL;DR:** Implemented episodic self-reflection in ReAct agents for materials discovery, increasing yield by up to 6.5 novel stable materials per episode.\n\n**Method:** ReAct agent with episodic self-reflection on MADE benchmark.\n\n**Key Results:**\n- Qwen3-30B: +4.6 novel stable materials/episode. \n- Qwen3.5-122B: +6.5 novel stable materials/episode.\n\n**Limitations:** Self-reflection shifts agent behavior toward depth at the cost of compositional breadth, risking premature exploitation."
   },
   "https://openreview.net/forum?id=Ie2S7UNfYA": {
     "title": "LitXBench: A Benchmark for Extracting Experiments from Scientific Literature",
@@ -311,40 +347,40 @@
     "tags": "automated analytical chemistry|scientific text mining chemistry",
     "summary": "**TL;DR:** Developed an LLM-based multi-agent system to autonomously recommend liquid chromatography conditions for complex chemical reaction mixtures.\n\n**Method:** Multi-agent LLM system for literature search and reasoning.\n\n**Key Results:**\n- Successfully proposed LC conditions for organic electronic material reaction components.\n- Enabled automated detection of multiple reactants and products in a single analytical run.\n\n**Limitations:** Performance evaluation is limited to a single case study on organic electronic materials."
   },
-  "https://openreview.net/forum?id=GvyXc6bCSs": {
-    "title": "Does Verbal Self-Reflection Transfer to Long-Horizon Scientific Discovery?",
-    "source": "ICML AI4Science 2026",
-    "tags": "automated scientific discovery|active learning chemistry",
-    "summary": "**TL;DR:** Implemented episodic self-reflection in ReAct agents for materials discovery, increasing yield by up to 6.5 novel stable materials per episode.\n\n**Method:** ReAct agent with episodic self-reflection on MADE benchmark.\n\n**Key Results:**\n- Qwen3-30B: +4.6 novel stable materials/episode. \n- Qwen3.5-122B: +6.5 novel stable materials/episode.\n\n**Limitations:** Self-reflection shifts agent behavior toward depth at the cost of compositional breadth, risking premature exploitation."
-  },
-  "https://openreview.net/forum?id=AqtQc7KO77": {
-    "title": "Retro-Forge: A Multi-Step Pairwise Retrosynthesis Framework for Solid-State Materials Synthesis",
-    "source": "ICML AI4Science 2026",
-    "tags": "reaction prediction, retrosynthesis|materials synthesis extraction",
-    "summary": "**TL;DR:** Retro-Forge models solid-state retrosynthesis as a sequence of pairwise reactions using tree search, achieving performance parity with state-of-the-art single-step precursor prediction models.\n\n**Method:** Recursive tree search over learned pairwise solid-state reactions.\n\n**Key Results:**\n- Matches state-of-the-art precursor prediction performance under contamination-free protocols.\n- Utilizes a curated 6k-entry Pairwise Reaction Dataset (PRD) with synthetic augmentation.\n\n**Limitations:** Performance is constrained by the accuracy of the underlying pairwise reactant prediction model."
-  },
-  "https://openreview.net/forum?id=j0TN7jU14o": {
-    "title": "Dynamic large language model representations for multi-objective chemical reaction optimisation",
-    "source": "ICML AI4Science 2026",
-    "tags": "reaction discovery, optimization|active learning chemistry|molecular representations|reaction prediction machine learning",
-    "summary": "**TL;DR:** Introduced a multi-objective Bayesian optimization framework using fine-tuned LLM embeddings for reaction conditions, achieving faster convergence than descriptor-based baselines.\n\n**Method:** Jointly optimized LLM embeddings with Gaussian process surrogates.\n\n**Key Results:**\n- Outperformed fixed descriptor libraries and one-hot encodings in sequential low-data cross-coupling optimization.\n- Achieved practical convergence thresholds in fewer iterations across nickel- and palladium-catalyzed reactions and 96-well HTE regimes.\n\n**Limitations:** Requires initial fine-tuning of the language model on chemical text data."
-  },
-  "https://openreview.net/forum?id=lSOR7AUNCM": {
-    "title": "RSI for Science: A Verifier-First Framework for AI Scientists",
-    "source": "ICML AI4Science 2026",
-    "tags": "automated scientific discovery|experimental automation chemistry",
-    "summary": "**TL;DR:** Proposed VGRSR framework establishes four mandatory evaluation gates for AI-driven recursive scientific discovery to ensure empirical validity and cost-accounted progress.\n\n**Method:** Verifier-governed recursive scientific refinement (VGRSR) standard\n\n**Key Results:**\n- Defined four requirements: external disconfirmation, per-cycle provenance, path-sensitive stability metrics, and verifier-efficiency accounting.\n- Introduced risk-based metrics for scientific search: sensitivity, maximum drawdown, and drawdown CVaR.\n\n**Limitations:** The framework provides a conceptual evaluation standard rather than a specific algorithmic implementation for chemical or materials discovery."
-  },
-  "https://openreview.net/forum?id=XJ2YJDCVCN": {
-    "title": "Evaluating the Progression of Large Language Model Capabilities for Small-Molecule Drug Design",
-    "source": "ICML AI4Science 2026",
-    "tags": "generative models for molecules|benchmarking ML chemistry",
-    "summary": "**TL;DR:** Introduced a suite of RL-based chemical benchmarks for LLMs, demonstrating that targeted post-training enables smaller models to match frontier model performance.\n\n**Method:** RL-based post-training on molecular property and design tasks.\n\n**Key Results:**\n- RL-based post-training closes performance gaps between small models and frontier LLMs.\n- Frontier models show proficiency in chemical tasks but struggle in low-data experimental settings.\n\n**Limitations:** The study focuses on specific benchmark tasks which may not fully capture the complexity of real-world drug discovery workflows."
-  },
-  "https://openreview.net/forum?id=Ciew5Vsq23": {
-    "title": "From Literature to Experimental Conditions:  Large Language Models for Co-Crystal Synthesis Design",
+  "https://openreview.net/forum?id=ABHGQLinun": {
+    "title": "MatDeplot: Agent-Ready Materials-Curve Understanding for Scientific Reasoning",
     "source": "ICML AI4Science 2026",
     "tags": "materials synthesis extraction|scientific text mining chemistry",
-    "summary": "**TL;DR:** CoSyn framework uses LLMs to extract experimental synthesis conditions from literature, achieving 82% accuracy in procedure record extraction.\n\n**Method:** LLM-based information extraction and tool-augmented synthesis recommendation.\n\n**Key Results:**\n- 82% extraction accuracy for synthesis parameters from unstructured text.\n- Enables automated condition recommendation for novel co-crystal pairs.\n\n**Limitations:** Performance relies on the quality and density of existing literature reporting specific synthesis conditions."
+    "summary": "**TL;DR:** MatDeplot extracts calibrated (x, y) curves from scientific plots, achieving 45.8% IoU success and reducing LLM reasoning error from 54.3% to 4.2%.\n\n**Method:** Local pipeline for axis-calibrated curve extraction from line plots.\n\n**Key Results:**\n- 38x improvement in curve-level IoU over hosted VLMs (45.8% vs 1.2%)\n- Reduces LLM median relative error on scientific reasoning tasks from 54.3% to 4.2%\n\n**Limitations:** Performance relies on the accuracy of axis calibration and curve segmentation within the local pipeline."
+  },
+  "https://openreview.net/forum?id=nNi95bUe37": {
+    "title": "SMDD-Bench: Can LLMs Solve Real-World Small Molecule Drug Design Tasks?",
+    "source": "ICML GenBio 2026",
+    "tags": "benchmarking ML chemistry|generative models for molecules|automated scientific discovery",
+    "summary": "**TL;DR:** Introduces SMDD-Bench, a multi-turn agentic benchmark for small molecule drug design, where the top-performing model achieves a 40.2% success rate.\n\n**Method:** Multi-turn agentic benchmark across 502 solvable task instances.\n\n**Key Results:**\n- Benchmark covers 5 task types and 102 unique protein targets.\n- Top-performing model (GPT-4o/GPT-5.4) solves only 40.2% of tasks.\n\n**Limitations:** Performance is limited by current LLM reasoning capabilities and reliance on oracle calls for validation."
+  },
+  "https://openreview.net/forum?id=KRFAMxxagT": {
+    "title": "Active Flow Expansion for Out-of-Distribution Discovery: from Theory to Molecules",
+    "source": "ICML GenBio 2026",
+    "tags": "generative models for molecules|diffusion models, flow models|inverse design",
+    "summary": "**TL;DR:** ActFlow expands generative model coverage into out-of-distribution regions using verifier-guided iterative synthetic data adaptation, achieving superior valid design space coverage compared to standard flow pre-training.\n\n**Method:** Iterative verifier-guided flow expansion via active exploration.\n\n**Key Results:**\n- Expands valid design space coverage beyond initial pre-trained model distributions.\n- Outperforms standard synthetic flow pre-training across molecules, peptides, and proteins.\n\n**Limitations:** Requires a reliable verifier function to guide the expansion process into valid chemical space."
+  },
+  "https://openreview.net/forum?id=dDVzXg1ro1": {
+    "title": "Position: AI for Drug Discovery Models Often Do Not Learn as Expected and How to Diagnose These Failure Modes",
+    "source": "ICML GenBio 2026",
+    "tags": "benchmarking ML chemistry|molecular representations",
+    "summary": "**TL;DR:** Proposes 'misaligned baselines' to detect spurious feature learning in AIDD models, demonstrating that simple heuristics often match complex model performance.\n\n**Method:** Systematic evaluation using purposely misaligned input signals/heuristics.\n\n**Key Results:**\n- Misaligned baselines consistently expose failure modes where models rely on dataset biases rather than chemical/biological features.\n- Competitive performance of reductionist baselines indicates lack of genuine model generalizability.\n\n**Limitations:** Provides a diagnostic framework rather than a specific algorithmic solution to eliminate learned biases."
+  },
+  "https://openreview.net/forum?id=dkhI073wYu": {
+    "title": "Coder as Editor: Code-driven Interpretable Molecular Editing",
+    "source": "ICML GenBio 2026",
+    "tags": "generative models for molecules|inverse design",
+    "summary": "**TL;DR:** MECo framework uses code generation to translate molecular editing intentions into structural modifications, achieving 98% accuracy in reproducing chemical edits.\n\n**Method:** Cascaded LLM framework generating executable code for molecular editing.\n\n**Key Results:**\n- 98% accuracy in reproducing held-out realistic chemical edits.\n- 38-86 percentage point improvement in property consistency, reaching 90%+ success rates.\n\n**Limitations:** Relies on the availability of robust, domain-specific code libraries for executing structural molecular modifications."
+  },
+  "https://openreview.net/forum?id=yyEEwEAa5a": {
+    "title": "Can AI Scientists Discover Neural Mechanisms? Evaluating Agentic Biological Discovery in a Digital Fly.",
+    "source": "ICML GenBio 2026",
+    "tags": "automated scientific discovery",
+    "summary": "**TL;DR:** A digital-fly benchmark for agentic discovery achieves a mean Node F1 of 1.000 at a budget of 6 interventions, outperforming one-shot baselines.\n\n**Method:** Budgeted hypothesis-experiment-update loop using digital Drosophila neural models.\n\n**Key Results:**\n- Planning agent reached 1.000 Node F1 at 6/8 intervention budgets.\n- Planning agent maintained 1.000 Node F1 in anonymized tests, while one-shot baselines dropped from 1.000 to 0.532.\n\n**Limitations:** Pilot study limited to six specific tasks in a digital model rather than real-world biological systems."
   }
 }
