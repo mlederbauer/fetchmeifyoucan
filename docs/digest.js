@@ -571,7 +571,6 @@ function refreshNotesPanel() {
     item.addEventListener('click', function() {
       var target = document.getElementById(cardId);
       if (!target) return;
-      closeNotesPanel();
       target.scrollIntoView({behavior: 'smooth', block: 'center'});
       target.classList.remove('card-highlight');
       void target.offsetWidth;
