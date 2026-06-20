@@ -233,28 +233,16 @@
     "tags": "in situ spectroscopy reaction discovery|reaction discovery, optimization",
     "summary": "**Contribution Type:** empirical; optimization of ipsenol synthesis via in situ monitoring and kinetic analysis.\n\n**Problem/Purpose:** Elimination of cryogenic temperature requirements in ipsenol synthesis by identifying and mitigating kinetic bottlenecks.\n\n**Key Findings:**\n- Identification of specific kinetic bottlenecks in ipsenol synthesis.\n- Optimization of reagent addition protocols to enable ambient temperature processing.\n- Successful removal of cryogenic constraints through real-time reaction landscape mapping.\n\n**Methods &amp; Evaluations:** In situ IR spectroscopy and Reaction Progress Kinetic Analysis (RPKA) used to map reaction landscapes and validate process improvements.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Facilitates more sustainable and scalable chemical manufacturing by reducing energy-intensive cooling requirements in flow chemistry.\n\n**Limitations:** N/A"
   },
-  "https://doi.org/10.1021/jacs.6c02004": {
-    "title": "Visualization of Cu-Cluster-Driven CO 2 Electroreduction by Spatiotemporally Coupled In-Situ Electrochemical Mass Spectrometry",
-    "source": "ACS Journal of the American Chemical Society",
-    "tags": "mass spectrometry reaction monitoring|in operando spectroscopy",
-    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
+  "https://arxiv.org/abs/2606.20417": {
+    "title": "Neural network surrogates with uncertainty quantification for inverse problems in partial differential equations",
+    "source": "arxiv-cs-LG",
+    "tags": "uncertainty quantification|physics-informed neural networks|inverse design",
+    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** Requires diagnostic validation via delayed-acceptance Markov chain Monte Carlo to ensure posterior fidelity."
   },
-  "https://doi.org/10.26434/chemrxiv.10001996/v2": {
-    "title": "NMR and Ultrafast Spectroscopic and Mass Spectrometry Characterisation of a Carotenoid Isolated from Methylorubrum extorquens strains PA1 and AM1",
-    "source": "ChemRxiv",
-    "tags": "structure elucidation, analytical chemistry|mass spectrometry",
-    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.1021/acs.jcim.6c01787": {
-    "title": "Efficient Prediction of Transition-Metal NMR Chemical Shifts Using Machine Learning: Do Two-Dimensional Descriptors Suffice?",
-    "source": "ACS Journal of Chemical Information and Modeling",
-    "tags": "universal",
-    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.1021/acs.jcim.6c00421": {
-    "title": "Finding Balance: Multiobjective Optimization in Molecular Generative Modeling",
-    "source": "ACS Journal of Chemical Information and Modeling",
-    "tags": "universal",
+  "https://arxiv.org/abs/2606.20442": {
+    "title": "Evolutionary Two-Stage Hyperparameter Optimization Strategies for Physics-Informed Neural Networks",
+    "source": "arxiv-cs-LG",
+    "tags": "physics-informed neural networks",
     "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
   },
   "https://arxiv.org/abs/2601.22107": {
@@ -269,16 +257,94 @@
     "tags": "diffusion models, flow models|inverse design",
     "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** Validation is limited to proof-of-concept benchmarks; lacks quantitative performance metrics against state-of-the-art crystal structure optimization baselines."
   },
-  "https://arxiv.org/abs/2606.20442": {
-    "title": "Evolutionary Two-Stage Hyperparameter Optimization Strategies for Physics-Informed Neural Networks",
-    "source": "arxiv-cs-LG",
-    "tags": "physics-informed neural networks",
+  "https://doi.org/10.1021/jacs.6c02004": {
+    "title": "Visualization of Cu-Cluster-Driven CO 2 Electroreduction by Spatiotemporally Coupled In-Situ Electrochemical Mass Spectrometry",
+    "source": "ACS Journal of the American Chemical Society",
+    "tags": "mass spectrometry reaction monitoring|in operando spectroscopy",
     "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
   },
-  "https://arxiv.org/abs/2606.20417": {
-    "title": "Neural network surrogates with uncertainty quantification for inverse problems in partial differential equations",
-    "source": "arxiv-cs-LG",
-    "tags": "uncertainty quantification|physics-informed neural networks|inverse design",
-    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** Requires diagnostic validation via delayed-acceptance Markov chain Monte Carlo to ensure posterior fidelity."
+  "https://doi.org/10.1021/acs.jcim.6c00421": {
+    "title": "Finding Balance: Multiobjective Optimization in Molecular Generative Modeling",
+    "source": "ACS Journal of Chemical Information and Modeling",
+    "tags": "universal",
+    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.1021/acs.jcim.6c01787": {
+    "title": "Efficient Prediction of Transition-Metal NMR Chemical Shifts Using Machine Learning: Do Two-Dimensional Descriptors Suffice?",
+    "source": "ACS Journal of Chemical Information and Modeling",
+    "tags": "universal",
+    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.26434/chemrxiv.10001996/v2": {
+    "title": "NMR and Ultrafast Spectroscopic and Mass Spectrometry Characterisation of a Carotenoid Isolated from Methylorubrum extorquens strains PA1 and AM1",
+    "source": "ChemRxiv",
+    "tags": "structure elucidation, analytical chemistry|mass spectrometry",
+    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
+  },
+  "https://openreview.net/forum?id=3bX3wl0fmd": {
+    "title": "Sample Efficient Generative Optimization for Molecular Design",
+    "source": "ICML AI4Science 2026",
+    "tags": "generative models for molecules|inverse design|active learning chemistry|benchmarking ML chemistry",
+    "summary": "**TL;DR:** SEGO integrates generative modeling with Bayesian optimization to achieve state-of-the-art performance on the PMO benchmark using 10x fewer oracle calls.\n\n**Method:** Generative surrogate model coupled with Bayesian optimization\n\n**Key Results:**\n- Achieved state-of-the-art on Practical Molecular Optimization (PMO) benchmark\n- Reduced oracle call requirement by 90% compared to existing methods\n\n**Limitations:** N/A"
+  },
+  "https://openreview.net/forum?id=r8vzHuCBFX": {
+    "title": "Dead Science Walking: Publication Bias and the AI Scientist Pipeline",
+    "source": "ICML AI4Science 2026",
+    "tags": "automated scientific discovery|benchmarking ML chemistry",
+    "summary": "**TL;DR:** Formalized null result gap (Δ) and demonstrated that AI scientist pipelines can amplify existing publication bias by 2.18x.\n\n**Method:** Mathematical modeling of publication bias and pipeline amplification.\n\n**Key Results:**\n- Quantified null result gap (Δ): 0.60 (drug discovery), 0.56 (psychology), 0.35 (cancer biology). - Standard three-stage AI pipeline amplifies corpus distortion by 2.18x.\n\n**Limitations:** The analysis relies on first-order estimates of bias amplification rather than empirical evaluation of specific AI scientist system outputs."
+  },
+  "https://openreview.net/forum?id=OIt6X5vPVY": {
+    "title": "Recursive Flow Matching",
+    "source": "ICML AI4Science 2026",
+    "tags": "diffusion models, flow models",
+    "summary": "**TL;DR:** Recursive Flow Matching enforces trajectory self-consistency to achieve high-fidelity spatiotemporal forecasting in 1-4 steps with a 20x speedup over diffusion models.\n\n**Method:** Self-consistent flow matching across discretization scales.\n\n**Key Results:**\n- Up to 20x speedup compared to diffusion-based emulators.\n- Over 15% reduction in mean squared error versus vanilla flow matching.\n\n**Limitations:** N/A"
+  },
+  "https://openreview.net/forum?id=Ie2S7UNfYA": {
+    "title": "LitXBench: A Benchmark for Extracting Experiments from Scientific Literature",
+    "source": "ICML AI4Science 2026",
+    "tags": "materials synthesis extraction|scientific text mining chemistry|benchmarking ML chemistry",
+    "summary": "**TL;DR:** Introduced LitXBench and LitXAlloy to benchmark experimental data extraction, finding Gemini 3.1 Pro outperforms pipelines by 0.37 F1.\n\n**Method:** Python-object based benchmarking of LLM-driven experimental data extraction.\n\n**Key Results:**\n- LitXAlloy contains 1426 measurements from 19 alloy papers.\n- Gemini 3.1 Pro Preview improves extraction F1 by 0.37 over existing pipelines.\n\n**Limitations:** Performance gap attributed to pipeline failure in linking measurements to processing steps rather than compositions."
+  },
+  "https://openreview.net/forum?id=Lp4UvRcYnF": {
+    "title": "Towards AI-Driven Recommendation of Liquid Chromatography Conditions for Chemical Reactions",
+    "source": "ICML AI4Science 2026",
+    "tags": "automated analytical chemistry|scientific text mining chemistry",
+    "summary": "**TL;DR:** Developed an LLM-based multi-agent system to autonomously recommend liquid chromatography conditions for complex chemical reaction mixtures.\n\n**Method:** Multi-agent LLM system for literature search and reasoning.\n\n**Key Results:**\n- Successfully proposed LC conditions for organic electronic material reaction components.\n- Enabled automated detection of multiple reactants and products in a single analytical run.\n\n**Limitations:** Performance evaluation is limited to a single case study on organic electronic materials."
+  },
+  "https://openreview.net/forum?id=GvyXc6bCSs": {
+    "title": "Does Verbal Self-Reflection Transfer to Long-Horizon Scientific Discovery?",
+    "source": "ICML AI4Science 2026",
+    "tags": "automated scientific discovery|active learning chemistry",
+    "summary": "**TL;DR:** Implemented episodic self-reflection in ReAct agents for materials discovery, increasing yield by up to 6.5 novel stable materials per episode.\n\n**Method:** ReAct agent with episodic self-reflection on MADE benchmark.\n\n**Key Results:**\n- Qwen3-30B: +4.6 novel stable materials/episode. \n- Qwen3.5-122B: +6.5 novel stable materials/episode.\n\n**Limitations:** Self-reflection shifts agent behavior toward depth at the cost of compositional breadth, risking premature exploitation."
+  },
+  "https://openreview.net/forum?id=AqtQc7KO77": {
+    "title": "Retro-Forge: A Multi-Step Pairwise Retrosynthesis Framework for Solid-State Materials Synthesis",
+    "source": "ICML AI4Science 2026",
+    "tags": "reaction prediction, retrosynthesis|materials synthesis extraction",
+    "summary": "**TL;DR:** Retro-Forge models solid-state retrosynthesis as a sequence of pairwise reactions using tree search, achieving performance parity with state-of-the-art single-step precursor prediction models.\n\n**Method:** Recursive tree search over learned pairwise solid-state reactions.\n\n**Key Results:**\n- Matches state-of-the-art precursor prediction performance under contamination-free protocols.\n- Utilizes a curated 6k-entry Pairwise Reaction Dataset (PRD) with synthetic augmentation.\n\n**Limitations:** Performance is constrained by the accuracy of the underlying pairwise reactant prediction model."
+  },
+  "https://openreview.net/forum?id=j0TN7jU14o": {
+    "title": "Dynamic large language model representations for multi-objective chemical reaction optimisation",
+    "source": "ICML AI4Science 2026",
+    "tags": "reaction discovery, optimization|active learning chemistry|molecular representations|reaction prediction machine learning",
+    "summary": "**TL;DR:** Introduced a multi-objective Bayesian optimization framework using fine-tuned LLM embeddings for reaction conditions, achieving faster convergence than descriptor-based baselines.\n\n**Method:** Jointly optimized LLM embeddings with Gaussian process surrogates.\n\n**Key Results:**\n- Outperformed fixed descriptor libraries and one-hot encodings in sequential low-data cross-coupling optimization.\n- Achieved practical convergence thresholds in fewer iterations across nickel- and palladium-catalyzed reactions and 96-well HTE regimes.\n\n**Limitations:** Requires initial fine-tuning of the language model on chemical text data."
+  },
+  "https://openreview.net/forum?id=lSOR7AUNCM": {
+    "title": "RSI for Science: A Verifier-First Framework for AI Scientists",
+    "source": "ICML AI4Science 2026",
+    "tags": "automated scientific discovery|experimental automation chemistry",
+    "summary": "**TL;DR:** Proposed VGRSR framework establishes four mandatory evaluation gates for AI-driven recursive scientific discovery to ensure empirical validity and cost-accounted progress.\n\n**Method:** Verifier-governed recursive scientific refinement (VGRSR) standard\n\n**Key Results:**\n- Defined four requirements: external disconfirmation, per-cycle provenance, path-sensitive stability metrics, and verifier-efficiency accounting.\n- Introduced risk-based metrics for scientific search: sensitivity, maximum drawdown, and drawdown CVaR.\n\n**Limitations:** The framework provides a conceptual evaluation standard rather than a specific algorithmic implementation for chemical or materials discovery."
+  },
+  "https://openreview.net/forum?id=XJ2YJDCVCN": {
+    "title": "Evaluating the Progression of Large Language Model Capabilities for Small-Molecule Drug Design",
+    "source": "ICML AI4Science 2026",
+    "tags": "generative models for molecules|benchmarking ML chemistry",
+    "summary": "**TL;DR:** Introduced a suite of RL-based chemical benchmarks for LLMs, demonstrating that targeted post-training enables smaller models to match frontier model performance.\n\n**Method:** RL-based post-training on molecular property and design tasks.\n\n**Key Results:**\n- RL-based post-training closes performance gaps between small models and frontier LLMs.\n- Frontier models show proficiency in chemical tasks but struggle in low-data experimental settings.\n\n**Limitations:** The study focuses on specific benchmark tasks which may not fully capture the complexity of real-world drug discovery workflows."
+  },
+  "https://openreview.net/forum?id=Ciew5Vsq23": {
+    "title": "From Literature to Experimental Conditions:  Large Language Models for Co-Crystal Synthesis Design",
+    "source": "ICML AI4Science 2026",
+    "tags": "materials synthesis extraction|scientific text mining chemistry",
+    "summary": "**TL;DR:** CoSyn framework uses LLMs to extract experimental synthesis conditions from literature, achieving 82% accuracy in procedure record extraction.\n\n**Method:** LLM-based information extraction and tool-augmented synthesis recommendation.\n\n**Key Results:**\n- 82% extraction accuracy for synthesis parameters from unstructured text.\n- Enables automated condition recommendation for novel co-crystal pairs.\n\n**Limitations:** Performance relies on the quality and density of existing literature reporting specific synthesis conditions."
   }
 }
