@@ -232,5 +232,53 @@
     "source": "AI4X 2026",
     "tags": "in situ spectroscopy reaction discovery|reaction discovery, optimization",
     "summary": "**Contribution Type:** empirical; optimization of ipsenol synthesis via in situ monitoring and kinetic analysis.\n\n**Problem/Purpose:** Elimination of cryogenic temperature requirements in ipsenol synthesis by identifying and mitigating kinetic bottlenecks.\n\n**Key Findings:**\n- Identification of specific kinetic bottlenecks in ipsenol synthesis.\n- Optimization of reagent addition protocols to enable ambient temperature processing.\n- Successful removal of cryogenic constraints through real-time reaction landscape mapping.\n\n**Methods &amp; Evaluations:** In situ IR spectroscopy and Reaction Progress Kinetic Analysis (RPKA) used to map reaction landscapes and validate process improvements.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Facilitates more sustainable and scalable chemical manufacturing by reducing energy-intensive cooling requirements in flow chemistry.\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.1021/jacs.6c02004": {
+    "title": "Visualization of Cu-Cluster-Driven CO 2 Electroreduction by Spatiotemporally Coupled In-Situ Electrochemical Mass Spectrometry",
+    "source": "ACS Journal of the American Chemical Society",
+    "tags": "mass spectrometry reaction monitoring|in operando spectroscopy",
+    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.26434/chemrxiv.10001996/v2": {
+    "title": "NMR and Ultrafast Spectroscopic and Mass Spectrometry Characterisation of a Carotenoid Isolated from Methylorubrum extorquens strains PA1 and AM1",
+    "source": "ChemRxiv",
+    "tags": "structure elucidation, analytical chemistry|mass spectrometry",
+    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.1021/acs.jcim.6c01787": {
+    "title": "Efficient Prediction of Transition-Metal NMR Chemical Shifts Using Machine Learning: Do Two-Dimensional Descriptors Suffice?",
+    "source": "ACS Journal of Chemical Information and Modeling",
+    "tags": "universal",
+    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.1021/acs.jcim.6c00421": {
+    "title": "Finding Balance: Multiobjective Optimization in Molecular Generative Modeling",
+    "source": "ACS Journal of Chemical Information and Modeling",
+    "tags": "universal",
+    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2601.22107": {
+    "title": "Prior-Informed Flow Matching for Graph Reconstruction",
+    "source": "arxiv-cs-LG",
+    "tags": "diffusion models, flow models|molecular representations",
+    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.20084": {
+    "title": "Residual-Space Evolutionary Optimization via Flow-based Generative Models",
+    "source": "arxiv-cs-AI",
+    "tags": "diffusion models, flow models|inverse design",
+    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** Validation is limited to proof-of-concept benchmarks; lacks quantitative performance metrics against state-of-the-art crystal structure optimization baselines."
+  },
+  "https://arxiv.org/abs/2606.20442": {
+    "title": "Evolutionary Two-Stage Hyperparameter Optimization Strategies for Physics-Informed Neural Networks",
+    "source": "arxiv-cs-LG",
+    "tags": "physics-informed neural networks",
+    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.20417": {
+    "title": "Neural network surrogates with uncertainty quantification for inverse problems in partial differential equations",
+    "source": "arxiv-cs-LG",
+    "tags": "uncertainty quantification|physics-informed neural networks|inverse design",
+    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** Requires diagnostic validation via delayed-acceptance Markov chain Monte Carlo to ensure posterior fidelity."
   }
 }
