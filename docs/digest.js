@@ -205,7 +205,7 @@ document.addEventListener('keydown', function(e) {
 });
 
 var showingDismissed = false;
-var showingStarred = false;
+var starredFilter = 'all'; // 'all' | 'only' | 'hide'
 var activeTags = new Set();
 var activeVenues = new Set();
 
@@ -337,10 +337,14 @@ function applyState() {
         });
         card.querySelector('.title').appendChild(rb);
       }
-    } else if (showingStarred) {
+    } else if (starredFilter === 'only') {
       var isStarred = card.dataset.priority === 'starred';
       card.style.display = isStarred ? '' : 'none';
       if (isStarred) visible++;
+    } else if (starredFilter === 'hide') {
+      var isStarred = card.dataset.priority === 'starred';
+      card.style.display = (isDismissed || filteredOut || isStarred) ? 'none' : '';
+      if (!isDismissed && !filteredOut && !isStarred) visible++;
     } else {
       card.style.display = (isDismissed || filteredOut) ? 'none' : '';
       if (!isDismissed && !filteredOut) visible++;
@@ -352,20 +356,21 @@ function applyState() {
   var showDismissedBtn = document.getElementById('btn-show-dismissed');
   showDismissedBtn.textContent = showingDismissed ? 'Show active' : 'Show dismissed (' + dismissedInDom + ')';
   showDismissedBtn.style.display = dismissedInDom === 0 && !showingDismissed ? 'none' : '';
-  document.getElementById('btn-show-starred').textContent =
-    showingStarred ? 'Show all' : 'Show starred';
+  var starredLabels = { all: 'Show starred', only: 'Hide starred', hide: 'Show all' };
+  document.getElementById('btn-show-starred').textContent = starredLabels[starredFilter];
 }
 
 
 document.getElementById('btn-show-dismissed').addEventListener('click', function() {
   showingDismissed = !showingDismissed;
-  if (showingDismissed) showingStarred = false;
+  if (showingDismissed) starredFilter = 'all';
   applyState();
 });
 
 document.getElementById('btn-show-starred').addEventListener('click', function() {
-  showingStarred = !showingStarred;
-  if (showingStarred) showingDismissed = false;
+  var cycle = { all: 'only', only: 'hide', hide: 'all' };
+  starredFilter = cycle[starredFilter];
+  if (starredFilter !== 'all') showingDismissed = false;
   applyState();
 });
 
