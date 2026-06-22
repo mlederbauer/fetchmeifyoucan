@@ -31,6 +31,9 @@ rss_feeds:
 #   # - url: "http://feeds.rsc.org/rss/mo"
 #   #   name: "RSC - Mol. Omics"
 #   #   filter: true
+  - url: "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
+    name: "Angew. Chem. Intl. Ed."
+    filter: false
   - url: "http://feeds.rsc.org/rss/re"
     name: "RSC - React. Chem. Eng."
     filter: true
