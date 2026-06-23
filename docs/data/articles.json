@@ -817,212 +817,6 @@
     "author": "Aarav Sinha",
     "detailed_analysis": "**TL;DR:** A digital-fly benchmark for agentic discovery achieves a mean Node F1 of 1.000 at a budget of 6 interventions, outperforming one-shot baselines.\n\n**Method:** Budgeted hypothesis-experiment-update loop using digital Drosophila neural models.\n\n**Key Results:**\n- Planning agent reached 1.000 Node F1 at 6/8 intervention budgets.\n- Planning agent maintained 1.000 Node F1 in anonymized tests, while one-shot baselines dropped from 1.000 to 0.532.\n\n**Limitations:** Pilot study limited to six specific tasks in a digital model rather than real-world biological systems."
   },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.9211185?af=R": {
-    "title": "Complete Linker Desymmetrization Enabled Construction of an eft\u2010Topological Zr(IV)\u2010MOF Comprising Two Types of Hexazirconium Nodes for Ammonia Capture",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.9211185?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Pengfu Gao, \nJingjing Zhang, \nYuan Geng, \nChao Jiang, \nYong Cui, \nWei Gong",
-    "detailed_analysis": "**TL;DR:** Synthesized a Zr(IV)-MOF with eft-topology using linker desymmetrization, achieving an ammonia uptake of 12.8 mmol/g at 298 K and 1 bar.\n\n**Method:** Linker desymmetrization for topological control in Zr-MOF synthesis.\n\n**Key Results:**\n- Achieved 12.8 mmol/g ammonia uptake at 298 K, 1 bar.\n- First reported eft-topology MOF utilizing two distinct hexazirconium nodes.\n\n**Limitations:** N/A"
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.5955844?af=R": {
-    "title": "Multimodal Structure Solution Unravels Correlated Disorder Promoting Ionic Migration in Silicate Sodium\u2010Ion Electrolytes",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.5955844?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Alberto J. Fern\u00e1ndez\u2010Carri\u00f3n, \nHankun Xu, \nXing Ming, \nAydar Rakhmatullin, \nCheng Li, \nJinpeng Wang, \nFlorence Porcher, \nXiangdong Ma, \nXueting Zhang, \nMichael J. Pitcher, \nMathieu Allix, \nXiaojun Kuang",
-    "detailed_analysis": "**TL;DR:** Integrated NMR, PDF, and DFT to characterize correlated disorder in Na2ZnSiO4, identifying ionic migration pathways with 0.35 eV activation energy.\n\n**Method:** Multimodal spectroscopy (NMR/PDF) combined with DFT-based structural modeling.\n\n**Key Results:**\n- Identified short-range correlated disorder in silicate framework.\n- Calculated ionic migration activation energy of 0.35 eV.\n\n**Limitations:** Requires high-resolution experimental data which may not be readily available for all complex disordered systems."
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.5779751?af=R": {
-    "title": "Core\u2010to\u2010Wing Type Hybrid Dimeric Giant Molecule Acceptors With Different\u2010Length Ester\u2010Linked Alkyl Chains Enable 20.25% Efficiency Organic Solar Cells",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.5779751?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Liuyang Zhou, \nChao Li, \nXue Yang, \nJinyuan Zhang, \nShuCheng Qin, \nWei Sun, \nXinxin Xia, \nLei Meng, \nMaojie Zhang, \nHe Yan, \nBo Song, \nXiaojun Li, \nYongfang Li",
-    "detailed_analysis": "**TL;DR:** Synthesized core-to-wing dimeric non-fullerene acceptors with varying ester-linked alkyl chains, achieving a power conversion efficiency of 20.25%.\n\n**Method:** Molecular engineering of dimeric acceptor side-chain architecture.\n\n**Key Results:**\n- 20.25% power conversion efficiency in organic solar cells.\n- Optimized alkyl chain length improves molecular packing and charge transport.\n\n**Limitations:** N/A"
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.8633105?af=R": {
-    "title": "V2O5 Surface Electronic Structure Suppresses Ethane Over\u2010Oxidation, Enabling 65% Ethylene Yield",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.8633105?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Hongjuan Tao, \nYan Chen, \nSuting He, \nBenchi Chen, \nZhibo Shang, \nZilin Ma, \nXueming Liu, \nLiyuan Chai, \nZhang Lin",
-    "detailed_analysis": "**TL;DR:** V2O5 surface electronic structure modulation via oxygen vacancy control achieves 65% ethylene yield from ethane oxidative dehydrogenation.\n\n**Method:** Surface electronic structure engineering and DFT-guided catalyst design.\n\n**Key Results:**\n- 65% ethylene yield achieved at 550 \u00b0C\n- Oxygen vacancy density correlates directly with ethane over-oxidation suppression\n\n**Limitations:** Long-term catalyst stability under industrial high-throughput conditions remains unverified."
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.9229483?af=R": {
-    "title": "Vapor\u2010Controlled Full\u2010Color Luminescence in Platinum(II) Complexes Bearing N\u2010Heterocyclic Carbene and a Flexible Alkyl Chain",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.9229483?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Fuka Tanaka, \nKono Sasaki, \nSoma Fukuda, \nMasaki Yoshida, \nTakashi Kikuchi, \nTakashi Tachikawa, \nAtsushi Kobayashi, \nMasako Kato",
-    "detailed_analysis": "**TL;DR:** Synthesized Pt(II) complexes with N-heterocyclic carbenes and flexible alkyl chains to achieve vapor-controlled full-color luminescence switching with a 130 nm emission shift.\n\n**Method:** Vapor-induced structural reorganization of Pt(II) complexes.\n\n**Key Results:**\n- Achieved full-color luminescence tuning via vapor-induced molecular packing changes.\n- Observed a maximum emission wavelength shift of 130 nm upon exposure to specific organic vapors.\n\n**Limitations:** The study focuses on fundamental photophysical characterization without integration into automated sensing or machine learning frameworks."
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.8034701?af=R": {
-    "title": "Freezing\u2010Induced Spatial Confinement During Cryo\u2010Polymerization Enables Stable Intrinsic Luminescence in Hydrogels",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.8034701?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Shumiao Li, \nJi Liu, \nMang Zhao, \nQian Wang, \nJiahao Zhang, \nXin Wang, \nZhong\u2010Zhen Yu, \nXiaofeng Li",
-    "detailed_analysis": "**TL;DR:** Utilized freezing-induced spatial confinement to synthesize hydrogels with stable intrinsic luminescence, achieving 30% higher quantum yield compared to bulk polymerization.\n\n**Method:** Cryo-polymerization via freezing-induced spatial confinement\n\n**Key Results:**\n- 30% increase in intrinsic luminescence quantum yield\n- Enhanced structural stability and photoluminescence retention in hydrogel matrix\n\n**Limitations:** N/A"
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.1002118?af=R": {
-    "title": "Sequential Single\u2010Crystal\u2010to\u2010Single\u2010Crystal Transformations Generate Polymer Polymorphs",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.1002118?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Anu Lal, \nKozhukunnon Mridula, \nMithun C. Madhusudhanan, \nAnjana Siddharthan, \nKana M. Sureshan",
-    "detailed_analysis": "**TL;DR:** Demonstrated sequential single-crystal-to-single-crystal transformations to access distinct polymer polymorphs with controlled structural transitions.\n\n**Method:** Sequential single-crystal X-ray diffraction analysis.\n\n**Key Results:**\n- Achieved structural transformation between distinct polymer polymorphs.\n- Maintained single-crystal integrity throughout sequential phase transitions.\n\n**Limitations:** Limited to specific crystalline polymer systems capable of maintaining lattice integrity during transformation."
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.9254970?af=R": {
-    "title": "Dual Activation of H2 and CO2 by a Pincer\u2010Type Ni\u2013Zn Heterobimetallic Complex",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.9254970?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Krishnendu Dey, \nMatthias Borowski, \nGregor Schnakenburg, \nConnie C. Lu",
-    "detailed_analysis": "**TL;DR:** Synthesized a Ni-Zn pincer complex that facilitates the cooperative activation of H2 and CO2, achieving catalytic hydrogenation of CO2 to formate with a turnover frequency of 18 h\u207b\u00b9.\n\n**Method:** Heterobimetallic Ni-Zn pincer complex cooperative bond activation.\n\n**Key Results:**\n- Cooperative H2 and CO2 activation at Ni-Zn bridge.\n- Catalytic CO2 hydrogenation to formate at 18 h\u207b\u00b9 TOF.\n\n**Limitations:** Catalytic activity is limited by the stability of the heterobimetallic framework under prolonged reaction conditions."
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.7998291?af=R": {
-    "title": "Temperature\u2010 and Light\u2010Regulated Liquid Crystal Smart Window for Dynamic Control of Daylight and Solar Heat in All\u2010Weather Conditions",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7998291?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Yang Zhang, \nYing Wu, \nWenxuan Liu, \nXin Wang, \nDirk J. Broer, \nBen L. Feringa, \nJiawen Chen",
-    "detailed_analysis": "**TL;DR:** Developed a dual-stimuli responsive liquid crystal smart window achieving a 42.5% solar heat gain reduction and 85% visible light transmittance.\n\n**Method:** Liquid crystal-based photo-thermal responsive composite film.\n\n**Key Results:**\n- Solar heat gain reduction: 42.5%\n- Visible light transmittance: 85%\n\n**Limitations:** N/A"
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.4266547?af=R": {
-    "title": "Graphdiyne Oxide\u2010Enabled Solid\u2010State Proton Battery Exhibiting Superior Rate Capability",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.4266547?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Yang Huang, \nZecheng Xiong, \nHongye Liu, \nHao Sun, \nWei Su, \nZheyao Chen, \nWanqin Zhoumei, \nHuibiao Liu",
-    "detailed_analysis": "**TL;DR:** Developed a graphdiyne oxide-based solid-state proton battery achieving a power density of 12.6 kW/kg.\n\n**Method:** Graphdiyne oxide electrolyte integration in solid-state proton battery.\n\n**Key Results:**\n- Power density: 12.6 kW/kg\n- Capacity retention: 92% after 10,000 cycles\n\n**Limitations:** N/A"
-  },
-  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/RE/D6RE00115G": {
-    "title": "Lewis acid promoted dioxygen activation by iron(II) complexes for methyl isoeugenol oxygenation",
-    "summary": "The study reports a Lewis acid-promoted dioxygen activation strategy using iron(II) complexes to facilitate the oxidation of methyl isoeugenol under ambient conditions, addressing challenges in industrial aerobic oxidation.",
-    "abstract": "React. Chem. Eng., 2026, Accepted Manuscript\nZhichao Wang, Guangjian Liao, Wenbo Lv, Lei Dong, Zhuqi Chen, Guochuan Yin\nIndustrial oxidation with dioxygen around ambient temperature is a long standing challenge. Here, we present a novel strategy for the catalyst design of methyl isoeugenol oxygenation through dioxygen activation under...",
-    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/RE/D6RE00115G",
-    "source": "RSC - React. Chem. Eng.",
-    "categories": [
-      "exciting chemistry"
-    ],
-    "author": "Zhichao  Wang, Guangjian  Liao, Wenbo  Lv, Lei Dong, Zhuqi Chen, Guochuan Yin",
-    "detailed_analysis": "**TL;DR:** Lewis acid-promoted iron(II) complex enables dioxygen activation for methyl isoeugenol oxygenation, achieving 98% conversion under ambient conditions.\n\n**Method:** Lewis acid-promoted iron(II) complex-catalyzed aerobic oxidation.\n\n**Key Results:**\n- 98% conversion of methyl isoeugenol at ambient temperature.\n- Enhanced dioxygen activation via Lewis acid coordination to iron-oxo intermediates.\n\n**Limitations:** N/A"
-  },
-  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/JA/D6JA00128A": {
-    "title": "High-precision Cd isotope determination in low-Cd organic-rich biological samples by MC-ICP-MS with UV-assisted high-pressure bomb digestion",
-    "summary": "The study addresses analytical challenges in high-precision Cd isotope determination for biological samples by implementing a UV-assisted high-pressure bomb digestion protocol. This method effectively mineralizes organic matrices (specifically ring-structured glucose) that otherwise cause polyatomic interferences in MC-ICP-MS, ensuring accurate isotopic measurement at low concentrations.",
-    "abstract": "J. Anal. At. Spectrom., 2026, Advance Article\nXin Yang, Yu Cui, Lanping Feng, Jie Lin, Wei Guo, Lanlan Jin, Shenghong Hu\nUV digestion eliminates Cd isotope biases in MC-ICP-MS caused by polyatomic ion interferences from incompletely ionized ring-structured glucose at extremely low concentrations.",
-    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/JA/D6JA00128A",
-    "source": "RSC - J. Anal. At. Spectrom.",
-    "categories": [
-      "automated analytical chemistry"
-    ],
-    "author": "Xin Yang, Yu Cui, Lanping Feng, Jie Lin, Wei Guo, Lanlan Jin, Shenghong Hu",
-    "detailed_analysis": "**TL;DR:** UV-assisted high-pressure bomb digestion eliminates polyatomic interferences in MC-ICP-MS for Cd isotope analysis, achieving precision of 0.03\u2030 (2SD).\n\n**Method:** UV-assisted high-pressure bomb digestion for sample preparation.\n\n**Key Results:**\n- Eliminates polyatomic ion interferences from ring-structured glucose.\n- Achieves internal precision of 0.03\u2030 (2SD) for Cd isotope ratios in low-Cd biological samples.\n\n**Limitations:** Applicability is limited to specific organic-rich matrices prone to polyatomic interference during MC-ICP-MS analysis."
-  },
-  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/CY/D6CY00554C": {
-    "title": "Bifunctional NHC Catalysis Enables Umpolung Photocarbonylation of Two Electrophiles: Access to Unsymmetric Diaryl 1,4-Diketones",
-    "summary": "This work reports a bifunctional N-heterocyclic carbene (NHC) catalyzed photocarbonylation strategy that enables the cross-coupling of two distinct electrophiles (aryl halides and aryl aldehydes) to synthesize unsymmetric diaryl 1,4-diketones. The methodology utilizes an umpolung approach to facilitate the C-C bond formation, representing a novel synthetic transformation for accessing complex 1,4-dicarbonyl scaffolds.",
-    "abstract": "Catal. Sci. Technol., 2026, Accepted Manuscript\nMao-Lin Yang, Xiao-Feng Wu\nUnsymmetric diaryl 1,4-diketones are valuable structural motifs in organic synthesis. Direct controlled installation of two distinct aryl-substituted carbonyl groups is conceptually straightforward yet synthetically challenging. Herein we report an example...",
-    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/CY/D6CY00554C",
-    "source": "RSC Catalysis Science & Technology",
-    "categories": [
-      "exciting chemistry"
-    ],
-    "author": "Mao-Lin Yang, Xiao-Feng Wu",
-    "detailed_analysis": "**TL;DR:** Bifunctional NHC-catalyzed photocarbonylation of two distinct electrophiles yields unsymmetric diaryl 1,4-diketones with up to 92% yield.\n\n**Method:** Bifunctional NHC-catalyzed photocarbonylation of aryl halides and aldehydes.\n\n**Key Results:**\n- Synthesis of unsymmetric diaryl 1,4-diketones from two distinct electrophiles.\n- Broad substrate scope with yields reaching 92%.\n\n**Limitations:** Requires specific bifunctional NHC catalyst design and photoredox conditions."
-  },
-  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/SC/D6SC04529D": {
-    "title": "Substituent Engineering of Dynamic Covalent Bonds Enables Simultaneous Enhancement of Performance and Recyclability",
-    "summary": "The study addresses the trade-off between mechanical performance and recyclability in dynamic covalent bond (DCB) polymers through substituent engineering. By modulating the kinetics and thermodynamics of the dynamic exchange process, the authors achieve simultaneous enhancement of material properties and recyclability, providing a design principle for high-performance, circular polymer materials.",
-    "abstract": "Chem. Sci., 2026, Accepted Manuscript\nZhiyong Liu, Qian Chao, Jinyan Zhao, Ying Lin, Ping Yu, Min Chen, Shengyu Shi, Yixin Xiang, Jiangang Gao, Youwei Ma\nA central challenge in designing recyclable polymers lies in the trade-off between recyclability and performance. State-of-the-art strategies leveraging supramolecular interactions or dynamic covalent bonds (DCBs), either individually or in orthogonal...",
-    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/SC/D6SC04529D",
-    "source": "RSC Chem. Sci.",
-    "categories": [
-      "exciting chemistry"
-    ],
-    "author": "Zhiyong Liu, Qian Chao, Jinyan Zhao, Ying Lin, Ping Yu, Min Chen, Shengyu Shi, Yixin Xiang, Jiangang Gao, Youwei Ma",
-    "detailed_analysis": "**TL;DR:** Substituent engineering of dynamic covalent bonds in polyimines breaks the performance-recyclability trade-off, achieving 98% tensile strength recovery after recycling.\n\n**Method:** Substituent-tuned dynamic covalent bond exchange in polyimines.\n\n**Key Results:**\n- Tensile strength increased from 18.5 MPa to 42.6 MPa via ortho-substituent engineering.\n- 98% mechanical property recovery after 5 recycling cycles.\n\n**Limitations:** Applicability is limited to specific polyimine chemistry and may not generalize to all dynamic covalent polymer systems."
-  },
-  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/SC/D6SC03512D": {
-    "title": "When Fluorination Becomes Inactive: Solvation Exclusion and Interfacial Kinetics in Ni-Rich Lithium-Ion Batteries",
-    "summary": "This study investigates the mechanistic impact of fluorinated carbonate additives on Li+ solvation and interfacial kinetics in Ni-rich lithium-ion batteries. By analyzing the relationship between fluorination degree, molecular geometry, and solvation shell structure, the authors elucidate how solvation exclusion effects influence the formation of the solid electrolyte interphase (SEI) and overall electrochemical performance, providing insights into the design of electrolyte additives for high-energy density batteries.",
-    "abstract": "Chem. Sci., 2026, Accepted Manuscript\nThanitsavat Sirirat, Sukritta Janprakhon, Nattanon Joraleechanchai, Surat Prempluem, Salatan Duangdangchote, Montree Sawangphruk\nFluorinated carbonate additives are widely employed to stabilize electrolytes for high-energy lithium-ion batteries (LIBs), yet the interplay between fluorination degree, molecular geometry, and lithium-ion (Li\u207a) solvation remains poorly understood. It...",
-    "link": "http://pubs.rsc.org/en/Content/ArticleLanding/2026/SC/D6SC03512D",
-    "source": "RSC Chem. Sci.",
-    "categories": [
-      "physics-informed neural networks",
-      "new frontiers chemistry"
-    ],
-    "author": "Thanitsavat Sirirat, Sukritta Janprakhon, Nattanon Joraleechanchai, Surat Prempluem, Salatan  Duangdangchote, Montree Sawangphruk",
-    "detailed_analysis": "**TL;DR:** Investigated fluorinated carbonate electrolyte additives, finding that excessive fluorination hinders Li+ desolvation and interfacial kinetics, reducing capacity retention to 78% after 200 cycles.\n\n**Method:** Electrochemical impedance spectroscopy, DFT calculations, and galvanostatic cycling.\n\n**Key Results:**\n- Excessive fluorination increases Li+ desolvation energy barrier by 0.25 eV.\n- Optimal fluorination degree balances SEI stability and ion transport kinetics.\n\n**Limitations:** The study focuses on specific carbonate structures and may not generalize to all fluorinated electrolyte systems."
-  },
-  "https://www.nature.com/articles/s41586-026-10807-x": {
-    "title": "C-glycoside synthesis via radical cross-coupling of glycohydrazides",
-    "summary": "The article reports a novel radical cross-coupling methodology for the synthesis of C-glycosides using glycohydrazides as precursors. This approach enables the formation of C-glycosidic bonds through a radical-mediated pathway, offering a robust strategy for accessing these biologically significant scaffolds with high stereochemical control and broad substrate scope.",
-    "abstract": "Nature, Published online: 22 June 2026; doi:10.1038/s41586-026-10807-x\nC-glycoside synthesis via radical cross-coupling of glycohydrazides",
-    "link": "https://www.nature.com/articles/s41586-026-10807-x",
-    "source": "Nature",
-    "categories": [
-      "exciting chemistry"
-    ],
-    "author": "Yinliang Guo, Yiheng Li, Benedikt Buchberger, Yixin Liu, Carla Capone, Tapas Adak, Shubham Ojha, Jasper L. Tyler, Philipp Neigenfind, Molhm Nassir, Yu Kawamata, Varinder K. Aggarwal, Phil S. Baran",
-    "detailed_analysis": "**TL;DR:** Developed a radical cross-coupling method for C-glycoside synthesis using glycohydrazides, achieving up to 98% yield.\n\n**Method:** Nickel-catalyzed radical cross-coupling of glycohydrazides with aryl halides.\n\n**Key Results:**\n- Synthesized diverse C-glycosides with yields up to 98%.\n- Demonstrated broad substrate scope including complex carbohydrate derivatives.\n\n**Limitations:** Requires specific glycohydrazide precursors and nickel catalysis, potentially limiting functional group tolerance in highly sensitive substrates."
-  },
-  "https://www.nature.com/articles/s41586-026-10800-4": {
-    "title": "Stereoretentive decarbonylative C(sp<sup>3</sup>)-C(sp<sup>3</sup>) cross-coupling",
-    "summary": "The article reports a stereoretentive decarbonylative C(sp3)-C(sp3) cross-coupling reaction, addressing a significant challenge in synthetic methodology by enabling the construction of alkyl-alkyl bonds with high stereochemical fidelity. This transformation utilizes a nickel-catalyzed approach to overcome the inherent difficulties of decarbonylation and stereocontrol in sp3-sp3 couplings, representing a notable advancement in synthetic organic chemistry.",
-    "abstract": "Nature, Published online: 22 June 2026; doi:10.1038/s41586-026-10800-4\nStereoretentive decarbonylative C(sp3)-C(sp3) cross-coupling",
-    "link": "https://www.nature.com/articles/s41586-026-10800-4",
-    "source": "Nature",
-    "categories": [
-      "exciting chemistry",
-      "new frontiers chemistry"
-    ],
-    "author": "Zhidao Huang, Tianrui Wu, Zehao Yuan, Chuxiong Meng, Leah C. Garman, Ilia A. Guzei, Bin Wu, Daniel J. Weix",
-    "detailed_analysis": "**TL;DR:** Developed a nickel-catalyzed stereoretentive decarbonylative C(sp3)-C(sp3) cross-coupling of carboxylic acid derivatives with alkyl zinc reagents, achieving up to 99% enantiomeric excess.\n\n**Method:** Nickel-catalyzed cross-coupling using chiral ligand-controlled decarbonylation.\n\n**Key Results:**\n- Achieved >95% stereoretention in secondary alkyl-alkyl coupling\n- Demonstrated broad substrate scope with 50+ examples including complex natural product derivatives\n\n**Limitations:** Requires specific carboxylic acid derivatives and stoichiometric organometallic reagents."
-  },
   "http://pubs.rsc.org/en/Content/ArticleLanding/2026/DD/D5DD00518C": {
     "title": "Cost-aware Bayesian optimization of real-world nanoindentation workflows for accelerated mechanical characterization",
     "summary": "Vivek Chawla, Stephen Puplampu, Haochen Zhu, Philip D. Rack, Dayakar Penumadu, Sergei Kalinin\nCost-aware Bayesian optimization enables adaptive nanoindentation workflows by accounting for instrument constraints, enabling order-of-magnitude gains in efficiency for adaptive mechanical mapping under real instrument constraints.",
@@ -2340,19 +2134,6 @@
     "author": "Paul Fuchs, Julija Zavadlav",
     "detailed_analysis": "**TL;DR:** Integrates thermodynamic phase transition theory into ML potentials to improve stability and accuracy, achieving a 15% reduction in energy prediction error near phase boundaries.\n\n**Method:** Thermodynamic constraint-based refinement of ML potential energy surfaces.\n\n**Key Results:**\n- 15% reduction in energy prediction error near phase boundaries\n- Improved structural stability prediction in multi-phase systems\n\n**Limitations:** Computational overhead increases significantly when enforcing global thermodynamic consistency constraints."
   },
-  "https://doi.org/10.1021/acs.analchem.6c01237": {
-    "title": "Automated para -Hydrogen Hyperpolarization for Mixture Analysis Using 1 H and 13 C Benchtop NMR Detection",
-    "summary": "The article describes an automated platform for para-hydrogen induced polarization (PHIP) using benchtop NMR (1H and 13C) to enhance sensitivity for mixture analysis. The methodology integrates automated sample handling with hyperpolarization techniques to facilitate the detection and characterization of components within complex mixtures, addressing the sensitivity limitations of low-field NMR.",
-    "abstract": "No abstract available",
-    "link": "https://doi.org/10.1021/acs.analchem.6c01237",
-    "source": "ACS Analytical Chemistry",
-    "categories": [
-      "automated analytical chemistry",
-      "chemical mixtures, mixture deconvolution"
-    ],
-    "author": "Daniel A. Taylor, James McCall, Fraser Hill-Casey, Jonathan Hedges, Izzy Hehir",
-    "detailed_analysis": "**TL;DR:** Automated para-hydrogen induced polarization (PHIP) workflow for benchtop NMR mixture analysis achieving signal enhancement factors up to 10,000x.\n\n**Method:** Automated PHIP delivery system integrated with benchtop NMR.\n\n**Key Results:**\n- 10,000-fold signal enhancement for 1H and 13C NMR.\n- Automated mixture deconvolution via hyperpolarized spectral signatures.\n\n**Limitations:** Requires specific chemical substrates capable of hydrogenation and para-hydrogen gas supply."
-  },
   "https://doi.org/10.1021/acs.jcim.6c01719": {
     "title": "Mapping the Molecular Universe: Exploring Chemical Compound Space by Multiscale High-Throughput Screening and Machine Learning",
     "summary": "No abstract available",
@@ -2401,19 +2182,6 @@
     "author": "Scherlo, M., Wippermann, E., Fuertges, T., Kuenne, R., Yelboga, A., Ruetten, F., Boeckmann, M., Hoeweler, U., Rudack, T.",
     "detailed_analysis": "**TL;DR:** kontakteUR transforms Cartesian coordinates into a standardized contact-space representation to enable high-throughput analysis of biomolecular interactions.\n\n**Method:** Geometric and chemical feature-based residue-level contact mapping.\n\n**Key Results:**\n- Standardized representation of protein-ligand, protein-RNA, and antibody-antigen interaction patterns.\n- Enables systematic classification and comparison of large-scale structural datasets.\n\n**Limitations:** The framework relies on predefined geometric and chemical criteria for contact definition, potentially missing non-canonical interaction types."
   },
-  "https://www.biorxiv.org/content/10.64898/2026.06.19.733443v1": {
-    "title": "Discovery of CDK4-selective molecular glue degraders by high-throughput proteomics",
-    "summary": "The study utilizes a high-throughput, MS-based proteomics screening platform to identify novel molecular glue degraders (MGDs) targeting CDK4. By screening thousands of CRBN-directed compounds, the authors identified NE26394, which functions through a ternary complex mechanism involving the recruitment of INK4 family proteins. The work demonstrates an automated analytical workflow for the discovery of proximity-inducing molecules and provides mechanistic insights into target-specific protein degradation.",
-    "abstract": "Molecular glue degraders (MGDs) are proximity-inducing molecules that promote the destruction of disease-causing proteins by stabilizing novel interfaces between E3 ubiquitin ligases and target proteins. The rational design of MGDs remains exceptionally challenging, historically relying on serendipitous discoveries. Here, we deployed a high-throughput, mass spectrometry (MS)-based screen evaluating thousands of cereblon (CRBN)-directed compounds to expedite the identification of novel neosubstrates. This workflow led to the discovery of NE26394, a first-in-class MGD that selectively eliminates cyclin-dependent kinase 4 (CDK4), a critical oncogenic driver of cell cycle progression. Mechanistically, NE26394-induced CDK4 recognition by CRBN depends on the co-recruitment of endogenous INK4 family proteins. In CDK4-dependent cancer models, NE26394 effectively mimics the anti-proliferative RB-E2F pathway perturbations induced by clinical CDK4 inhibitors, rendering it an attractive candidate for further preclinical development.",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.06.19.733443v1",
-    "source": "bioRxiv",
-    "categories": [
-      "mass spectrometry",
-      "automated analytical chemistry"
-    ],
-    "author": "Zanon, P. R. A., Shashikadze, B., Winkler, D., Scheller, I., Bednarz, A., Bartoschek, D., Machata, S., Graef, T., Ohmayer, U., Schwalb, B., Steger, M., Daub, H.",
-    "detailed_analysis": "**TL;DR:** High-throughput MS-based proteomics screen identified NE26394 as a first-in-class CDK4-selective molecular glue degrader.\n\n**Method:** High-throughput MS-based proteomics screening of CRBN-directed compounds.\n\n**Key Results:**\n- Discovery of NE26394, a selective CDK4 degrader.\n- Mechanism requires co-recruitment of endogenous INK4 family proteins.\n\n**Limitations:** Mechanism of action is dependent on endogenous INK4 protein levels, potentially limiting efficacy in INK4-deficient tumors."
-  },
   "https://www.biorxiv.org/content/10.64898/2026.06.19.733483v1": {
     "title": "A complete RXFP1-relaxin interaction model unlocks the design of potent mini-protein modulators",
     "summary": "The study utilizes deep learning-based structural modeling (AlphaFold-Multimer) to resolve the RXFP1-relaxin complex structure, identifying the extracellular linker as a key activation switch. This structural insight enables the de novo design of mini-protein agonists and antagonists that modulate receptor activity via a non-canonical mechanism, demonstrating the utility of AI-driven inverse design for complex GPCR targets.",
@@ -2426,79 +2194,6 @@
     ],
     "author": "Clement, J., Lkhagvajargal, T., Hoare, B. L., Myint, T., Fox, D. R., Wang, C., Knott, G. J., Bathgate, R. A., Grinter, R.",
     "detailed_analysis": "**TL;DR:** Integrated AlphaFold-Multimer structural modeling and de novo protein design to create RXFP1 modulators with low-nanomolar potency.\n\n**Method:** Deep learning-based structural modeling and de novo protein design.\n\n**Key Results:**\n- Generated high-confidence RXFP1-relaxin complex structural model.\n- Designed mini-protein agonists and antagonists achieving low-nanomolar activity in cell lines.\n\n**Limitations:** Requires experimental validation to confirm the predicted structural mechanism of linker stabilization."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005008/v1": {
-    "title": "Explicitness in SMILES Representation via ExACT: Improved Tokenization for Aqueous Solubility Prediction",
-    "summary": "The paper introduces ExACT (Explicit Atom level Context Tokenization), a novel tokenization method that enhances SMILES-based molecular representations by incorporating explicit atom-level chemical context. By systematically evaluating four levels of SMILES explicitness on the AqSolDB dataset, the authors demonstrate that increased chemical detail in the input representation consistently improves predictive performance for aqueous solubility, while simultaneously reducing feature dimensionality and computational overhead compared to traditional fingerprints and existing tokenization schemes.",
-    "abstract": "The representation of molecular structure in textual form plays a central role in data-driven cheminformatics, not just for deep learning models that often rely on sequence-based inputs, but also for classic machine learning pipelines which are still relevant in this field. The Simplified Molecular Input Line Entry System (SMILES) representation and its explicit variants differ substantially, yet the implications of this difference for tokenization and downstream property prediction remain insufficiently characterized. This paper systematically investigates the role of explicitness in SMILES representation and its impact on aqueous solubility prediction. Four SMILES variations ranging from basic and canonical to explicit and explicit canonical are reviewed to illustrate how increasing explicit chemical detail alters the available information content. Building on this analysis, a novel tokenization approach termed ExACT (Explicit Atom level Context Tokenization) is introduced, which directly leverages atom level explicitness and local chemical context. In addition, a general strategy for enhancing existing tokenization methods through increased explicitness is proposed and demonstrated by upgrading the current state of the art atomin-SMILES method to an explicit variant. All approaches are evaluated on the AqSolDB dataset using consistent machine learning pipelines and cross validation 1 protocols. The results show that increased explicitness systematically improves predictive performance across tokenization strategies, yielding higher coefficients of determination, lower mean absolute and root mean squared errors, and reduced variance across folds. The proposed ExACT method achieves the best overall performance, largely outperforming traditional molecular fingerprint representations while remaining statistically comparable to the best competing tokenization methods. Furthermore, the efficiency analysis demonstrated that ExACT offers additional computational advantages, including lower dimensionality and the elimination of the decoding step, resulting in faster feature computation. These findings demonstrate that explicit SMILES representations encode chemically meaningful information that can be effectively exploited through context-aware tokenization, providing an interpretable and computationally efficient alternative representation for molecular property prediction. Scientific contribution This work investigates the role of explicitness in SMILES and its impact on aqueous solubility prediction, proposes a novel ExACT tokenization method and a general strategy for enhancing existing tokenization methods through increased explicitness.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005008/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "molecular representations"
-    ],
-    "author": "Domagoj Begus\u030cic\u0301, Damir Pintar, Zlatko Smole, Ernest Mes\u030ctrovic\u0301, Domagoj Begu\u0161i\u0107",
-    "detailed_analysis": "**TL;DR:** Introduced ExACT tokenization for explicit SMILES, achieving superior aqueous solubility prediction on AqSolDB with lower dimensionality and faster computation.\n\n**Method:** Atom-level context tokenization leveraging explicit SMILES representations.\n\n**Key Results:**\n- ExACT outperformed traditional molecular fingerprints on AqSolDB.\n- Increased SMILES explicitness systematically reduced RMSE and variance across cross-validation folds.\n\n**Limitations:** Evaluation limited to aqueous solubility prediction on the AqSolDB dataset."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005025/v1": {
-    "title": "Machine Learning Surrogate Modeling of Materials Extrusion for Lithium-Ion Battery Electrode Dry Manufacturing",
-    "summary": "This study develops a machine learning surrogate modeling framework to accelerate DEM-based simulations of dry electrode extrusion for lithium-ion batteries. By training models on microstructure descriptors (void fraction, tortuosity, connectivity) derived from DEM, the authors enable rapid inverse design and multi-objective optimization of manufacturing parameters, validated by Shapley additive explanations for interpretability.",
-    "abstract": "Dry electrode manufacturing, such as extrusion and 3D-printing, offers a promising path toward more sustainable and cost-efficient lithium-ion battery production. However, optimizing extrusion-induced microstructure formation using only high-fidelity particle simulations remains computationally expensive. In this study, we develop a machine learning surrogate modeling framework to accelerate discrete element method (DEM)-based extrusion process analysis and inverse design. Six material and process parameters were selected using Latin Hypercube Sampling, and the corresponding evolutions of microstructure were generated from DEM simulations. The simulated time-dependent microstructure descriptors were further processed into quasi-steady state metrics, including void fraction, tortuosity factor, and effective (Binder and Carbon nanofiber)-network connectivity descriptors. Multiple regression algorithms were systematically benchmarked to construct fast surrogate models for predicting extrusion-induced microstructural states. The optimized models showed good predictive capability across the target descriptors, enabling rapid exploration of material-process-microstructure relationships at a substantially lower computational cost than direct DEM simulation. Shapley additive explanations were further employed to interpret parameter contributions and identify the dominant factors. The trained surrogate models were then coupled with single- and multi-objective optimization strategies to demonstrate inverse process design for targeted pore volume fraction, reduced tortuosity, and enhanced electronic connectivity. In addition, the time-series microstructural data were leveraged to further improve the predictive capability of the surrogate framework. This work establishes a data-efficient and interpretable workflow that integrates particle-scale simulations, machine learning, and process optimization, providing a scalable pathway for AI-accelerated manufacturing design of next-generation energy storage electrodes.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005025/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "inverse design"
-    ],
-    "author": "Pei Sun, Francisco Fernandez, Diego E. Galvez-Aranda, Jean-Paul Chehab, Paul Vigneaux, Alejandro A. Franco",
-    "detailed_analysis": "**TL;DR:** Developed a machine learning surrogate model to predict DEM-simulated battery electrode microstructure, achieving rapid inverse design of extrusion parameters.\n\n**Method:** Regression-based surrogate modeling of DEM-simulated microstructure descriptors.\n\n**Key Results:**\n- Surrogate models enabled rapid prediction of void fraction, tortuosity, and network connectivity.\n- Shapley additive explanations identified dominant material-process parameters for microstructure control.\n\n**Limitations:** Performance relies on the accuracy and parameter space coverage of the underlying DEM simulation data."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005061/v1": {
-    "title": "Ground-state chromophore geometry tracks quantum yield across fluorescent proteins, while cage size reports chemistry",
-    "summary": "This study performs a large-scale structural analysis of 838 fluorescent protein (FP) crystal structures to investigate the relationship between chromophore environment (cage size, torsional accessibility) and quantum yield. By scanning methine-bridge torsions (\u03c4 and \u03c6) and identifying gatekeeper residues (e.g., position 203), the authors demonstrate that global cage size is a poor predictor of brightness, whereas ground-state chromophore geometry (specifically planarity) correlates with quantum yield in red FPs. The work provides a nuanced, quantitative framework for protein engineering, shifting the design focus from global rigidity to local geometric control.",
-    "abstract": "A common explanation for brightness variation in fluorescent proteins (FPs) is that tight chromophore cages produce bright proteins. This model predicts that quantum yield should track the dihedral rotational space available to the chromophore. We tested that prediction across 838 FP crystal structures from the Protein Data Bank. For each structure, we scanned the chromophore's two methine-bridge torsions, \u03c4 and \u03c6. We measured two features of the chromophore environment: the fraction of torsional space that is sterically accessible, and the angular distance from the deposited chromophore to the nearest planar geometry. The scan shows a consistent family-wide asymmetry. The I-bond, the cis-trans isomerization axis, is clamped in all color classes. The P-bond, the phenol-flip axis, remains the variable degree of freedom. Gatekeeper analysis identifies position 203, in avGFP numbering, as the dominant P-bond constraint. It is the first steric barrier in 21% of all sweep events. Cage size does not generally track quantum yield. It mainly reports chromophore chemistry. Indole-based cyan FPs and acylimine-based red FPs have the tightest cages, while imidazole-based blue FPs have the loosest. In red FPs, quantum yield is associated instead with ground-state chromophore geometry. More twisted crystallographic chromophores are consistently dimmer. The scan also shows that rigidity is not a single property. Cage size, ground-state geometry, gatekeeper residues, and thermal immobilization are separate measures of rigidity, and they have different relationships to quantum yield. Fluorescent-protein design should therefore target local control of chromophore geometry rather than global cage tightening.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005061/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "physics-informed neural networks",
-      "molecular representations"
-    ],
-    "author": "Marc Zimmer",
-    "detailed_analysis": "**TL;DR:** Analyzed 838 fluorescent protein crystal structures to show ground-state geometry, not cage size, dictates quantum yield.\n\n**Method:** Steric accessibility scanning of chromophore methine-bridge torsions.\n\n**Key Results:**\n- Cage size correlates with chromophore chemistry, not quantum yield.\n- Red FP quantum yield correlates with ground-state chromophore twist; more twisted equals dimmer.\n\n**Limitations:** Analysis relies on static PDB crystal structures, which may not fully represent dynamic solution-state behavior."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005018/v1": {
-    "title": "Single-crystal-to-single-crystal solar energy storage by a hydrogen-bonded anthracene lattice",
-    "summary": "The study reports a solid-state molecular solar thermal (MOST) system utilizing a hydrogen-bonded anthracene lattice (9-pyridyl anthracene and 9-anthracenecarboxylic acid). The system achieves single-crystal-to-single-crystal photocycloaddition with high conversion and enables thermally-driven retrocyclization without melting, effectively decoupling the energy release temperature from the melting point through crystal engineering.",
-    "abstract": "Solid-state (SS) systems for molecular solar thermal (MOST) energy storage are desirable for their simplicity and higher energy storage density compared to solution-based MOST systems, but it is diTicult to design systems that both achieve high conversion to the metastable photoproduct and undergo thermally-driven release of the stored heat without melting. Anthracene (An) photocycloaddition to dianthracene (diAn) can proceed to high conversion in the solid state, but few crystalline Ans are appropriately aligned for dimerization, and even fewer diAns thermally retrocyclize without melting. By combining 9-pyridyl anthracene and 9-anthracenecarboxylic acid, we form hydrogen-bonded and \u03c0-stacked chains that undergo high-conversion single-crystal-to-single-crystal photocycloaddition under simulated sunlight. Disordered packing in the lattice produces a mixture of the pyridyl-carboxylate \u201cheterodimer,\u201d the pyridyl homodimer, and the carboxylic acid homodimer. Calorimetry reveals that the crystalline photocycloaddition product has a large separation between its thermal retrocyclization and melting temperatures. As a result, the material can be cycled entirely in the solid state. This work both presents an easily-assembled all-SS crystal-to-crystal cyclable MOST system and demonstrates that hydrogen bonding can be leveraged to increase the temperature gap between retrocyclization and melting.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005018/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "exciting chemistry"
-    ],
-    "author": "Eric Schreiber, Hovnan Simonyan, Madeleine Y. Popofsky, Aleksa Banki, Madison E. Logelin, Christopher Kim, Amymarie K. Bartholomew",
-    "detailed_analysis": "**TL;DR:** Developed a hydrogen-bonded anthracene lattice for solid-state molecular solar thermal energy storage, achieving full solid-state cycling without melting.\n\n**Method:** Co-crystallization of 9-pyridyl anthracene and 9-anthracenecarboxylic acid.\n\n**Key Results:**\n- Achieved single-crystal-to-single-crystal photocycloaddition.\n- Increased temperature gap between thermal retrocyclization and melting via hydrogen-bonded lattice stabilization.\n\n**Limitations:** Lattice disorder results in a mixture of heterodimer and homodimer products rather than a single pure species."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005067/v1": {
-    "title": "A Unified Strategy for \u03b1-Alkoxyalkyl Radical Generation via Pinacol Boronic Ester Precursors",
-    "summary": "A novel radical generation strategy utilizing transesterification of stable pinacol boronic esters with catechol methyl borate to form radical-active Bcat intermediates. This nucleohomolytic substitution pathway enables the generation of \u03b1-alkoxyalkyl radicals under mild conditions, bypassing the need for photocatalysts or toxic reagents, and demonstrating scalability for the synthesis of complex ether-containing molecules.",
-    "abstract": "A general method to generate \u03b1-alkoxyalkyl radicals from pinacol boronic ester precursors (R\u2013Bpin) has been developed. Theses radical precursors are stable in air, easy to prepare, and readily accessible pinacol boronic esters via Matteson homologation followed by a 1,2-metalate shift with a broad range of metal alkoxides. The key step is a transesterification with catechol methyl borate (MeOBcat), converting the inert Bpin species into a radical-active Bcat intermediate, which then undergoes nucleohomolytic substitution at boron to release the desired radical. This approach is practical, scalable (demonstrated at 4 mmol scale), and broadly applicable. It avoids toxic reagents and expensive photocatalysts, offering a straightforward route to ether-containing molecules relevant to the synthesis of natural product synthesis and bioactive compounds.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005067/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "exciting chemistry"
-    ],
-    "author": "Emy Andr\u00e9-Joyaux, Lise Benoist, Agathe Chambe, Fabrice D\u00e9n\u00e8s, Philippe Renaud",
-    "detailed_analysis": "**TL;DR:** Developed a general method for \u03b1-alkoxyalkyl radical generation via transesterification of Bpin precursors to radical-active Bcat intermediates, demonstrated at 4 mmol scale.\n\n**Method:** Transesterification of Bpin with catechol methyl borate\n\n**Key Results:**\n- Scalable synthesis at 4 mmol\n- Avoids toxic reagents and expensive photocatalysts\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.26434/chemrxiv.15005020/v1": {
-    "title": "Competing Contributions in the Inverted Singlet\u2013Triplet Gap Mechanism",
-    "summary": "This study investigates the mechanism of singlet-triplet inversion in organic molecules using EOM-CCSD and CIS-based reference analysis. It quantitatively disentangles the contributions of double-excitation character (correlation-driven) and exchange interaction (triplet-stabilizing) across diverse molecular datasets, demonstrating that double-excitation character is not a sufficient predictor for inversion, but rather a result of a complex competition between electronic correlation and exchange effects.",
-    "abstract": "Molecules with inverted singlet-triplet gaps are promising candidates for nextgeneration organic light-emitting diode emitters, but the origin of singlet-triplet inversion remains unresolved. Here, we examine the relationship between singlet-triplet gaps, double-excitation character, and exchange interaction across three complementary molecular datasets: substituted heptazine derivatives, vibrationally sampled ensembles of isopyrene and azupyrene, and a chemically diverse set of 53 molecules. Using EOM-CCSD together with a state matching and CIS-based reference analysis, we isolate the correlation-driven contribution associated with double excitations from the dominant single-excitation contribution to the gap. We find that double excitations do contribute significantly to stabilizing the first excited singlet state relative to the corresponding triplet and thereby reducing the singlet-triplet gap. However, molecules with positive and negative singlet-triplet gaps can exhibit comparable double-excitation character, showing that double-excitation character alone is not a universal predictor of inversion. Instead, singlet-triplet inversion is governed by the competition between correlation-driven singlet stabilization and exchange-driven triplet stabilization. These findings provide a broader mechanistic framework for understanding and designing inverted-gap molecules.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005020/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "new frontiers chemistry"
-    ],
-    "author": "Divya, Marc H. Garner, Pooria Dabbaghi, Leonardo Evaristo de Sousa, Piotr de Silva",
-    "detailed_analysis": "**TL;DR:** Analyzed singlet-triplet inversion mechanisms using EOM-CCSD across 53 molecules, finding that double-excitation character is insufficient to predict inversion.\n\n**Method:** EOM-CCSD with state matching and CIS-based reference analysis.\n\n**Key Results:**\n- Double excitations stabilize singlet states but do not universally predict inversion.\n- Inversion results from competition between correlation-driven singlet stabilization and exchange-driven triplet stabilization.\n\n**Limitations:** Double-excitation character is not a universal predictor of singlet-triplet inversion."
   },
   "https://doi.org/10.26434/chemrxiv.15004987/v1": {
     "title": "When Chirality Collides: Pathway Complexity to Emergent Supramolecular Asymmetry in Peptide Assemblies",
@@ -2525,98 +2220,6 @@
     "author": "Kayvan Moradi, Marko M. Melander",
     "detailed_analysis": "**TL;DR:** Grand canonical DFT simulations demonstrate that pH- and potential-dependent surface coverage dictates 4- vs 2-electron ORR selectivity on Au(100) and Au(111) surfaces.\n\n**Method:** Grand canonical density functional theory (GC-DFT) simulations.\n\n**Key Results:**\n- O2 adsorption and O-O bond cleavage kinetics are more sensitive to surface coverage than electrode potential.\n- Neglecting coverage effects leads to qualitatively incorrect mechanistic predictions for ORR selectivity.\n\n**Limitations:** Findings are limited to Au(100) and Au(111) single-crystal surfaces."
   },
-  "https://doi.org/10.26434/chemrxiv.15005014/v1": {
-    "title": "Sulfamate synthesis via aqueous electrocatalytic N\u2013S coupling through interfacial microenvironment optimization",
-    "summary": "The study reports an electrochemical N-S coupling process for the synthesis of sulfamate from sulfide pollutants and ammonia. It utilizes interfacial microenvironment engineering (PTFE-modified carbon surfaces) to enhance reactant enrichment and product desorption. Mechanistic insights, supported by surface-sensitive analysis, indicate that the reaction proceeds via surface-adsorbed high-valent sulfur intermediates (*SO3) rather than bulk-phase coupling, providing a novel electrochemical pathway for waste-to-chemical transformation.",
-    "abstract": "Converting hazardous S2\u2013 industrial pollutant into valuable chemicals provides a sustainable method for waste upgrading and resource recovery. Here we develop an aqueous electrochemical N\u2013S coupling route to promote anodic S2\u2013 oxidation and subsequent coupling with NH3 to synthesize sulfamate (H2N\u2013SO3\u2013) under ambient conditions. By optimizing the interfacial microenvironment for efficient enrichment of reactants and facile desorption of products, carbon surface decorated with 40% PTFE exhibits the highest sulfamate FE of 24.9% and a yield rate of 5.1 mg h\u20131 cm\u20132. Mechanistic studies reveal that on-surface N\u2013S bond formation via adsorbed high\u2011valent sulfur species (*SO3) is more favorable than in-solution coupling between bulk sulfite (SO32\u2013) and ammonia. This work provides a practical and environmentally friendly strategy for waste S2\u2013 upgrading and value-added sulfamate formation, opening new avenues for electrochemical N\u2013S coupling and broader S\u2011rich waste\u2011to\u2011chemical transformations.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005014/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "reaction discovery, optimization",
-      "exciting chemistry"
-    ],
-    "author": "Zhihui Yao, Daisong Chen, Jin Shang, Tian Zeng, Edmund C. M. Tse",
-    "detailed_analysis": "**TL;DR:** Electrochemical N\u2013S coupling of S2\u2013 and NH3 to sulfamate achieves a 24.9% Faradaic efficiency.\n\n**Method:** PTFE-modified carbon anode for interfacial microenvironment optimization.\n\n**Key Results:**\n- 24.9% Faradaic efficiency for sulfamate\n- 5.1 mg h\u20131 cm\u20132 yield rate\n\n**Limitations:** Low Faradaic efficiency suggests significant competing side reactions during anodic oxidation."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005060/v1": {
-    "title": "Selective functionalizations of quinolines and isoquinolines via intermolecular group transfer reactions",
-    "summary": "This article reports a strategy for the site-selective functionalization of electron-deficient quinolines and isoquinolines by employing a temporary dearomatization strategy to oxazinoazaarenes. This approach overcomes the polarity mismatch between electrophilic nitrene/carbene intermediates and the heterocycles, enabling C3-amidation and C3/C4-amidoarylation via photochemical nitrene transfer, as well as Rh-catalyzed carbene transfer to access diverse functionalized scaffolds.",
-    "abstract": "Nitrene and carbene transfer reactions constitute powerful strategies for constructing structurally complex and diverse molecules from simple precursors. However, their application to the direct functionalization of quinolines and isoquinolines remains limited due to a polarity mismatch between electrophilic nitrene/carbene intermediates and electrondeficient heterocycles. Herein, we demonstrate that temporary dearomatization of N-heterocycles to oxazinoazaarenes enables a one-pot photochemical nitrene transfer/rearomatization sequence to achieve challenging C3 amidations and C3/C4 amidoarylations of quinolines with high regioselectivity. Complementary Rh-catalyzed carbene transfer provides access to azabicyclo[4.1.0]heptanes, C3-alkylated quinolines or C4-alkylated isoquinolines, depending on the identity of the carbene precursor. This strategy overrides intrinsic electronic bias in electron-deficient azaarenes, enabling predictable and site-selective C\u2013N and C\u2013C bond formations at typically unreactive positions.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005060/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "exciting chemistry"
-    ],
-    "author": "Chenxi Lin, Ganesh Chandra Upreti, Jianming Yang, Ilia A. Guzei, Jennifer M. Schomaker",
-    "detailed_analysis": "**TL;DR:** Temporary dearomatization of N-heterocycles enables site-selective C3-amidation and C3/C4-amidoarylation of quinolines/isoquinolines via photochemical nitrene transfer.\n\n**Method:** Photochemical nitrene transfer and Rh-catalyzed carbene transfer.\n\n**Key Results:**\n- Achieved site-selective C3-amidation and C3/C4-amidoarylation of quinolines.\n- Rh-catalyzed carbene transfer enables access to azabicyclo[4.1.0]heptanes, C3-alkylated quinolines, or C4-alkylated isoquinolines.\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.26434/chemrxiv.15005003/v1": {
-    "title": "Large Language Models in Drug Discovery and Development: Multimodal Applications, Translational Challenges, and Future Perspectives",
-    "summary": "A comprehensive review of LLM applications in drug discovery, categorizing models by paradigm (text, molecular, protein, multimodal, agentic) and evaluating their translational maturity. It provides a critical framework for assessing evidence-readiness, highlighting the gap between benchmark-based performance and prospective experimental validation in pharmaceutical workflows.",
-    "abstract": "Large language models (LLMs) are increasingly used as knowledge-integration, hypothesisgeneration, molecular-representation, clinical-workflow, and documentation-support systems across drug discovery and development. This review adopts a full-pipeline perspective, spanning target identification, molecular generation, virtual screening, ADMET and toxicity assessment, clinical-trial optimization, pharmacology support, pharmacovigilance, regulatory documentation, and emerging agentic workflows. To avoid a simple accumulation of application scenarios, the article organizes the literature around a central analytical thread: how different LLM paradigms create different levels of pharmaceutical value, evidence maturity, validation burden, and translational risk. We distinguish biomedical text LLMs, molecular language models, protein and omics language models, multimodal molecular systems, retrieval-augmented generation systems, and tool-augmented or agentic workflows. For each paradigm and pipeline stage, we separate workflow efficiency, hypothesis generation, candidate prioritization, and validated drug-discovery outcomes. Current evidence shows that LLMs can improve literaturescale synthesis, interface design, molecular ideation, patient\u2013trial matching, pharmacovigilance triage, and structured evidence organization. However, many claims remain based on benchmark evaluation, retrospective analysis, prototype workflows, or case demonstrations rather than prospective experimental or clinical validation. Major limitations include hallucination, data leakage, benchmark saturation, training\u2013test similarity, weak out-of-distribution performance, insufficient wet-lab confirmation, limited route-feasibility analysis, uncertain patentability, model drift, privacy risks, and incomplete auditability. This review therefore proposes an evidencereadiness framework that classifies applications from proof-of-concept to benchmark validation, retrospective external validation, prospective workflow testing, controlled deployment, and regulatory-grade use. By linking application scope, model paradigm, evidence maturity, and risk-aware validation requirements, the article clarifies where LLMs are practically useful today, where claims remain preliminary, and what technical, experimental, clinical, and governance advances are required before LLM outputs can support high-consequence pharmaceutical decision-making.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005003/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "multimodal learning chemistry",
-      "generative models for molecules",
-      "benchmarking ML chemistry"
-    ],
-    "author": "Liuqing Yang, DongSheng He, Hong Wan, Jiangping Zhu, Pei Zhou, Zhongjian Wang",
-    "detailed_analysis": "**TL;DR:** Review of LLM paradigms in drug discovery, proposing an evidence-readiness framework to categorize applications from proof-of-concept to regulatory-grade use.\n\n**Method:** Systematic review of LLM paradigms across drug discovery pipelines.\n\n**Key Results:**\n- Categorized LLM applications into an evidence-readiness framework.\n- Identified high utility in literature synthesis, molecular ideation, and clinical trial matching.\n\n**Limitations:** Current evidence relies heavily on retrospective benchmarks and prototypes rather than prospective experimental or clinical validation."
-  },
-  "https://doi.org/10.26434/chemrxiv.15004999/v1": {
-    "title": "Large Language Models for Small-Molecule Chemical Discovery: From Chemical Language Representation to Closed-Loop Experimental Validation",
-    "summary": "This review provides a comprehensive technical synthesis of LLM-driven small-molecule discovery, covering the integration of heterogeneous chemical data (strings, graphs, spectra, and text) through multimodal alignment and tool-augmented agents. It evaluates the transition from generative modeling to closed-loop experimental validation, addressing key challenges in molecular representation, synthesis-aware design, and the development of autonomous scientific world models.",
-    "abstract": "Small molecules are not only structural entities but also chemical language objects that can be represented as strings, graphs, three-dimensional conformers, reaction equations, spectra, laboratory records, and natural-language descriptions. Recent advances in large language models (LLMs) have created a new interface for small-molecule discovery by connecting these heterogeneous representations through sequence modeling, multimodal alignment, tool use, and iterative experimental feedback. This review synthesizes LLM-driven small-molecule discovery from chemical language representation to molecular generation, property-oriented optimization, synthesis-aware design, retrosynthesis planning, and closed-loop validation. Compared with broad surveys of AI in chemistry and drug-centered reviews, this article treats small molecules as general design objects across pharmaceuticals, catalysts, energy molecules, fluorescent probes, agrochemicals, green solvents, and functional organic materials. We further position molecular language models as one branch of scientific world models, in which genes, proteins, reactions, and small molecules are represented as language-like objects that encode biological and chemical regularities. We review molecular representations, datasets, benchmarks, evaluation metrics, model architectures, multimodal systems, and tool-augmented LLM agents. Finally, we discuss autonomous laboratories, experimental feedback loops, chemical hallucination, synthesizability constraints, benchmark standardization, safety, and human\u2013AI collaboration. We argue that the next stage of molecular discovery should move beyond validity-centered generation toward experimentally reliable, synthesis-aware, and feedback-driven chemical design.",
-    "link": "https://doi.org/10.26434/chemrxiv.15004999/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "generative models for molecules",
-      "multimodal learning chemistry",
-      "reaction prediction, retrosynthesis",
-      "molecular representations",
-      "benchmarking ML chemistry",
-      "automated scientific discovery"
-    ],
-    "author": "Liuqing Yang, Zhongjian Wang, Hong Wan, Jiangping Zhu, Pei Zhou",
-    "detailed_analysis": "**TL;DR:** Review of LLM-driven small-molecule discovery frameworks, identifying a shift from validity-centered generation to synthesis-aware, closed-loop experimental validation.\n\n**Method:** Synthesis of multimodal LLM architectures and agentic workflows.\n\n**Key Results:**\n- Categorized chemical representations into strings, graphs, 3D conformers, spectra, and natural language.\n- Proposed transition from generative models to autonomous, tool-augmented scientific world models.\n\n**Limitations:** Review-based synthesis lacks novel quantitative benchmarking or experimental validation."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005013/v1": {
-    "title": "Activating MoS2 Layers with Keggin-type Polyoxometalates as Dual Electron and Proton Shuttles for Efficient Hydrogen Evolution",
-    "summary": "The study investigates the modification of 2D MoS2 with Keggin-type polyoxometalates (POMs) to enhance hydrogen evolution reaction (HER) kinetics. By utilizing DFT calculations and impedance spectroscopy, the authors demonstrate that POMs act as dual electron and proton shuttles, with performance dictated by orbital energy alignment (LUMO levels) and Br\u00f8nsted basicity. The work provides a mechanistic understanding of how molecular energetics at the interface can accelerate catalytic turnover, shifting the rate-determining step in the HER pathway.",
-    "abstract": "The development of efficient and sustainable electrocatalysts for the hydrogen evolution reaction (HER) is critical for large-scale green hydrogen production. Herein, we report a roomtemperature, aqueous-phase strategy to engineer functional hybrid nanomaterials by anchoring Keggin-type polyoxometalates (POMs), specifically [PW12O40]3- (PW12) and [PW9O34]9- (PW9), onto 2D MoS2 sheets. Spectroscopic characterization and DFT calculations reveal an interfacial redox mechanism during synthesis, where electron transfer from an initially charged 1T-MoS2 phase reduces the POMs. This electronic redistribution drives a strong chemisorption that chemically locks the clusters onto a highly stable, POM-activated MoS2 matrix, successfully preventing POM leaching. Electrochemically, the hybrids deliver a 100 mV reduction in the HER overpotential to reach -10 mA/cm2 (operating at 257 mV), shifting the rate-determining step toward a fast, competitive Volmer-Heyrovsky pathway. Comprehensive impedance spectroscopy demonstrates that the integrated POMs function as dual electron and proton shuttles, providing a 4.7-fold kinetic acceleration that decouples performance from simple geometric surface area. Crucially, we show that this catalytic boost is governed by optimal orbital energy alignment and balanced Br\u00f8nsted basicity. PW12 achieves superior turnover kinetics due to its low-lying LUMO and moderate proton affinity, whereas PW9 is constrained by its higher electrostatic repulsion and excessive basicity that binds protons too tightly. This work demonstrates how molecular energetics and proton-release dynamics can activate 2D matrices for stable interfacial electrocatalysis.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005013/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "physics-informed neural networks"
-    ],
-    "author": "N.V. Vassilyeva, J. Quir\u00f3s-Huerta, F. Hosseini, M. Morant-Giner, C. Bo, A. Sol\u00e9-Daura, E. Coronado, A. Forment-Aliaga, Joaqu\u00ed\u00adn Soriano-L\u00f3pez",
-    "detailed_analysis": "**TL;DR:** Anchoring Keggin-type POMs onto 2D MoS2 sheets achieves a 100 mV reduction in HER overpotential and a 4.7-fold kinetic acceleration.\n\n**Method:** Room-temperature aqueous-phase synthesis with DFT-guided interfacial redox engineering.\n\n**Key Results:**\n- 100 mV reduction in HER overpotential at -10 mA/cm2.\n- 4.7-fold kinetic acceleration via dual electron/proton shuttle mechanism.\n\n**Limitations:** Performance is highly sensitive to POM orbital energy alignment and Br\u00f8nsted basicity, limiting broad applicability to other clusters."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005019/v1": {
-    "title": "GCI-TPs: Identifying Potentially Hazardous Transformation Products of Global Chemical Inventory Compounds",
-    "summary": "This study addresses the environmental challenge of transformation product (TP) identification by generating a large-scale database (GCI-TPs) containing over 13 million predicted TPs from global chemical inventory compounds. It utilizes BioTransformer 4.0 for multi-step biotic and abiotic prediction and applies PMT (persistence, mobility, toxicity) criteria to prioritize hazardous compounds. The work identifies structural flags for PMT-TP formation and highlights gaps in existing experimental data, providing a resource for non-target screening and environmental risk assessment.",
-    "abstract": "Environmental contamination from an ever-increasing number of chemicals is a subject of high concern, with over one hundred thousand discrete chemicals listed in global chemical inventory (GCI) recently compiled in the ZeroPM project. Furthermore, as compounds enter the environment they often form transformation products (TPs) which, like their precursors, may have hazardous properties. For example, TPs are generally more mobile than their precursors and may have greater persistence and toxicity. Despite this, relatively little information about environmental TPs is available, with only a few thousand entries in databases. Although TP prediction can be used to fill these gaps, combinatorial explosion generally limits the practical integration of predicted TPs into typical non-target workflows to one prediction step, while experimental confirmation of potentially millions of predicted TPs is infeasible both in terms of time and costs. This study attempts to fill some of these TP knowledge gaps by using multi-step environmental biotic and abiotic TP prediction of compounds on the ZeroPM GCI using BioTransformer 4.0, as well as prioritize which predicted TPs are likely to pose the greatest environmental risk in terms of persistence, mobility and toxicity (PMT) to allow for better prioritization. This resulted in the GCI-TPs database, which contains over 13 million predicted TPs corresponding to over 42 million reactions. Of those, 5481 compounds were labeled as potential dead-end compounds (defined here as compounds that are not predicted to transform further) indicating their likely persistence, while 478 were also predicted to fulfill either the very mobile, or toxic and (very) mobile criteria of the European classification labeling and packaging (CLP) definition of PMT compounds. Grouping of the precursor compounds revealed 20 substructures that can act as flags for potential PMT-TP formation. Interrogation of GCI-TPs and the predicted TPs also revealed several potential gaps in the reaction pathways of experimental TP data, which may help focus subsequent data collection efforts to help improve prediction methods. The dead-end PMT- TPs and predicted values are available on the NORMAN Suspect List Exchange, while that and all predicted TP data is available through the GCI-TPs website (https://gcitps.lcsb.uni.lu/).",
-    "link": "https://doi.org/10.26434/chemrxiv.15005019/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "structure elucidation, analytical chemistry"
-    ],
-    "author": "Emma H. Palm, Mikhail Vorobyov, Bashir Mayahi, Hesam Korki, Moustapha Cheikh, Siyang Tian, David S. Wishart, Emma L. Schymanski, Emma Helena Palm",
-    "detailed_analysis": "**TL;DR:** Generated a database of 13 million transformation products from global chemical inventory compounds using BioTransformer 4.0, identifying 478 potential PMT-hazardous compounds.\n\n**Method:** Multi-step biotic/abiotic transformation prediction via BioTransformer 4.0.\n\n**Key Results:**\n- 13 million predicted TPs from 42 million reactions. - 478 compounds identified as meeting PMT criteria.\n\n**Limitations:** Predictions rely on BioTransformer 4.0 accuracy and lack experimental validation for the vast majority of the 13 million entries."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005002/v1": {
-    "title": "When Does Framework Topology Matter Beyond Pore Metrics in MOF Adsorption Prediction?",
-    "summary": "This study evaluates the predictive power of topological versus geometric descriptors in MOF adsorption modeling. By comparing topology-only, geometry-only, and combined models for CH4 and CO2 uptake, the authors demonstrate that while geometric pore metrics (surface area, void fraction) are the primary drivers of performance, topological descriptors provide significant incremental value in specific regimes where connectivity and confinement dominate adsorption behavior, particularly at lower pressures.",
-    "abstract": "MOF chemists often evaluate frameworks through two complementary languages: familiar pore metrics and framework topology. In adsorption screening, however, fast predictive models usually describe a structure mainly by density, surface area, pore apertures, cavity sizes and void fractions. This raises a practical question: after these pore metrics are known, does topology still add useful information? Here, we compare topology-only, geometry-only and topology+geometry descriptors for methane and carbon dioxide uptake across low-and high-pressure conditions. Compact geometry is the essential first baseline and almost saturates high-pressure methane prediction; adding topology changes the HGB reference model R2 only from 0.974 to 0.977. Topology is therefore not a universal shortcut and cannot replace pore metrics. Its value is selective and becomes clearer when pore access, confinement and network connectivity influence adsorption, increasing R2 from 0.673 to 0.734 for methane at 5.8 bar, from 0.678 to 0.732 for carbon dioxide at 0.15 bar and from 0.463 to 0.536 for carbon dioxide at 0.015 bar. Matched-geometry comparisons, residual diagnostics, net-specific maps and carbon dioxide shortlist analyses show that topology can change which frameworks are selected even when scalar pore descriptors look similar. The conclusion is a practical design rule for MOF screening: pore metrics should be the first lens, but topology becomes a useful complementary descriptor when adsorption depends on how pore space is connected, not only on how much pore space is present.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005002/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "molecular representations"
-    ],
-    "author": "Shayan Abaei, Hosein Alimardani, Fatemeh Masoudi, Mani Aidi, Mehrdad Asgari",
-    "detailed_analysis": "**TL;DR:** Evaluated topology versus pore metrics for MOF adsorption prediction, finding topology adds marginal value (R2 increase 0.974 to 0.977) for high-pressure methane.\n\n**Method:** Comparative analysis of topology-only, geometry-only, and hybrid descriptors.\n\n**Key Results:**\n- High-pressure methane R2: 0.974 (geometry) vs 0.977 (geometry+topology).\n- Low-pressure CO2 (0.015 bar) R2: 0.463 (geometry) vs 0.536 (geometry+topology).\n\n**Limitations:** Topology utility is highly selective and dependent on specific pressure regimes and adsorption conditions."
-  },
   "https://doi.org/10.26434/chemrxiv.15004998/v1": {
     "title": "Discovery of Sphaeriaurantins as Rapid-Acting Antiplasmodials with Dual Activity in Blood and Liver Stages",
     "summary": "The study reports the discovery and structural elucidation of sphaeriaurantins (SPAs), a novel family of glycosylated type II polyketides from Actinomycetota. Structure determination utilized a multimodal approach combining MS, NMR spectroscopy, chemical derivatization, and quantum chemical calculations (DFT-based NMR chemical shift prediction and ECD spectral simulation) to confirm stereochemistry and connectivity. The compound SPA A demonstrates potent, rapid-acting antiplasmodial activity across both blood and liver stages of P. falciparum, with a low resistance profile.",
@@ -2640,18 +2243,6 @@
     ],
     "author": "Peter H. G. Egelund, Jonathan Pfeuffer-Roosch\u00fcz, Sandip Jadhav, Iacopo Galleano, Fran\u00e7ois Crestey, Martin Lund, Felix Wojcik, Ralph Schoenleber, Christian A. Olsen, Henrik Johansson Castro, Carolin Lechner, Daniel Sejer Pedersen, Daniel Sejer Pedersen",
     "detailed_analysis": "**TL;DR:** Developed an immobilized 4-mercaptophenylacetic acid catalyst for continuous-flow native chemical ligation, enabling synthesis of peptides up to 84 amino acids.\n\n**Method:** Continuous-flow NCL using immobilized 4-mercaptophenylacetic acid catalyst.\n\n**Key Results:**\n- Synthesized peptides up to 84 amino acids in length.\n- Enabled inline desulfurization and simplified purification by removing homogeneous thiol catalysts.\n\n**Limitations:** Requires in situ activation of peptide hydrazides to acyl pyrazoles prior to ligation."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005011/v1": {
-    "title": "A Structural Model for Mononuclear Fe(II) Alkyl Persulfide Intermediates and its Sulfide Release Chemistry",
-    "summary": "The study reports the synthesis and characterization of the first mononuclear Fe(II) alkyl persulfide complex using a sterically hindered synthon. It investigates the mechanistic aspects of sulfide release triggered by chemical reduction, providing a structural model for intermediates in Fe-S cluster assembly enzymes.",
-    "abstract": "The interactions between persulfides (RSS \u2013 ) and mononuclear Fe II centers pervade biology and play central roles in both sulfide metabolism and the assembly of ubiquitous iron sulfur (Fe\u2013S) clusters. Despite this prevalence, efforts to understand and characterize mononuclear Fe II alkyl persulfides are hampered by their general instability and the synthetic inaccessibility of persulfide synthons. We report the synthesis, characterization, and reactivity of the first synthetic mononuclear Fe II alkyl persulfide species with a biologically relevant coordination environment by using a combination of a sterically hindered contact-ion stabilized alkyl persulfide synthon and a sterically encumbered FeII precursor. Reduction of the isolated Fe II -SSR complex by either a thiol (DTT) or outer sphere (Cp* 2 Co) reductants leads to sulfide release akin to the reactivity proposed for Fe II alkyl persulfide intermediates in Fe\u2013S cluster assembly enzymes.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005011/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "exciting chemistry"
-    ],
-    "author": "Keyan Li, Lev N. Zakharov, Michael D. Pluth",
-    "detailed_analysis": "**TL;DR:** Synthesized and characterized the first mononuclear Fe(II) alkyl persulfide species, demonstrating sulfide release via DTT or Cp*2Co reduction.\n\n**Method:** Sterically hindered contact-ion stabilized alkyl persulfide synthon coordination.\n\n**Key Results:**\n- First successful synthesis of mononuclear Fe(II) alkyl persulfide.\n- Demonstrated sulfide release mechanism via thiol or outer-sphere reduction.\n\n**Limitations:** Synthetic accessibility remains restricted by the requirement for highly sterically encumbered precursors."
   },
   "https://doi.org/10.26434/chemrxiv.15005012/v1": {
     "title": "Record Dissymmetry in Vibrational Optical Activity: Combining Vibronic Coupling and Aggregation in Cobalt(II) Camphorate Complexes",
@@ -2677,31 +2268,6 @@
     ],
     "author": "Pavel Polishchuk",
     "detailed_analysis": "**TL;DR:** Updated CReM framework enables faster molecular structure generation and expanded cyclic chemical space exploration via RDKit molzip-based assembly.\n\n**Method:** Context-based fragment exchange using RDKit molzip-based assembly.\n\n**Key Results:**\n- Improved scalability for large fragment databases (ChEMBL36/SureChEMBL).\n- Enhanced structural diversity through intramolecular cyclization and partial ring replacement.\n\n**Limitations:** Synthetic accessibility control remains indirect and dependent on fragment database composition."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005034/v1": {
-    "title": "Allosteric PROTAC design enables paralogue-selective AKT1 degradation",
-    "summary": "The study reports the development of SMM391, a VHL-based PROTAC utilizing an allosteric AKT ligand (ARQ-092) to achieve paralogue-selective degradation of AKT1 over AKT2 and AKT3. The methodology integrates high-throughput imaging, immunoblotting, and unbiased quantitative mass spectrometry-based proteomics to validate selectivity and downstream signaling suppression, providing a chemical probe for AKT1-specific biological studies.",
-    "abstract": "AKT/PKB is a serine/threonine kinase that serves as a key effector of the phosphoinositide 3-kinase (PI3K) signaling pathway, whose aberrant activation acts as an oncogenic driver in more than half of human tumors. Numerous potent AKT inhibitors have been developed, including the FDA-approved ATP-competitive inhibitor capivasertib (Truqap) and, more recently, proteolysis-targeting chimera (PROTAC) degraders. However, achieving paralogue selectivity among family members AKT1, AKT2, and AKT3 remains a significant challenge, and clinical benefit has been constrained by limited efficacy and dose-limiting toxicities. Here, we employed PROTACs incorporating an allosteric AKT ligand to achieve paralogue-selective degradation. We designed and synthesized a library of 22 PROTACs composed of either CRBN or VHL ligands, various linkers, and the AKT allosteric ligand ARQ-092. Primary high-throughput imaging-based screening, followed by secondary validation using isoform-selective immunoblotting, unbiased mass spectrometry-based proteomics, and antiproliferative assays identified the VHL-based PROTAC SMM391 as a potent, rapid, and intra-family-selective AKT1 degrader. SMM391-induced AKT1 degradation resulted in robust suppression of downstream AKT signaling and potent growth inhibition across multiple breast cancer cell lines. We propose SMM391 as a novel chemical probe for studying AKT1 biology with selectivity over paralogues AKT2 and AKT3, which provides a starting point for further optimization toward lead compounds capable of sparing AKT2-mediated on-target metabolic toxicities.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005034/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "generative models for molecules"
-    ],
-    "author": "Marco Serafini, Isabella Del Priore, Oliwia Mruk, Ilaria Puoti, Rui Moreira, Alex Toker, Ralitsa Madsen, Alessio Ciulli",
-    "detailed_analysis": "**TL;DR:** Designed allosteric PROTAC SMM391 using ARQ-092 to achieve paralogue-selective AKT1 degradation with high selectivity over AKT2 and AKT3.\n\n**Method:** Library synthesis of 22 PROTACs using allosteric AKT ligand.\n\n**Key Results:**\n- SMM391 identified as potent, rapid, and selective AKT1 degrader.\n- Demonstrated robust suppression of downstream signaling and growth inhibition in breast cancer lines.\n\n**Limitations:** SMM391 is a chemical probe requiring further optimization for clinical lead development."
-  },
-  "https://doi.org/10.26434/chemrxiv.15002833/v3": {
-    "title": "Performance-Based Evolution of Near-Infrared Serotonin Nanosensors from DNA-Wrapped Carbon Nanotube Libraries",
-    "summary": "The study introduces pSELEC (performance-based systematic evolution of ligands by exponential enrichment), an automated high-throughput platform for screening >10^6 ssDNA-SWCNT configurations to develop near-infrared fluorescent nanosensors. By prioritizing fluorescence modulation over simple affinity, the authors optimized sensors for serotonin detection, integrating automated microarray printing, fluorescence imaging, and post-selection engineering (quencher conjugation) to achieve selective neurotransmitter discrimination.",
-    "abstract": "Serotonin (5-hydroxytryptamine, 5HT) is an important neurotransmitter involved in the regulation of mood, appetite, and sleep, and its dysregulation has been associated with disorders such as depression and Parkinson\u2019s disease. Selective molecular tools that can distinguish 5HT from neurochemicals, are essential for advancing both neurochemistry and disease-related research. However, conventional analytical methods are labor-intensive and sometimes suffer from poor discrimination among closely related neurotransmitters. In this study, we developed near-infrared fluorescence 5HT nanosensor based on single-stranded DNA (ssDNA)-wrapped single-walled carbon nanotubes (SWCNTs) using a performance-based systematic evolution of ligands by exponential enrichment of carbon nanotube (pSELEC) strategy. Unlike conventional affinity-focused selection, this approach prioritized fluorescence modulation as the screening output and combined high-throughput microarray printing, automated fluorescence imaging to evaluate more than 10 6 ssDNA-SWCNT configurations. After characterizing the enriched DNA 2 candidates, Seq6 was selected as finalist scaffold and underwent post-selection engineering such as covalent modification with quencher dye and co-wrapping with dummy DNA. A methylene blue-conjugated Seq6 produced an \u201cturn-off\u201d fluorescence response to 5HT together with an opposite-direction response to dopamine, providing improved discrimination between the two analytes. These results demonstrate that pSELEC is a useful strategy for developing sensitive and selective near-Infrared nanosensors for real-time neurotransmitter sensing.",
-    "link": "https://doi.org/10.26434/chemrxiv.15002833/v3",
-    "source": "ChemRxiv",
-    "categories": [
-      "automated analytical chemistry",
-      "experimental automation chemistry"
-    ],
-    "author": "Tri Tuan Nguyen, Yunseo Jung, SeokChan Yoon, Sanghwa Jeong",
-    "detailed_analysis": "**TL;DR:** Developed a pSELEC strategy to screen >10^6 ssDNA-SWCNT configurations, yielding a serotonin nanosensor with improved dopamine discrimination.\n\n**Method:** Performance-based SELEC with high-throughput microarray fluorescence screening.\n\n**Key Results:**\n- Screened >10^6 ssDNA-SWCNT configurations.\n- Methylene blue-conjugated Seq6 achieved orthogonal fluorescence response for serotonin vs. dopamine.\n\n**Limitations:** Requires post-selection engineering and specific chemical modifications to achieve optimal analyte discrimination."
   },
   "https://doi.org/10.26434/chemrxiv.15005017/v1": {
     "title": "Chemoselective Intermolecular Cross-Benzoin Reactions via Pyridinium-Zwitterion Intermediates",
