@@ -382,5 +382,11 @@
     "source": "ICML GenBio 2026",
     "tags": "automated scientific discovery",
     "summary": "**TL;DR:** A digital-fly benchmark for agentic discovery achieves a mean Node F1 of 1.000 at a budget of 6 interventions, outperforming one-shot baselines.\n\n**Method:** Budgeted hypothesis-experiment-update loop using digital Drosophila neural models.\n\n**Key Results:**\n- Planning agent reached 1.000 Node F1 at 6/8 intervention budgets.\n- Planning agent maintained 1.000 Node F1 in anonymized tests, while one-shot baselines dropped from 1.000 to 0.532.\n\n**Limitations:** Pilot study limited to six specific tasks in a digital model rather than real-world biological systems."
+  },
+  "https://cen.acs.org/policy/6-pivotal-moments-250-years/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
+    "title": "6 pivotal moments in 250 years of US chemistry",
+    "source": "C&EN News",
+    "tags": "universal",
+    "summary": "**TL;DR:** Historical analysis identifies six pivotal shifts that established the US as a global leader in chemistry over 250 years.\n\n**Method:** Historical review and synthesis of US chemical development.\n\n**Key Results:**\n- Identification of six key drivers: research university rise, war-catalyzed innovation, government-funded big science, instrumental/computational transformation, biotechnology integration, and environmental regulation/green chemistry.\n- Transition from European dependency to global leadership in research output and industrial application.\n\n**Limitations:** N/A"
   }
 }
