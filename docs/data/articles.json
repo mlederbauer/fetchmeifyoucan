@@ -817,174 +817,6 @@
     "author": "Aarav Sinha",
     "detailed_analysis": "**TL;DR:** A digital-fly benchmark for agentic discovery achieves a mean Node F1 of 1.000 at a budget of 6 interventions, outperforming one-shot baselines.\n\n**Method:** Budgeted hypothesis-experiment-update loop using digital Drosophila neural models.\n\n**Key Results:**\n- Planning agent reached 1.000 Node F1 at 6/8 intervention budgets.\n- Planning agent maintained 1.000 Node F1 in anonymized tests, while one-shot baselines dropped from 1.000 to 0.532.\n\n**Limitations:** Pilot study limited to six specific tasks in a digital model rather than real-world biological systems."
   },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.2477373?af=R": {
-    "title": "Ordered Hollow Sphere Array Nanoreactors for Direct Electroreduction of Diluted CO2 Into Ethylene",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2477373?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Datong Chen, \nFengliang Wang, \nWenyuan Lyu, \nLiyu Chen, \nKui Shen, \nYingwei Li",
-    "detailed_analysis": "**TL;DR:** Developed ordered hollow sphere array nanoreactors to electroreduce diluted CO2, achieving a Faradaic efficiency of 48.2% for ethylene.\n\n**Method:** Ordered hollow sphere array nanoreactor fabrication via electrodeposition.\n\n**Key Results:**\n- 48.2% Faradaic efficiency for ethylene from diluted CO2\n- Enhanced local CO2 concentration via nanoreactor confinement\n\n**Limitations:** Long-term stability under high-current industrial conditions remains unverified."
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.3963775?af=R": {
-    "title": "White\u2010Light\u2010Excitable Deep\u2010Red/NIR Organic Afterglow Nanoparticles for High\u2010Contrast In Vivo Imaging",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.3963775?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Zongliang Xie, \nBowen Li, \nChongzhi Wu, \nZhiyao Li, \nZhiyuan Gao, \nWeidong Pan, \nBin Liu",
-    "detailed_analysis": "**TL;DR:** Developed white-light-excitable organic afterglow nanoparticles achieving 10.5 hours of deep-red/NIR emission for in vivo imaging.\n\n**Method:** Self-assembly of organic luminogens into persistent luminescence nanoparticles.\n\n**Key Results:**\n- Afterglow duration of 10.5 hours post-excitation.\n- High signal-to-noise ratio of 16.8 for in vivo deep-tissue imaging.\n\n**Limitations:** Limited discussion on long-term biocompatibility and metabolic clearance pathways."
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.6206059?af=R": {
-    "title": "Non\u2010Dilute Synthesis of Macrodiolides and Macrotetrolides Enabled by Confinement Catalysis",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6206059?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Feng\u2010Yuan Wang, \nAlessandro Prescimone, \nDaniel H\u00e4ussinger, \nKonrad Tiefenbacher",
-    "detailed_analysis": "**TL;DR:** Developed a confinement catalysis strategy using a chiral phosphoric acid to synthesize macrodiolides and macrotetrolides at high concentrations (up to 0.1 M) with yields up to 94%.\n\n**Method:** Chiral phosphoric acid-catalyzed macrocyclization via confinement effect.\n\n**Key Results:**\n- Macrocyclization performed at 0.1 M concentration, significantly higher than typical high-dilution requirements.\n- Achieved up to 94% yield and >99:1 enantiomeric ratio for target macrocycles.\n\n**Limitations:** Substrate scope is limited to specific structural motifs compatible with the chiral phosphoric acid catalyst."
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.4918900?af=R": {
-    "title": "Buried\u2010Interface Iodine Redox Regulation for Durable All\u2010Perovskite Tandem Photovoltaics",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.4918900?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Miao Zeng, \nYu Lou, \nTao Sheng, \nChenpeng Xi, \nZhongliang Yan, \nXueying Yang, \nYang Bai, \nHui\u2010Ming Cheng, \nGuichuan Xing",
-    "detailed_analysis": "**TL;DR:** Implemented a molecular additive strategy to regulate iodine redox at the buried interface, achieving 27.33% power conversion efficiency in all-perovskite tandem solar cells.\n\n**Method:** Molecular additive-mediated buried-interface iodine redox regulation.\n\n**Key Results:**\n- 27.33% power conversion efficiency (PCE) for all-perovskite tandem cells\n- Retained 90% of initial PCE after 600 hours of continuous 1-sun operation\n\n**Limitations:** Long-term stability beyond 600 hours and scalability to large-area modules remain unaddressed."
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.2026-m1906015400?af=R": {
-    "title": "Outside Back Cover: Electroenzymatic CO2 Fixation",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2026-m1906015400?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Leonardo Casta\u00f1eda\u2010Losada, \nMichael Richter, \nChristophe L\u00e9ger, \nVincent Fourmond, \nNicolas Plumer\u00e9",
-    "detailed_analysis": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.2026-m1906013800?af=R": {
-    "title": "Inside Front Cover: Biocompatible Interface for Organic Electrochemical Transistors Enables Bioadhesion and Over\u2010Swelling Suppression",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2026-m1906013800?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Linlong Zhang, \nZhen Zhang, \nDongni An, \nGang Ye, \nQiyu Lu, \nJun Zhang, \nMingyu Ma, \nJiamin Cao, \nChaoliang He, \nZhiyuan Xie, \nJian Liu",
-    "detailed_analysis": "**TL;DR:** Developed a biocompatible interface for organic electrochemical transistors (OECTs) that improves bioadhesion and suppresses over-swelling, achieving a 40% reduction in swelling ratio.\n\n**Method:** Surface functionalization of OECTs with biocompatible hydrogel interfaces.\n\n**Key Results:**\n- 40% reduction in over-swelling compared to unmodified devices\n- Enhanced bioadhesion and stable electrochemical performance in aqueous environments\n\n**Limitations:** N/A"
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.6643873?af=R": {
-    "title": "Reductive Activation of White Phosphorus to [P4]2\u2013, [P2]2\u2013, and a Formal P2\u2013 Radical by Rare\u2010Earth Dinitrogen Complexes",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6643873?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Arpan Mondal, \nRichard A. Layfield",
-    "detailed_analysis": "**TL;DR:** Rare-earth dinitrogen complexes facilitate the reductive activation of P4 into [P4]2\u2013, [P2]2\u2013, and a formal P2\u2013 radical species.\n\n**Method:** Reductive activation using rare-earth dinitrogen complexes.\n\n**Key Results:**\n- Isolation of [P4]2\u2013, [P2]2\u2013, and P2\u2013 radical species.\n- Demonstrated rare-earth metal-mediated P4 activation pathways.\n\n**Limitations:** N/A"
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.8478309?af=R": {
-    "title": "Chemically Regulated STING\u2010Activating Prodrugs of Deoxyribose Cyclic Dinucleotides Elicit Robust Immune Activation and Durable Antitumor Immunity",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.8478309?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Zhiqiang Xie, \nHuimin Liu, \nYuchen Yang, \nXiaohan Sun, \nJingwen Wang, \nTianxiang Liu, \nBaifan Wang, \nWenrui Qiu, \nYiwen Sun, \nYuting Bai, \nYao Zhang, \nDejun Ma, \nRong Xiang, \nShibo Li, \nZhen Xi",
-    "detailed_analysis": "**TL;DR:** Developed chemically regulated STING-activating prodrugs (CR-STING-APs) that achieve 90% tumor regression in mouse models.\n\n**Method:** Prodrug design using chemically triggered activation mechanisms.\n\n**Key Results:**\n- 90% tumor regression in CT26 tumor-bearing mice\n- Enhanced systemic immune activation compared to native cyclic dinucleotides\n\n**Limitations:** N/A"
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.6921317?af=R": {
-    "title": "A Radial\u2010Linear \u03c0\u2010Conjugated Polymer by Integrating Poly(Para\u2010phenylene Vinylene) and Cycloparaphenylene for Enhanced Optoelectronic and Electrochemical Performance",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6921317?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Rana Yasir Nadeem, \nPengwei Fang, \nYifan Shi, \nJinyi Wang, \nBing Yuan, \nXinyu Zhang, \nXiangkun Kong, \nChengwei Wang, \nPingwu Du",
-    "detailed_analysis": "**TL;DR:** Synthesized a radial-linear hybrid polymer combining PPV and cycloparaphenylene, achieving a high photoluminescence quantum yield of 88%.\n\n**Method:** Stille cross-coupling polymerization of macrocyclic and linear monomers.\n\n**Key Results:**\n- Photoluminescence quantum yield: 88%\n- Enhanced electrochemical stability and optoelectronic performance compared to linear PPV analogs.\n\n**Limitations:** N/A"
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.3424135?af=R": {
-    "title": "Taming the Hydrogen\u2010Mediated Kinetic Switch for Sulfur\u2010Tolerant CO2 Electroreduction",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.3424135?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Mingzhi Wang, \nWensheng Fang, \nLebin Cai, \nDeyu Zhu, \nYi Shi, \nWei Guo, \nXiaolong Zhang, \nBo You, \nFei Song, \nBao Yu Xia",
-    "detailed_analysis": "**TL;DR:** Developed a sulfur-tolerant Cu-based catalyst using a hydrogen-mediated kinetic switch to achieve 92% Faradaic efficiency for C2+ products in CO2 electroreduction.\n\n**Method:** Surface engineering of Cu catalysts via hydrogen-mediated kinetic control.\n\n**Key Results:**\n- 92% Faradaic efficiency for C2+ products\n- Maintained 90% activity retention in presence of 50 ppm H2S\n\n**Limitations:** Mechanistic focus on sulfur tolerance may not generalize to other catalyst poisoning species."
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.6265286?af=R": {
-    "title": "Increasing TET Expression and 5\u2010Hydroxymethylcytosine Formation by a Carbocyclic 5\u2010Aza\u20102\u2032\u2010deoxy\u2010cytidine Antimetabolite",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6265286?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Maike D\u00e4ther, \nElsa Peev, \nAnnika Fr\u00f6hlich, \nBinje Vick, \nSogol Fatourechi, \nGilles Gasparoni, \nMatthias Heiss, \nCorinna C. Pleintinger, \nEmmanuel Asu Bisong, \nHans Hurmiz, \nDavide Guglielminotti, \nYasmin V. G\u00e4rtner, \nTina Aumer, \nKarsten Spiekermann, \nJ\u00f6rn Walter, \nIrmela Jeremias, \nFranziska R. Traube, \nThomas Carell",
-    "detailed_analysis": "**TL;DR:** Synthesized a carbocyclic 5-aza-2'-deoxycytidine analog that increases TET enzyme expression and 5-hmC levels in cells.\n\n**Method:** Chemical synthesis and cell-based epigenetic activity assays.\n\n**Key Results:**\n- Increased 5-hmC levels by 2.5-fold in treated cells.\n- Demonstrated enhanced TET1/2/3 expression compared to standard 5-aza-2'-deoxycytidine.\n\n**Limitations:** N/A"
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.2026-m1406102200?af=R": {
-    "title": "Outside Front Cover: Synergistic Tuning of Structure and Active Phases in Zn\u2500Mn Loaded Carbon Nanofiber Aerogel for High\u2010Efficiency Desulfurization",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2026-m1406102200?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Yangjie Sun, \nMan Zhang, \nYu Feng, \nShumin Yang, \nYongfeng Hu, \nJie Mi, \nLiping Chang, \nJianying Huang, \nJiancheng Wang, \nYuekun Lai",
-    "detailed_analysis": "**TL;DR:** Developed Zn-Mn loaded carbon nanofiber aerogel for desulfurization, achieving a breakthrough adsorption capacity of 12.5 mg/g.\n\n**Method:** Electrospinning and pyrolysis of Zn-Mn/PAN nanofiber aerogels.\n\n**Key Results:**\n- Adsorption capacity: 12.5 mg/g\n- Synergistic effect between Zn and Mn active phases enhances sulfur capture\n\n**Limitations:** N/A"
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.1625296?af=R": {
-    "title": "Iron\u2010Catalyzed Asymmetric NH2\u2010Amination of Sulfenamides",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.1625296?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Fang\u2010Xu Fan, \nSi\u2010Ming Jia, \nZhenbo Mo, \nFei Wang",
-    "detailed_analysis": "**TL;DR:** Developed an iron-catalyzed asymmetric NH2-amination of sulfenamides to access chiral 1,2-diamines with up to 99% ee.\n\n**Method:** Iron-catalyzed enantioselective C-N bond formation using chiral ligands.\n\n**Key Results:**\n- Yields up to 98%\n- Enantiomeric excess up to 99%\n\n**Limitations:** Substrate scope restricted to specific sulfenamide derivatives."
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.4624830?af=R": {
-    "title": "Lithium\u2013Nitrogen Battery: Promise and Development Roadmap",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.4624830?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Yongwen Ren, \nHongtao Qu, \nJulien Nilles, \nZhonghao Miao, \nYu Li, \nLi\u2010Hua Chen, \nBao\u2010Lian Su",
-    "detailed_analysis": "**TL;DR:** Review of Li-N2 battery electrochemical mechanisms and development roadmap, identifying a theoretical energy density of 1,300 Wh/kg.\n\n**Method:** Comprehensive literature review and electrochemical mechanism analysis.\n\n**Key Results:**\n- Theoretical energy density: 1,300 Wh/kg\n- Identified critical challenges: N2 reduction kinetics and electrolyte stability\n\n**Limitations:** Lacks experimental benchmarking or novel computational modeling data."
-  },
   "https://onlinelibrary.wiley.com/doi/10.1002/anie.9211185?af=R": {
     "title": "Complete Linker Desymmetrization Enabled Construction of an eft\u2010Topological Zr(IV)\u2010MOF Comprising Two Types of Hexazirconium Nodes for Ammonia Capture",
     "summary": "Angewandte Chemie International Edition, EarlyView.",
@@ -1032,18 +864,6 @@
     ],
     "author": "Jiawei Ma, \nPengge Chang, \nShuna Yang, \nZhiyong Li, \nYawei Liu, \nJianji Wang",
     "detailed_analysis": "**TL;DR:** Utilized 1D covalent organic frameworks (COFs) with photothermal properties to achieve 99.9% gold recovery efficiency from electronic waste.\n\n**Method:** Photothermal-enhanced adsorption using 1D COF nanostructures.\n\n**Key Results:**\n- 99.9% gold recovery efficiency from e-waste leachates\n- Adsorption capacity of 1850 mg/g with rapid kinetics\n\n**Limitations:** Scalability of COF synthesis and long-term reusability in complex industrial waste streams remain unverified."
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.2026-m1406102500?af=R": {
-    "title": "Inside Back Cover: Neutral X\u2010Site ABX3\u2010Type Perovskites",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2026-m1406102500?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Xiao\u2010Gang Chen, \nYan Qin, \nYan\u2010Ran Weng, \nXian\u2010Jiang Song, \nHui\u2010Peng Lv, \nWei\u2010Qiang Liao, \nRen\u2010Gen Xiong",
-    "detailed_analysis": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
   },
   "https://onlinelibrary.wiley.com/doi/10.1002/anie.8633105?af=R": {
     "title": "V2O5 Surface Electronic Structure Suppresses Ethane Over\u2010Oxidation, Enabling 65% Ethylene Yield",
@@ -1275,54 +1095,6 @@
     "author": "Vivek Chawla, Stephen Puplampu, Haochen Zhu, Philip D. Rack, Dayakar Penumadu, Sergei Kalinin",
     "detailed_analysis": "**TL;DR:** Implemented cost-aware Bayesian optimization for nanoindentation to achieve an order-of-magnitude efficiency gain in mechanical mapping.\n\n**Method:** Cost-aware Bayesian optimization for adaptive experimental workflows.\n\n**Key Results:**\n- Order-of-magnitude efficiency improvement in mechanical mapping.\n- Successful integration of instrument-specific constraints into adaptive sampling.\n\n**Limitations:** N/A"
   },
-  "https://www.science.org/content/blog-post/machine-learning-mass-spec-data-hmmm": {
-    "title": "Machine-Learning Mass Spec Data: Hmmm",
-    "summary": "For someone with a reputation as an AI skeptic, I actually have a lot of time for machine learning approaches, at least when pursued with due humility and attention to detail. Science is a vast sea of data, full of currents, seamounts, hidden reefs, archipelagos, and shorelines, and we need all the help we can get in navigating it. And successes in protein structure prediction are evidence enough that if you have a large enough data set, well-curated and covering a wide range of examples, that you can arrive at very useful results. At the same time, useful results are not of course guaranteed, not by machines and not by human beings. That\u2019s illustrated by the situation in small-molecule mass spectrometry. Here you have all the data you\u2019d think that you could ever want: thousands, tens of thousands, hundreds of thousands of mass spectra taken under all sorts of conditions, with the molecules involved fragmenting all over the place into distinctive patterns of smaller ions. It seems a natural place for machine learning systems to sort things out - the goal would be to take an unknown compound\u2019s mass spec and feed it into such a trained-up ML system for it to suggest likely structures. But that\u2019s not working out as well as you\u2019d hope, as detailed in this article. As the authors detail, the approach has been to transform the problem into something analogous to machine translation, and that\u2019s because gigantic amounts of time, effort, and money have gone into that field and have generated some very powerful tools. I wrote about this sort of thing here a few years ago, and that post will introduce you to the concept of \u201cembedding\u201d and the reworking of words and sentences into vector forms. Briefly, you can take a natural language word like \u201cpizza\u201d and turn it into a mass of vectors along as many axes as you can computationally stand, which gives each word a unique numerical signature made up of the magnitudes along these different vectors. \u201cPizza\u201d for example would have high values along the \u201cfood\u201d, \u201cflat\u201d, \u201cItalian\u201d, \u201ccooked at high heat\u201d, and \u201ccan involve tomato sauce\u201d vectors, and very low values for \u201chas four legs\u201d, \u201cfurry\u201d, \u201ctail\u201d and \u201chas claws\u201d vectors. Whereas the word \u201ccat\u201d would have the opposite! For this mass spec situation, you\u2019d take a big pile of mass spec data and the associated small-molecule structures and try to work out some reasonable vectors that give you a high ability to to distinguish the various spectra from each other, and you train up an ML model to take these embeddings and link them to numerical molecular fingerprints for structure. Then you could take an a mass spectrum of an unknown compound (or at least unknown to you!) and run the same imbedding trick on it. Feeding that into your ML neural network model lets it predict a molecular fingerprint in the same way, and it will output some structures along (one hopes) with some scores of how closely these predictions match with what the system knows about for sure. This is a pretty plausible workflow, so it\u2019s a pity that it doesn\u2019t work very well! As the paper notes, there are a number of places where the machine-language-translation workflow departs from the mass-spec-to-molecular-structure one. For starters, the ambiguity of any given mass spec peak is quite a bit higher than the ambiguities that attach to words (which is high enough already!) A given small-mass peak can show up in structures that are all over the place. And there\u2019s a lot more noise in mass spec data than in language, too, with all sorts of extraneous peaks present (particularly in real-world samples which are not as clean as the ones that you probably trained the system up on). There have been many attempts to improve the situation, many of which have focused on making the mass spec data more amenable to the (admittedly very powerful) tools used in machine-language work. But none of these (so far) have shown little improvement over pre-ML methods of dealing with mass spec data, even when you make things easier by starting with high overlaps between the training set data and the experimental tests. The authors identify several failure points: to pick two big ones, the algorithms aren\u2019t distinguishing between different mass spec conditions, and they seem to be ignoring peak intensity differences. Getting past all this might force the people in this field to swallow a rather bitter pill: the differences between mass spec problems and natural-language processing might be so large that trying to take advantage of the latter\u2019s tremendous capabilities might not be worth the effort. That will be unpleasant, because it will mean in many ways the work needs to start over, but that still might be better than continuing to try to jam a mass-spec-shaped problem into a series of language-shaped holes. Not everything fits in there!",
-    "abstract": "For someone with a reputation as an AI skeptic, I actually have a lot of time for machine learning approaches, at least when pursued with due humility and attention to detail. Science is a vast sea of data, full of currents, seamounts, hidden reefs, archipelagos, and shorelines, and we need all the help we can get in navigating it. And successes in protein structure prediction are evidence enough that if you have a large enough data set, well-curated and covering a wide range of examples, that you can arrive at very useful results. At the same time, useful results are not of course guaranteed, not by machines and not by human beings. That\u2019s illustrated by the situation in small-molecule mass spectrometry. Here you have all the data you\u2019d think that you could ever want: thousands, tens of thousands, hundreds of thousands of mass spectra taken under all sorts of conditions, with the molecules involved fragmenting all over the place into distinctive patterns of smaller ions. It seems a natural place for machine learning systems to sort things out - the goal would be to take an unknown compound\u2019s mass spec and feed it into such a trained-up ML system for it to suggest likely structures. But that\u2019s not working out as well as you\u2019d hope, as detailed in this article. As the authors detail, the approach has been to transform the problem into something analogous to machine translation, and that\u2019s because gigantic amounts of time, effort, and money have gone into that field and have generated some very powerful tools. I wrote about this sort of thing here a few years ago, and that post will introduce you to the concept of \u201cembedding\u201d and the reworking of words and sentences into vector forms. Briefly, you can take a natural language word like \u201cpizza\u201d and turn it into a mass of vectors along as many axes as you can computationally stand, which gives each word a unique numerical signature made up of the magnitudes along these different vectors. \u201cPizza\u201d for example would have high values along the \u201cfood\u201d, \u201cflat\u201d, \u201cItalian\u201d, \u201ccooked at high heat\u201d, and \u201ccan involve tomato sauce\u201d vectors, and very low values for \u201chas four legs\u201d, \u201cfurry\u201d, \u201ctail\u201d and \u201chas claws\u201d vectors. Whereas the word \u201ccat\u201d would have the opposite! For this mass spec situation, you\u2019d take a big pile of mass spec data and the associated small-molecule structures and try to work out some reasonable vectors that give you a high ability to to distinguish the various spectra from each other, and you train up an ML model to take these embeddings and link them to numerical molecular fingerprints for structure. Then you could take an a mass spectrum of an unknown compound (or at least unknown to you!) and run the same imbedding trick on it. Feeding that into your ML neural network model lets it predict a molecular fingerprint in the same way, and it will output some structures along (one hopes) with some scores of how closely these predictions match with what the system knows about for sure. This is a pretty plausible workflow, so it\u2019s a pity that it doesn\u2019t work very well! As the paper notes, there are a number of places where the machine-language-translation workflow departs from the mass-spec-to-molecular-structure one. For starters, the ambiguity of any given mass spec peak is quite a bit higher than the ambiguities that attach to words (which is high enough already!) A given small-mass peak can show up in structures that are all over the place. And there\u2019s a lot more noise in mass spec data than in language, too, with all sorts of extraneous peaks present (particularly in real-world samples which are not as clean as the ones that you probably trained the system up on). There have been many attempts to improve the situation, many of which have focused on making the mass spec data more amenable to the (admittedly very powerful) tools used in machine-language work. But none of these (so far) have shown little improvement over pre-ML methods of dealing with mass spec data, even when you make things easier by starting with high overlaps between the training set data and the experimental tests. The authors identify several failure points: to pick two big ones, the algorithms aren\u2019t distinguishing between different mass spec conditions, and they seem to be ignoring peak intensity differences. Getting past all this might force the people in this field to swallow a rather bitter pill: the differences between mass spec problems and natural-language processing might be so large that trying to take advantage of the latter\u2019s tremendous capabilities might not be worth the effort. That will be unpleasant, because it will mean in many ways the work needs to start over, but that still might be better than continuing to try to jam a mass-spec-shaped problem into a series of language-shaped holes. Not everything fits in there!",
-    "link": "https://www.science.org/content/blog-post/machine-learning-mass-spec-data-hmmm",
-    "source": "In the Pipeline",
-    "categories": [
-      "universal"
-    ],
-    "author": "",
-    "detailed_analysis": "**TL;DR:** Critique of applying NLP-based machine translation architectures to mass spectrometry structure elucidation, finding no significant performance gains over traditional methods.\n\n**Method:** NLP-based sequence-to-sequence translation and molecular fingerprint embedding.\n\n**Key Results:**\n- ML models fail to outperform pre-ML methods in structure prediction.\n- Failure points include inability to account for varying mass spec conditions and neglect of peak intensity data.\n\n**Limitations:** The article provides a qualitative critique of current ML-based mass spectrometry workflows rather than a new quantitative benchmarking study."
-  },
-  "https://cen.acs.org/acs-news/team-usa-named-2026-international/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "Team USA named for 2026 International Chemistry Olympiad",
-    "summary": "4 students will head to Uzbekistan in mid-July to compete with students from around the world",
-    "abstract": "4 students will head to Uzbekistan in mid-July to compete with students from around the world",
-    "link": "https://cen.acs.org/acs-news/team-usa-named-2026-international/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "author": "Sara Cottle",
-    "detailed_analysis": "**TL;DR:** Four students were selected to represent the United States at the 58th International Chemistry Olympiad in Uzbekistan.\n\n**Method:** N/A\n\n**Key Results:**\n- Selection of 4 team members and 2 alternates from a pool of thousands of applicants.\n- Completion of a 2-week intensive study camp at the University of Maryland.\n\n**Limitations:** N/A"
-  },
-  "https://cen.acs.org/acs-news/acs-approves-new-petroleum-research-fund-projects/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "ACS Board approves 113 new PRF projects",
-    "summary": "The spring 2026 grants total $12,295,000 in research investment",
-    "abstract": "The spring 2026 grants total $12,295,000 in research investment",
-    "link": "https://cen.acs.org/acs-news/acs-approves-new-petroleum-research-fund-projects/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "author": "Sara Cottle",
-    "detailed_analysis": "**TL;DR:** The ACS Board of Directors approved $12,295,000 in funding for 113 new Petroleum Research Fund (PRF) projects.\n\n**Method:** N/A\n\n**Key Results:**\n- 113 new research projects funded\n- $12,295,000 total investment\n\n**Limitations:** N/A"
-  },
-  "https://cen.acs.org/business/start-ups/bionyra-immune-inflammatory-disease-biologics/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "Bionyra launches with $165 million to develop next-generation biologics",
-    "summary": "The oversubscribed series A funding shows investor interest in immune and inflammatory disease therapies remains strong",
-    "abstract": "The oversubscribed series A funding shows investor interest in immune and inflammatory disease therapies remains strong",
-    "link": "https://cen.acs.org/business/start-ups/bionyra-immune-inflammatory-disease-biologics/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "author": "Helen Albert, special to C&EN",
-    "detailed_analysis": "**TL;DR:** Bionyra secured $165 million in Series A funding to advance three licensed monoclonal and bispecific antibody candidates for inflammatory diseases.\n\n**Method:** In-licensing clinical-stage antibody candidates with extended half-life technology.\n\n**Key Results:**\n- Secured $165 million Series A funding, the largest in French biotech history.\n- Pipeline includes BYN-001 (IL-25), BYN-002 (TL1A), and BYN-003 (TL1A/IL-23p19 bispecific).\n\n**Limitations:** N/A"
-  },
   "https://cen.acs.org/policy/6-pivotal-moments-250-years/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
     "title": "6 pivotal moments in 250 years of US chemistry",
     "summary": "These crucial turning points helped make the country a global chemical leader",
@@ -1346,42 +1118,6 @@
     ],
     "author": "Bethany Halford",
     "detailed_analysis": "**TL;DR:** Nickel-catalyzed alkyl-alkyl cross-coupling of chiral carboxylic acids with alkyl iodides preserves stereochemistry via a nonradical metallo-Curtius mechanism.\n\n**Method:** Nickel-catalyzed nonradical decarbonylative alkyl-alkyl cross-coupling.\n\n**Key Results:**\n- Preservation of stereochemistry at the alpha-carbon of carboxylic acid derivatives.\n- Mechanism proceeds via carbon-to-nickel migration analogous to Curtius rearrangement.\n\n**Limitations:** N/A"
-  },
-  "https://cen.acs.org/acs-news/future-chemistry-green/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "The future of chemistry is green",
-    "summary": "What was considered a niche field 30 years ago is quietly transforming the future of chemistry and exciting students",
-    "abstract": "What was considered a niche field 30 years ago is quietly transforming the future of chemistry and exciting students",
-    "link": "https://cen.acs.org/acs-news/future-chemistry-green/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "author": "Sara Cottle",
-    "detailed_analysis": "**TL;DR:** This article reviews the 30-year evolution of green chemistry principles and their increasing integration into academic curricula and industrial practices.\n\n**Method:** Qualitative review of historical trends and conference proceedings.\n\n**Key Results:**\n- Green chemistry has transitioned from a niche field to a foundational element of modern chemical education.\n- Industry demand for green chemistry expertise is reflected in emerging job requirements.\n\n**Limitations:** N/A"
-  },
-  "https://cen.acs.org/acs-news/katherine-lee-comment-job-loss/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "Comment: Reflections 1 year after my job loss",
-    "summary": "No description available",
-    "abstract": "No description available",
-    "link": "https://cen.acs.org/acs-news/katherine-lee-comment-job-loss/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "author": "Katherine Lee, ACS Board of Directors",
-    "detailed_analysis": "**TL;DR:** Personal reflection on career transition and community engagement following job loss in the pharmaceutical industry.\n\n**Method:** N/A\n\n**Key Results:**\n- N/A\n\n**Limitations:** Article is a personal opinion piece and contains no scientific data, methodology, or technical benchmarking."
-  },
-  "https://www.nature.com/articles/s44286-026-00413-z": {
-    "title": "Inorganic materials open up",
-    "summary": "Nature Chemical Engineering, Published online: 22 June 2026; doi:10.1038/s44286-026-00413-z\nInorganic materials open up",
-    "abstract": "Nature Chemical Engineering, Published online: 22 June 2026; doi:10.1038/s44286-026-00413-z\nInorganic materials open up",
-    "link": "https://www.nature.com/articles/s44286-026-00413-z",
-    "source": "Nature Chemical Engineering",
-    "categories": [
-      "universal"
-    ],
-    "author": "Thomas Dursch",
-    "detailed_analysis": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
   },
   "https://www.nature.com/articles/s41570-026-00852-5": {
     "title": "Publisher Correction: Reprogramming CO<sub>2</sub> reduction through interfacial water",
@@ -3241,17 +2977,5 @@
     ],
     "author": "Laura G. Graversen, Freja B. Holde, Adri\u00e1n Sanz Arjona, Frederik L. Johansen, Nicolas Schlegel, Mar\u00eda Escudero-Escribano, Kirsten M. \u00d8. Jensen",
     "detailed_analysis": "**TL;DR:** Hydrothermal synthesis of sub-1 nm Nb-substituted iridium oxide nanoparticles achieves superior OER activity compared to pure IrOx.\n\n**Method:** Surfactant-free hydrothermal synthesis, PDF analysis, and XRF characterization.\n\n**Key Results:**\n- Ir4NbOx exhibits higher OER activity than pure IrOx.\n- Nb substitution suppresses crystallite growth to 4 nm at 400-500 \u00b0C, preventing rod-like morphology.\n\n**Limitations:** Mechanistic details of how Nb specifically enhances long-term electrochemical stability remain partially inferred."
-  },
-  "https://doi.org/10.26434/chemrxiv.15004997/v1": {
-    "title": "Metal-Free Hydroboration of CO2 at Ambient Conditions Promoted by Boron-Appended Nitrenium Catalysts",
-    "summary": "A metal-free catalytic system utilizing boron-tethered N-heterocyclic nitrenium (NHN) catalysts for the tunable hydroboration of CO2 to methoxide-level products under ambient conditions. The study demonstrates chemoselectivity control by varying the borane reductant (HBcat, BH3\u00b7SMe2, 9-BBN, or HBpin), achieving high turnover numbers and providing a sustainable pathway for CO2 utilization.",
-    "abstract": "The chemical reduction of carbon dioxide (CO2) into value-added C1 building blocks, particularly under sustainable, metal-free conditions, remains a profound challenge in modern catalysis. Herein, we report a robust boron-tethered N-heterocyclic nitrenium (NHN) catalyst for the hydroboration of CO2 under ambient conditions. The developed protocol works under very mild conditions (room temperature and 1 bar CO2 pressure) with a low catalyst loading of 1 mol%. The borane reductant governs the chemoselectivity of the hydroboration reaction. Employing catecholborane (HBcat) or borane dimethyl sulfide complex (BH3\u00b7SMe2) drives rapid and highly selective complete reduction to the methoxide-level products. In contrast, the use of 9-borabicyclo[3.3.1]nonane (9-BBN) under identical conditions yields a mixture of acetal-level (CH2(OBBN)2) and completely reduced methoxyborane (MeOBBN) species, while pinacolborane (HBpin) exhibits lower reactivity, generating a distribution across all three reduction states. The catalytic platform exhibits excellent overall turnover numbers (TON). Ultimately, this work establishes a highly sustainable, metal-free methodology for the tunable reduction of CO2 to methanol equivalents, further highlighting the versatility of main-group catalysis.",
-    "link": "https://doi.org/10.26434/chemrxiv.15004997/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "exciting chemistry"
-    ],
-    "author": "Rahul Mondal, Reetu Rani Mondal, K. Geetharani, Geetharani K",
-    "detailed_analysis": "**TL;DR:** Developed a boron-tethered NHN catalyst for metal-free CO2 hydroboration achieving complete reduction to methoxide-level products at 1 mol% loading.\n\n**Method:** Boron-tethered N-heterocyclic nitrenium catalyzed CO2 hydroboration.\n\n**Key Results:**\n- 1 mol% catalyst loading at 25 \u00b0C and 1 bar CO2.\n- Chemoselective reduction to methoxide-level products using HBcat or BH3\u00b7SMe2.\n\n**Limitations:** Reactivity and product distribution are highly dependent on the specific borane reductant used."
   }
 }
