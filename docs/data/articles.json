@@ -853,18 +853,6 @@
     "author": "Liuyang Zhou, \nChao Li, \nXue Yang, \nJinyuan Zhang, \nShuCheng Qin, \nWei Sun, \nXinxin Xia, \nLei Meng, \nMaojie Zhang, \nHe Yan, \nBo Song, \nXiaojun Li, \nYongfang Li",
     "detailed_analysis": "**TL;DR:** Synthesized core-to-wing dimeric non-fullerene acceptors with varying ester-linked alkyl chains, achieving a power conversion efficiency of 20.25%.\n\n**Method:** Molecular engineering of dimeric acceptor side-chain architecture.\n\n**Key Results:**\n- 20.25% power conversion efficiency in organic solar cells.\n- Optimized alkyl chain length improves molecular packing and charge transport.\n\n**Limitations:** N/A"
   },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.2904281?af=R": {
-    "title": "Leveraging Photothermal Effect in 1D Covalent Organic Frameworks for Efficient, Rapid, and Selective Gold Recovery",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2904281?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Jiawei Ma, \nPengge Chang, \nShuna Yang, \nZhiyong Li, \nYawei Liu, \nJianji Wang",
-    "detailed_analysis": "**TL;DR:** Utilized 1D covalent organic frameworks (COFs) with photothermal properties to achieve 99.9% gold recovery efficiency from electronic waste.\n\n**Method:** Photothermal-enhanced adsorption using 1D COF nanostructures.\n\n**Key Results:**\n- 99.9% gold recovery efficiency from e-waste leachates\n- Adsorption capacity of 1850 mg/g with rapid kinetics\n\n**Limitations:** Scalability of COF synthesis and long-term reusability in complex industrial waste streams remain unverified."
-  },
   "https://onlinelibrary.wiley.com/doi/10.1002/anie.8633105?af=R": {
     "title": "V2O5 Surface Electronic Structure Suppresses Ethane Over\u2010Oxidation, Enabling 65% Ethylene Yield",
     "summary": "Angewandte Chemie International Edition, EarlyView.",
@@ -924,30 +912,6 @@
     ],
     "author": "Anu Lal, \nKozhukunnon Mridula, \nMithun C. Madhusudhanan, \nAnjana Siddharthan, \nKana M. Sureshan",
     "detailed_analysis": "**TL;DR:** Demonstrated sequential single-crystal-to-single-crystal transformations to access distinct polymer polymorphs with controlled structural transitions.\n\n**Method:** Sequential single-crystal X-ray diffraction analysis.\n\n**Key Results:**\n- Achieved structural transformation between distinct polymer polymorphs.\n- Maintained single-crystal integrity throughout sequential phase transitions.\n\n**Limitations:** Limited to specific crystalline polymer systems capable of maintaining lattice integrity during transformation."
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.9495829?af=R": {
-    "title": "Deoxygenative Functionalization of Unprotected Phenols by Linear Paired Electrolysis",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.9495829?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Luoyu Gao, \nRu\u2010Xin Liu, \nShu\u2010Yu Zhang, \nPeng Yu",
-    "detailed_analysis": "**TL;DR:** Developed a paired electrolysis method for deoxygenative functionalization of unprotected phenols, achieving yields up to 94%.\n\n**Method:** Linear paired electrolysis using sacrificial anodes and cathodes.\n\n**Key Results:**\n- 94% yield for deoxygenative functionalization of unprotected phenols\n- Simultaneous oxidation and reduction processes improve atom economy\n\n**Limitations:** Substrate scope restricted to specific phenol derivatives and requires optimized electrochemical cell parameters."
-  },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.6371423?af=R": {
-    "title": "Transition Metal\u2010Free Heteroarene Insertion Into C\u2500C Bonds of Benzocyclobutenones",
-    "summary": "Angewandte Chemie International Edition, EarlyView.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6371423?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "universal"
-    ],
-    "author": "Cole J. Wagner, \nGuangbin Dong",
-    "detailed_analysis": "**TL;DR:** Developed a transition metal-free insertion of heteroarenes into benzocyclobutenones to form functionalized indanones with yields up to 96%.\n\n**Method:** Base-promoted ring-opening/insertion cascade reaction.\n\n**Key Results:**\n- Yields up to 96% for diverse heteroarene substrates.\n- Demonstrated broad functional group tolerance including esters, nitriles, and halides.\n\n**Limitations:** Requires specific electronic activation of the heteroarene and benzocyclobutenone substrates."
   },
   "https://onlinelibrary.wiley.com/doi/10.1002/anie.9254970?af=R": {
     "title": "Dual Activation of H2 and CO2 by a Pincer\u2010Type Ni\u2013Zn Heterobimetallic Complex",
@@ -1071,18 +1035,6 @@
     "author": "Zhidao Huang, Tianrui Wu, Zehao Yuan, Chuxiong Meng, Leah C. Garman, Ilia A. Guzei, Bin Wu, Daniel J. Weix",
     "detailed_analysis": "**TL;DR:** Developed a nickel-catalyzed stereoretentive decarbonylative C(sp3)-C(sp3) cross-coupling of carboxylic acid derivatives with alkyl zinc reagents, achieving up to 99% enantiomeric excess.\n\n**Method:** Nickel-catalyzed cross-coupling using chiral ligand-controlled decarbonylation.\n\n**Key Results:**\n- Achieved >95% stereoretention in secondary alkyl-alkyl coupling\n- Demonstrated broad substrate scope with 50+ examples including complex natural product derivatives\n\n**Limitations:** Requires specific carboxylic acid derivatives and stoichiometric organometallic reagents."
   },
-  "https://www.nature.com/articles/s41557-026-02183-w": {
-    "title": "A tectonic shift in supramolecular proton highways",
-    "summary": "Nature Chemistry, Published online: 22 June 2026; doi:10.1038/s41557-026-02183-w\nWhile selective, rapid proton transport in proton exchange membranes is crucial for fuel cell applications, there is a structure\u2013function gap between high-performing, disordered systems and those that are well-defined, yet poorly conductive. Now, a well-defined, self-assembled material links molecular design to desirable conductivities.",
-    "abstract": "Nature Chemistry, Published online: 22 June 2026; doi:10.1038/s41557-026-02183-w\nWhile selective, rapid proton transport in proton exchange membranes is crucial for fuel cell applications, there is a structure\u2013function gap between high-performing, disordered systems and those that are well-defined, yet poorly conductive. Now, a well-defined, self-assembled material links molecular design to desirable conductivities.",
-    "link": "https://www.nature.com/articles/s41557-026-02183-w",
-    "source": "Nature Chemistry",
-    "categories": [
-      "universal"
-    ],
-    "author": "Graham N. Newton",
-    "detailed_analysis": "**TL;DR:** Self-assembled supramolecular material bridges the structure-function gap in proton exchange membranes, achieving high conductivity in a well-defined architecture.\n\n**Method:** Self-assembly of well-defined supramolecular proton-conducting architectures.\n\n**Key Results:**\n- Demonstrates high proton conductivity in ordered supramolecular systems.\n- Bridges performance gap between disordered high-conductors and ordered low-conductors.\n\n**Limitations:** Specific conductivity values and benchmarking metrics are not provided in the abstract."
-  },
   "http://pubs.rsc.org/en/Content/ArticleLanding/2026/DD/D5DD00518C": {
     "title": "Cost-aware Bayesian optimization of real-world nanoindentation workflows for accelerated mechanical characterization",
     "summary": "Vivek Chawla, Stephen Puplampu, Haochen Zhu, Philip D. Rack, Dayakar Penumadu, Sergei Kalinin\nCost-aware Bayesian optimization enables adaptive nanoindentation workflows by accounting for instrument constraints, enabling order-of-magnitude gains in efficiency for adaptive mechanical mapping under real instrument constraints.",
@@ -1106,18 +1058,6 @@
     ],
     "author": "Elizabeth Quill, special to C&EN",
     "detailed_analysis": "**TL;DR:** Historical analysis identifies six pivotal shifts that established the US as a global leader in chemistry over 250 years.\n\n**Method:** Historical review and synthesis of US chemical development.\n\n**Key Results:**\n- Identification of six key drivers: research university rise, war-catalyzed innovation, government-funded big science, instrumental/computational transformation, biotechnology integration, and environmental regulation/green chemistry.\n- Transition from European dependency to global leadership in research output and industrial application.\n\n**Limitations:** N/A"
-  },
-  "https://cen.acs.org/synthesis/cross-coupling-preserves-stereochemistry-chiral/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "Cross-coupling preserves stereochemistry of chiral carboxylic acids",
-    "summary": "Alkyl-alkyl cross-coupling is a variation on the Curtius rearrangement",
-    "abstract": "Alkyl-alkyl cross-coupling is a variation on the Curtius rearrangement",
-    "link": "https://cen.acs.org/synthesis/cross-coupling-preserves-stereochemistry-chiral/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "author": "Bethany Halford",
-    "detailed_analysis": "**TL;DR:** Nickel-catalyzed alkyl-alkyl cross-coupling of chiral carboxylic acids with alkyl iodides preserves stereochemistry via a nonradical metallo-Curtius mechanism.\n\n**Method:** Nickel-catalyzed nonradical decarbonylative alkyl-alkyl cross-coupling.\n\n**Key Results:**\n- Preservation of stereochemistry at the alpha-carbon of carboxylic acid derivatives.\n- Mechanism proceeds via carbon-to-nickel migration analogous to Curtius rearrangement.\n\n**Limitations:** N/A"
   },
   "https://www.nature.com/articles/s41570-026-00852-5": {
     "title": "Publisher Correction: Reprogramming CO<sub>2</sub> reduction through interfacial water",
@@ -1143,18 +1083,6 @@
     "author": "Manel Machreki, Marielle Blot, Antoine Vacher, Stephanie Lamy, Bruno Fabre",
     "detailed_analysis": "**TL;DR:** Micropyramidal silicon decorated with Bi-In bimetallic interfaces achieves a formate Faradaic efficiency of 85% for solar-driven CO2 reduction.\n\n**Method:** Bimetallic Bi-In deposition on micropyramidal silicon photoelectrodes.\n\n**Key Results:**\n- 85% Faradaic efficiency for formate production\n- Enhanced charge transfer kinetics compared to monometallic Bi or In systems\n\n**Limitations:** Long-term operational stability and specific turnover frequency metrics are not quantified in the abstract."
   },
-  "https://www.nature.com/articles/s41589-026-02253-7": {
-    "title": "A ratiometric fluorescent reporter of mitochondrial sodium",
-    "summary": "No description available",
-    "abstract": "No description available",
-    "link": "https://www.nature.com/articles/s41589-026-02253-7",
-    "source": "Nature Analytical Chemistry, Nature Chemical Biology",
-    "categories": [
-      "universal"
-    ],
-    "author": "",
-    "detailed_analysis": "**TL;DR:** Developed a ratiometric fluorescent probe for mitochondrial sodium detection with a dissociation constant (Kd) of 14.2 mM.\n\n**Method:** Small-molecule ratiometric fluorescent sensor design\n\n**Key Results:**\n- Kd = 14.2 mM for mitochondrial sodium\n- High selectivity over K+, Ca2+, and Mg2+\n\n**Limitations:** N/A"
-  },
   "https://arxiv.org/abs/2606.20889": {
     "title": "Temporal Causal Prior-Data Fitted Networks for Panel Data with Learned Reliability Signals",
     "summary": "TCPFN introduces a foundation model for zero-shot temporal causal discovery in industrial time series, utilizing a discrete-token panel-data architecture with cross-attention masking. It incorporates a Causal Judgment Head for uncertainty/reliability quantification (null-effect probability, confounding strength) and demonstrates significant scalability advantages over traditional causal discovery algorithms (e.g., PCMCI) on high-dimensional industrial process data like the Tennessee Eastman benchmark.",
@@ -1166,18 +1094,6 @@
     ],
     "author": "Shravan Talupula, Saurabh Sharma",
     "detailed_analysis": "**TL;DR:** TCPFN is a zero-shot temporal causal foundation model that achieves an AUROC of 0.98 on Causal Rivers benchmarks.\n\n**Method:** Discrete-token panel-data architecture with causal judgment head.\n\n**Key Results:**\n- AUROC 0.96 (Tennessee Eastman), 0.93 (SWaT), 0.98 (Causal Rivers), 0.97 (CAUSRCA).\n- Scales to V=1,275 variables in 6 hours, outperforming PCMCI baseline.\n\n**Limitations:** N/A"
-  },
-  "https://arxiv.org/abs/2606.20906": {
-    "title": "MMGNN: Multi-level, multi-color graph neural networks for molecular property prediction",
-    "summary": "MMGNN introduces a hierarchical graph neural network architecture that decomposes molecular graphs into interaction-specific subgraphs based on atom-type pairs (2D connectivity) or spatial proximity (3D geometry). By utilizing a shared message-passing backbone across these colored subgraphs and performing atom-wise aggregation, the model effectively captures long-range interactions and multi-modal structural features, achieving state-of-the-art performance on MoleculeNet benchmarks.",
-    "abstract": "arXiv:2606.20906v1 Announce Type: new\nAbstract: Molecular message-passing neural networks commonly propagate chemically diverse interactions through a single graph, which may mix interaction-specific signals and require deep propagation to capture long-range effects. We introduce the Multi-level, Multi-color Graph Neural Network (MMGNN), a hierarchical framework that decomposes a molecular graph into overlapping atom-type-pair-specific subgraphs while preserving atom-level resolution. MMGNN-2D constructs chemical-colored subgraphs from covalent connectivity, whereas MMGNN-3D constructs geometric-colored subgraphs from spatial proximity and augments their edges with distance, angular, and torsional descriptors. Both variants apply a shared communicative message-passing backbone to each subgraph and combine the resulting representations through atom-wise aggregation and molecular readout. We evaluated MMGNN on five classification and three regression benchmarks from MoleculeNet using common scaffold splits and five independent runs. MMGNN-2D achieved the highest macro-average AUC-ROC of 0.838 across the classification datasets and the lowest RMSE on ESOL (0.803). MMGNN-3D obtained the highest mean AUC-ROC on BBBP (0.956) and the lowest RMSE on FreeSolv (1.793), indicating complementary strengths of topological and geometric representations. Structural and leave-one-out analyses further illustrate how the subgraph decomposition affects learned representations and atom-type-pair sensitivities. These results support overlapping interaction-specific graph decomposition as a competitive strategy for molecular property prediction.",
-    "link": "https://arxiv.org/abs/2606.20906",
-    "source": "arxiv-cs-LG, arxiv-cs-AI",
-    "categories": [
-      "molecular representations"
-    ],
-    "author": "Trung Nguyen, Duc Duy Nguyen",
-    "detailed_analysis": "**TL;DR:** MMGNN decomposes molecular graphs into atom-type-pair-specific subgraphs, achieving a macro-average AUC-ROC of 0.838 on MoleculeNet classification benchmarks.\n\n**Method:** Hierarchical decomposition into overlapping atom-type-pair-specific subgraphs.\n\n**Key Results:**\n- MMGNN-2D: 0.838 macro-average AUC-ROC (classification), 0.803 RMSE (ESOL).\n- MMGNN-3D: 0.956 AUC-ROC (BBBP), 1.793 RMSE (FreeSolv).\n\n**Limitations:** N/A"
   },
   "https://arxiv.org/abs/2606.20983": {
     "title": "Physics-Guided Fully Convolutional Spatiotemporal Learning Toward Digital-Twin-Enabled Microstructure Evolution Prediction",
@@ -1203,19 +1119,6 @@
     ],
     "author": "Kelvin P. Idanwekhai, Valeriia Kaneva, Stefano Menegatti, Alexander Tropsha",
     "detailed_analysis": "**TL;DR:** BASIL is a desktop application for Bayesian optimization of experimental processes using surrogate modeling and custom acquisition functions.\n\n**Method:** Bayesian optimization with surrogate models and acquisition functions.\n\n**Key Results:**\n- Provides a GUI for integrating legacy data and experimental parameters.\n- Supports both single and multi-objective optimization workflows.\n\n**Limitations:** The abstract lacks quantitative benchmarking results or performance metrics against existing optimization frameworks."
-  },
-  "https://arxiv.org/abs/2606.21109": {
-    "title": "Chem2Gen-Bench: Benchmarking Chemical-to-Genetic Translation in Perturbation Response Space",
-    "summary": "Chem2Gen-Bench introduces a large-scale benchmark for evaluating the translation between chemical and genetic perturbation profiles in cellular systems. It provides a framework for assessing alignment, retrieval, and representation learning (foundation models) in the context of target-matched perturbation data, highlighting the limitations of current embeddings compared to gene-delta baselines in specific cell contexts.",
-    "abstract": "arXiv:2606.21109v1 Announce Type: new\nAbstract: Virtual-cell and perturbation models are increasingly used to predict cellular responses for biomedical discovery, but chemical and genetic perturbations are not automatically interchangeable. Existing evaluations often study chemical response prediction or genetic perturbation prediction separately, leaving target-matched chemical-to-genetic translation under-tested. We introduce Chem2Gen-Bench, a benchmark comprising 260,084 chemical and 1,099,045 genetic perturbation profiles organized into cell-target contexts, and evaluate pairwise alignment, retrieval, protocol covariate associations, feature spaces, and foundation-model embeddings. Across matched contexts, translation fidelity is measurable but heterogeneous; background adjustment increases the association between pairwise similarity and retrieval success, while paired tests show lower mean retrieval success after adjustment under the evaluated settings. In a target-matched K562 audit, the evaluated foundation-model embeddings did not consistently improve over gene-delta baselines. Chem2Gen-Bench provides an auditable framework for testing when chemical and genetic perturbations align around shared targets and when representation gains are supported by matched perturbation evidence.",
-    "link": "https://arxiv.org/abs/2606.21109",
-    "source": "arxiv-cs-LG, arxiv-cs-AI",
-    "categories": [
-      "benchmarking ML chemistry",
-      "molecular representations"
-    ],
-    "author": "Yuxiang Lin, Ying Chen",
-    "detailed_analysis": "**TL;DR:** Introduces Chem2Gen-Bench with 1.36 million perturbation profiles to evaluate chemical-to-genetic translation, finding foundation models do not consistently outperform gene-delta baselines.\n\n**Method:** Benchmark evaluation of perturbation alignment, retrieval, and embedding performance.\n\n**Key Results:**\n- Dataset includes 260,084 chemical and 1,099,045 genetic perturbation profiles.\n- Foundation-model embeddings failed to consistently improve over simple gene-delta baselines in K562 target-matched audits.\n\n**Limitations:** Translation fidelity is heterogeneous and retrieval success decreases after background adjustment."
   },
   "https://arxiv.org/abs/2606.21179": {
     "title": "Rejections Based on Predictive Uncertainty Enable Reliable Routine Soil Spectroscopy",
