@@ -388,5 +388,11 @@
     "source": "C&EN News",
     "tags": "universal",
     "summary": "**TL;DR:** Historical analysis identifies six pivotal shifts that established the US as a global leader in chemistry over 250 years.\n\n**Method:** Historical review and synthesis of US chemical development.\n\n**Key Results:**\n- Identification of six key drivers: research university rise, war-catalyzed innovation, government-funded big science, instrumental/computational transformation, biotechnology integration, and environmental regulation/green chemistry.\n- Transition from European dependency to global leadership in research output and industrial application.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.21179": {
+    "title": "Rejections Based on Predictive Uncertainty Enable Reliable Routine Soil Spectroscopy",
+    "source": "arxiv-cs-LG",
+    "tags": "uncertainty quantification|spectroscopy machine learning|automated analytical chemistry",
+    "summary": "**TL;DR:** Implemented a reject-to-remeasure framework using TabPFNv2.5 and TabICLv2 to optimize soil spectroscopy accuracy and cost.\n\n**Method:** Uncertainty-guided rejection using probabilistic foundation models for spectroscopy.\n\n**Key Results:**\n- Enables integration of optical spectroscopy into routine workflows while meeting user-defined accuracy constraints.\n- Reduces total measurement costs by selectively remeasuring high-uncertainty samples via conventional laboratory methods.\n\n**Limitations:** Performance depends on the quality and representativeness of the regional spectral soil library."
   }
 }
