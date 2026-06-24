@@ -5,5 +5,7 @@
   "https://openreview.net/forum?id=KRFAMxxagT": "OOD works in chemistry",
   "https://arxiv.org/abs/2606.20756": "NMR structure elucidation",
   "https://doi.org/10.26434/chemrxiv.15004998/v1": "multimodal structure elucidation",
-  "https://doi.org/10.26434/chemrxiv.15005017/v1": "mass spec for reaction pathway elucidation"
+  "https://doi.org/10.26434/chemrxiv.15005017/v1": "mass spec for reaction pathway elucidation",
+  "https://arxiv.org/abs/2606.21005": "LeMat-structured data comparison",
+  "https://arxiv.org/abs/2606.04579": "how to assess reasoning traces LLMs ?"
 }

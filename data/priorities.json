@@ -395,12 +395,6 @@
     "tags": "uncertainty quantification|spectroscopy machine learning|automated analytical chemistry",
     "summary": "**TL;DR:** Implemented a reject-to-remeasure framework using TabPFNv2.5 and TabICLv2 to optimize soil spectroscopy accuracy and cost.\n\n**Method:** Uncertainty-guided rejection using probabilistic foundation models for spectroscopy.\n\n**Key Results:**\n- Enables integration of optical spectroscopy into routine workflows while meeting user-defined accuracy constraints.\n- Reduces total measurement costs by selectively remeasuring high-uncertainty samples via conventional laboratory methods.\n\n**Limitations:** Performance depends on the quality and representativeness of the regional spectral soil library."
   },
-  "https://doi.org/10.26434/chemrxiv.15004996/v1": {
-    "title": "CReM update: a faster, more compact, and more flexible framework for chemically reasonable mutations",
-    "source": "ChemRxiv",
-    "tags": "generative models for molecules|molecular representations",
-    "summary": "**TL;DR:** Updated CReM framework enables faster molecular structure generation and expanded cyclic chemical space exploration via RDKit molzip-based assembly.\n\n**Method:** Context-based fragment exchange using RDKit molzip-based assembly.\n\n**Key Results:**\n- Improved scalability for large fragment databases (ChEMBL36/SureChEMBL).\n- Enhanced structural diversity through intramolecular cyclization and partial ring replacement.\n\n**Limitations:** Synthetic accessibility control remains indirect and dependent on fragment database composition."
-  },
   "https://arxiv.org/abs/2606.20756": {
     "title": "A large-scale foundation model enables simulation-to-real adaptation for nuclear magnetic resonance-based molecular structure analysis",
     "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-physics-chem-ph",
@@ -413,10 +407,52 @@
     "tags": "structure elucidation, analytical chemistry",
     "summary": "**TL;DR:** Isolated sphaeriaurantins (SPAs) from Actinomycetota using MS/NMR/DFT, identifying SPA A as a potent antiplasmodial with low nanomolar activity.\n\n**Method:** MS, NMR, derivatization, and quantum chemical shift/ECD calculations.\n\n**Key Results:**\n- Identified unprecedented glycosylated type II polyketide family (SPAs).\n- SPA A demonstrates low nanomolar antiplasmodial activity across blood and liver stages.\n\n**Limitations:** Mechanism of action remains distinct but not fully elucidated at the molecular target level."
   },
+  "https://doi.org/10.26434/chemrxiv.15004996/v1": {
+    "title": "CReM update: a faster, more compact, and more flexible framework for chemically reasonable mutations",
+    "source": "ChemRxiv",
+    "tags": "generative models for molecules|molecular representations",
+    "summary": "**TL;DR:** Updated CReM framework enables faster molecular structure generation and expanded cyclic chemical space exploration via RDKit molzip-based assembly.\n\n**Method:** Context-based fragment exchange using RDKit molzip-based assembly.\n\n**Key Results:**\n- Improved scalability for large fragment databases (ChEMBL36/SureChEMBL).\n- Enhanced structural diversity through intramolecular cyclization and partial ring replacement.\n\n**Limitations:** Synthetic accessibility control remains indirect and dependent on fragment database composition."
+  },
   "https://doi.org/10.26434/chemrxiv.15005017/v1": {
     "title": "Chemoselective Intermolecular Cross-Benzoin Reactions via Pyridinium-Zwitterion Intermediates",
     "source": "ChemRxiv",
     "tags": "mass spectrometry|reaction discovery, optimization|exciting chemistry",
     "summary": "**TL;DR:** Hydroxycarbene-derived pyridinium-zwitterion intermediates enable chemoselective cross-benzoin reactions with high yields.\n\n**Method:** Nucleophilic trapping of hydroxycarbenes using pyridine probes.\n\n**Key Results:**\n- First experimental characterization of hydroxycarbene-derived zwitterionic intermediates via mass spectrometry.\n- Enables cross-benzoin reactions with high chemoselectivity and yields.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.21005": {
+    "title": "Building Agent Harnesses for Scientific Curation from Multimodal Sources",
+    "source": "arxiv-cs-AI",
+    "tags": "scientific text mining chemistry|multimodal learning chemistry",
+    "summary": "**TL;DR:** Beaver, an agent harness for multimodal scientific curation, achieves 81.0 GRAS, outperforming frontier agents by 23 absolute points.\n\n**Method:** Multimodal agent harness with task scaffolding and autoresearch loops.\n\n**Key Results:**\n- 81.0 GRAS score on scientific curation tasks.\n- 23+ point improvement over baseline frontier agents.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.04579": {
+    "title": "SCI-PRM: A Tool Aware Process Reward Model for Scientific Reasoning Verification",
+    "source": "arxiv-cs-AI",
+    "tags": "automated scientific discovery|automated analytical chemistry",
+    "summary": "**TL;DR:** Introduced SCIPRM70K dataset and Sci-PRM reward model to verify scientific tool-use reasoning, improving foundation model performance via Best-of-N and RL.\n\n**Method:** Process reward modeling on Chain-of-Tool scientific reasoning trajectories.\n\n**Key Results:**\n- Created SCIPRM70K dataset featuring interleaved reasoning and tool execution. - Enabled dense reward signals for RL to mitigate advantage disappearance.\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/s41589-026-02235-9": {
+    "title": "Discovery of noncanonical cytochrome P450 enzymes in nature",
+    "source": "Nature Chemical Biology",
+    "tags": "new frontiers chemistry|exciting chemistry",
+    "summary": "**TL;DR:** Identification of noncanonical cytochrome P450 enzymes with diverse proximal ligands (serine, selenocysteine) expanding known catalytic chemical space.\n\n**Method:** Bioinformatic sequence analysis and structural characterization of P450 variants.\n\n**Key Results:**\n- Discovery of P450s lacking strictly conserved proximal cysteine ligand.\n- Identification of functional serine and selenocysteine proximal ligands.\n\n**Limitations:** Functional scope and catalytic efficiency of these noncanonical variants remain to be fully characterized."
+  },
+  "https://doi.org/10.1021/acs.jcim.6c01719": {
+    "title": "Mapping the Molecular Universe: Exploring Chemical Compound Space by Multiscale High-Throughput Screening and Machine Learning",
+    "source": "ACS Journal of Chemical Information and Modeling",
+    "tags": "universal",
+    "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.1021/jasms.6c00099": {
+    "title": "Unveiling Ciprofloxacin Protonation Isomers: an Integrated Approach with Mass Spectrometry, Ion Mobility Spectrometry and Infrared Ion Spectroscopy",
+    "source": "ACS Journal of American Society for Mass Spectrometry",
+    "tags": "universal",
+    "summary": "**TL;DR:** Integrated MS, IMS, and IRIS to resolve ciprofloxacin protonation isomers, identifying three distinct tautomeric populations.\n\n**Method:** Combined IMS-MS and IRIS with DFT calculations.\n\n**Key Results:**\n- Identification of three distinct protonation isomers for ciprofloxacin.\n- Structural assignment confirmed via IRIS fingerprint matching with DFT-calculated spectra.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.23163": {
+    "title": "Toward in-situ/operando X-ray absorption spectroscopy and electrochemical characterization of solid oxide fuel cells",
+    "source": "arxiv-cond-mat-mtrl-sci",
+    "tags": "in operando spectroscopy",
+    "summary": "**TL;DR:** Developed specialized instrumentation for in-situ/operando XAS and EIS characterization of symmetric IT-SOFCs at temperatures up to 800 C.\n\n**Method:** Synchrotron-based fluorescence XAS combined with electrochemical impedance spectroscopy.\n\n**Key Results:**\n- Successfully integrated operando XAS/EIS at Quati beamline (CNPEM/SIRIUS).\n- Enabled characterization under controlled reducing/oxidizing atmospheres at 800 C.\n\n**Limitations:** N/A"
   }
 }
