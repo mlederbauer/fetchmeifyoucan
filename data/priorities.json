@@ -401,24 +401,6 @@
     "tags": "structure elucidation, analytical chemistry|automated structure elucidation|spectroscopy machine learning",
     "summary": "**TL;DR:** UltraNMR, a foundation model trained on 158 million simulated NMR spectra, achieves state-of-the-art performance in real-world molecular structure elucidation.\n\n**Method:** Large-scale simulation pre-training with domain-specific objectives.\n\n**Key Results:**\n- Pre-trained on 158M paired 1H/13C NMR spectra.\n- Successfully elucidated two previously unknown natural products.\n\n**Limitations:** Reliance on simulated data quality for simulation-to-real adaptation."
   },
-  "https://doi.org/10.26434/chemrxiv.15004998/v1": {
-    "title": "Discovery of Sphaeriaurantins as Rapid-Acting Antiplasmodials with Dual Activity in Blood and Liver Stages",
-    "source": "ChemRxiv",
-    "tags": "structure elucidation, analytical chemistry",
-    "summary": "**TL;DR:** Isolated sphaeriaurantins (SPAs) from Actinomycetota using MS/NMR/DFT, identifying SPA A as a potent antiplasmodial with low nanomolar activity.\n\n**Method:** MS, NMR, derivatization, and quantum chemical shift/ECD calculations.\n\n**Key Results:**\n- Identified unprecedented glycosylated type II polyketide family (SPAs).\n- SPA A demonstrates low nanomolar antiplasmodial activity across blood and liver stages.\n\n**Limitations:** Mechanism of action remains distinct but not fully elucidated at the molecular target level."
-  },
-  "https://doi.org/10.26434/chemrxiv.15004996/v1": {
-    "title": "CReM update: a faster, more compact, and more flexible framework for chemically reasonable mutations",
-    "source": "ChemRxiv",
-    "tags": "generative models for molecules|molecular representations",
-    "summary": "**TL;DR:** Updated CReM framework enables faster molecular structure generation and expanded cyclic chemical space exploration via RDKit molzip-based assembly.\n\n**Method:** Context-based fragment exchange using RDKit molzip-based assembly.\n\n**Key Results:**\n- Improved scalability for large fragment databases (ChEMBL36/SureChEMBL).\n- Enhanced structural diversity through intramolecular cyclization and partial ring replacement.\n\n**Limitations:** Synthetic accessibility control remains indirect and dependent on fragment database composition."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005017/v1": {
-    "title": "Chemoselective Intermolecular Cross-Benzoin Reactions via Pyridinium-Zwitterion Intermediates",
-    "source": "ChemRxiv",
-    "tags": "mass spectrometry|reaction discovery, optimization|exciting chemistry",
-    "summary": "**TL;DR:** Hydroxycarbene-derived pyridinium-zwitterion intermediates enable chemoselective cross-benzoin reactions with high yields.\n\n**Method:** Nucleophilic trapping of hydroxycarbenes using pyridine probes.\n\n**Key Results:**\n- First experimental characterization of hydroxycarbene-derived zwitterionic intermediates via mass spectrometry.\n- Enables cross-benzoin reactions with high chemoselectivity and yields.\n\n**Limitations:** N/A"
-  },
   "https://arxiv.org/abs/2606.21005": {
     "title": "Building Agent Harnesses for Scientific Curation from Multimodal Sources",
     "source": "arxiv-cs-AI",
@@ -430,6 +412,12 @@
     "source": "arxiv-cs-AI",
     "tags": "automated scientific discovery|automated analytical chemistry",
     "summary": "**TL;DR:** Introduced SCIPRM70K dataset and Sci-PRM reward model to verify scientific tool-use reasoning, improving foundation model performance via Best-of-N and RL.\n\n**Method:** Process reward modeling on Chain-of-Tool scientific reasoning trajectories.\n\n**Key Results:**\n- Created SCIPRM70K dataset featuring interleaved reasoning and tool execution. - Enabled dense reward signals for RL to mitigate advantage disappearance.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.23163": {
+    "title": "Toward in-situ/operando X-ray absorption spectroscopy and electrochemical characterization of solid oxide fuel cells",
+    "source": "arxiv-cond-mat-mtrl-sci",
+    "tags": "in operando spectroscopy",
+    "summary": "**TL;DR:** Developed specialized instrumentation for in-situ/operando XAS and EIS characterization of symmetric IT-SOFCs at temperatures up to 800 C.\n\n**Method:** Synchrotron-based fluorescence XAS combined with electrochemical impedance spectroscopy.\n\n**Key Results:**\n- Successfully integrated operando XAS/EIS at Quati beamline (CNPEM/SIRIUS).\n- Enabled characterization under controlled reducing/oxidizing atmospheres at 800 C.\n\n**Limitations:** N/A"
   },
   "https://www.nature.com/articles/s41589-026-02235-9": {
     "title": "Discovery of noncanonical cytochrome P450 enzymes in nature",
@@ -449,10 +437,22 @@
     "tags": "universal",
     "summary": "**TL;DR:** Integrated MS, IMS, and IRIS to resolve ciprofloxacin protonation isomers, identifying three distinct tautomeric populations.\n\n**Method:** Combined IMS-MS and IRIS with DFT calculations.\n\n**Key Results:**\n- Identification of three distinct protonation isomers for ciprofloxacin.\n- Structural assignment confirmed via IRIS fingerprint matching with DFT-calculated spectra.\n\n**Limitations:** N/A"
   },
-  "https://arxiv.org/abs/2606.23163": {
-    "title": "Toward in-situ/operando X-ray absorption spectroscopy and electrochemical characterization of solid oxide fuel cells",
-    "source": "arxiv-cond-mat-mtrl-sci",
-    "tags": "in operando spectroscopy",
-    "summary": "**TL;DR:** Developed specialized instrumentation for in-situ/operando XAS and EIS characterization of symmetric IT-SOFCs at temperatures up to 800 C.\n\n**Method:** Synchrotron-based fluorescence XAS combined with electrochemical impedance spectroscopy.\n\n**Key Results:**\n- Successfully integrated operando XAS/EIS at Quati beamline (CNPEM/SIRIUS).\n- Enabled characterization under controlled reducing/oxidizing atmospheres at 800 C.\n\n**Limitations:** N/A"
+  "https://doi.org/10.26434/chemrxiv.15004998/v1": {
+    "title": "Discovery of Sphaeriaurantins as Rapid-Acting Antiplasmodials with Dual Activity in Blood and Liver Stages",
+    "source": "ChemRxiv",
+    "tags": "structure elucidation, analytical chemistry",
+    "summary": "**TL;DR:** Isolated sphaeriaurantins (SPAs) from Actinomycetota using MS/NMR/DFT, identifying SPA A as a potent antiplasmodial with low nanomolar activity.\n\n**Method:** MS, NMR, derivatization, and quantum chemical shift/ECD calculations.\n\n**Key Results:**\n- Identified unprecedented glycosylated type II polyketide family (SPAs).\n- SPA A demonstrates low nanomolar antiplasmodial activity across blood and liver stages.\n\n**Limitations:** Mechanism of action remains distinct but not fully elucidated at the molecular target level."
+  },
+  "https://doi.org/10.26434/chemrxiv.15004996/v1": {
+    "title": "CReM update: a faster, more compact, and more flexible framework for chemically reasonable mutations",
+    "source": "ChemRxiv",
+    "tags": "generative models for molecules|molecular representations",
+    "summary": "**TL;DR:** Updated CReM framework enables faster molecular structure generation and expanded cyclic chemical space exploration via RDKit molzip-based assembly.\n\n**Method:** Context-based fragment exchange using RDKit molzip-based assembly.\n\n**Key Results:**\n- Improved scalability for large fragment databases (ChEMBL36/SureChEMBL).\n- Enhanced structural diversity through intramolecular cyclization and partial ring replacement.\n\n**Limitations:** Synthetic accessibility control remains indirect and dependent on fragment database composition."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005017/v1": {
+    "title": "Chemoselective Intermolecular Cross-Benzoin Reactions via Pyridinium-Zwitterion Intermediates",
+    "source": "ChemRxiv",
+    "tags": "mass spectrometry|reaction discovery, optimization|exciting chemistry",
+    "summary": "**TL;DR:** Hydroxycarbene-derived pyridinium-zwitterion intermediates enable chemoselective cross-benzoin reactions with high yields.\n\n**Method:** Nucleophilic trapping of hydroxycarbenes using pyridine probes.\n\n**Key Results:**\n- First experimental characterization of hydroxycarbene-derived zwitterionic intermediates via mass spectrometry.\n- Enables cross-benzoin reactions with high chemoselectivity and yields.\n\n**Limitations:** N/A"
   }
 }
