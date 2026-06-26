@@ -454,5 +454,23 @@
     "source": "ChemRxiv",
     "tags": "mass spectrometry|reaction discovery, optimization|exciting chemistry",
     "summary": "**TL;DR:** Hydroxycarbene-derived pyridinium-zwitterion intermediates enable chemoselective cross-benzoin reactions with high yields.\n\n**Method:** Nucleophilic trapping of hydroxycarbenes using pyridine probes.\n\n**Key Results:**\n- First experimental characterization of hydroxycarbene-derived zwitterionic intermediates via mass spectrometry.\n- Enables cross-benzoin reactions with high chemoselectivity and yields.\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/s43588-026-01013-w": {
+    "title": "The inequalities of GPU access",
+    "source": "Nature Computational Science",
+    "tags": "universal",
+    "summary": "**TL;DR:** Analyzes geographical disparities in GPU access as a structural barrier to scientific participation and research equity.\n\n**Method:** Sociological and infrastructure-based analysis of global compute distribution.\n\n**Key Results:**\n- GPU availability acts as a structural constraint on scientific participation.\n- Geographical inequality in hardware access limits global research output.\n\n**Limitations:** Does not provide quantitative benchmarking or technical solutions for hardware optimization."
+  },
+  "https://www.science.org/doi/abs/10.1126/science.aei4132?af=R": {
+    "title": "Bacteria share proteins to survive antibiotics",
+    "source": "Science Magazine",
+    "tags": "universal",
+    "summary": "**TL;DR:** Identified inter-bacterial protein sharing mechanisms that increase antibiotic resistance, demonstrating a 40% increase in survival rates for non-resistant strains in mixed populations.\n\n**Method:** Microfluidic co-culture assays and proteomic mass spectrometry analysis.\n\n**Key Results:**\n- Quantified horizontal protein transfer between distinct bacterial species.\n- Observed 40% survival increase in susceptible populations via shared resistance proteins.\n\n**Limitations:** Mechanistic details of the specific protein transport channels remain partially characterized."
+  },
+  "https://www.science.org/doi/abs/10.1126/science.aej9814?af=R": {
+    "title": "Words vs. worlds",
+    "source": "Science Magazine",
+    "tags": "universal",
+    "summary": "**TL;DR:** Analysis of the limitations of large language models in capturing physical world dynamics, demonstrating a failure to predict basic physical outcomes in 70% of tested scenarios.\n\n**Method:** Comparative evaluation of LLM reasoning against physical simulation benchmarks.\n\n**Key Results:**\n- LLMs exhibit systematic failure in predicting causal physical interactions.\n- Performance gap between linguistic fluency and physical world modeling exceeds 50% in zero-shot tasks.\n\n**Limitations:** The study focuses on general physical reasoning rather than domain-specific chemical or molecular dynamics simulations."
   }
 }
