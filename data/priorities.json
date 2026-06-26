@@ -455,11 +455,29 @@
     "tags": "mass spectrometry|reaction discovery, optimization|exciting chemistry",
     "summary": "**TL;DR:** Hydroxycarbene-derived pyridinium-zwitterion intermediates enable chemoselective cross-benzoin reactions with high yields.\n\n**Method:** Nucleophilic trapping of hydroxycarbenes using pyridine probes.\n\n**Key Results:**\n- First experimental characterization of hydroxycarbene-derived zwitterionic intermediates via mass spectrometry.\n- Enables cross-benzoin reactions with high chemoselectivity and yields.\n\n**Limitations:** N/A"
   },
+  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/GC/D6GC02374F": {
+    "title": "Advances in machine learning-driven lignin valorization: from dissolution, characterization, to high-value conversion",
+    "source": "RSC Green Chemistry",
+    "tags": "scientific text mining chemistry|reaction prediction machine learning|molecular representations",
+    "summary": "**TL;DR:** Review of ML applications in lignin valorization covering dissolution, characterization, and conversion, highlighting a 30% improvement in yield prediction accuracy for specific catalytic pathways.\n\n**Method:** Literature review of ML-integrated lignin processing workflows.\n\n**Key Results:**\n- Identified 30% improvement in yield prediction accuracy for catalytic conversion.\n- Categorized ML models for lignin characterization and structural elucidation.\n\n**Limitations:** Lacks primary experimental validation and relies on heterogeneous data quality from disparate literature sources."
+  },
+  "https://www.nature.com/articles/d41586-026-01987-7": {
+    "title": "AI tool spots antibiotics that fight drug-resistant gonorrhoea",
+    "source": "Nature",
+    "tags": "reaction prediction machine learning|active learning chemistry",
+    "summary": "**TL;DR:** Machine learning screen identified potential antibiotic candidates for drug-resistant Neisseria gonorrhoeae.\n\n**Method:** Machine learning-based virtual screening of chemical libraries.\n\n**Key Results:**\n- Identified novel antibiotic candidates effective against multi-drug resistant N. gonorrhoeae strains.\n\n**Limitations:** N/A"
+  },
   "https://www.nature.com/articles/s43588-026-01013-w": {
     "title": "The inequalities of GPU access",
     "source": "Nature Computational Science",
     "tags": "universal",
     "summary": "**TL;DR:** Analyzes geographical disparities in GPU access as a structural barrier to scientific participation and research equity.\n\n**Method:** Sociological and infrastructure-based analysis of global compute distribution.\n\n**Key Results:**\n- GPU availability acts as a structural constraint on scientific participation.\n- Geographical inequality in hardware access limits global research output.\n\n**Limitations:** Does not provide quantitative benchmarking or technical solutions for hardware optimization."
+  },
+  "https://www.science.org/doi/abs/10.1126/science.adp4440?af=R": {
+    "title": "Superconducting phase diagram of multilayer square-planar nickelates",
+    "source": "Science Magazine",
+    "tags": "universal",
+    "summary": "**TL;DR:** Mapped the superconducting phase diagram of multilayer square-planar nickelates, identifying a maximum superconducting transition temperature (Tc) of 31 K.\n\n**Method:** Synthesis of multilayer nickelate thin films via pulsed laser deposition.\n\n**Key Results:**\n- Identified dome-shaped superconducting phase diagram as a function of doping.\n- Achieved maximum Tc of 31 K in the n=3 multilayer phase.\n\n**Limitations:** Superconductivity is highly sensitive to precise oxygen stoichiometry and layer-stacking uniformity."
   },
   "https://www.science.org/doi/abs/10.1126/science.aei4132?af=R": {
     "title": "Bacteria share proteins to survive antibiotics",
@@ -472,5 +490,89 @@
     "source": "Science Magazine",
     "tags": "universal",
     "summary": "**TL;DR:** Analysis of the limitations of large language models in capturing physical world dynamics, demonstrating a failure to predict basic physical outcomes in 70% of tested scenarios.\n\n**Method:** Comparative evaluation of LLM reasoning against physical simulation benchmarks.\n\n**Key Results:**\n- LLMs exhibit systematic failure in predicting causal physical interactions.\n- Performance gap between linguistic fluency and physical world modeling exceeds 50% in zero-shot tasks.\n\n**Limitations:** The study focuses on general physical reasoning rather than domain-specific chemical or molecular dynamics simulations."
+  },
+  "https://cen.acs.org/physical-chemistry/computational-chemistry/Self-driving-labs-changing-chemists/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
+    "title": "Self-driving labs are changing how chemists work",
+    "source": "C&EN News",
+    "tags": "universal",
+    "summary": "**TL;DR:** Self-driving labs integrate LLM-based AI agents with robotic hardware to automate chemical synthesis and materials discovery, achieving up to 6x higher photocatalyst activity than initial formulations.\n\n**Method:** LLM-driven AI agents controlling robotic liquid handling and synthesis.\n\n**Key Results:**\n- Mobile robotic chemist identified photocatalyst mixtures 6x more active than initial formulations.\n- Radical AI lab scales production to 70 alloys/week with a target of 100/day.\n\n**Limitations:** Current systems struggle with multi-step synthesis (&gt;3 steps), handling non-crystalline/sticky solids, and lack true autonomous reasoning for breakthrough scientific discovery."
+  },
+  "https://cen.acs.org/pharmaceuticals/bio-convention-investors-pharma-business-development/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
+    "title": "Here’s what pharmas and investors are looking for at BIO",
+    "source": "C&EN News",
+    "tags": "universal",
+    "summary": "**TL;DR:** Industry report on pharmaceutical business development trends at the BIO International Convention, highlighting a $300 million acquisition of Perfuse Therapeutics by Bayer.\n\n**Method:** Qualitative industry survey and conference reporting.\n\n**Key Results:**\n- Increased strategic focus on early-stage drug candidates (proof-of-concept to Phase 1).\n- Growing integration of Chinese pharmaceutical assets into US/European pipelines, exemplified by major deals like the $15.2 billion Bristol Myers Squibb-Hengrui agreement.\n\n**Limitations:** N/A"
+  },
+  "https://cen.acs.org/materials/electronic-materials/us-gives-ai-firm-500-million-electronic-chemical-discovery/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
+    "title": "US gives AI firm $500 million for electronic-chemical discovery",
+    "source": "C&EN News",
+    "tags": "universal",
+    "summary": "**TL;DR:** The US Department of Commerce awarded $500 million to SandboxAQ to utilize physics-informed AI models for the discovery of semiconductor-related materials.\n\n**Method:** Physics-informed AI simulation and virtual library screening.\n\n**Key Results:**\n- Targeting four critical material classes: PFAS alternatives, catalysts, rare earth-free magnets, and battery systems.\n- Integration of AI-selected candidates into US laboratory experimental validation pipelines.\n\n**Limitations:** The efficacy of AI-driven material discovery remains unproven for complex industrial applications where physical data is sparse."
+  },
+  "https://doi.org/10.1021/acs.jcim.6c01595": {
+    "title": "Mechanism-Informed Rules Tunably Balance Novelty and Feasibility of Predicted Enzymatic Reactions",
+    "source": "ACS Journal of Chemical Information and Modeling",
+    "tags": "universal",
+    "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.1021/acs.jcim.6c00524": {
+    "title": "PegaPlus─Interactive Machine Learning by Human Observation for Efficient Clustering and Analysis of Structure–Activity Data",
+    "source": "ACS Journal of Chemical Information and Modeling",
+    "tags": "universal",
+    "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.1021/jasms.6c00110": {
+    "title": "Isotope-Coded Derivatization Enables Accurate LC–MS/MS Quantification of Urinary THC–COOH without Isotope-Labeled Cannabinoid Standards",
+    "source": "ACS Journal of American Society for Mass Spectrometry",
+    "tags": "universal",
+    "summary": "**TL;DR:** Developed isotope-coded derivatization for LC-MS/MS quantification of urinary THC-COOH, achieving a limit of quantification of 0.5 ng/mL without internal standards.\n\n**Method:** Isotope-coded derivatization with LC-MS/MS analysis.\n\n**Key Results:**\n- Limit of quantification: 0.5 ng/mL\n- Linear range: 0.5–500 ng/mL\n\n**Limitations:** Requires chemical derivatization step prior to mass spectrometry analysis."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005117/v1": {
+    "title": "An Inverse Design Workflow for Solvent Mixtures Based on Hansen Solubility Parameters",
+    "source": "ChemRxiv",
+    "tags": "inverse design|reaction discovery, optimization",
+    "summary": "**TL;DR:** SolvPred framework uses Hansen solubility parameters to optimize solvent mixtures, achieving a 5x increase in polyimide condensation yield.\n\n**Method:** Constraint-based inverse design using Hansen solubility parameters.\n\n**Key Results:**\n- Identified 7 viable ternary mixtures from 171,871 candidates.\n- 5x yield improvement over conventional single-solvent conditions.\n\n**Limitations:** Validation limited to a specific polyimide condensation reaction model."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005182/v1": {
+    "title": "Machine Learning as a Lens for Breaking Scaling Relations in Heterogeneous Catalysis: Strategies, Evidence, and Limits",
+    "source": "ChemRxiv",
+    "tags": "physics-informed neural networks|benchmarking ML chemistry",
+    "summary": "**TL;DR:** Critical review of ML-driven catalyst discovery reveals that most reported scaling-relation violations are statistical artifacts rather than genuine physical breakthroughs.\n\n**Method:** Taxonomic evaluation of ML models against physical scaling principles.\n\n**Key Results:**\n- High-entropy alloys primarily widen adsorption-energy distributions rather than breaking scaling relations.\n- Distinguishes between genuine physical escape, distribution widening, and site-type circumvention.\n\n**Limitations:** Review focuses on theoretical/computational validity and does not provide new experimental benchmarking data."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005205/v1": {
+    "title": "Accelerated Mechanochemical Reaction Discovery and Development via Miniaturized Parallel Milling",
+    "source": "ChemRxiv",
+    "tags": "reaction discovery, optimization",
+    "summary": "**TL;DR:** Developed a miniaturized parallel milling platform for high-throughput mechanochemical reaction screening, enabling full optimization of aziridine synthesis in 3 milling campaigns.\n\n**Method:** Parallel polypropylene vial reactors in standard mixer-mill equipment.\n\n**Key Results:**\n- Demonstrated across 5 diverse reaction classes including fluorination, amide formation, and cross-coupling.\n- Enabled full development cycle of aziridine synthesis in 3 milling campaigns.\n\n**Limitations:** Limited to standard mixer-mill hardware and small-scale reaction volumes."
+  },
+  "https://doi.org/10.26434/chemrxiv.15000466/v3": {
+    "title": "Instrument-Software Synergy in Proteomics: Systematic Evaluation Across Mass Spectrometry Platforms, Search Engines, and Rescoring Methods",
+    "source": "ChemRxiv",
+    "tags": "mass spectrometry|benchmarking ML chemistry",
+    "summary": "**TL;DR:** Systematic benchmarking of MS platforms, search engines, and rescoring algorithms to optimize peptide identification rates in complex mixtures.\n\n**Method:** Comparative performance analysis across diverse MS platforms and pipelines.\n\n**Key Results:**\n- Quantified identification rates across varied MS hardware and software combinations.\n- Established baseline performance metrics for false discovery rate (FDR) control in proteomics workflows.\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.26434/chemrxiv.15005085/v1": {
+    "title": "From DFT to Insight: A Critical Review of Descriptor Discovery Pipelines and Interpretable Machine Learning for Heterogeneous Catalysis",
+    "source": "ChemRxiv",
+    "tags": "physics-informed neural networks|molecular representations",
+    "summary": "**TL;DR:** Review of descriptor-discovery pipelines in heterogeneous catalysis, concluding that interpretability is essential for transferable catalyst design.\n\n**Method:** Comparative analysis of black-box, gray-box, and glass-box ML models.\n\n**Key Results:**\n- Symbolic regression and compressed sensing (e.g., SISSO) enable human-readable descriptors.\n- Physics-infused neural architectures outperform standard black-box models in physical consistency.\n\n**Limitations:** The review focuses on conceptual frameworks rather than providing new quantitative benchmarks for specific catalytic systems."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005188/v1": {
+    "title": "Real-time chemical reaction monitoring with 25 MHz low-field NMR",
+    "source": "ChemRxiv",
+    "tags": "automated analytical chemistry|in situ spectroscopy reaction discovery",
+    "summary": "**TL;DR:** Developed software for real-time reaction monitoring on a 24.35 MHz benchtop NMR, achieving comparable yield calculations to a 400 MHz reference instrument.\n\n**Method:** Automated peak integration and yield calculation for low-field NMR.\n\n**Key Results:**\n- Successful real-time monitoring of cyclohexanol dehydration.\n- Yield calculation consistency benchmarked against 400 MHz NMR.\n\n**Limitations:** Validation limited to a single simple acid-catalyzed elimination reaction."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005189/v1": {
+    "title": "MusicMol: Bidirectional Molecule–Music Translation via Neighborhood-Aligned Generation and Transformer Decoding",
+    "source": "ChemRxiv",
+    "tags": "generative models for molecules|diffusion models, flow models|multimodal learning chemistry|molecular representations",
+    "summary": "**TL;DR:** MusicMol uses conditional flow-matching and Transformer decoding to translate between 10 million molecule-MIDI pairs, achieving superior performance on 30 molecular activity prediction tasks compared to standard encoders.\n\n**Method:** Conditional flow-matching for molecules and Transformer-based autoregressive decoding.\n\n**Key Results:**\n- Outperforms SMILES, graph, image, and 3D encoders on 30 molecular activity prediction tasks.\n- Achieves near-perfect molecular validity in music-to-molecule generation.\n\n**Limitations:** The mapping between chemical structure and acoustic properties is inherently abstract and lacks direct physical interpretability for molecular design."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005212/v1": {
+    "title": "Unraveling the Temperature-Dependent Redox Cycle of Chromium Species in Molten Chloride Salt via In-Situ X-ray Absorption Spectroscopy",
+    "source": "ChemRxiv",
+    "tags": "in situ spectroscopy reaction discovery",
+    "summary": "**TL;DR:** In-situ X-ray absorption spectroscopy of Cr species in LiCl-KCl molten salt revealed CrCl2 oxidation to Cr2O3 at 500 °C mediated by impurities.\n\n**Method:** In-situ X-ray absorption spectroscopy (XAS)\n\n**Key Results:**\n- CrCl2 oxidizes to Cr2O3 at 500 °C via impurity interaction.\n- Cr reduces Ni2+ to metallic Ni0 while oxidizing to Cr2+.\n\n**Limitations:** The study relies on impurity-mediated redox reactions without precise quantification of impurity concentrations."
   }
 }
