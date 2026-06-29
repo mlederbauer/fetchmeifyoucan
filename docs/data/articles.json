@@ -1,28 +1,4 @@
 {
-  "https://cen.acs.org/biological-chemistry/synthetic-biology/growth-coupled-selection-rebuild-metabolism/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "How growth-coupled selection could rebuild metabolism",
-    "summary": "Arren Bar-Even drove a new way to engineer metabolism; his former collaborators and students are continuing the work",
-    "link": "https://cen.acs.org/biological-chemistry/synthetic-biology/growth-coupled-selection-rebuild-metabolism/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "feed_name": "C&EN News",
-    "author": "Bradley van Paridon, special to C&EN",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** conceptual; review of a modular, thermodynamics-based framework for synthetic metabolic engineering using growth-coupled selection.\n\n**Problem/Purpose:** Conventional metabolic engineering is limited by fixed natural pathways and the difficulty of installing synthetic designs into organisms that resist non-native metabolic activity.\n\n**Key Findings:**\n- Thermodynamic constraints, specifically the Haldane relationship, allow for the design of 'plausible chemistry' and novel metabolic pathways.\n- Modular decomposition of metabolic networks enables parallel optimization and the construction of synthetic pathways like the reductive glycine pathway and the TaCo pathway.\n- Growth-coupled selection forces microbial evolution to align with synthetic metabolic goals by linking pathway success to cellular survival.\n\n**Methods & Evaluations:** Growth-coupled selection via targeted genomic deletions and mutations in E. coli; evaluated by successful conversion of non-native carbon sources (formate, methanol) and improved photosynthetic carbon uptake.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerating the development of circular bioeconomies by enabling the design of organisms that utilize CO2 and renewable energy sources for chemical production.\n\n**Limitations:** The design process requires deep, expert-level familiarity with metabolic thermodynamics and complex strain engineering."
-  },
-  "https://arxiv.org/abs/2503.04507": {
-    "title": "The Morse Transform for Discrete Shape Analysis",
-    "summary": "The paper introduces the 'Morse transform', a topological descriptor based on piecewise-linear Morse theory that characterizes the geometry of embedded objects by cataloging critical points across multiple height functions. The method is applied to ligand-based virtual screening (LBVS), where it outperforms standard shape-based descriptors and other topological transforms in AUROC benchmarks, demonstrating its utility for molecular shape representation in drug discovery.",
-    "link": "https://arxiv.org/abs/2503.04507",
-    "source": "arxiv-q-bio-QM",
-    "categories": [
-      "molecular representations"
-    ],
-    "feed_name": "arxiv-q-bio-QM",
-    "author": "Alexander M. Tanaka, Aras T. Asaad, Richard Cooper, Vidit Nanda",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical: introduces the Morse transform as a topological descriptor for molecular shape analysis.\n\n**Problem/Purpose:** Numerical representation of complex geometric objects for statistical inference and classification remains difficult.\n\n**Key Findings:**\n- Morse transform outperforms standard shape-based descriptors and other topological transforms in LBVS benchmarks.\n- Method captures finer geometric information than the Euler characteristic transform.\n- Output is compressible into a compact feature vector suitable for machine learning pipelines.\n\n**Methods & Evaluations:** Morse transform using piecewise-linear Morse theory evaluated via mean AUROC in a gradient-boosted tree classification pipeline.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Provides a robust geometric descriptor for ligand-based virtual screening in drug discovery workflows.\n\n**Limitations:** N/A"
-  },
   "https://doi.org/10.1021/jacs.6c05959": {
     "title": "A 50,688-Reaction Data Set Reveals General Ligands and Mechanistic Diversity in C\u2013N Couplings",
     "summary": "This study presents a high-throughput, large-scale dataset of 50,688 C\u2013N cross-coupling reactions, providing a significant benchmark for reaction prediction and mechanistic understanding. By systematically exploring ligand space and reaction conditions, the work enables the identification of general ligands and reveals mechanistic diversity in palladium-catalyzed couplings, serving as a foundational resource for ML-driven reaction discovery and optimization.",
@@ -74,20 +50,6 @@
     "feed_name": "ChemRxiv",
     "author": "Raya Sadighi, Andrea Istrati, Sigourney Karijodikoro, Guus Scheefhals, Melissa Baerenfaenger, Anouk M. Rijs",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical: characterization of \u03b1-synuclein oligomer conformational dynamics using hyphenated mass spectrometry.\n\n**Problem/Purpose:** Characterizing transient, heterogeneous \u03b1-synuclein oligomers involved in Parkinson's disease aggregation pathways.\n\n**Key Findings:**\n- Identified structural transition from disordered monomers to rigid, ordered oligomeric intermediates. - Quantified collision cross-sections (CCS) for transient species. - Resolved conformational heterogeneity of oligomeric states.\n\n**Methods & Evaluations:** Native trapped ion mobility-mass spectrometry (TIMS-MS) coupled with low-flow size exclusion chromatography; evaluated via CCS distribution and conformational state analysis.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Advances structural biology and analytical workflows for studying protein aggregation in neurodegenerative disease.\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.26434/chemrxiv.15004872/v1": {
-    "title": "HueBase AI: an artificial intelligence-integrated cheminformatics pipeline for automated colorimetric sensor discovery",
-    "summary": "HueBase AI is an end-to-end pipeline that automates the discovery of colorimetric sensors by integrating an LLM-based literature mining agent to curate a database of 14,000 dye-analyte interactions, followed by ML-based predictive modeling (XGBoost) using molecular fingerprints (Morgan, MACCS) to screen candidate dyes for VOC detection.",
-    "link": "https://doi.org/10.26434/chemrxiv.15004872/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "scientific text mining chemistry",
-      "molecular representations",
-      "benchmarking ML chemistry"
-    ],
-    "feed_name": "ChemRxiv",
-    "author": "Sina Jamalzadegan, Akhil Penumudy, Oindrila Hossain, Belinda Mativenga, Md. Shamiul Alom, Pratik Chakraborty, Ramesha D. Gaspe Ralalage, Coby Schal, Edgar Lobaton, Nelson Vinueza Benitez, Qingshan Wei",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; end-to-end pipeline for automated discovery of colorimetric sensors.\n\n**Problem/Purpose:** Manual discovery of colorimetric sensors for volatile organic compound (VOC) detection is inefficient and labor-intensive.\n\n**Key Findings:**\n- Curated a database of 14,000 dye-analyte interactions using an LLM-based mining agent.\n- Implemented an XGBoost-based predictive model for screening candidate dyes.\n- Automated the pipeline from literature mining to candidate identification.\n\n**Methods & Evaluations:** XGBoost model using Morgan and MACCS molecular fingerprints; performance metrics not specified.\n\n**Data & Datasets:** Custom curated database of 14,000 dye-analyte interactions.\n\n**Broader Implications:** Accelerates the development of colorimetric sensor arrays for environmental and industrial VOC monitoring.\n\n**Limitations:** The abstract lacks specific quantitative benchmarking results and validation of the predictive model's accuracy."
   },
   "https://doi.org/10.26434/chemrxiv.15004806/v2": {
     "title": "Biologically-driven generative chemistry: using biological data to guide de novo drug design",
@@ -545,17 +507,6 @@
     "author": "Chengbiao Zhu, Zhangwu Chen, Zimo Zhang, Ru Jia, Chen Zeng",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods & Evaluations:** Not available\n\n**Data & Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
   },
-  "https://doi.org/10.1021/acs.jcim.6c00421": {
-    "title": "Finding Balance: Multiobjective Optimization in Molecular Generative Modeling",
-    "summary": "No abstract available",
-    "link": "https://doi.org/10.1021/acs.jcim.6c00421",
-    "source": "ACS Journal of Chemical Information and Modeling",
-    "categories": [
-      "universal"
-    ],
-    "author": "Laura Landolfi, Bruno Catalanotti, Jon Paul Janet",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods & Evaluations:** Not available\n\n**Data & Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
-  },
   "https://doi.org/10.1021/acs.jcim.6c01787": {
     "title": "Efficient Prediction of Transition-Metal NMR Chemical Shifts Using Machine Learning: Do Two-Dimensional Descriptors Suffice?",
     "summary": "No abstract available",
@@ -594,19 +545,6 @@
     "author": "Sarina Kopf, cristina nevado, Philippe Schwaller",
     "detailed_analysis": "**TL;DR:** SEGO integrates generative modeling with Bayesian optimization to achieve state-of-the-art performance on the PMO benchmark using 10x fewer oracle calls.\n\n**Method:** Generative surrogate model coupled with Bayesian optimization\n\n**Key Results:**\n- Achieved state-of-the-art on Practical Molecular Optimization (PMO) benchmark\n- Reduced oracle call requirement by 90% compared to existing methods\n\n**Limitations:** N/A"
   },
-  "https://openreview.net/forum?id=r8vzHuCBFX": {
-    "title": "Dead Science Walking: Publication Bias and the AI Scientist Pipeline",
-    "summary": "This article provides a critical analysis of the systemic risks posed by AI scientist pipelines, specifically focusing on how publication bias (the 'null result gap') is amplified by generative models and retrieval-augmented systems. It formalizes the distortion in training corpora across domains like drug discovery and proposes governance frameworks, including null-result databases and retraction-aware evaluation metrics, to mitigate the risk of compounding scientific errors.",
-    "abstract": "AI scientist systems are beginning to automate the production, evaluation, and iteration of scientific hypotheses. Their promise is speed; their risk is that speed also scales errors embedded in the scientific record. We argue that a near-term risk is corpus failure: AI scientist systems are trained on and grounded in a literature that over-represents positive results and under-represents null findings. This concern is timely because frontier labs now position general-purpose models as scientific infrastructure. We formalise this distortion as the null result gap $\\Delta$, estimate it across three domains (drug discovery $\\Delta \\approx 0.60$, psychology $\\Delta \\approx 0.56$, cancer biology $\\Delta \\approx 0.35$), and introduce an amplification index $A_\\Delta$ for reasoning about how retrieval, generation, and automated evaluation can compound the raw gap. Using first-order estimates, we argue that a standard three-stage pipeline can amplify corpus distortion by a factor of $2.18\\times$, with the conclusion unchanged under more conservative multipliers. We identify four governance failure modes: confident rediscovery, ghost evidence accumulation, replication laundering, and confidence miscalibration. We then propose three interventions: null-result databases as training infrastructure, retraction-aware evaluation metrics, and mandatory training corpus disclosure. The central takeaway is that AI scientists will not only accelerate science. Without governance, they will accelerate science's blind spots before they accelerate its discoveries.",
-    "link": "https://openreview.net/forum?id=r8vzHuCBFX",
-    "source": "ICML AI4Science 2026",
-    "categories": [
-      "automated scientific discovery",
-      "benchmarking ML chemistry"
-    ],
-    "author": "Kargi Chauhan",
-    "detailed_analysis": "**TL;DR:** Formalized null result gap (\u0394) and demonstrated that AI scientist pipelines can amplify existing publication bias by 2.18x.\n\n**Method:** Mathematical modeling of publication bias and pipeline amplification.\n\n**Key Results:**\n- Quantified null result gap (\u0394): 0.60 (drug discovery), 0.56 (psychology), 0.35 (cancer biology). - Standard three-stage AI pipeline amplifies corpus distortion by 2.18x.\n\n**Limitations:** The analysis relies on first-order estimates of bias amplification rather than empirical evaluation of specific AI scientist system outputs."
-  },
   "https://openreview.net/forum?id=ABHGQLinun": {
     "title": "MatDeplot: Agent-Ready Materials-Curve Understanding for Scientific Reasoning",
     "summary": "MatDeplot is a specialized pipeline for the high-fidelity extraction of (x, y) data from scientific line plots in materials science literature. By addressing the failure of general-purpose VLMs to perform pixel-level grounding, the system achieves a 38x improvement in curve-level IoU (45.8%) and enables LLMs to perform quantitative scientific reasoning with significantly reduced error rates (4.2% median relative error). The work provides a robust framework for converting unstructured visual data into structured numerical formats for downstream chemical and materials informatics.",
@@ -633,19 +571,6 @@
     "author": "Nina Gubina, Bagramian Anita, Kadochnikova Margarita Sergeevna, Nikita A. Vasilev, Ivan Yu. Chernyshov, Andrei Dmitrenko",
     "detailed_analysis": "**TL;DR:** CoSyn framework uses LLMs to extract experimental synthesis conditions from literature, achieving 82% accuracy in procedure record extraction.\n\n**Method:** LLM-based information extraction and tool-augmented synthesis recommendation.\n\n**Key Results:**\n- 82% extraction accuracy for synthesis parameters from unstructured text.\n- Enables automated condition recommendation for novel co-crystal pairs.\n\n**Limitations:** Performance relies on the quality and density of existing literature reporting specific synthesis conditions."
   },
-  "https://openreview.net/forum?id=XJ2YJDCVCN": {
-    "title": "Evaluating the Progression of Large Language Model Capabilities for Small-Molecule Drug Design",
-    "summary": "This paper introduces a suite of chemically-grounded reinforcement learning environments for evaluating LLMs on molecular property prediction, representation transformation, and de novo design. It demonstrates that targeted RL-based post-training significantly enhances the performance of smaller models, making them competitive with frontier models, and provides a framework for benchmarking LLM capabilities in drug discovery.",
-    "abstract": "Large Language Models (LLMs) have the potential to accelerate small molecule drug design due to their ability to reason about information from diverse sources and formats. However, their practical utility remains unclear due to the lack of benchmarks that reflect real-world scenarios. In this work, we introduce a suite of chemically-grounded tasks spanning molecular property prediction, molecular representation transformations, and molecular design. Importantly, we formulate these tasks as reinforcement learning (RL) environments, enabling a unified approach for evaluation and post-training. Across three model families, we find that frontier models are increasingly proficient at chemical tasks, but that there is significant room for improvement, especially in experimental settings with low data. Critically, we show that RL-based post-training can substantially improve performance. A smaller model post-trained on our environments becomes competitive with state-of-the-art frontier models, despite a significantly weaker base model. This suggests a practical route toward employing LLMs in drug discovery; by combining carefully-designed evaluation tasks with targeted post-training, we can both elucidate and close critical capability gaps.",
-    "link": "https://openreview.net/forum?id=XJ2YJDCVCN",
-    "source": "ICML AI4Science 2026",
-    "categories": [
-      "generative models for molecules",
-      "benchmarking ML chemistry"
-    ],
-    "author": "Shriram Chennakesavalu, Kirill Shmilovich, Hayley Weir, Colin A Grambow, John Bradshaw, Patricia Suriana, Chen Cheng, Kangway V. Chuang",
-    "detailed_analysis": "**TL;DR:** Introduced a suite of RL-based chemical benchmarks for LLMs, demonstrating that targeted post-training enables smaller models to match frontier model performance.\n\n**Method:** RL-based post-training on molecular property and design tasks.\n\n**Key Results:**\n- RL-based post-training closes performance gaps between small models and frontier LLMs.\n- Frontier models show proficiency in chemical tasks but struggle in low-data experimental settings.\n\n**Limitations:** The study focuses on specific benchmark tasks which may not fully capture the complexity of real-world drug discovery workflows."
-  },
   "https://openreview.net/forum?id=lSOR7AUNCM": {
     "title": "RSI for Science: A Verifier-First Framework for AI Scientists",
     "summary": "The article proposes a formal framework, Verifier-Governed Recursive Scientific Refinement (VGRSR), for evaluating autonomous AI scientists. It introduces a rigorous standard for scientific recursion, requiring external disconfirmation gates, per-cycle provenance, and stability metrics (sensitivity, maximum drawdown, CVaR) to manage the risks inherent in empirical science, such as proxy drift and latency starvation in automated experimental loops.",
@@ -658,21 +583,6 @@
     ],
     "author": "David Scott Lewis, Zhaoxiang Feng, Karl Wang, Junhan Wang, Saien Deng, Haley Yi",
     "detailed_analysis": "**TL;DR:** Proposed VGRSR framework establishes four mandatory evaluation gates for AI-driven recursive scientific discovery to ensure empirical validity and cost-accounted progress.\n\n**Method:** Verifier-governed recursive scientific refinement (VGRSR) standard\n\n**Key Results:**\n- Defined four requirements: external disconfirmation, per-cycle provenance, path-sensitive stability metrics, and verifier-efficiency accounting.\n- Introduced risk-based metrics for scientific search: sensitivity, maximum drawdown, and drawdown CVaR.\n\n**Limitations:** The framework provides a conceptual evaluation standard rather than a specific algorithmic implementation for chemical or materials discovery."
-  },
-  "https://openreview.net/forum?id=j0TN7jU14o": {
-    "title": "Dynamic large language model representations for multi-objective chemical reaction optimisation",
-    "summary": "A multi-objective Bayesian optimization framework that utilizes fine-tuned LLM embeddings for dynamic, task-adaptive featurization of chemical reaction components. The model is jointly optimized with Gaussian process surrogates, eliminating the need for manual descriptor selection and demonstrating superior convergence in low-data and high-throughput cross-coupling reaction optimization.",
-    "abstract": "Optimising chemical reactions over multiple objectives, such as yield, selectivity, and cost, remains a central challenge in chemical synthesis. Current model-driven approaches rely on fixed molecular representations such as one-hot encodings that discard chemical knowledge, or molecular descriptors that require domain-specific selection workflows and lack common representations across chemically distinct reaction components. Here, we present a multi-objective Bayesian optimisation framework that replaces fixed featurisations with trainable large language model (LLM) embeddings. Textual descriptions of reaction conditions are encoded by a fine-tuned language model jointly optimised with Gaussian process surrogates, producing dense, task-adaptive representations that improve as more experimental data is collected. We benchmark our approach against established descriptor libraries and one-hot encoding baselines across sequential low-data optimisation of nickel- and palladium-catalysed cross-couplings and large-batch 96-well plate high-throughput experimentation regimes, achieving practical convergence thresholds in fewer iterations across all settings. Our framework provides a general, out-of-the-box approach to multi-objective reaction optimisation broadly applicable across reaction types and reaction components, without requiring descriptor selection workflows or domain-specific feature engineering.",
-    "link": "https://openreview.net/forum?id=j0TN7jU14o",
-    "source": "ICML AI4Science 2026",
-    "categories": [
-      "reaction discovery, optimization",
-      "active learning chemistry",
-      "molecular representations",
-      "reaction prediction machine learning"
-    ],
-    "author": "Joshua W. Sin, David Ming Segura, Bojana Rankovi\u0107, Siu Lun Chau, Ryan P. Burwood, Kurt P\u00fcntener, Raphael Bigler, Philippe Schwaller",
-    "detailed_analysis": "**TL;DR:** Introduced a multi-objective Bayesian optimization framework using fine-tuned LLM embeddings for reaction conditions, achieving faster convergence than descriptor-based baselines.\n\n**Method:** Jointly optimized LLM embeddings with Gaussian process surrogates.\n\n**Key Results:**\n- Outperformed fixed descriptor libraries and one-hot encodings in sequential low-data cross-coupling optimization.\n- Achieved practical convergence thresholds in fewer iterations across nickel- and palladium-catalyzed reactions and 96-well HTE regimes.\n\n**Limitations:** Requires initial fine-tuning of the language model on chemical text data."
   },
   "https://openreview.net/forum?id=AqtQc7KO77": {
     "title": "Retro-Forge: A Multi-Step Pairwise Retrosynthesis Framework for Solid-State Materials Synthesis",
@@ -712,20 +622,6 @@
     "author": "Wei Yong Tan, Ivor Tsang, Hangwei Qian",
     "detailed_analysis": "**TL;DR:** Implemented episodic self-reflection in ReAct agents for materials discovery, increasing yield by up to 6.5 novel stable materials per episode.\n\n**Method:** ReAct agent with episodic self-reflection on MADE benchmark.\n\n**Key Results:**\n- Qwen3-30B: +4.6 novel stable materials/episode. \n- Qwen3.5-122B: +6.5 novel stable materials/episode.\n\n**Limitations:** Self-reflection shifts agent behavior toward depth at the cost of compositional breadth, risking premature exploitation."
   },
-  "https://openreview.net/forum?id=Ie2S7UNfYA": {
-    "title": "LitXBench: A Benchmark for Extracting Experiments from Scientific Literature",
-    "summary": "LitXBench provides a framework and a dense dataset (LitXAlloy) for benchmarking information extraction of experimental measurements from scientific literature. It highlights the importance of linking measurements to processing steps rather than just compositions, and demonstrates that frontier LLMs significantly outperform traditional multi-turn extraction pipelines in this task.",
-    "abstract": "Aggregating experimental data from papers enables materials scientists to build better property prediction models and to facilitate scientific discovery. Recently, interest has grown in extracting not only single material properties but also entire experimental measurements. To support this shift, we introduce LitXBench, a framework for benchmarking methods that extract experiments from literature. We also present LitXAlloy, a dense benchmark comprising 1426 total measurements from 19 alloy papers. By storing the benchmark's entries as Python objects, rather than in CSV or JSON, we improve the auditability of the data and enable programmatic validation. We find that frontier language models, such as Gemini 3.1 Pro Preview, outperform existing multi-turn extraction pipelines by up to 0.37 F1. Our results suggest that this performance gap arises because extraction pipelines associate measurements with compositions rather than the processing steps that define a material.",
-    "link": "https://openreview.net/forum?id=Ie2S7UNfYA",
-    "source": "ICML AI4Science 2026",
-    "categories": [
-      "materials synthesis extraction",
-      "scientific text mining chemistry",
-      "benchmarking ML chemistry"
-    ],
-    "author": "Curtis Chong, Jorge Colindres",
-    "detailed_analysis": "**TL;DR:** Introduced LitXBench and LitXAlloy to benchmark experimental data extraction, finding Gemini 3.1 Pro outperforms pipelines by 0.37 F1.\n\n**Method:** Python-object based benchmarking of LLM-driven experimental data extraction.\n\n**Key Results:**\n- LitXAlloy contains 1426 measurements from 19 alloy papers.\n- Gemini 3.1 Pro Preview improves extraction F1 by 0.37 over existing pipelines.\n\n**Limitations:** Performance gap attributed to pipeline failure in linking measurements to processing steps rather than compositions."
-  },
   "https://openreview.net/forum?id=Lp4UvRcYnF": {
     "title": "Towards AI-Driven Recommendation of Liquid Chromatography Conditions for Chemical Reactions",
     "summary": "This work introduces a multi-agent LLM framework designed to automate the recommendation of liquid chromatography (LC) conditions for complex reaction mixtures. By employing chemistry-aware sub-agents that perform literature retrieval and property-based reasoning, the system addresses the challenge of achieving simultaneous resolution and detection for diverse chemical species in a single analytical run, bridging scientific text mining with analytical method development.",
@@ -751,20 +647,6 @@
     ],
     "author": "Wenyu Zhu, Chengzhu Li, Xiaohe Tian, Yifan Wang, Yinjun Jia, Jianhui Wang, Bowen Gao, Haichuan Tan, Ya-Qin Zhang, Wei-Ying Ma, Yanyan Lan",
     "detailed_analysis": "**TL;DR:** MECo framework uses code generation to translate molecular editing intentions into structural modifications, achieving 98% accuracy in reproducing chemical edits.\n\n**Method:** Cascaded LLM framework generating executable code for molecular editing.\n\n**Key Results:**\n- 98% accuracy in reproducing held-out realistic chemical edits.\n- 38-86 percentage point improvement in property consistency, reaching 90%+ success rates.\n\n**Limitations:** Relies on the availability of robust, domain-specific code libraries for executing structural molecular modifications."
-  },
-  "https://openreview.net/forum?id=nNi95bUe37": {
-    "title": "SMDD-Bench: Can LLMs Solve Real-World Small Molecule Drug Design Tasks?",
-    "summary": "SMDD-Bench is a multi-turn, long-horizon benchmark for evaluating LLM agents in small molecule drug design. It comprises 502 solvable tasks across 5 categories (pharmacophore identification, interaction point discovery, scaffold hopping, lead optimization, and fragment assembly) involving 102 protein targets. The study provides a quantitative assessment of 7 frontier LLMs, highlighting the limitations of current models in chemical reasoning, 3D intuition, and multi-step planning for autonomous drug discovery.",
-    "abstract": "LLMs agents have incredible potential for scientific discovery applications. However, the performance of LLM agents on real-world, small molecule drug design (SMDD) tasks across diverse chemistries and targets is unclear. Current evaluation methods are either ad hoc, too simple for real-world discovery, limited in scale, or restricted to single-turn question answering. In effort to standardize the evaluation of LLM agents on small molecule design, we introduce SMDD-Bench, a challenging, multi-turn, long-horizon agentic benchmark consisting of 502 guaranteed-solvable task instances spanning 5 task types: 2D Pharmacophore Identification, Interaction Point Discovery, Scaffold Hopping, Lead Optimization, and Fragment Assembly. SMDD-Bench tasks span a wide region of chemical space and involve 102 unique protein targets. Completely solving the benchmark would require having strong chemical and biological reasoning and 3D intuition, understanding specialized tool use, and displaying planning expertise over a limited number of oracle calls. We benchmark 7 frontier open and closed source LLMs and find even the most performant LLM, GPT5.4, solves only 40.2\\% of tasks. We hope SMDD-Bench provides a standardized testbed to invigorate the field towards training and evaluating LLM agents for fully autonomous computational drug design.",
-    "link": "https://openreview.net/forum?id=nNi95bUe37",
-    "source": "ICML GenBio 2026",
-    "categories": [
-      "benchmarking ML chemistry",
-      "generative models for molecules",
-      "automated scientific discovery"
-    ],
-    "author": "Kevin Han, Renfei Zhang, Kathy Y Wei, Hamed Mahdavi, Niloofar Mireshghallah, Amir Barati Farimani",
-    "detailed_analysis": "**TL;DR:** Introduces SMDD-Bench, a multi-turn agentic benchmark for small molecule drug design, where the top-performing model achieves a 40.2% success rate.\n\n**Method:** Multi-turn agentic benchmark across 502 solvable task instances.\n\n**Key Results:**\n- Benchmark covers 5 task types and 102 unique protein targets.\n- Top-performing model (GPT-4o/GPT-5.4) solves only 40.2% of tasks.\n\n**Limitations:** Performance is limited by current LLM reasoning capabilities and reliance on oracle calls for validation."
   },
   "https://openreview.net/forum?id=KRFAMxxagT": {
     "title": "Active Flow Expansion for Out-of-Distribution Discovery: from Theory to Molecules",
@@ -792,32 +674,6 @@
     ],
     "author": "Nikhil Branson, Aaron Wenteler, Guy Durant, Charlotte Deane",
     "detailed_analysis": "**TL;DR:** Proposes 'misaligned baselines' to detect spurious feature learning in AIDD models, demonstrating that simple heuristics often match complex model performance.\n\n**Method:** Systematic evaluation using purposely misaligned input signals/heuristics.\n\n**Key Results:**\n- Misaligned baselines consistently expose failure modes where models rely on dataset biases rather than chemical/biological features.\n- Competitive performance of reductionist baselines indicates lack of genuine model generalizability.\n\n**Limitations:** Provides a diagnostic framework rather than a specific algorithmic solution to eliminate learned biases."
-  },
-  "https://openreview.net/forum?id=yyEEwEAa5a": {
-    "title": "Can AI Scientists Discover Neural Mechanisms? Evaluating Agentic Biological Discovery in a Digital Fly.",
-    "summary": "This paper introduces a benchmark for evaluating autonomous scientific agents in uncovering neural mechanisms within a digital Drosophila model. The framework utilizes a closed-loop hypothesis-experiment-update cycle, requiring agents to perform interventions, interpret compressed neural/behavioral data, and generate mechanistic explanations. The study demonstrates that planning-based agents significantly outperform one-shot models in mechanistic reasoning and robustness, providing a quantitative evaluation of agentic scientific discovery.",
-    "abstract": "Autonomous scientific agents are beginning to move beyond narrow assistance roles toward systems that can generate hypotheses, run experiments, and draft manuscripts. Yet the current evaluation still says little about whether such systems can uncover biological mechanisms rather than merely summarize correlations or orchestrate known pipelines. We propose a benchmark for agentic biological discovery focused on uncovering neural mechanisms in a digital fly, and we instantiate it as a pilot study across six tasks from a whole-brain Drosophila model. The benchmark casts discovery as a budgeted hypothesis--experiment--update loop in which an agent observes compressed neural and behavioral readouts, selects interventions, and outputs a mechanistic explanation together with a held-out counterfactual prediction. On feeding and grooming tasks, a planning agent reaches a mean Node F1 of 0.856/0.952/1.000/1.000 at budgets 2/4/6/8, outperforming a one-shot GPT-5.4 stand-in (0.532), a no-memory variant (0.578/0.667/0.667/0.667), and a memory-only variant (0.789/0.897/0.897/0.897). In a named-versus-anonymized test, the one-shot baseline drops from 1.000 to 0.532 Node F1 whereas planning remains at 1.000 in both settings. We interpret these results as a pilot benchmark sensitivity study rather than a definitive leaderboard, but they suggest that the digital-fly setting can reveal meaningful differences in iterative mechanistic reasoning, memory, and shortcut robustness.",
-    "link": "https://openreview.net/forum?id=yyEEwEAa5a",
-    "source": "ICML GenBio 2026",
-    "categories": [
-      "automated scientific discovery"
-    ],
-    "author": "Aarav Sinha",
-    "detailed_analysis": "**TL;DR:** A digital-fly benchmark for agentic discovery achieves a mean Node F1 of 1.000 at a budget of 6 interventions, outperforming one-shot baselines.\n\n**Method:** Budgeted hypothesis-experiment-update loop using digital Drosophila neural models.\n\n**Key Results:**\n- Planning agent reached 1.000 Node F1 at 6/8 intervention budgets.\n- Planning agent maintained 1.000 Node F1 in anonymized tests, while one-shot baselines dropped from 1.000 to 0.532.\n\n**Limitations:** Pilot study limited to six specific tasks in a digital model rather than real-world biological systems."
-  },
-  "https://arxiv.org/abs/2606.21179": {
-    "title": "Rejections Based on Predictive Uncertainty Enable Reliable Routine Soil Spectroscopy",
-    "summary": "The authors propose a 'reject-to-remeasure' framework for soil spectroscopy that utilizes probabilistic machine learning models (TabPFNv2.5 and TabICLv2) to estimate predictive uncertainty. By setting thresholds on uncertainty, the system autonomously decides whether to accept spectroscopic predictions or trigger conventional laboratory analysis, effectively balancing cost-efficiency with measurement reliability in an analytical workflow.",
-    "abstract": "arXiv:2606.21179v1 Announce Type: new\nAbstract: Soil properties relevant to agricultural and environmental applications are conventionally measured using elaborate laboratory methods involving physical and chemical processing. While highly accurate, these conventional methods are costly and time-consuming. In contrast, optical spectroscopy paired with machine learning enables rapid and cost-effective predictions of multiple soil properties. However, spectroscopic modelling is often considered unreliable, as the predictive accuracy varies between soil properties and individual samples. To balance this trade-off between cost and reliability, we introduce reject-to-remeasure: an AI-based measurement framework that combines probabilistic modelling with uncertainty-guided rejection. In this framework, soil samples are first analysed using spectroscopy, after which predictions are rejected if their predictive uncertainty exceeds predefined quality constraints. Rejected samples are subsequently remeasured using conventional laboratory procedures. On a regional visible-near-infrared spectral soil library from Qu\\'ebec, we demonstrate that reject-to-remeasure with modern foundation models (TabPFNv2.5 and TabICLv2) can facilitate the integration of optical spectroscopy into routine laboratory workflows while meeting user-defined accuracy requirements and reducing measurement costs.",
-    "link": "https://arxiv.org/abs/2606.21179",
-    "source": "arxiv-cs-LG",
-    "categories": [
-      "uncertainty quantification",
-      "spectroscopy machine learning",
-      "automated analytical chemistry"
-    ],
-    "author": "Jonas Schmidinger, Robin Gebbers, Marc-Olivier Gasser, Viacheslav Barkov, G. Mick Wu, Viacheslav I. Adamchuk",
-    "detailed_analysis": "**TL;DR:** Implemented a reject-to-remeasure framework using TabPFNv2.5 and TabICLv2 to optimize soil spectroscopy accuracy and cost.\n\n**Method:** Uncertainty-guided rejection using probabilistic foundation models for spectroscopy.\n\n**Key Results:**\n- Enables integration of optical spectroscopy into routine workflows while meeting user-defined accuracy constraints.\n- Reduces total measurement costs by selectively remeasuring high-uncertainty samples via conventional laboratory methods.\n\n**Limitations:** Performance depends on the quality and representativeness of the regional spectral soil library."
   },
   "https://arxiv.org/abs/2606.20756": {
     "title": "A large-scale foundation model enables simulation-to-real adaptation for nuclear magnetic resonance-based molecular structure analysis",
@@ -920,69 +776,6 @@
     ],
     "author": "Grace A. Pan, Dan Ferenc Segedin, Sophia F. R. TenHuisen, Lopa Bhatt, Harrison LaBollita, Abigail Y. Jiang, Qi Song, Ari B. Turkiewicz, Denitsa R. Baykusheva, Abhishek Nag, Stefano Agrestini, Ke-Jin Zhou, Jonathan Pelliciari, Valentina Bisogni, Hua Zhou, Mark P. M. Dean, Hanjong Paik, David A. Muller, Lena F. Kourkoutis, Charles M. Brooks, Matteo Mitrano, Antia S. Botana, Berit H. Goodge, Julia A. Mundy",
     "detailed_analysis": "**TL;DR:** Mapped the superconducting phase diagram of multilayer square-planar nickelates, identifying a maximum superconducting transition temperature (Tc) of 31 K.\n\n**Method:** Synthesis of multilayer nickelate thin films via pulsed laser deposition.\n\n**Key Results:**\n- Identified dome-shaped superconducting phase diagram as a function of doping.\n- Achieved maximum Tc of 31 K in the n=3 multilayer phase.\n\n**Limitations:** Superconductivity is highly sensitive to precise oxygen stoichiometry and layer-stacking uniformity."
-  },
-  "https://doi.org/10.1021/jasms.6c00110": {
-    "title": "Isotope-Coded Derivatization Enables Accurate LC\u2013MS/MS Quantification of Urinary THC\u2013COOH without Isotope-Labeled Cannabinoid Standards",
-    "summary": "No abstract available",
-    "abstract": "No abstract available",
-    "link": "https://doi.org/10.1021/jasms.6c00110",
-    "source": "ACS Journal of American Society for Mass Spectrometry",
-    "categories": [
-      "universal"
-    ],
-    "author": "Maiko Kusano, Shimba Kawasue, Yu-ki Sakamoto, Mahiro Yoshida, Taka-aki Matsuyama",
-    "detailed_analysis": "**TL;DR:** Developed isotope-coded derivatization for LC-MS/MS quantification of urinary THC-COOH, achieving a limit of quantification of 0.5 ng/mL without internal standards.\n\n**Method:** Isotope-coded derivatization with LC-MS/MS analysis.\n\n**Key Results:**\n- Limit of quantification: 0.5 ng/mL\n- Linear range: 0.5\u2013500 ng/mL\n\n**Limitations:** Requires chemical derivatization step prior to mass spectrometry analysis."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005117/v1": {
-    "title": "An Inverse Design Workflow for Solvent Mixtures Based on Hansen Solubility Parameters",
-    "summary": "SolvPred is an open-source Python framework for the inverse design of solvent mixtures using Hansen solubility parameters. It employs a constrained optimization approach to navigate large combinatorial spaces of solvent mixtures, validated through a polyimide condensation reaction where it successfully identified ternary mixtures that significantly outperformed conventional single-solvent systems.",
-    "abstract": "We present SolvPred, an open-source Python framework for inverse design of solvent mixtures based on Hansen solubility parameters (HSPs). SolvPred allows users to control the composition of solvent mixtures while setting essential experimental constraints. We have validated the approach using a polyimide condensation as a model reaction, where hydrogen bonding interactions were selectively tuned. SolvPred identified seven viable ternary mixtures from an otherwise intractable space of 171,871 possibilities. The optimal solvent mixture achieved a fivefold improvement in the product yield at a milder temperature when compared with the conventional single-solvent condition. This work establishes SolvPred as a practical solution for rational solvent mixture design and experimental planning, as well as an efficient tool for property-guided solvent optimization within data-driven experimental workflows.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005117/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "inverse design",
-      "reaction discovery, optimization"
-    ],
-    "author": "Xue Fang, Shaohua Li, Bo Gao, Ella M. Gale, Charl F. J. Faul, Natalie Fey",
-    "detailed_analysis": "**TL;DR:** SolvPred framework uses Hansen solubility parameters to optimize solvent mixtures, achieving a 5x increase in polyimide condensation yield.\n\n**Method:** Constraint-based inverse design using Hansen solubility parameters.\n\n**Key Results:**\n- Identified 7 viable ternary mixtures from 171,871 candidates.\n- 5x yield improvement over conventional single-solvent conditions.\n\n**Limitations:** Validation limited to a specific polyimide condensation reaction model."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005182/v1": {
-    "title": "Machine Learning as a Lens for Breaking Scaling Relations in Heterogeneous Catalysis: Strategies, Evidence, and Limits",
-    "summary": "A critical review evaluating the role of machine learning in identifying catalysts that circumvent linear scaling relations. It provides a taxonomy to distinguish between genuine physical scaling-relation violations and statistical artifacts (e.g., overfitting or distribution widening) in DFT-based ML models. The article assesses various material classes\u2014including high-entropy alloys and single-atom catalysts\u2014and establishes best practices for validating ML-driven discoveries in heterogeneous catalysis.",
-    "abstract": "Linear scaling relations and the Sabatier principle impose a fundamental ceiling on the activity of heterogeneous catalysts: because the binding energies of related intermediates are coupled, optimising one weakens another, and the best catalyst sits at a volcano apex rather than beyond it. A fast-growing literature claims that machine learning (ML) can identify catalysts that break these relations. This review asks a deliberately sceptical question: does ML genuinely reveal scaling-relation violations, or are many reported \u201cescapes\u201d modelling artefacts of small DFT datasets and overfitting? We first establish the physics of scaling and BEP relations and their d-band origin1,2, then introduce a critical taxonomy that distinguishes genuine breaking from mere widening of the accessible energy distribution and from circumventing scaling via new site types. We survey the ML toolbox for detecting violations (interpretable models, GNN adsorption-energy predictors and active learning over composition space3\u20135), and then assess five material strategies (single-atom, high-entropy-alloy, inverse, dual-atom and strained/intermetallic catalysts) against this taxonomy. Our central contribution is to separate genuine physical escape from statistical artefact: high-entropy alloys, for instance, predominantly widen the adsorption-energy distribution rather than break the underlying correlation5,6. We close with best practices for validating ML-identified violations.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005182/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "physics-informed neural networks",
-      "benchmarking ML chemistry"
-    ],
-    "author": "Aditya Mazumdar",
-    "detailed_analysis": "**TL;DR:** Critical review of ML-driven catalyst discovery reveals that most reported scaling-relation violations are statistical artifacts rather than genuine physical breakthroughs.\n\n**Method:** Taxonomic evaluation of ML models against physical scaling principles.\n\n**Key Results:**\n- High-entropy alloys primarily widen adsorption-energy distributions rather than breaking scaling relations.\n- Distinguishes between genuine physical escape, distribution widening, and site-type circumvention.\n\n**Limitations:** Review focuses on theoretical/computational validity and does not provide new experimental benchmarking data."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005205/v1": {
-    "title": "Accelerated Mechanochemical Reaction Discovery and Development via Miniaturized Parallel Milling",
-    "summary": "The study introduces a miniaturized parallel milling platform for mechanochemical synthesis, utilizing modular polypropylene vial reactors to enable high-throughput screening, kinetic profiling, and optimization with minimal material consumption. The methodology is validated across diverse reaction classes, demonstrating a streamlined workflow for reaction discovery and development.",
-    "abstract": "Mechanochemical reaction discovery remains constrained by the low throughput and material demands of conventional milling workflows. Herein, we establish miniaturized parallel milling as a general approach for accelerated mechanochemical reaction discovery and development in a mixer-mill equipment. The platform employs inexpensive polypropylene vial reactors mounted on modular holders and enables the rapid evaluation of solvent-minimized transformations with minimal material consumption. Its generality is demonstrated across diverse reaction classes, including fluorination, amide formation, cross-coupling, heterocycle synthesis, and zero-valent-metal-mediated reactivity. Parallel operation enables reproducible reaction screening, kinetic profiling, and optimization of reaction conditions. As a showcase, a mechanochemical aziridine synthesis was developed from initial discovery to optimization, kinetic analysis, and preliminary scope evaluation within only 3 milling campaigns using unmodified mixer-mill equipment. Together, this workflow provides a practical foundation for high throughput mechanochemistry and accelerates the translation of mechanochemical methods from discovery to application.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005205/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "reaction discovery, optimization"
-    ],
-    "author": "Francesco Mele, Sarah E. Raby-Buck, Ana Maria Constantin, Gabriele Mele, Federico Cuccu, Andrea Porcheddu, Katharine Ingram, Nicola Della Ca, Duncan L. Browne, Luca Capaldo",
-    "detailed_analysis": "**TL;DR:** Developed a miniaturized parallel milling platform for high-throughput mechanochemical reaction screening, enabling full optimization of aziridine synthesis in 3 milling campaigns.\n\n**Method:** Parallel polypropylene vial reactors in standard mixer-mill equipment.\n\n**Key Results:**\n- Demonstrated across 5 diverse reaction classes including fluorination, amide formation, and cross-coupling.\n- Enabled full development cycle of aziridine synthesis in 3 milling campaigns.\n\n**Limitations:** Limited to standard mixer-mill hardware and small-scale reaction volumes."
-  },
-  "https://doi.org/10.26434/chemrxiv.15000466/v3": {
-    "title": "Instrument-Software Synergy in Proteomics: Systematic Evaluation Across Mass Spectrometry Platforms, Search Engines, and Rescoring Methods",
-    "summary": "A systematic benchmarking study evaluating the performance of various mass spectrometry platforms, database search engines, and post-search rescoring algorithms in proteomics. The study provides quantitative metrics on identification rates and false discovery rates, offering a rigorous assessment of the computational pipelines used for peptide and protein identification in complex biological mixtures.",
-    "abstract": "",
-    "link": "https://doi.org/10.26434/chemrxiv.15000466/v3",
-    "source": "ChemRxiv",
-    "categories": [
-      "mass spectrometry",
-      "benchmarking ML chemistry"
-    ],
-    "author": "Sander Heyndrickx, Robbin Bouwmeester, Arthur Declercq, Robbe Devreese, Magnus Palmblad, Wout Bittremieux, Tess AV Afanasyeva, Joel Lapin, Arzu Tugce Guler, Pierre-Olivier Schmit, Christine Carapito, Lennart Martens, Ralf Gabriels",
-    "detailed_analysis": "**TL;DR:** Systematic benchmarking of MS platforms, search engines, and rescoring algorithms to optimize peptide identification rates in complex mixtures.\n\n**Method:** Comparative performance analysis across diverse MS platforms and pipelines.\n\n**Key Results:**\n- Quantified identification rates across varied MS hardware and software combinations.\n- Established baseline performance metrics for false discovery rate (FDR) control in proteomics workflows.\n\n**Limitations:** N/A"
   },
   "https://doi.org/10.26434/chemrxiv.15005188/v1": {
     "title": "Real-time chemical reaction monitoring with 25 MHz low-field NMR",
