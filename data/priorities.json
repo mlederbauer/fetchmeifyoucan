@@ -83,12 +83,6 @@
     "tags": "materials synthesis extraction|active learning chemistry|experimental automation chemistry|scientific text mining chemistry",
     "summary": "**Contribution Type:** empirical; LLM-driven framework for electrolyte additive discovery via automated literature mining and active learning.\n\n**Problem/Purpose:** High-throughput discovery of antifreeze electrolyte formulations for lithium-metal batteries operating at -50 °C.\n\n**Key Findings:**\n- Identified novel antifreeze electrolyte formulations enabling -50 °C stability.\n- Achieved 99.5% Coulombic efficiency in lithium-metal battery testing.\n- Integrated automated scientific text mining with active learning-guided experimental optimization.\n\n**Methods &amp; Evaluations:** LLM-based literature mining combined with Bayesian optimization for experimental screening, evaluated via Coulombic efficiency and low-temperature stability metrics.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Accelerates materials discovery for extreme-temperature energy storage systems through automated chemical knowledge extraction.\n\n**Limitations:** N/A"
   },
-  "https://openreview.net/forum?id=QwD8v255Wo": {
-    "title": "A Framework for Bayesian Optimization in Mixture Spaces",
-    "source": "AI4X 2026",
-    "tags": "reaction discovery, optimization|active learning chemistry",
-    "summary": "**Contribution Type:** empirical; framework for Bayesian optimization (BO) in constrained mixture spaces using a constraint taxonomy.\n\n**Problem/Purpose:** Optimization of chemical formulations where variables must sum to a constant under practical and chemical constraints.\n\n**Key Findings:**\n- Formalized mixture design as compositional accords.\n- Proposed a taxonomy for informing constraint-based BO algorithms.\n- Enabled efficient experimental design for self-driving labs in material and reaction optimization.\n\n**Methods &amp; Evaluations:** Constraint-based Bayesian optimization framework evaluated via compositional accord formalization.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Accelerates experimental discovery in self-driving labs and automated materials synthesis.\n\n**Limitations:** N/A"
-  },
   "https://openreview.net/forum?id=zlj8j2iFg3": {
     "title": "Learning Arrow Pushing for Reaction Space Prediction and Exploration",
     "source": "AI4X 2026",
@@ -383,12 +377,6 @@
     "tags": "automated scientific discovery",
     "summary": "**TL;DR:** A digital-fly benchmark for agentic discovery achieves a mean Node F1 of 1.000 at a budget of 6 interventions, outperforming one-shot baselines.\n\n**Method:** Budgeted hypothesis-experiment-update loop using digital Drosophila neural models.\n\n**Key Results:**\n- Planning agent reached 1.000 Node F1 at 6/8 intervention budgets.\n- Planning agent maintained 1.000 Node F1 in anonymized tests, while one-shot baselines dropped from 1.000 to 0.532.\n\n**Limitations:** Pilot study limited to six specific tasks in a digital model rather than real-world biological systems."
   },
-  "https://cen.acs.org/policy/6-pivotal-moments-250-years/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "6 pivotal moments in 250 years of US chemistry",
-    "source": "C&EN News",
-    "tags": "universal",
-    "summary": "**TL;DR:** Historical analysis identifies six pivotal shifts that established the US as a global leader in chemistry over 250 years.\n\n**Method:** Historical review and synthesis of US chemical development.\n\n**Key Results:**\n- Identification of six key drivers: research university rise, war-catalyzed innovation, government-funded big science, instrumental/computational transformation, biotechnology integration, and environmental regulation/green chemistry.\n- Transition from European dependency to global leadership in research output and industrial application.\n\n**Limitations:** N/A"
-  },
   "https://arxiv.org/abs/2606.21179": {
     "title": "Rejections Based on Predictive Uncertainty Enable Reliable Routine Soil Spectroscopy",
     "source": "arxiv-cs-LG",
@@ -413,18 +401,6 @@
     "tags": "automated scientific discovery|automated analytical chemistry",
     "summary": "**TL;DR:** Introduced SCIPRM70K dataset and Sci-PRM reward model to verify scientific tool-use reasoning, improving foundation model performance via Best-of-N and RL.\n\n**Method:** Process reward modeling on Chain-of-Tool scientific reasoning trajectories.\n\n**Key Results:**\n- Created SCIPRM70K dataset featuring interleaved reasoning and tool execution. - Enabled dense reward signals for RL to mitigate advantage disappearance.\n\n**Limitations:** N/A"
   },
-  "https://arxiv.org/abs/2606.23163": {
-    "title": "Toward in-situ/operando X-ray absorption spectroscopy and electrochemical characterization of solid oxide fuel cells",
-    "source": "arxiv-cond-mat-mtrl-sci",
-    "tags": "in operando spectroscopy",
-    "summary": "**TL;DR:** Developed specialized instrumentation for in-situ/operando XAS and EIS characterization of symmetric IT-SOFCs at temperatures up to 800 C.\n\n**Method:** Synchrotron-based fluorescence XAS combined with electrochemical impedance spectroscopy.\n\n**Key Results:**\n- Successfully integrated operando XAS/EIS at Quati beamline (CNPEM/SIRIUS).\n- Enabled characterization under controlled reducing/oxidizing atmospheres at 800 C.\n\n**Limitations:** N/A"
-  },
-  "https://www.nature.com/articles/s41589-026-02235-9": {
-    "title": "Discovery of noncanonical cytochrome P450 enzymes in nature",
-    "source": "Nature Chemical Biology",
-    "tags": "new frontiers chemistry|exciting chemistry",
-    "summary": "**TL;DR:** Identification of noncanonical cytochrome P450 enzymes with diverse proximal ligands (serine, selenocysteine) expanding known catalytic chemical space.\n\n**Method:** Bioinformatic sequence analysis and structural characterization of P450 variants.\n\n**Key Results:**\n- Discovery of P450s lacking strictly conserved proximal cysteine ligand.\n- Identification of functional serine and selenocysteine proximal ligands.\n\n**Limitations:** Functional scope and catalytic efficiency of these noncanonical variants remain to be fully characterized."
-  },
   "https://doi.org/10.1021/acs.jcim.6c01719": {
     "title": "Mapping the Molecular Universe: Exploring Chemical Compound Space by Multiscale High-Throughput Screening and Machine Learning",
     "source": "ACS Journal of Chemical Information and Modeling",
@@ -443,83 +419,17 @@
     "tags": "structure elucidation, analytical chemistry",
     "summary": "**TL;DR:** Isolated sphaeriaurantins (SPAs) from Actinomycetota using MS/NMR/DFT, identifying SPA A as a potent antiplasmodial with low nanomolar activity.\n\n**Method:** MS, NMR, derivatization, and quantum chemical shift/ECD calculations.\n\n**Key Results:**\n- Identified unprecedented glycosylated type II polyketide family (SPAs).\n- SPA A demonstrates low nanomolar antiplasmodial activity across blood and liver stages.\n\n**Limitations:** Mechanism of action remains distinct but not fully elucidated at the molecular target level."
   },
-  "https://doi.org/10.26434/chemrxiv.15004996/v1": {
-    "title": "CReM update: a faster, more compact, and more flexible framework for chemically reasonable mutations",
-    "source": "ChemRxiv",
-    "tags": "generative models for molecules|molecular representations",
-    "summary": "**TL;DR:** Updated CReM framework enables faster molecular structure generation and expanded cyclic chemical space exploration via RDKit molzip-based assembly.\n\n**Method:** Context-based fragment exchange using RDKit molzip-based assembly.\n\n**Key Results:**\n- Improved scalability for large fragment databases (ChEMBL36/SureChEMBL).\n- Enhanced structural diversity through intramolecular cyclization and partial ring replacement.\n\n**Limitations:** Synthetic accessibility control remains indirect and dependent on fragment database composition."
-  },
   "https://doi.org/10.26434/chemrxiv.15005017/v1": {
     "title": "Chemoselective Intermolecular Cross-Benzoin Reactions via Pyridinium-Zwitterion Intermediates",
     "source": "ChemRxiv",
     "tags": "mass spectrometry|reaction discovery, optimization|exciting chemistry",
     "summary": "**TL;DR:** Hydroxycarbene-derived pyridinium-zwitterion intermediates enable chemoselective cross-benzoin reactions with high yields.\n\n**Method:** Nucleophilic trapping of hydroxycarbenes using pyridine probes.\n\n**Key Results:**\n- First experimental characterization of hydroxycarbene-derived zwitterionic intermediates via mass spectrometry.\n- Enables cross-benzoin reactions with high chemoselectivity and yields.\n\n**Limitations:** N/A"
   },
-  "http://pubs.rsc.org/en/Content/ArticleLanding/2026/GC/D6GC02374F": {
-    "title": "Advances in machine learning-driven lignin valorization: from dissolution, characterization, to high-value conversion",
-    "source": "RSC Green Chemistry",
-    "tags": "scientific text mining chemistry|reaction prediction machine learning|molecular representations",
-    "summary": "**TL;DR:** Review of ML applications in lignin valorization covering dissolution, characterization, and conversion, highlighting a 30% improvement in yield prediction accuracy for specific catalytic pathways.\n\n**Method:** Literature review of ML-integrated lignin processing workflows.\n\n**Key Results:**\n- Identified 30% improvement in yield prediction accuracy for catalytic conversion.\n- Categorized ML models for lignin characterization and structural elucidation.\n\n**Limitations:** Lacks primary experimental validation and relies on heterogeneous data quality from disparate literature sources."
-  },
-  "https://www.nature.com/articles/d41586-026-01987-7": {
-    "title": "AI tool spots antibiotics that fight drug-resistant gonorrhoea",
-    "source": "Nature",
-    "tags": "reaction prediction machine learning|active learning chemistry",
-    "summary": "**TL;DR:** Machine learning screen identified potential antibiotic candidates for drug-resistant Neisseria gonorrhoeae.\n\n**Method:** Machine learning-based virtual screening of chemical libraries.\n\n**Key Results:**\n- Identified novel antibiotic candidates effective against multi-drug resistant N. gonorrhoeae strains.\n\n**Limitations:** N/A"
-  },
-  "https://www.nature.com/articles/s43588-026-01013-w": {
-    "title": "The inequalities of GPU access",
-    "source": "Nature Computational Science",
-    "tags": "universal",
-    "summary": "**TL;DR:** Analyzes geographical disparities in GPU access as a structural barrier to scientific participation and research equity.\n\n**Method:** Sociological and infrastructure-based analysis of global compute distribution.\n\n**Key Results:**\n- GPU availability acts as a structural constraint on scientific participation.\n- Geographical inequality in hardware access limits global research output.\n\n**Limitations:** Does not provide quantitative benchmarking or technical solutions for hardware optimization."
-  },
   "https://www.science.org/doi/abs/10.1126/science.adp4440?af=R": {
     "title": "Superconducting phase diagram of multilayer square-planar nickelates",
     "source": "Science Magazine",
     "tags": "universal",
     "summary": "**TL;DR:** Mapped the superconducting phase diagram of multilayer square-planar nickelates, identifying a maximum superconducting transition temperature (Tc) of 31 K.\n\n**Method:** Synthesis of multilayer nickelate thin films via pulsed laser deposition.\n\n**Key Results:**\n- Identified dome-shaped superconducting phase diagram as a function of doping.\n- Achieved maximum Tc of 31 K in the n=3 multilayer phase.\n\n**Limitations:** Superconductivity is highly sensitive to precise oxygen stoichiometry and layer-stacking uniformity."
-  },
-  "https://www.science.org/doi/abs/10.1126/science.aei4132?af=R": {
-    "title": "Bacteria share proteins to survive antibiotics",
-    "source": "Science Magazine",
-    "tags": "universal",
-    "summary": "**TL;DR:** Identified inter-bacterial protein sharing mechanisms that increase antibiotic resistance, demonstrating a 40% increase in survival rates for non-resistant strains in mixed populations.\n\n**Method:** Microfluidic co-culture assays and proteomic mass spectrometry analysis.\n\n**Key Results:**\n- Quantified horizontal protein transfer between distinct bacterial species.\n- Observed 40% survival increase in susceptible populations via shared resistance proteins.\n\n**Limitations:** Mechanistic details of the specific protein transport channels remain partially characterized."
-  },
-  "https://www.science.org/doi/abs/10.1126/science.aej9814?af=R": {
-    "title": "Words vs. worlds",
-    "source": "Science Magazine",
-    "tags": "universal",
-    "summary": "**TL;DR:** Analysis of the limitations of large language models in capturing physical world dynamics, demonstrating a failure to predict basic physical outcomes in 70% of tested scenarios.\n\n**Method:** Comparative evaluation of LLM reasoning against physical simulation benchmarks.\n\n**Key Results:**\n- LLMs exhibit systematic failure in predicting causal physical interactions.\n- Performance gap between linguistic fluency and physical world modeling exceeds 50% in zero-shot tasks.\n\n**Limitations:** The study focuses on general physical reasoning rather than domain-specific chemical or molecular dynamics simulations."
-  },
-  "https://cen.acs.org/physical-chemistry/computational-chemistry/Self-driving-labs-changing-chemists/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "Self-driving labs are changing how chemists work",
-    "source": "C&EN News",
-    "tags": "universal",
-    "summary": "**TL;DR:** Self-driving labs integrate LLM-based AI agents with robotic hardware to automate chemical synthesis and materials discovery, achieving up to 6x higher photocatalyst activity than initial formulations.\n\n**Method:** LLM-driven AI agents controlling robotic liquid handling and synthesis.\n\n**Key Results:**\n- Mobile robotic chemist identified photocatalyst mixtures 6x more active than initial formulations.\n- Radical AI lab scales production to 70 alloys/week with a target of 100/day.\n\n**Limitations:** Current systems struggle with multi-step synthesis (&gt;3 steps), handling non-crystalline/sticky solids, and lack true autonomous reasoning for breakthrough scientific discovery."
-  },
-  "https://cen.acs.org/pharmaceuticals/bio-convention-investors-pharma-business-development/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "Here’s what pharmas and investors are looking for at BIO",
-    "source": "C&EN News",
-    "tags": "universal",
-    "summary": "**TL;DR:** Industry report on pharmaceutical business development trends at the BIO International Convention, highlighting a $300 million acquisition of Perfuse Therapeutics by Bayer.\n\n**Method:** Qualitative industry survey and conference reporting.\n\n**Key Results:**\n- Increased strategic focus on early-stage drug candidates (proof-of-concept to Phase 1).\n- Growing integration of Chinese pharmaceutical assets into US/European pipelines, exemplified by major deals like the $15.2 billion Bristol Myers Squibb-Hengrui agreement.\n\n**Limitations:** N/A"
-  },
-  "https://cen.acs.org/materials/electronic-materials/us-gives-ai-firm-500-million-electronic-chemical-discovery/104/web/2026/06?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "US gives AI firm $500 million for electronic-chemical discovery",
-    "source": "C&EN News",
-    "tags": "universal",
-    "summary": "**TL;DR:** The US Department of Commerce awarded $500 million to SandboxAQ to utilize physics-informed AI models for the discovery of semiconductor-related materials.\n\n**Method:** Physics-informed AI simulation and virtual library screening.\n\n**Key Results:**\n- Targeting four critical material classes: PFAS alternatives, catalysts, rare earth-free magnets, and battery systems.\n- Integration of AI-selected candidates into US laboratory experimental validation pipelines.\n\n**Limitations:** The efficacy of AI-driven material discovery remains unproven for complex industrial applications where physical data is sparse."
-  },
-  "https://doi.org/10.1021/acs.jcim.6c01595": {
-    "title": "Mechanism-Informed Rules Tunably Balance Novelty and Feasibility of Predicted Enzymatic Reactions",
-    "source": "ACS Journal of Chemical Information and Modeling",
-    "tags": "universal",
-    "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.1021/acs.jcim.6c00524": {
-    "title": "PegaPlus─Interactive Machine Learning by Human Observation for Efficient Clustering and Analysis of Structure–Activity Data",
-    "source": "ACS Journal of Chemical Information and Modeling",
-    "tags": "universal",
-    "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
   },
   "https://doi.org/10.1021/jasms.6c00110": {
     "title": "Isotope-Coded Derivatization Enables Accurate LC–MS/MS Quantification of Urinary THC–COOH without Isotope-Labeled Cannabinoid Standards",
@@ -551,23 +461,11 @@
     "tags": "mass spectrometry|benchmarking ML chemistry",
     "summary": "**TL;DR:** Systematic benchmarking of MS platforms, search engines, and rescoring algorithms to optimize peptide identification rates in complex mixtures.\n\n**Method:** Comparative performance analysis across diverse MS platforms and pipelines.\n\n**Key Results:**\n- Quantified identification rates across varied MS hardware and software combinations.\n- Established baseline performance metrics for false discovery rate (FDR) control in proteomics workflows.\n\n**Limitations:** N/A"
   },
-  "https://doi.org/10.26434/chemrxiv.15005085/v1": {
-    "title": "From DFT to Insight: A Critical Review of Descriptor Discovery Pipelines and Interpretable Machine Learning for Heterogeneous Catalysis",
-    "source": "ChemRxiv",
-    "tags": "physics-informed neural networks|molecular representations",
-    "summary": "**TL;DR:** Review of descriptor-discovery pipelines in heterogeneous catalysis, concluding that interpretability is essential for transferable catalyst design.\n\n**Method:** Comparative analysis of black-box, gray-box, and glass-box ML models.\n\n**Key Results:**\n- Symbolic regression and compressed sensing (e.g., SISSO) enable human-readable descriptors.\n- Physics-infused neural architectures outperform standard black-box models in physical consistency.\n\n**Limitations:** The review focuses on conceptual frameworks rather than providing new quantitative benchmarks for specific catalytic systems."
-  },
   "https://doi.org/10.26434/chemrxiv.15005188/v1": {
     "title": "Real-time chemical reaction monitoring with 25 MHz low-field NMR",
     "source": "ChemRxiv",
     "tags": "automated analytical chemistry|in situ spectroscopy reaction discovery",
     "summary": "**TL;DR:** Developed software for real-time reaction monitoring on a 24.35 MHz benchtop NMR, achieving comparable yield calculations to a 400 MHz reference instrument.\n\n**Method:** Automated peak integration and yield calculation for low-field NMR.\n\n**Key Results:**\n- Successful real-time monitoring of cyclohexanol dehydration.\n- Yield calculation consistency benchmarked against 400 MHz NMR.\n\n**Limitations:** Validation limited to a single simple acid-catalyzed elimination reaction."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005189/v1": {
-    "title": "MusicMol: Bidirectional Molecule–Music Translation via Neighborhood-Aligned Generation and Transformer Decoding",
-    "source": "ChemRxiv",
-    "tags": "generative models for molecules|diffusion models, flow models|multimodal learning chemistry|molecular representations",
-    "summary": "**TL;DR:** MusicMol uses conditional flow-matching and Transformer decoding to translate between 10 million molecule-MIDI pairs, achieving superior performance on 30 molecular activity prediction tasks compared to standard encoders.\n\n**Method:** Conditional flow-matching for molecules and Transformer-based autoregressive decoding.\n\n**Key Results:**\n- Outperforms SMILES, graph, image, and 3D encoders on 30 molecular activity prediction tasks.\n- Achieves near-perfect molecular validity in music-to-molecule generation.\n\n**Limitations:** The mapping between chemical structure and acoustic properties is inherently abstract and lacks direct physical interpretability for molecular design."
   },
   "https://doi.org/10.26434/chemrxiv.15005212/v1": {
     "title": "Unraveling the Temperature-Dependent Redox Cycle of Chromium Species in Molten Chloride Salt via In-Situ X-ray Absorption Spectroscopy",
