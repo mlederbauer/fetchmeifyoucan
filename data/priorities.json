@@ -383,17 +383,11 @@
     "tags": "diffusion models, flow models|inverse design",
     "summary": "**TL;DR:** Introduces sharpened Fenchel-Young losses for inverse problems over measures, providing high-probability parameter recovery bounds for inverse JKO learning and optimal transport.\n\n**Method:** Convex variational principle with sharpened Fenchel-Young loss functions.\n\n**Key Results:**\n- Established stability theorem separating inverse error into measurement, forward perturbation, and empirical curvature components.\n- Demonstrated improved conditioning and sparse recovery in inverse gradient flow experiments.\n\n**Limitations:** Theoretical framework assumes finite-dimensional potential classes and specific convex variational structures."
   },
-  "https://doi.org/10.26434/chemrxiv.15005240/v1": {
-    "title": "How Far Can Machine Learning Guide Catalyst Discovery?",
-    "source": "ChemRxiv",
-    "tags": "benchmarking ML chemistry|molecular representations",
-    "summary": "**TL;DR:** Evaluated ML predictive performance in heterogeneous catalysis, finding that compositional generalization drops R2 from 0.90 to 0.32.\n\n**Method:** Comparative benchmarking across experimental and microkinetic datasets.\n\n**Key Results:**\n- Random splitting yields MAE 0.75%, R2 0.90; compositional hold-out yields MAE 2.1%, R2 0.32.\n- Models prioritize process conditions over catalyst composition, indicating poor compositional encoding.\n\n**Limitations:** Performance collapse is intrinsic to sparse sampling of discrete compositional spaces."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005413/v1": {
-    "title": "Quantitative Analysis in Complex Reaction Systems: The Role of USTAR in High-Resolution NMR Spectroscopy",
-    "source": "ChemRxiv",
-    "tags": "chemical mixtures, mixture deconvolution|in situ spectroscopy reaction discovery",
-    "summary": "**TL;DR:** Developed U-STAR pulse sequence for NMR to resolve overlapping signals, achieving up to 10x sensitivity increase for real-time reaction monitoring.\n\n**Method:** Selective pure shift NMR pulse sequence\n\n**Key Results:**\n- 10x sensitivity increase over conventional 1D 1H NMR\n- Narrowed linewidths to transverse relaxation limits\n\n**Limitations:** N/A"
+  "https://doi.org/10.1021/acs.analchem.6c02164": {
+    "title": "High-Throughput Screening of Isomeric Reaction Products by Droplet Microfluidics Coupled to Cyclic Ion Mobility-Mass Spectrometry",
+    "source": "ACS Analytical Chemistry",
+    "tags": "mass spectrometry|mass spectrometry reaction monitoring|automated analytical chemistry|chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
   },
   "https://doi.org/10.26434/chemrxiv.15005241/v1": {
     "title": "A Literature-Derived Dataset and Data-Driven Screening Tool for CO2-to-Methanol Heterogeneous Catalysts",
@@ -401,10 +395,28 @@
     "tags": "materials synthesis extraction|benchmarking ML chemistry",
     "summary": "**TL;DR:** Compiled 1,339-point CO2-to-methanol catalyst dataset and used OLS regression to screen 459 metal-support combinations, achieving a cross-validated R2 of 0.41.\n\n**Method:** OLS regression on one-hot encoded catalyst and process features.\n\n**Key Results:**\n- Mean absolute error of 3.3 percentage points.\n- 391 of 459 screened combinations represent model extrapolations.\n\n**Limitations:** Low predictive reliability (R2=0.41) and high variance in performance estimates suggest the model is suitable for hypothesis generation rather than validated prediction."
   },
-  "https://doi.org/10.1021/acs.analchem.6c02164": {
-    "title": "High-Throughput Screening of Isomeric Reaction Products by Droplet Microfluidics Coupled to Cyclic Ion Mobility-Mass Spectrometry",
-    "source": "ACS Analytical Chemistry",
-    "tags": "mass spectrometry|mass spectrometry reaction monitoring|automated analytical chemistry|chemical mixtures, mixture deconvolution",
-    "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
+  "https://doi.org/10.26434/chemrxiv.15005413/v1": {
+    "title": "Quantitative Analysis in Complex Reaction Systems: The Role of USTAR in High-Resolution NMR Spectroscopy",
+    "source": "ChemRxiv",
+    "tags": "chemical mixtures, mixture deconvolution|in situ spectroscopy reaction discovery",
+    "summary": "**TL;DR:** Developed U-STAR pulse sequence for NMR to resolve overlapping signals, achieving up to 10x sensitivity increase for real-time reaction monitoring.\n\n**Method:** Selective pure shift NMR pulse sequence\n\n**Key Results:**\n- 10x sensitivity increase over conventional 1D 1H NMR\n- Narrowed linewidths to transverse relaxation limits\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.26434/chemrxiv.15005240/v1": {
+    "title": "How Far Can Machine Learning Guide Catalyst Discovery?",
+    "source": "ChemRxiv",
+    "tags": "benchmarking ML chemistry|molecular representations",
+    "summary": "**TL;DR:** Evaluated ML predictive performance in heterogeneous catalysis, finding that compositional generalization drops R2 from 0.90 to 0.32.\n\n**Method:** Comparative benchmarking across experimental and microkinetic datasets.\n\n**Key Results:**\n- Random splitting yields MAE 0.75%, R2 0.90; compositional hold-out yields MAE 2.1%, R2 0.32.\n- Models prioritize process conditions over catalyst composition, indicating poor compositional encoding.\n\n**Limitations:** Performance collapse is intrinsic to sparse sampling of discrete compositional spaces."
+  },
+  "https://arxiv.org/abs/2606.27824": {
+    "title": "Pepti-drift: Toxicity-Repulsive Drifting for Antigen-Conditioned Discrete Peptide Generation",
+    "source": "arxiv-cs-LG, arxiv-cs-AI",
+    "tags": "generative models for molecules|inverse design",
+    "summary": "**TL;DR:** Pepti-drift uses a toxicity-aware latent refinement framework to generate antigen-specific peptides 1,092x faster than PepTune.\n\n**Method:** Toxicity-aware latent space refinement via antigen-conditioned drift.\n\n**Key Results:**\n- 16.2x faster than PepMLM; 1,092x faster than PepTune\n- 100% validity and 98.1% uniqueness in generated sequences\n\n**Limitations:** The framework relies on the overlap of binding and toxicity features in latent space, requiring a warm-up strategy to stabilize optimization."
+  },
+  "https://arxiv.org/abs/2606.29667": {
+    "title": "Unlocking the Visual Record of Materials Science: A Large-Scale Multimodal Dataset from Scientific Literature",
+    "source": "arxiv-cs-CV, arxiv-cond-mat-mtrl-sci",
+    "tags": "multimodal learning chemistry|scientific text mining chemistry|benchmarking ML chemistry",
+    "summary": "**TL;DR:** Developed MatMMExtract to decompose compound scientific figures into 391,606 annotated panel-level image-text pairs, achieving a 4.4x improvement in R@1 retrieval performance over zero-shot CLIP.\n\n**Method:** End-to-end pipeline using YOLO12-m detection and LLM annotation.\n\n**Key Results:**\n- YOLO12-m achieved 0.9227 mAP_50 on MaterialScope dataset.\n- Gemini 3.1 Flash Lite yielded 82% good outputs with 4.8% hallucination rate.\n\n**Limitations:** Performance relies on the accuracy of the underlying LLM for generating grounded sub-captions from visual data."
   }
 }
