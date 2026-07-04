@@ -113,12 +113,6 @@
     "tags": "materials synthesis extraction|scientific text mining chemistry",
     "summary": "**Contribution Type:** empirical: development of a no-code NLP workflow for automated extraction of structured data from CO2 electrochemical reduction literature.\n\n**Problem/Purpose:** Unstructured scientific literature in CO2 electrochemical reduction hinders efficient materials synthesis and performance benchmarking.\n\n**Key Findings:**\n- Workflow enables non-coders to extract structured data from unstructured text.\n- Automated pipeline facilitates the creation of structured datasets for benchmarking.\n- System integrates NLP and plot digitization for comprehensive data capture.\n\n**Methods &amp; Evaluations:** NLP-based text mining and automated plot digitization; evaluation metrics not specified in provided text.\n\n**Data &amp; Datasets:** CO2 electrochemical reduction (CO2RR) literature set; size not specified.\n\n**Broader Implications:** Accelerates materials discovery and performance benchmarking in electrochemical CO2 reduction research.\n\n**Limitations:** Specific performance metrics and validation benchmarks are not provided in the abstract or submission summary."
   },
-  "https://openreview.net/forum?id=h8DgolFnEp": {
-    "title": "EGMOF: Efficient Generation of Metal-Organic Frameworks Using a Hybrid Diffusion- Transformer Architecture",
-    "source": "AI4X 2026",
-    "tags": "generative models for molecules|diffusion models, flow models|inverse design",
-    "summary": "**Contribution Type:** empirical; hybrid diffusion-transformer generative framework for MOF inverse design.\n\n**Problem/Purpose:** High-dimensional design space and structural complexity of metal-organic frameworks hinder efficient inverse design for targeted properties.\n\n**Key Findings:**\n- Hybrid architecture enables joint modeling of metal nodes and organic linkers.\n- Framework supports inverse design of MOFs with targeted structural properties.\n- Modular design avoids retraining when targeting new material properties.\n\n**Methods &amp; Evaluations:** Hybrid diffusion-transformer architecture evaluated via structural property targeting accuracy.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Accelerates discovery of porous materials for gas storage, separation, and catalysis applications.\n\n**Limitations:** N/A"
-  },
   "https://openreview.net/forum?id=cmabemXdMd": {
     "title": "Yield Prediction of Organic Reactions in Biased Datasets via Positive-Unlabeled Learning",
     "source": "AI4X 2026",
@@ -383,6 +377,18 @@
     "tags": "diffusion models, flow models|inverse design",
     "summary": "**TL;DR:** Introduces sharpened Fenchel-Young losses for inverse problems over measures, providing high-probability parameter recovery bounds for inverse JKO learning and optimal transport.\n\n**Method:** Convex variational principle with sharpened Fenchel-Young loss functions.\n\n**Key Results:**\n- Established stability theorem separating inverse error into measurement, forward perturbation, and empirical curvature components.\n- Demonstrated improved conditioning and sparse recovery in inverse gradient flow experiments.\n\n**Limitations:** Theoretical framework assumes finite-dimensional potential classes and specific convex variational structures."
   },
+  "https://arxiv.org/abs/2606.27824": {
+    "title": "Pepti-drift: Toxicity-Repulsive Drifting for Antigen-Conditioned Discrete Peptide Generation",
+    "source": "arxiv-cs-LG, arxiv-cs-AI",
+    "tags": "generative models for molecules|inverse design",
+    "summary": "**TL;DR:** Pepti-drift uses a toxicity-aware latent refinement framework to generate antigen-specific peptides 1,092x faster than PepTune.\n\n**Method:** Toxicity-aware latent space refinement via antigen-conditioned drift.\n\n**Key Results:**\n- 16.2x faster than PepMLM; 1,092x faster than PepTune\n- 100% validity and 98.1% uniqueness in generated sequences\n\n**Limitations:** The framework relies on the overlap of binding and toxicity features in latent space, requiring a warm-up strategy to stabilize optimization."
+  },
+  "https://arxiv.org/abs/2606.29667": {
+    "title": "Unlocking the Visual Record of Materials Science: A Large-Scale Multimodal Dataset from Scientific Literature",
+    "source": "arxiv-cs-CV, arxiv-cond-mat-mtrl-sci",
+    "tags": "multimodal learning chemistry|scientific text mining chemistry|benchmarking ML chemistry",
+    "summary": "**TL;DR:** Developed MatMMExtract to decompose compound scientific figures into 391,606 annotated panel-level image-text pairs, achieving a 4.4x improvement in R@1 retrieval performance over zero-shot CLIP.\n\n**Method:** End-to-end pipeline using YOLO12-m detection and LLM annotation.\n\n**Key Results:**\n- YOLO12-m achieved 0.9227 mAP_50 on MaterialScope dataset.\n- Gemini 3.1 Flash Lite yielded 82% good outputs with 4.8% hallucination rate.\n\n**Limitations:** Performance relies on the accuracy of the underlying LLM for generating grounded sub-captions from visual data."
+  },
   "https://doi.org/10.1021/acs.analchem.6c02164": {
     "title": "High-Throughput Screening of Isomeric Reaction Products by Droplet Microfluidics Coupled to Cyclic Ion Mobility-Mass Spectrometry",
     "source": "ACS Analytical Chemistry",
@@ -407,16 +413,28 @@
     "tags": "benchmarking ML chemistry|molecular representations",
     "summary": "**TL;DR:** Evaluated ML predictive performance in heterogeneous catalysis, finding that compositional generalization drops R2 from 0.90 to 0.32.\n\n**Method:** Comparative benchmarking across experimental and microkinetic datasets.\n\n**Key Results:**\n- Random splitting yields MAE 0.75%, R2 0.90; compositional hold-out yields MAE 2.1%, R2 0.32.\n- Models prioritize process conditions over catalyst composition, indicating poor compositional encoding.\n\n**Limitations:** Performance collapse is intrinsic to sparse sampling of discrete compositional spaces."
   },
-  "https://arxiv.org/abs/2606.27824": {
-    "title": "Pepti-drift: Toxicity-Repulsive Drifting for Antigen-Conditioned Discrete Peptide Generation",
-    "source": "arxiv-cs-LG, arxiv-cs-AI",
-    "tags": "generative models for molecules|inverse design",
-    "summary": "**TL;DR:** Pepti-drift uses a toxicity-aware latent refinement framework to generate antigen-specific peptides 1,092x faster than PepTune.\n\n**Method:** Toxicity-aware latent space refinement via antigen-conditioned drift.\n\n**Key Results:**\n- 16.2x faster than PepMLM; 1,092x faster than PepTune\n- 100% validity and 98.1% uniqueness in generated sequences\n\n**Limitations:** The framework relies on the overlap of binding and toxicity features in latent space, requiring a warm-up strategy to stabilize optimization."
+  "https://doi.org/10.26434/chemrxiv.15005439/v1": {
+    "title": "Mechanism of Zwitterionic Photochromism in Aza-Diarylethenes Revealed by Direct Observation of a Closed-Ring Intermediate",
+    "source": "ChemRxiv",
+    "tags": "structure elucidation, analytical chemistry|in situ spectroscopy reaction discovery",
+    "summary": "**TL;DR:** Elucidated the zwitterionic photochromism mechanism of BF-ADE using multi-modal spectroscopy and DFT, identifying a 1.6 ps excited-state lifetime.\n\n**Method:** Multi-modal spectroscopy (fs-TA, TR-IR), XRD, and DFT calculations.\n\n**Key Results:**\n- Ultrafast excited-state dynamics characterized by a 1.6 ps time constant.\n- Direct observation of neutral closed-ring intermediate BF-ADE(c) within picoseconds.\n\n**Limitations:** Mechanistic findings are specific to the benzofuran-fused aza-diarylethene scaffold."
   },
-  "https://arxiv.org/abs/2606.29667": {
-    "title": "Unlocking the Visual Record of Materials Science: A Large-Scale Multimodal Dataset from Scientific Literature",
-    "source": "arxiv-cs-CV, arxiv-cond-mat-mtrl-sci",
-    "tags": "multimodal learning chemistry|scientific text mining chemistry|benchmarking ML chemistry",
-    "summary": "**TL;DR:** Developed MatMMExtract to decompose compound scientific figures into 391,606 annotated panel-level image-text pairs, achieving a 4.4x improvement in R@1 retrieval performance over zero-shot CLIP.\n\n**Method:** End-to-end pipeline using YOLO12-m detection and LLM annotation.\n\n**Key Results:**\n- YOLO12-m achieved 0.9227 mAP_50 on MaterialScope dataset.\n- Gemini 3.1 Flash Lite yielded 82% good outputs with 4.8% hallucination rate.\n\n**Limitations:** Performance relies on the accuracy of the underlying LLM for generating grounded sub-captions from visual data."
+  "https://arxiv.org/abs/2607.01800": {
+    "title": "Do LLMs Truly Generalize in the Molecular Domain? A Perturbation-Based Analysis",
+    "source": "arxiv-cs-LG",
+    "tags": "molecular representations|benchmarking ML chemistry",
+    "summary": "**TL;DR:** Evaluated molecular LLM generalization using a Graph Edit Distance (GED) perturbation framework, revealing that single structural edits cause substantial performance degradation.\n\n**Method:** Molecular Perturbation framework with controlled Graph Edit Distance (GED).\n\n**Key Results:**\n- Single structural edits induce substantial performance drops, indicating narrow local trust regions.\n- In-Context Tuning (ICT) partially mitigates fragility by expanding the local trust region.\n\n**Limitations:** The study focuses on structural sensitivity without providing a quantitative metric for the exact magnitude of performance degradation across different molecular tasks."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005578/v1": {
+    "title": "Inverse theoretical spectroscopy via Monte Carlo sampling: From spectra to ensembles of molecular structures",
+    "source": "ChemRxiv",
+    "tags": "structure elucidation, analytical chemistry|inverse design",
+    "summary": "**TL;DR:** Developed a Monte Carlo sampling method to map molecular spectra to structural ensembles, identifying high-energy distorted conformers with spectra matching the ground-state DFHBI.\n\n**Method:** Spectrally-constrained Monte Carlo sampling of molecular conformational space.\n\n**Key Results:**\n- Identified high-energy distorted structures with spectra matching ground-state DFHBI.\n- Demonstrated vast conformational space compatibility for single reference spectra.\n\n**Limitations:** Computational cost of sampling conformational space may scale poorly with molecular size and complexity."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005298/v2": {
+    "title": "Untargeted metabolomic profiling of glioblastoma invasion using multi-modal mass spectrometry",
+    "source": "ChemRxiv",
+    "tags": "mass spectrometry|multimodal learning chemistry",
+    "summary": "**TL;DR:** Integrated OrbiSIMS, AP-MALDI-MS, and LC-MS workflow identified glycerophospholipid metabolism as a key driver of glioblastoma invasion.\n\n**Method:** Multi-modal MS integration (OrbiSIMS, AP-MALDI-MS, LC-MS).\n\n**Key Results:**\n- Glycerophospholipid metabolism identified as consistently altered across all three MS platforms.\n- Pharmacological inhibition of glycerophospholipid metabolism successfully suppressed GBM invasion.\n\n**Limitations:** N/A"
   }
 }
