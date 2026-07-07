@@ -413,17 +413,17 @@
     "tags": "benchmarking ML chemistry|molecular representations",
     "summary": "**TL;DR:** Evaluated ML predictive performance in heterogeneous catalysis, finding that compositional generalization drops R2 from 0.90 to 0.32.\n\n**Method:** Comparative benchmarking across experimental and microkinetic datasets.\n\n**Key Results:**\n- Random splitting yields MAE 0.75%, R2 0.90; compositional hold-out yields MAE 2.1%, R2 0.32.\n- Models prioritize process conditions over catalyst composition, indicating poor compositional encoding.\n\n**Limitations:** Performance collapse is intrinsic to sparse sampling of discrete compositional spaces."
   },
-  "https://doi.org/10.26434/chemrxiv.15005439/v1": {
-    "title": "Mechanism of Zwitterionic Photochromism in Aza-Diarylethenes Revealed by Direct Observation of a Closed-Ring Intermediate",
-    "source": "ChemRxiv",
-    "tags": "structure elucidation, analytical chemistry|in situ spectroscopy reaction discovery",
-    "summary": "**TL;DR:** Elucidated the zwitterionic photochromism mechanism of BF-ADE using multi-modal spectroscopy and DFT, identifying a 1.6 ps excited-state lifetime.\n\n**Method:** Multi-modal spectroscopy (fs-TA, TR-IR), XRD, and DFT calculations.\n\n**Key Results:**\n- Ultrafast excited-state dynamics characterized by a 1.6 ps time constant.\n- Direct observation of neutral closed-ring intermediate BF-ADE(c) within picoseconds.\n\n**Limitations:** Mechanistic findings are specific to the benzofuran-fused aza-diarylethene scaffold."
-  },
   "https://arxiv.org/abs/2607.01800": {
     "title": "Do LLMs Truly Generalize in the Molecular Domain? A Perturbation-Based Analysis",
     "source": "arxiv-cs-LG",
     "tags": "molecular representations|benchmarking ML chemistry",
     "summary": "**TL;DR:** Evaluated molecular LLM generalization using a Graph Edit Distance (GED) perturbation framework, revealing that single structural edits cause substantial performance degradation.\n\n**Method:** Molecular Perturbation framework with controlled Graph Edit Distance (GED).\n\n**Key Results:**\n- Single structural edits induce substantial performance drops, indicating narrow local trust regions.\n- In-Context Tuning (ICT) partially mitigates fragility by expanding the local trust region.\n\n**Limitations:** The study focuses on structural sensitivity without providing a quantitative metric for the exact magnitude of performance degradation across different molecular tasks."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005298/v2": {
+    "title": "Untargeted metabolomic profiling of glioblastoma invasion using multi-modal mass spectrometry",
+    "source": "ChemRxiv",
+    "tags": "mass spectrometry|multimodal learning chemistry",
+    "summary": "**TL;DR:** Integrated OrbiSIMS, AP-MALDI-MS, and LC-MS workflow identified glycerophospholipid metabolism as a key driver of glioblastoma invasion.\n\n**Method:** Multi-modal MS integration (OrbiSIMS, AP-MALDI-MS, LC-MS).\n\n**Key Results:**\n- Glycerophospholipid metabolism identified as consistently altered across all three MS platforms.\n- Pharmacological inhibition of glycerophospholipid metabolism successfully suppressed GBM invasion.\n\n**Limitations:** N/A"
   },
   "https://doi.org/10.26434/chemrxiv.15005578/v1": {
     "title": "Inverse theoretical spectroscopy via Monte Carlo sampling: From spectra to ensembles of molecular structures",
@@ -431,10 +431,64 @@
     "tags": "structure elucidation, analytical chemistry|inverse design",
     "summary": "**TL;DR:** Developed a Monte Carlo sampling method to map molecular spectra to structural ensembles, identifying high-energy distorted conformers with spectra matching the ground-state DFHBI.\n\n**Method:** Spectrally-constrained Monte Carlo sampling of molecular conformational space.\n\n**Key Results:**\n- Identified high-energy distorted structures with spectra matching ground-state DFHBI.\n- Demonstrated vast conformational space compatibility for single reference spectra.\n\n**Limitations:** Computational cost of sampling conformational space may scale poorly with molecular size and complexity."
   },
-  "https://doi.org/10.26434/chemrxiv.15005298/v2": {
-    "title": "Untargeted metabolomic profiling of glioblastoma invasion using multi-modal mass spectrometry",
+  "https://doi.org/10.26434/chemrxiv.15005439/v1": {
+    "title": "Mechanism of Zwitterionic Photochromism in Aza-Diarylethenes Revealed by Direct Observation of a Closed-Ring Intermediate",
     "source": "ChemRxiv",
-    "tags": "mass spectrometry|multimodal learning chemistry",
-    "summary": "**TL;DR:** Integrated OrbiSIMS, AP-MALDI-MS, and LC-MS workflow identified glycerophospholipid metabolism as a key driver of glioblastoma invasion.\n\n**Method:** Multi-modal MS integration (OrbiSIMS, AP-MALDI-MS, LC-MS).\n\n**Key Results:**\n- Glycerophospholipid metabolism identified as consistently altered across all three MS platforms.\n- Pharmacological inhibition of glycerophospholipid metabolism successfully suppressed GBM invasion.\n\n**Limitations:** N/A"
+    "tags": "structure elucidation, analytical chemistry|in situ spectroscopy reaction discovery",
+    "summary": "**TL;DR:** Elucidated the zwitterionic photochromism mechanism of BF-ADE using multi-modal spectroscopy and DFT, identifying a 1.6 ps excited-state lifetime.\n\n**Method:** Multi-modal spectroscopy (fs-TA, TR-IR), XRD, and DFT calculations.\n\n**Key Results:**\n- Ultrafast excited-state dynamics characterized by a 1.6 ps time constant.\n- Direct observation of neutral closed-ring intermediate BF-ADE(c) within picoseconds.\n\n**Limitations:** Mechanistic findings are specific to the benzofuran-fused aza-diarylethene scaffold."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005649/v1": {
+    "title": "FluoFlow as a Family-anchored fragment flow matching for near-infrared fluorophore candidate discovery",
+    "source": "ChemRxiv",
+    "tags": "generative models for molecules|diffusion models, flow models|inverse design",
+    "summary": "**TL;DR:** FluoFlow uses fragment-tree flow matching with family-anchor decoding to generate NIR fluorophores, achieving a 54.4% unique NIR650 hit rate.\n\n**Method:** Fragment-tree flow matching with emission-band and family-anchor conditioning.\n\n**Key Results:**\n- 54.4% unique NIR650 hit rate and 29.9% unique NIR700 hit rate\n- Top24 predicted emission of 726.3 nm with mean synthetic accessibility score of 3.72\n\n**Limitations:** Prospective experimental spectral validation is required to confirm the dry-lab predictions."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005625/v1": {
+    "title": "Chlorinated Byproducts in Diisocyanates Synthesis from 35Cl NQR",
+    "source": "ChemRxiv",
+    "tags": "structure elucidation, analytical chemistry|chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** 35Cl NQR spectroscopy combined with DFT calculations identifies chlorinated byproducts in 4,4'-MDI with high sensitivity to local electronic structure.\n\n**Method:** 35Cl NQR spectroscopy supported by DFT calculations\n\n**Key Results:**\n- Categorized chlorinated species (amino hydrochlorides, carbamoyl chlorides) into distinct chemical families via NQR frequency shifts.\n- Successfully identified specific byproduct impurities in commercial 4,4'-MDI samples.\n\n**Limitations:** Requires DFT-calculated reference frequencies for accurate speciation and interpretation of NQR shifts."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005667/v1": {
+    "title": "RMG-Py v4: 17 Years of Open Source Reaction Mechanism Generation",
+    "source": "ChemRxiv",
+    "tags": "uncertainty quantification|reaction prediction, retrosynthesis",
+    "summary": "**TL;DR:** RMG-Py v4.0.0 updates automated kinetic mechanism generation with improved throughput, heterogeneous catalysis support, and new electrochemical reaction domains.\n\n**Method:** Automated flux-based network construction and kinetic parameter estimation.\n\n**Key Results:**\n- Increased computational throughput relative to previous versions\n- Expanded scope to include electrochemical mechanisms and large molecule pyrolysis\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.26434/chemrxiv.15005713/v1": {
+    "title": "Networked Open-Source Infrastructure for Scalable Analysis of Chemical Ionization Mass Spectrometry Data",
+    "source": "ChemRxiv",
+    "tags": "mass spectrometry|automated analytical chemistry|chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** Developed an open-source, networked infrastructure for CIMS data analysis, demonstrated via automated processing of complex organic oxidation products from an orange peeling experiment.\n\n**Method:** Networked, modular open-source software pipeline for CIMS data.\n\n**Key Results:**\n- Standardized analysis pipeline for high-resolution multi-pressure CIMS data.\n- Reduced manual intervention through modular, reproducible software architecture.\n\n**Limitations:** Performance metrics and quantitative benchmarking against legacy proprietary methods are not provided."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005743/v1": {
+    "title": "Foundation interatomic potentials learn the practical chemistry they were never taught",
+    "source": "ChemRxiv",
+    "tags": "molecular representations|reaction prediction machine learning",
+    "summary": "**TL;DR:** Universal MLIP embeddings recover chemical reactivity descriptors and predict reaction yields with Spearman ρ up to 0.99.\n\n**Method:** Linear regression on pretrained universal MLIP per-atom embeddings.\n\n**Key Results:**\n- Recovered Hammett constants, acidity, and aromaticity at Spearman ρ = 0.8–0.99.\n- Predicted 4-component Pd-catalyzed cross-coupling yields at Spearman ρ = 0.96.\n\n**Limitations:** Performance relies on the quality and training diversity of the underlying universal MLIP."
+  },
+  "https://arxiv.org/abs/2606.28895": {
+    "title": "Lumping of reaction networks: Generic and critical parameters",
+    "source": "arxiv-physics-chem-ph",
+    "tags": "reaction prediction, retrosynthesis|reaction discovery, optimization",
+    "summary": "**TL;DR:** Developed an algorithmic method to identify critical parameter sets for exact linear lumping in mass action reaction networks, reducing the problem to a finite system of polynomial equations.\n\n**Method:** Algebraic subvariety identification via polynomial equation systems.\n\n**Key Results:**\n- Proved generic parameters only allow trivial lumping (elimination of non-reactants or stoichiometric projections).\n- Established algorithmic framework for identifying non-trivial lumping maps at critical parameter subvarieties.\n\n**Limitations:** Applicability is primarily theoretical and focused on exact lumping, with implications for approximate lumping only when parameters are near critical values."
+  },
+  "https://arxiv.org/abs/2607.05381": {
+    "title": "What Does a Discrete Diffusion Model Learn?",
+    "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-stat-ML",
+    "tags": "diffusion models, flow models",
+    "summary": "**TL;DR:** Proves that discrete diffusion models optimize the conditional expectation of the reverse jump rate, with the negative ELBO equaling data entropy plus path KL divergence.\n\n**Method:** Continuous-time Markov chain ELBO derivation and oracle projection.\n\n**Key Results:**\n- Identified three exact optimizer coordinates: denoiser, cavity, and score.\n- Proved denoiser parameterization causes uniform ELBO divergence at initialization, whereas bridge plug-in remains finite.\n\n**Limitations:** Theoretical framework verified on an exactly solvable model, not applied to large-scale chemical datasets."
+  },
+  "https://arxiv.org/abs/2607.01061": {
+    "title": "Agentic generation of verifiable rules for deterministic, self-expanding reaction classification",
+    "source": "arxiv-cs-AI",
+    "tags": "reaction prediction, retrosynthesis|chemical knowledge graphs|scientific text mining chemistry|automated scientific discovery",
+    "summary": "**TL;DR:** Multi-agent LLM framework automates reaction rule generation and classification, expanding taxonomy from 68 to 14,073 classes with 97.7% classification accuracy on unseen reactions.\n\n**Method:** Multi-agent LLM pipeline with automated verification loops.\n\n**Key Results:**\n- Expanded reaction taxonomy from 68 to 14,073 classes.\n- Achieved 97.7% classification accuracy on unseen reactions.\n\n**Limitations:** Relies on the quality and coverage of the underlying US patent reaction corpus."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005624/v1": {
+    "title": "Quantifying Fragment Ambiguity in LC-HRMS/MS Spectral Databases",
+    "source": "ChemRxiv",
+    "tags": "mass spectrometry|benchmarking ML chemistry",
+    "summary": "**TL;DR:** Developed Fragment Ambiguity Score (FAS) to quantify MS2 fragment specificity, finding only 14.1% of experimental fragments exhibit low ambiguity.\n\n**Method:** Data-driven framework calculating fragment stability and specificity.\n\n**Key Results:**\n- 14.1% of experimental and 10.7% of in silico fragments have low ambiguity (FAS ≤ 0.5).\n- Fragment diagnostic value decreases significantly as database size and diversity increase.\n\n**Limitations:** FAS estimates are highly dependent on the composition and origin of the underlying spectral database."
   }
 }
