@@ -437,42 +437,6 @@
     "tags": "structure elucidation, analytical chemistry|in situ spectroscopy reaction discovery",
     "summary": "**TL;DR:** Elucidated the zwitterionic photochromism mechanism of BF-ADE using multi-modal spectroscopy and DFT, identifying a 1.6 ps excited-state lifetime.\n\n**Method:** Multi-modal spectroscopy (fs-TA, TR-IR), XRD, and DFT calculations.\n\n**Key Results:**\n- Ultrafast excited-state dynamics characterized by a 1.6 ps time constant.\n- Direct observation of neutral closed-ring intermediate BF-ADE(c) within picoseconds.\n\n**Limitations:** Mechanistic findings are specific to the benzofuran-fused aza-diarylethene scaffold."
   },
-  "https://doi.org/10.26434/chemrxiv.15005649/v1": {
-    "title": "FluoFlow as a Family-anchored fragment flow matching for near-infrared fluorophore candidate discovery",
-    "source": "ChemRxiv",
-    "tags": "generative models for molecules|diffusion models, flow models|inverse design",
-    "summary": "**TL;DR:** FluoFlow uses fragment-tree flow matching with family-anchor decoding to generate NIR fluorophores, achieving a 54.4% unique NIR650 hit rate.\n\n**Method:** Fragment-tree flow matching with emission-band and family-anchor conditioning.\n\n**Key Results:**\n- 54.4% unique NIR650 hit rate and 29.9% unique NIR700 hit rate\n- Top24 predicted emission of 726.3 nm with mean synthetic accessibility score of 3.72\n\n**Limitations:** Prospective experimental spectral validation is required to confirm the dry-lab predictions."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005625/v1": {
-    "title": "Chlorinated Byproducts in Diisocyanates Synthesis from 35Cl NQR",
-    "source": "ChemRxiv",
-    "tags": "structure elucidation, analytical chemistry|chemical mixtures, mixture deconvolution",
-    "summary": "**TL;DR:** 35Cl NQR spectroscopy combined with DFT calculations identifies chlorinated byproducts in 4,4'-MDI with high sensitivity to local electronic structure.\n\n**Method:** 35Cl NQR spectroscopy supported by DFT calculations\n\n**Key Results:**\n- Categorized chlorinated species (amino hydrochlorides, carbamoyl chlorides) into distinct chemical families via NQR frequency shifts.\n- Successfully identified specific byproduct impurities in commercial 4,4'-MDI samples.\n\n**Limitations:** Requires DFT-calculated reference frequencies for accurate speciation and interpretation of NQR shifts."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005667/v1": {
-    "title": "RMG-Py v4: 17 Years of Open Source Reaction Mechanism Generation",
-    "source": "ChemRxiv",
-    "tags": "uncertainty quantification|reaction prediction, retrosynthesis",
-    "summary": "**TL;DR:** RMG-Py v4.0.0 updates automated kinetic mechanism generation with improved throughput, heterogeneous catalysis support, and new electrochemical reaction domains.\n\n**Method:** Automated flux-based network construction and kinetic parameter estimation.\n\n**Key Results:**\n- Increased computational throughput relative to previous versions\n- Expanded scope to include electrochemical mechanisms and large molecule pyrolysis\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.26434/chemrxiv.15005713/v1": {
-    "title": "Networked Open-Source Infrastructure for Scalable Analysis of Chemical Ionization Mass Spectrometry Data",
-    "source": "ChemRxiv",
-    "tags": "mass spectrometry|automated analytical chemistry|chemical mixtures, mixture deconvolution",
-    "summary": "**TL;DR:** Developed an open-source, networked infrastructure for CIMS data analysis, demonstrated via automated processing of complex organic oxidation products from an orange peeling experiment.\n\n**Method:** Networked, modular open-source software pipeline for CIMS data.\n\n**Key Results:**\n- Standardized analysis pipeline for high-resolution multi-pressure CIMS data.\n- Reduced manual intervention through modular, reproducible software architecture.\n\n**Limitations:** Performance metrics and quantitative benchmarking against legacy proprietary methods are not provided."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005743/v1": {
-    "title": "Foundation interatomic potentials learn the practical chemistry they were never taught",
-    "source": "ChemRxiv",
-    "tags": "molecular representations|reaction prediction machine learning",
-    "summary": "**TL;DR:** Universal MLIP embeddings recover chemical reactivity descriptors and predict reaction yields with Spearman ρ up to 0.99.\n\n**Method:** Linear regression on pretrained universal MLIP per-atom embeddings.\n\n**Key Results:**\n- Recovered Hammett constants, acidity, and aromaticity at Spearman ρ = 0.8–0.99.\n- Predicted 4-component Pd-catalyzed cross-coupling yields at Spearman ρ = 0.96.\n\n**Limitations:** Performance relies on the quality and training diversity of the underlying universal MLIP."
-  },
-  "https://arxiv.org/abs/2606.28895": {
-    "title": "Lumping of reaction networks: Generic and critical parameters",
-    "source": "arxiv-physics-chem-ph",
-    "tags": "reaction prediction, retrosynthesis|reaction discovery, optimization",
-    "summary": "**TL;DR:** Developed an algorithmic method to identify critical parameter sets for exact linear lumping in mass action reaction networks, reducing the problem to a finite system of polynomial equations.\n\n**Method:** Algebraic subvariety identification via polynomial equation systems.\n\n**Key Results:**\n- Proved generic parameters only allow trivial lumping (elimination of non-reactants or stoichiometric projections).\n- Established algorithmic framework for identifying non-trivial lumping maps at critical parameter subvarieties.\n\n**Limitations:** Applicability is primarily theoretical and focused on exact lumping, with implications for approximate lumping only when parameters are near critical values."
-  },
   "https://arxiv.org/abs/2607.05381": {
     "title": "What Does a Discrete Diffusion Model Learn?",
     "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-stat-ML",
@@ -485,10 +449,64 @@
     "tags": "reaction prediction, retrosynthesis|chemical knowledge graphs|scientific text mining chemistry|automated scientific discovery",
     "summary": "**TL;DR:** Multi-agent LLM framework automates reaction rule generation and classification, expanding taxonomy from 68 to 14,073 classes with 97.7% classification accuracy on unseen reactions.\n\n**Method:** Multi-agent LLM pipeline with automated verification loops.\n\n**Key Results:**\n- Expanded reaction taxonomy from 68 to 14,073 classes.\n- Achieved 97.7% classification accuracy on unseen reactions.\n\n**Limitations:** Relies on the quality and coverage of the underlying US patent reaction corpus."
   },
+  "https://arxiv.org/abs/2606.28895": {
+    "title": "Lumping of reaction networks: Generic and critical parameters",
+    "source": "arxiv-physics-chem-ph",
+    "tags": "reaction prediction, retrosynthesis|reaction discovery, optimization",
+    "summary": "**TL;DR:** Developed an algorithmic method to identify critical parameter sets for exact linear lumping in mass action reaction networks, reducing the problem to a finite system of polynomial equations.\n\n**Method:** Algebraic subvariety identification via polynomial equation systems.\n\n**Key Results:**\n- Proved generic parameters only allow trivial lumping (elimination of non-reactants or stoichiometric projections).\n- Established algorithmic framework for identifying non-trivial lumping maps at critical parameter subvarieties.\n\n**Limitations:** Applicability is primarily theoretical and focused on exact lumping, with implications for approximate lumping only when parameters are near critical values."
+  },
   "https://doi.org/10.26434/chemrxiv.15005624/v1": {
     "title": "Quantifying Fragment Ambiguity in LC-HRMS/MS Spectral Databases",
     "source": "ChemRxiv",
     "tags": "mass spectrometry|benchmarking ML chemistry",
     "summary": "**TL;DR:** Developed Fragment Ambiguity Score (FAS) to quantify MS2 fragment specificity, finding only 14.1% of experimental fragments exhibit low ambiguity.\n\n**Method:** Data-driven framework calculating fragment stability and specificity.\n\n**Key Results:**\n- 14.1% of experimental and 10.7% of in silico fragments have low ambiguity (FAS ≤ 0.5).\n- Fragment diagnostic value decreases significantly as database size and diversity increase.\n\n**Limitations:** FAS estimates are highly dependent on the composition and origin of the underlying spectral database."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005743/v1": {
+    "title": "Foundation interatomic potentials learn the practical chemistry they were never taught",
+    "source": "ChemRxiv",
+    "tags": "molecular representations|reaction prediction machine learning",
+    "summary": "**TL;DR:** Universal MLIP embeddings recover chemical reactivity descriptors and predict reaction yields with Spearman ρ up to 0.99.\n\n**Method:** Linear regression on pretrained universal MLIP per-atom embeddings.\n\n**Key Results:**\n- Recovered Hammett constants, acidity, and aromaticity at Spearman ρ = 0.8–0.99.\n- Predicted 4-component Pd-catalyzed cross-coupling yields at Spearman ρ = 0.96.\n\n**Limitations:** Performance relies on the quality and training diversity of the underlying universal MLIP."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005713/v1": {
+    "title": "Networked Open-Source Infrastructure for Scalable Analysis of Chemical Ionization Mass Spectrometry Data",
+    "source": "ChemRxiv",
+    "tags": "mass spectrometry|automated analytical chemistry|chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** Developed an open-source, networked infrastructure for CIMS data analysis, demonstrated via automated processing of complex organic oxidation products from an orange peeling experiment.\n\n**Method:** Networked, modular open-source software pipeline for CIMS data.\n\n**Key Results:**\n- Standardized analysis pipeline for high-resolution multi-pressure CIMS data.\n- Reduced manual intervention through modular, reproducible software architecture.\n\n**Limitations:** Performance metrics and quantitative benchmarking against legacy proprietary methods are not provided."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005667/v1": {
+    "title": "RMG-Py v4: 17 Years of Open Source Reaction Mechanism Generation",
+    "source": "ChemRxiv",
+    "tags": "uncertainty quantification|reaction prediction, retrosynthesis",
+    "summary": "**TL;DR:** RMG-Py v4.0.0 updates automated kinetic mechanism generation with improved throughput, heterogeneous catalysis support, and new electrochemical reaction domains.\n\n**Method:** Automated flux-based network construction and kinetic parameter estimation.\n\n**Key Results:**\n- Increased computational throughput relative to previous versions\n- Expanded scope to include electrochemical mechanisms and large molecule pyrolysis\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.26434/chemrxiv.15005625/v1": {
+    "title": "Chlorinated Byproducts in Diisocyanates Synthesis from 35Cl NQR",
+    "source": "ChemRxiv",
+    "tags": "structure elucidation, analytical chemistry|chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** 35Cl NQR spectroscopy combined with DFT calculations identifies chlorinated byproducts in 4,4'-MDI with high sensitivity to local electronic structure.\n\n**Method:** 35Cl NQR spectroscopy supported by DFT calculations\n\n**Key Results:**\n- Categorized chlorinated species (amino hydrochlorides, carbamoyl chlorides) into distinct chemical families via NQR frequency shifts.\n- Successfully identified specific byproduct impurities in commercial 4,4'-MDI samples.\n\n**Limitations:** Requires DFT-calculated reference frequencies for accurate speciation and interpretation of NQR shifts."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005649/v1": {
+    "title": "FluoFlow as a Family-anchored fragment flow matching for near-infrared fluorophore candidate discovery",
+    "source": "ChemRxiv",
+    "tags": "generative models for molecules|diffusion models, flow models|inverse design",
+    "summary": "**TL;DR:** FluoFlow uses fragment-tree flow matching with family-anchor decoding to generate NIR fluorophores, achieving a 54.4% unique NIR650 hit rate.\n\n**Method:** Fragment-tree flow matching with emission-band and family-anchor conditioning.\n\n**Key Results:**\n- 54.4% unique NIR650 hit rate and 29.9% unique NIR700 hit rate\n- Top24 predicted emission of 726.3 nm with mean synthetic accessibility score of 3.72\n\n**Limitations:** Prospective experimental spectral validation is required to confirm the dry-lab predictions."
+  },
+  "https://doi.org/10.26434/chemrxiv.15001278/v4": {
+    "title": "The Syntax of Matter: Synthesis Planning as the Foundation of Generative Chemistry",
+    "source": "ChemRxiv",
+    "tags": "reaction prediction, retrosynthesis|benchmarking ML chemistry",
+    "summary": "**TL;DR:** Review of multistep synthesis planning identifies a shift from search-based navigability to chemical validity, proposing the Solv-N hierarchy to address the &gt;99% solvability metric inflation.\n\n**Method:** Comparative analysis of search-based planning and sequence generation paradigms.\n\n**Key Results:**\n- Current solvability metrics &gt;99% reflect only topological connectivity (Solv-1).\n- Proposed Solv-N hierarchy formalizes validity from syntactic (Solv-0) to executability (Solv-3).\n\n**Limitations:** The review focuses on conceptual framework development rather than providing new experimental benchmarking data."
+  },
+  "https://www.cell.com/chem/fulltext/S2451-9294(26)00194-4?rss=yes": {
+    "title": "From making molecules to redesigning discovery",
+    "source": "Chem (Cell Press)",
+    "tags": "universal",
+    "summary": "**TL;DR:** Proposes a paradigm shift from isolated AI tools to integrated, closed-loop discovery systems that optimize experimental learning cycles.\n\n**Method:** Conceptual framework for integrated AI-driven chemical discovery loops.\n\n**Key Results:**\n- Identifies transition from reaction prediction to systemic discovery loop redesign.\n- Emphasizes systematic data-experiment-analysis integration for improved hypothesis generation.\n\n**Limitations:** Lacks quantitative benchmarking or specific technical implementation details."
+  },
+  "https://www.cell.com/chem/fulltext/S2451-9294(26)00217-2?rss=yes": {
+    "title": "The Stockholm Declaration on Chemistry for the Future",
+    "source": "Chem (Cell Press)",
+    "tags": "universal",
+    "summary": "**TL;DR:** The Stockholm Declaration establishes a global framework for sustainable chemical practices, garnering support from thousands of stakeholders within one year.\n\n**Method:** International consensus-building via Nobel Symposium and stakeholder advocacy.\n\n**Key Results:**\n- Global adoption by thousands of scientists and industrial entities within one year.\n- Formalization of sustainability imperatives for future chemical research and industry.\n\n**Limitations:** The document provides high-level policy guidance rather than technical or methodological advancements."
   }
 }
