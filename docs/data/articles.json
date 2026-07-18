@@ -1131,18 +1131,6 @@
     "author": "Anton Morgunov, Yu Shee, Alexander V Soudackov, Victor S Batista",
     "detailed_analysis": "**TL;DR:** Review of multistep synthesis planning identifies a shift from search-based navigability to chemical validity, proposing the Solv-N hierarchy to address the >99% solvability metric inflation.\n\n**Method:** Comparative analysis of search-based planning and sequence generation paradigms.\n\n**Key Results:**\n- Current solvability metrics >99% reflect only topological connectivity (Solv-1).\n- Proposed Solv-N hierarchy formalizes validity from syntactic (Solv-0) to executability (Solv-3).\n\n**Limitations:** The review focuses on conceptual framework development rather than providing new experimental benchmarking data."
   },
-  "https://arxiv.org/abs/2607.10793": {
-    "title": "Hierarchical Bayesian Quadrature",
-    "summary": "The paper introduces Hierarchical Bayesian Quadrature, a method for numerical integration that addresses nonstationary integrands by partitioning the integration domain into a tree-based structure of local Gaussian process surrogates. It employs a hierarchy of GP conditioning to maintain cross-subdomain correlations and uses model selection criteria to manage adaptive partitioning, providing a robust framework for uncertainty quantification in integral estimation without requiring MCMC.",
-    "abstract": "arXiv:2607.10793v1 Announce Type: new\nAbstract: Numerical integration is a cornerstone of various scientific computing applications, such as engineering simulations and model evidence computations in probabilistic machine learning. Bayesian Quadrature uses Gaussian process surrogates that explicitly encode structural assumptions about the integrand to obtain integral estimates with quantified uncertainty. These surrogates are predominantly based on stationary covariance functions, which results in model misspecification for integrands exhibiting nonstationary behavior. We tackle this issue through an adaptively growing, tree-based partition of the integration domain into local stationary models. Our method recombines the local integral estimates through a hierarchy of GP conditioning that reintroduces cross-subdomain correlations, while model selection criteria control the tree growth to avoid unnecessary partitioning. The resulting algorithm is simple, requires no MCMC, and adapts its evaluation budget to local integrand complexity. On benchmark integration problems and a model evidence computation for an epidemiological model, Hierarchical Bayesian Quadrature achieves substantial gains over standard Bayesian Quadrature on nonstationary integrands while matching its performance on stationary ones.",
-    "link": "https://arxiv.org/abs/2607.10793",
-    "source": "arxiv-cs-LG",
-    "categories": [
-      "uncertainty quantification"
-    ],
-    "author": "Tim Weiland, Toni Karvonen, Philipp Hennig",
-    "detailed_analysis": "**TL;DR:** Introduced hierarchical Bayesian quadrature using tree-based domain partitioning to handle nonstationary integrands, outperforming standard Bayesian quadrature.\n\n**Method:** Tree-based domain partitioning with hierarchical Gaussian process conditioning.\n\n**Key Results:**\n- Substantial performance gains over standard Bayesian quadrature on nonstationary integrands. - Matches standard Bayesian quadrature performance on stationary integrands.\n\n**Limitations:** N/A"
-  },
   "https://doi.org/10.1021/acs.jcim.6c01496": {
     "title": "Strategies for Identifying Molecules of Interest in Large Chemical Spaces",
     "summary": "No abstract available",
