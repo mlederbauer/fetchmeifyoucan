@@ -491,11 +491,11 @@
     "tags": "generative models for molecules|diffusion models, flow models|inverse design",
     "summary": "**TL;DR:** FluoFlow uses fragment-tree flow matching with family-anchor decoding to generate NIR fluorophores, achieving a 54.4% unique NIR650 hit rate.\n\n**Method:** Fragment-tree flow matching with emission-band and family-anchor conditioning.\n\n**Key Results:**\n- 54.4% unique NIR650 hit rate and 29.9% unique NIR700 hit rate\n- Top24 predicted emission of 726.3 nm with mean synthetic accessibility score of 3.72\n\n**Limitations:** Prospective experimental spectral validation is required to confirm the dry-lab predictions."
   },
-  "https://doi.org/10.26434/chemrxiv.15001278/v4": {
-    "title": "The Syntax of Matter: Synthesis Planning as the Foundation of Generative Chemistry",
-    "source": "ChemRxiv",
-    "tags": "reaction prediction, retrosynthesis|benchmarking ML chemistry",
-    "summary": "**TL;DR:** Review of multistep synthesis planning identifies a shift from search-based navigability to chemical validity, proposing the Solv-N hierarchy to address the &gt;99% solvability metric inflation.\n\n**Method:** Comparative analysis of search-based planning and sequence generation paradigms.\n\n**Key Results:**\n- Current solvability metrics &gt;99% reflect only topological connectivity (Solv-1).\n- Proposed Solv-N hierarchy formalizes validity from syntactic (Solv-0) to executability (Solv-3).\n\n**Limitations:** The review focuses on conceptual framework development rather than providing new experimental benchmarking data."
+  "https://www.cell.com/chem/fulltext/S2451-9294(26)00217-2?rss=yes": {
+    "title": "The Stockholm Declaration on Chemistry for the Future",
+    "source": "Chem (Cell Press)",
+    "tags": "universal",
+    "summary": "**TL;DR:** The Stockholm Declaration establishes a global framework for sustainable chemical practices, garnering support from thousands of stakeholders within one year.\n\n**Method:** International consensus-building via Nobel Symposium and stakeholder advocacy.\n\n**Key Results:**\n- Global adoption by thousands of scientists and industrial entities within one year.\n- Formalization of sustainability imperatives for future chemical research and industry.\n\n**Limitations:** The document provides high-level policy guidance rather than technical or methodological advancements."
   },
   "https://www.cell.com/chem/fulltext/S2451-9294(26)00194-4?rss=yes": {
     "title": "From making molecules to redesigning discovery",
@@ -503,10 +503,28 @@
     "tags": "universal",
     "summary": "**TL;DR:** Proposes a paradigm shift from isolated AI tools to integrated, closed-loop discovery systems that optimize experimental learning cycles.\n\n**Method:** Conceptual framework for integrated AI-driven chemical discovery loops.\n\n**Key Results:**\n- Identifies transition from reaction prediction to systemic discovery loop redesign.\n- Emphasizes systematic data-experiment-analysis integration for improved hypothesis generation.\n\n**Limitations:** Lacks quantitative benchmarking or specific technical implementation details."
   },
-  "https://www.cell.com/chem/fulltext/S2451-9294(26)00217-2?rss=yes": {
-    "title": "The Stockholm Declaration on Chemistry for the Future",
-    "source": "Chem (Cell Press)",
+  "https://doi.org/10.26434/chemrxiv.15001278/v4": {
+    "title": "The Syntax of Matter: Synthesis Planning as the Foundation of Generative Chemistry",
+    "source": "ChemRxiv",
+    "tags": "reaction prediction, retrosynthesis|benchmarking ML chemistry",
+    "summary": "**TL;DR:** Review of multistep synthesis planning identifies a shift from search-based navigability to chemical validity, proposing the Solv-N hierarchy to address the &gt;99% solvability metric inflation.\n\n**Method:** Comparative analysis of search-based planning and sequence generation paradigms.\n\n**Key Results:**\n- Current solvability metrics &gt;99% reflect only topological connectivity (Solv-1).\n- Proposed Solv-N hierarchy formalizes validity from syntactic (Solv-0) to executability (Solv-3).\n\n**Limitations:** The review focuses on conceptual framework development rather than providing new experimental benchmarking data."
+  },
+  "https://doi.org/10.1021/acs.jcim.6c01496": {
+    "title": "Strategies for Identifying Molecules of Interest in Large Chemical Spaces",
+    "source": "ACS Journal of Chemical Information and Modeling",
     "tags": "universal",
-    "summary": "**TL;DR:** The Stockholm Declaration establishes a global framework for sustainable chemical practices, garnering support from thousands of stakeholders within one year.\n\n**Method:** International consensus-building via Nobel Symposium and stakeholder advocacy.\n\n**Key Results:**\n- Global adoption by thousands of scientists and industrial entities within one year.\n- Formalization of sustainability imperatives for future chemical research and industry.\n\n**Limitations:** The document provides high-level policy guidance rather than technical or methodological advancements."
+    "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.1021/jasms.6c00150": {
+    "title": "An m / z - and Intensity-Based HRMS Clustering Algorithm Targeted toward Single-Cell Metabolomics",
+    "source": "ACS Journal of American Society for Mass Spectrometry",
+    "tags": "universal",
+    "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** Abstract not provided for analysis."
+  },
+  "https://doi.org/10.26434/chemrxiv.15005787/v2": {
+    "title": "Systematic Expansion of Chemical Reaction Space from Graph-Based Model Reactions",
+    "source": "ChemRxiv",
+    "tags": "reaction prediction machine learning|benchmarking ML chemistry",
+    "summary": "**TL;DR:** Generated a dataset of 12,030 DFT-optimized transition-state geometries and thermochemistries from 452 graph-based model reactions to improve ML transferability.\n\n**Method:** Heuristic-free graph-based reaction template database expansion.\n\n**Key Results:**\n- Dataset contains 12,030 actual reactions (ARs) derived from 452 model reactions (MRs).\n- AR augmentation improves ML model performance for kinetic barrier prediction.\n\n**Limitations:** Relies on the quality and coverage of the initial graph-based reaction template database."
   }
 }
