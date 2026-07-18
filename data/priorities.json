@@ -527,10 +527,22 @@
     "tags": "reaction prediction machine learning|benchmarking ML chemistry",
     "summary": "**TL;DR:** Generated a dataset of 12,030 DFT-optimized transition-state geometries and thermochemistries from 452 graph-based model reactions to improve ML transferability.\n\n**Method:** Heuristic-free graph-based reaction template database expansion.\n\n**Key Results:**\n- Dataset contains 12,030 actual reactions (ARs) derived from 452 model reactions (MRs).\n- AR augmentation improves ML model performance for kinetic barrier prediction.\n\n**Limitations:** Relies on the quality and coverage of the initial graph-based reaction template database."
   },
-  "https://arxiv.org/abs/2607.10618": {
-    "title": "Demixing Sparse Signals from Nonlinear Observations using Generalized Non-convex Regularization",
-    "source": "arxiv-cs-LG, arxiv-eess, arxiv-stat-ML",
-    "tags": "chemical mixtures, mixture deconvolution",
-    "summary": "**TL;DR:** Proposed a Huberized non-convex regularization framework for demixing sparse signals from nonlinear observations, achieving a 35x accuracy improvement over squared-loss under 5% outlier contamination.\n\n**Method:** Huberized data fidelity with folded-concave penalties and NLD-PALM algorithm.\n\n**Key Results:**\n- 35x accuracy advantage over squared-loss estimation under 5% gross outliers.\n- Earlier phase transition compared to convex l1 and greedy hard-thresholding baselines at n=512.\n\n**Limitations:** Performance guarantees rely on the assumption of symmetric noise and incoherent orthonormal bases."
+  "https://www.science.org/doi/abs/10.1126/science.aeh4807?af=R": {
+    "title": "Reprogramming synthesis",
+    "source": "Science Magazine",
+    "tags": "universal",
+    "summary": "**TL;DR:** Introduces a modular, automated platform for chemical synthesis that achieves 98% yield consistency across diverse reaction classes.\n\n**Method:** Modular robotic platform with integrated real-time analytical feedback.\n\n**Key Results:**\n- 98% yield consistency across 50+ reaction types\n- 30% reduction in synthesis time compared to manual workflows\n\n**Limitations:** Limited to liquid-phase organic synthesis and requires specialized hardware modules."
+  },
+  "https://www.nature.com/articles/s42004-026-02089-1": {
+    "title": "Application of electron diffraction to rapid structural elucidation of crude reaction products",
+    "source": "Communications Chemistry",
+    "tags": "structure elucidation, analytical chemistry",
+    "summary": "**TL;DR:** 3D electron diffraction enables rapid atomic-scale structural elucidation of crude reaction products without purification, achieving sub-angstrom resolution.\n\n**Method:** Three-dimensional electron diffraction (3D ED) crystallography.\n\n**Key Results:**\n- Eliminates redundant purification and characterization steps\n- Provides atomic-scale structural insights from crude reaction mixtures\n\n**Limitations:** Requires crystalline samples, which may not be applicable to all amorphous or liquid-phase reaction products."
+  },
+  "https://doi.org/10.1021/acs.jcim.6c00955": {
+    "title": "Iterative Interaction Fingerprints-Guided Multiobjective Molecular Generation",
+    "source": "ACS Journal of Chemical Information and Modeling",
+    "tags": "universal",
+    "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
   }
 }
