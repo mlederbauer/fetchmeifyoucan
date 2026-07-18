@@ -70,9 +70,18 @@ rss_feeds:
   - url: "https://www.nature.com/nmat.rss"
     name: "Nature Materials"
     filter: true
+  - url: "https://www.nature.com/nprot.rss"
+    name: "Nature Protocols"
+    filter: true
+  - url: "https://www.nature.com/natsynth.rss"
+    name: "Nature Synthesis"
+    filter: true
+  - url: "https://www.nature.com/natmetab.rss"
+    name: "Nature Metabolism"
+    filter: true
   - url: "https://www.nature.com/nature.rss"
     name: "Nature"
-    filter: true
+    filter: false
   - url: "https://www.nature.com/nchem.rss"
     name: "Nature Chemistry"
     filter: false
