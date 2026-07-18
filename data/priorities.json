@@ -526,5 +526,11 @@
     "source": "ChemRxiv",
     "tags": "reaction prediction machine learning|benchmarking ML chemistry",
     "summary": "**TL;DR:** Generated a dataset of 12,030 DFT-optimized transition-state geometries and thermochemistries from 452 graph-based model reactions to improve ML transferability.\n\n**Method:** Heuristic-free graph-based reaction template database expansion.\n\n**Key Results:**\n- Dataset contains 12,030 actual reactions (ARs) derived from 452 model reactions (MRs).\n- AR augmentation improves ML model performance for kinetic barrier prediction.\n\n**Limitations:** Relies on the quality and coverage of the initial graph-based reaction template database."
+  },
+  "https://arxiv.org/abs/2607.10618": {
+    "title": "Demixing Sparse Signals from Nonlinear Observations using Generalized Non-convex Regularization",
+    "source": "arxiv-cs-LG, arxiv-eess, arxiv-stat-ML",
+    "tags": "chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** Proposed a Huberized non-convex regularization framework for demixing sparse signals from nonlinear observations, achieving a 35x accuracy improvement over squared-loss under 5% outlier contamination.\n\n**Method:** Huberized data fidelity with folded-concave penalties and NLD-PALM algorithm.\n\n**Key Results:**\n- 35x accuracy advantage over squared-loss estimation under 5% gross outliers.\n- Earlier phase transition compared to convex l1 and greedy hard-thresholding baselines at n=512.\n\n**Limitations:** Performance guarantees rely on the assumption of symmetric noise and incoherent orthonormal bases."
   }
 }
