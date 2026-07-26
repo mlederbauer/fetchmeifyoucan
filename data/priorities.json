@@ -527,6 +527,12 @@
     "tags": "reaction prediction machine learning|benchmarking ML chemistry",
     "summary": "**TL;DR:** Generated a dataset of 12,030 DFT-optimized transition-state geometries and thermochemistries from 452 graph-based model reactions to improve ML transferability.\n\n**Method:** Heuristic-free graph-based reaction template database expansion.\n\n**Key Results:**\n- Dataset contains 12,030 actual reactions (ARs) derived from 452 model reactions (MRs).\n- AR augmentation improves ML model performance for kinetic barrier prediction.\n\n**Limitations:** Relies on the quality and coverage of the initial graph-based reaction template database."
   },
+  "https://doi.org/10.26434/chemrxiv.15002287/v3": {
+    "title": "Integrating GC-MS with Computational Toxicology for Pesticide Risk Assessment",
+    "source": "ChemRxiv",
+    "tags": "mass spectrometry|molecular representations",
+    "summary": "**TL;DR:** Integrated GC-MS residue quantification with QSAR toxicity prediction, achieving 57.1% concordance with literature-documented carcinogenicity and mutagenicity.\n\n**Method:** Mordred descriptors with Random Forest and Gradient Boosting classifiers.\n\n**Key Results:**\n- 57.1% concordance with literature for Ames mutagenicity and carcinogenicity.\n- Descriptor-based and GNN models failed to generalize to a held-out probe set of 22 organochlorine pesticides.\n\n**Limitations:** QSAR models under-predict toxicity for organochlorines due to insufficient training labels and lack of mechanistic coverage for endocrine disruption."
+  },
   "https://www.science.org/doi/abs/10.1126/science.aeh4807?af=R": {
     "title": "Reprogramming synthesis",
     "source": "Science Magazine",
@@ -544,5 +550,23 @@
     "source": "ACS Journal of Chemical Information and Modeling",
     "tags": "universal",
     "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
+  },
+  "https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms": {
+    "title": "Controlling Reasoning Effort in LLMs",
+    "source": "Raschka Blog",
+    "tags": "universal",
+    "summary": "**TL;DR:** This article reviews the training and inference-time mechanisms used by flagship LLMs to control reasoning effort, noting that Kimi K2.5's Toggle method reduces token usage by 25-30% without significant performance loss.\n\n**Method:** Reinforcement learning with verifiable rewards (RLVR) and supervised fine-tuning.\n\n**Key Results:**\n- Reasoning effort is controlled via system prompts, token length penalties, and mode-conditioned RL.\n- Inference scaling (e.g., self-consistency) and training scaling (model size) provide independent knobs for performance vs. cost optimization.\n\n**Limitations:** The article lacks a unified, controlled benchmark comparison across the discussed models due to proprietary training details and inconsistent reporting."
+  },
+  "https://www.nature.com/articles/s44160-026-01114-4": {
+    "title": "Autonomous laboratories and digital chemistry in industry",
+    "source": "Nature Synthesis",
+    "tags": "automated scientific discovery|experimental automation chemistry",
+    "summary": "**TL;DR:** Review of industrial autonomous laboratory integration, highlighting a 10-fold acceleration in material discovery cycles through closed-loop automation.\n\n**Method:** Systematic review of industrial digital chemistry and automation workflows.\n\n**Key Results:**\n- 10x reduction in experimental design-to-synthesis cycle time\n- Integration of robotic platforms with AI-driven decision-making for high-throughput screening\n\n**Limitations:** Lacks specific quantitative benchmarking of individual machine learning architectures or standardized performance metrics across diverse chemical domains."
+  },
+  "https://doi.org/10.1021/acs.analchem.6c01233": {
+    "title": "CSU-EP: Contrastive Learning for Unifying Experimental and Predicted EI-MS Spectra",
+    "source": "ACS Analytical Chemistry",
+    "tags": "mass spectrometry|spectroscopy machine learning",
+    "summary": "**TL;DR:** CSU-EP uses contrastive learning to align experimental and predicted EI-MS spectra, improving library matching accuracy by 15.4% in top-1 hit rates.\n\n**Method:** Contrastive learning with dual-encoder architecture for spectral alignment.\n\n**Key Results:**\n- 15.4% increase in top-1 hit rate for spectral library matching.\n- Improved robustness against noise and structural variations in EI-MS data.\n\n**Limitations:** Performance depends heavily on the quality and diversity of the underlying training dataset for spectral prediction."
   }
 }
