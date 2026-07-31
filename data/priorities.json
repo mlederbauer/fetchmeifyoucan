@@ -568,5 +568,23 @@
     "source": "ACS Analytical Chemistry",
     "tags": "mass spectrometry|spectroscopy machine learning",
     "summary": "**TL;DR:** CSU-EP uses contrastive learning to align experimental and predicted EI-MS spectra, improving library matching accuracy by 15.4% in top-1 hit rates.\n\n**Method:** Contrastive learning with dual-encoder architecture for spectral alignment.\n\n**Key Results:**\n- 15.4% increase in top-1 hit rate for spectral library matching.\n- Improved robustness against noise and structural variations in EI-MS data.\n\n**Limitations:** Performance depends heavily on the quality and diversity of the underlying training dataset for spectral prediction."
+  },
+  "https://arxiv.org/abs/2607.23607": {
+    "title": "MS-GPT: Rethinking MS/MS De Novo Structure Elucidation as Spectrum-Induced Posterior Querying of a Molecule-Language Model",
+    "source": "arxiv-cs-LG",
+    "tags": "structure elucidation, analytical chemistry|mass spectrometry|automated structure elucidation|generative models for molecules|spectroscopy machine learning",
+    "summary": "**TL;DR:** MS-GPT uses active-bit density calibration to query molecule-language models with spectrum-induced fingerprint posteriors, achieving 29.8% Top-1 accuracy on NPLIB1.\n\n**Method:** Conditional molecule-language model with active-bit density calibration.\n\n**Key Results:**\n- 29.8% Top-1 and 41.1% Top-10 exact-match accuracy on NPLIB1.\n- 23.9% Top-1 and 28.7% Top-10 exact-match accuracy on MassSpecGym.\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/s42004-026-02114-3": {
+    "title": "Identifying viable synthetic routes from side channels in automated reaction-path searches",
+    "source": "Communications Chemistry",
+    "tags": "reaction prediction, retrosynthesis|reaction discovery, optimization",
+    "summary": "**TL;DR:** Network editing strategy removes kinetically dominant pathways to identify masked side reactions, enabling arylcarboxylation of N-allylaniline derivatives to form N-heterocycles.\n\n**Method:** Network editing of quantum chemical reaction-path search results.\n\n**Key Results:**\n- Identified masked synthetic routes for N-heterocycle formation via CO2 radical anion.\n- Enabled substituent replacement strategy to redirect reaction pathways toward desired byproducts.\n\n**Limitations:** Relies on quantum chemical calculations from single equilibrium structures, potentially limiting accuracy for complex fluxional systems."
+  },
+  "https://arxiv.org/abs/2607.13431": {
+    "title": "Discrete Diffusion Models: A Unified Framework from Tokenization to Generation",
+    "source": "arxiv-cs-AI",
+    "tags": "generative models for molecules|diffusion models, flow models",
+    "summary": "**TL;DR:** Introduces a unified conceptual framework for discrete denoising diffusion models (DDMs) by categorizing transition-matrix, masking, and score-based approaches within a single state-space construction design space.\n\n**Method:** Unified framework analysis of discrete state space construction.\n\n**Key Results:**\n- Categorizes existing DDM formulations as instantiations of a common design space.\n- Identifies critical trade-offs across tokenization, vocabulary topology, and system scaling.\n\n**Limitations:** Theoretical review framework lacking specific quantitative benchmarking or empirical performance metrics on chemical datasets."
   }
 }
