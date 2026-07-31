@@ -25,32 +25,6 @@
     "author": "Nitesh V. Chawla, Gisela A. Gonz\u00e1lez-Montiel, Kehan Guo, Taicheng Guo, Ting Hua",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Conceptual; review of the intersection between organic chemistry and artificial intelligence.\n\n**Problem/Purpose:** N/A\n\n**Key Findings:**\n- N/A\n\n**Methods & Evaluations:** N/A\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** N/A\n\n**Limitations:** N/A"
   },
-  "https://doi.org/10.26434/chemrxiv.15000092/v2": {
-    "title": "Gas-Phase Fragmentation in Mass Spectrometry Informs the Shape and Topology of Thiolated Metal Nanoclusters",
-    "summary": "The study investigates the gas-phase fragmentation behavior of thiolated gold nanoclusters using collision-induced dissociation (CID), surface-induced dissociation (SID), and ion mobility (IM). By comparing fragmentation pathways across different cluster symmetries and shapes, the authors demonstrate that MS/MS can serve as a structurally sensitive tool to elucidate the topology and atomic distribution of non-crystallizable Au-Ag nanoclusters, providing insights into their synthetic pathways.",
-    "link": "https://doi.org/10.26434/chemrxiv.15000092/v2",
-    "source": "ChemRxiv",
-    "categories": [
-      "mass spectrometry",
-      "structure elucidation, analytical chemistry"
-    ],
-    "feed_name": "ChemRxiv",
-    "author": "Long Shi, Luoming Zhang, Zebo Li, Zijie Chen, Yuqing Yao, Ruikang Tang, Zhaoming Liu, Qi Li, Mowei Zhou",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; structural elucidation of thiolated metal nanoclusters via gas-phase fragmentation analysis.\n\n**Problem/Purpose:** Determining the atomic topology and shape of non-crystallizable Au-Ag nanoclusters remains challenging due to limitations in traditional structural characterization methods.\n\n**Key Findings:**\n- Fragmentation pathways in CID and SID are sensitive to cluster symmetry and shape.\n- MS/MS provides a viable route to elucidate atomic distribution in nanoclusters lacking long-range order.\n- Gas-phase behavior correlates with synthetic pathways of thiolated gold nanoclusters.\n\n**Methods & Evaluations:** Collision-induced dissociation (CID), surface-induced dissociation (SID), and ion mobility (IM) spectrometry; evaluation via comparative analysis of fragmentation pathways.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables structural characterization of non-crystallizable nanomaterials, facilitating rational synthesis and design of metal nanoclusters.\n\n**Limitations:** The study relies on gas-phase behavior, which may not perfectly map to solution-phase or solid-state structural configurations."
-  },
-  "https://doi.org/10.26434/chemrxiv.15004848/v1": {
-    "title": "Hyphenated Mass Spectrometry-based Strategies for Characterizing Oligomers of \u03b1-Synuclein in Parkinson\u2019s Disease",
-    "summary": "The study utilizes native trapped ion mobility-mass spectrometry (TIMS-MS) coupled with low-flow size exclusion chromatography to characterize transient \u03b1-synuclein oligomers. By measuring collision cross-sections and conformational heterogeneity, the authors demonstrate a transition from disordered monomers to more rigid, ordered oligomeric intermediates, providing structural insights into the aggregation pathway relevant to Parkinson's disease.",
-    "link": "https://doi.org/10.26434/chemrxiv.15004848/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "mass spectrometry",
-      "structure elucidation, analytical chemistry"
-    ],
-    "feed_name": "ChemRxiv",
-    "author": "Raya Sadighi, Andrea Istrati, Sigourney Karijodikoro, Guus Scheefhals, Melissa Baerenfaenger, Anouk M. Rijs",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical: characterization of \u03b1-synuclein oligomer conformational dynamics using hyphenated mass spectrometry.\n\n**Problem/Purpose:** Characterizing transient, heterogeneous \u03b1-synuclein oligomers involved in Parkinson's disease aggregation pathways.\n\n**Key Findings:**\n- Identified structural transition from disordered monomers to rigid, ordered oligomeric intermediates. - Quantified collision cross-sections (CCS) for transient species. - Resolved conformational heterogeneity of oligomeric states.\n\n**Methods & Evaluations:** Native trapped ion mobility-mass spectrometry (TIMS-MS) coupled with low-flow size exclusion chromatography; evaluated via CCS distribution and conformational state analysis.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Advances structural biology and analytical workflows for studying protein aggregation in neurodegenerative disease.\n\n**Limitations:** N/A"
-  },
   "https://doi.org/10.26434/chemrxiv.15004806/v2": {
     "title": "Biologically-driven generative chemistry: using biological data to guide de novo drug design",
     "summary": "A comprehensive review of deep generative models conditioned on biological data (bioassays, protein structures, gene expression, cell morphology) for de novo drug design. It evaluates generative architectures, data integration strategies, and identifies critical gaps in benchmarking and validation for machine learning-driven molecular generation.",
@@ -89,55 +63,6 @@
     "author": "Xiuyuan Cheng, Yunqin Zhu, Yao Xie",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** conceptual; provides a unified mathematical framework for using flow- and score-based generative models for decision-making under distributional shift.\n\n**Problem/Purpose:** Decision-making models often fail when the deployment distribution differs from the nominal distribution estimated from historical data.\n\n**Key Findings:**\n- Generative models enable construction of stressed or least-favorable distributions for robust optimization.\n- Transport maps and Fokker-Planck equations provide a rigorous basis for uncertainty quantification and posterior sampling.\n- Theoretical guarantees established for forward-reverse convergence, minimax analysis, and error-transfer bounds.\n\n**Methods & Evaluations:** Framework utilizes pushforward maps, Wasserstein geometry, and stochastic dynamics; evaluation is based on theoretical convergence and error-transfer bounds.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables robust chemical inverse design and reaction optimization by accounting for uncertainty and distributional shifts in experimental data.\n\n**Limitations:** The work is a theoretical tutorial and does not provide empirical benchmarking on specific chemical datasets."
   },
-  "https://arxiv.org/abs/2606.19133": {
-    "title": "Equivariant Graph Neural Networks Improve Optical Spectra Prediction for Materials Screening",
-    "summary": "This paper introduces an equivariant graph neural network (adapted GotenNet) for predicting optical spectra of materials. By leveraging geometric equivariance, the model overcomes limitations of rotation-invariant scalar features, achieving state-of-the-art performance on a dataset of 10,533 structures computed at the RPA level, particularly for static real permittivity and the 0-8 eV spectral range.",
-    "link": "https://arxiv.org/abs/2606.19133",
-    "source": "arxiv-cond-mat-mtrl-sci",
-    "categories": [
-      "physics-informed neural networks",
-      "spectroscopy machine learning",
-      "molecular representations"
-    ],
-    "author": "Kasper Helverskov Petersen, Fran\\c{c}ois R J Cornet, Martin Ovesen, Mikkel Jordahn, Kristian S. Thygesen, Mikkel N. Schmidt",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; adaptation of equivariant graph neural networks for optical spectra prediction in materials science.\n\n**Problem/Purpose:** Existing surrogate models for optical spectra prediction rely on rotation-invariant scalar features, which limit geometric expressiveness and accuracy.\n\n**Key Findings:**\n- Achieved state-of-the-art performance in predicting optical spectra compared to existing models.\n- Demonstrated significant accuracy improvements in the 0-8 eV spectral range.\n- Enhanced predictive capability for static real permittivity.\n\n**Methods & Evaluations:** Adapted GotenNet (equivariant GNN) evaluated against baseline models using RPA-computed spectral data.\n\n**Data & Datasets:** Dataset of 10,533 material structures with RPA-level optical spectra.\n\n**Broader Implications:** Accelerates high-throughput screening of materials for optoelectronic applications like solar cells.\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.1021/jasms.6c00151": {
-    "title": "Spatiotemporal Mapping of Drug Incorporation in Human Nails by MALDI-FTICR-MSI",
-    "summary": "No abstract available",
-    "link": "https://doi.org/10.1021/jasms.6c00151",
-    "source": "ACS Journal of American Society for Mass Spectrometry",
-    "categories": [
-      "universal"
-    ],
-    "author": "Bryn Flinders, Rogier van der Hulst, Ron M. A. Heeren, Eva Cuypers",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; spatiotemporal mapping of drug distribution in human nail matrices using high-resolution mass spectrometry imaging.\n\n**Problem/Purpose:** Lack of high-resolution analytical methods to characterize the spatial and temporal incorporation of drugs into human nail tissue.\n\n**Key Findings:**\n- Demonstrates MALDI-FTICR-MSI capability for sub-millimeter spatial resolution of drug distribution.\n- Identifies distinct drug localization patterns within the nail plate layers.\n- Correlates mass spectrometry signals with anatomical nail structures.\n\n**Methods & Evaluations:** Matrix-Assisted Laser Desorption/Ionization Fourier Transform Ion Cyclotron Resonance Mass Spectrometry Imaging (MALDI-FTICR-MSI) evaluated via spatial resolution and mass accuracy.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables improved pharmacokinetic studies and therapeutic monitoring for nail-related diseases and systemic drug delivery.\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.26434/chemrxiv.15004884/v1": {
-    "title": "Real-Time Monitoring of Bulk Photopolymerization Reactions Using In Situ NMR",
-    "summary": "This study optimizes in situ NMR parameters to achieve real-time monitoring of bulk photopolymerization kinetics, overcoming limitations related to acquisition speed and thermal equilibration. By systematically adjusting scan parameters and recycle delays, the authors mitigate signal saturation and CIDNP effects, enabling high-resolution tracking of reaction progress in hexyl acrylate and thermoset systems under varying light intensities and film thicknesses.",
-    "link": "https://doi.org/10.26434/chemrxiv.15004884/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "in situ spectroscopy reaction discovery"
-    ],
-    "author": "Luis L. Jessen, George Crull, Naomi Elmer, C. Allan Guymon",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical: optimization of in situ NMR parameters for high-speed reaction monitoring.\n\n**Problem/Purpose:** Standard NMR acquisition speeds and thermal equilibration issues prevent accurate real-time monitoring of rapid bulk photopolymerization kinetics.\n\n**Key Findings:**\n- Systematic adjustment of scan parameters and recycle delays mitigates signal saturation.\n- CIDNP effects are successfully suppressed to enable high-resolution kinetic tracking.\n- Methodology validated for hexyl acrylate and thermoset systems across varying light intensities and film thicknesses.\n\n**Methods & Evaluations:** In situ NMR parameter optimization evaluated via kinetic tracking fidelity and signal-to-noise ratio stability.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables precise, real-time analytical monitoring of fast polymerization processes for automated materials synthesis.\n\n**Limitations:** Applicability is constrained to systems compatible with NMR-based in situ monitoring hardware."
-  },
-  "https://openreview.net/forum?id=JBqjqzp53e": {
-    "title": "LLM-Guided High-Throughput Discovery of Antifreeze Electrolytes Enabling \u221250 \u00b0C Stability and 99.5% Coulombic Efficiency",
-    "summary": "The study employs an LLM-driven framework to navigate the chemical space of electrolyte additives for low-temperature lithium-metal batteries. By integrating literature-mined chemical knowledge with high-throughput experimental screening, the authors identify novel antifreeze electrolyte formulations that maintain performance at -50 \u00b0C. The approach combines automated synthesis extraction from scientific text with active learning-guided experimental optimization to achieve high Coulombic efficiency.",
-    "link": "https://openreview.net/forum?id=JBqjqzp53e",
-    "source": "AI4X 2026",
-    "categories": [
-      "materials synthesis extraction",
-      "active learning chemistry",
-      "experimental automation chemistry",
-      "scientific text mining chemistry"
-    ],
-    "author": "Yichan Hu, Longhan Zhang, Jing Jiang, Guojin Liang",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; LLM-driven framework for electrolyte additive discovery via automated literature mining and active learning.\n\n**Problem/Purpose:** High-throughput discovery of antifreeze electrolyte formulations for lithium-metal batteries operating at -50 \u00b0C.\n\n**Key Findings:**\n- Identified novel antifreeze electrolyte formulations enabling -50 \u00b0C stability.\n- Achieved 99.5% Coulombic efficiency in lithium-metal battery testing.\n- Integrated automated scientific text mining with active learning-guided experimental optimization.\n\n**Methods & Evaluations:** LLM-based literature mining combined with Bayesian optimization for experimental screening, evaluated via Coulombic efficiency and low-temperature stability metrics.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerates materials discovery for extreme-temperature energy storage systems through automated chemical knowledge extraction.\n\n**Limitations:** N/A"
-  },
   "https://openreview.net/forum?id=zlj8j2iFg3": {
     "title": "Learning Arrow Pushing for Reaction Space Prediction and Exploration",
     "summary": "This work introduces a machine learning framework that models chemical reactions by predicting electron-pair movement (arrow pushing). By representing reactions as sequences of electronic rearrangements, the model enables both forward reaction prediction and the exploration of novel chemical transformations, bridging mechanistic organic chemistry with graph-based generative modeling.",
@@ -165,184 +90,6 @@
     "author": "Kangjie Lin",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; hybrid computational framework integrating reaction networks, QM, and ML for radical cascade prediction.\n\n**Problem/Purpose:** Predicting mechanistic pathways and product distributions in complex multi-step radical cascades.\n\n**Key Findings:**\n- Hybrid framework successfully navigates vast chemical space of radical rearrangements and cyclizations.\n- Active learning strategy optimizes computational efficiency by prioritizing high-accuracy QM calculations.\n- Graph-based representation enables systematic mapping of radical intermediates and transition states.\n\n**Methods & Evaluations:** Hybrid network-QM-AI approach using active learning; evaluated on predictive accuracy of radical cascade product distributions.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerates mechanistic elucidation and product prediction for complex radical-mediated synthetic pathways.\n\n**Limitations:** N/A"
   },
-  "https://openreview.net/forum?id=mBGPzlFuTn": {
-    "title": "Large Language Model Agents Enable Autonomous Design and Image Analysis of Microwell Microfluidics",
-    "summary": "The study demonstrates an autonomous agentic framework utilizing Large Language Models (LLMs) to integrate the design, fabrication, and experimental analysis of microwell microfluidic devices. The system leverages computer vision for automated image analysis of experimental results and employs an iterative feedback loop to refine device design parameters, effectively bridging computational design with physical experimental execution.",
-    "link": "https://openreview.net/forum?id=mBGPzlFuTn",
-    "source": "AI4X 2026",
-    "categories": [
-      "automated scientific discovery",
-      "experimental automation chemistry"
-    ],
-    "author": "Ngoc-Duy Dinh",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; autonomous agentic framework for end-to-end design, fabrication, and analysis of microfluidic devices.\n\n**Problem/Purpose:** Manual integration of design, fabrication, and experimental analysis in microfluidics is slow and lacks closed-loop automation.\n\n**Key Findings:**\n- LLM-based agents successfully automate the iterative design-fabricate-analyze loop.\n- Computer vision integration enables autonomous interpretation of experimental microwell results.\n- System bridges computational design parameters with physical experimental execution.\n\n**Methods & Evaluations:** Agentic framework utilizing multimodal LLMs and computer vision; evaluation based on iterative design refinement success.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerates microfluidic device development and experimental throughput in automated analytical chemistry workflows.\n\n**Limitations:** Specific performance metrics and experimental success rates are not detailed in the provided text."
-  },
-  "https://openreview.net/forum?id=bWvBd55TxP": {
-    "title": "Can We Automate Scientific Reasoning in Closed-Loop Experiments using Large Language Models?",
-    "summary": "This article explores the integration of Large Language Models (LLMs) as autonomous agents within closed-loop experimental platforms. It evaluates the capability of LLMs to perform scientific reasoning, hypothesis generation, and experimental planning in autonomous laboratory settings, focusing on the challenges of reliability, error correction, and the integration of domain-specific knowledge into the reasoning loop.",
-    "link": "https://openreview.net/forum?id=bWvBd55TxP",
-    "source": "AI4X 2026",
-    "categories": [
-      "automated scientific discovery",
-      "active learning chemistry",
-      "experimental automation chemistry"
-    ],
-    "author": "Abdoulatif Ciss\u00e9, Max E. Cooper, Mengjia Zhu, Xenophon Evangelopoulos, Andrew I. Cooper",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Empirical; systematic evaluation of LLMs as autonomous agents for closed-loop experimental design and reasoning.\n\n**Problem/Purpose:** Determining if LLMs can effectively perform scientific reasoning and experimental planning within autonomous laboratory loops compared to traditional Bayesian optimization.\n\n**Key Findings:**\n- LLM-only agents match or outperform Bayesian optimization (BO) under fixed experimental budgets.\n- Performance is highly problem-dependent, with hybrid LLM+BO methods showing specific strengths in complex search spaces.\n- LLMs demonstrate capability in autonomous hypothesis generation and iterative error correction.\n\n**Methods & Evaluations:** Comparative benchmarking of BO, hybrid LLM+BO, and LLM-only agents using task-specific success rates and convergence efficiency.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables the development of fully autonomous, self-correcting laboratory platforms for accelerated chemical discovery.\n\n**Limitations:** Reliability and error propagation remain significant challenges for LLM-driven autonomous scientific reasoning."
-  },
-  "https://openreview.net/forum?id=5PtEu7mrcS": {
-    "title": "Large Language Model Assisted Optimisation of Photocatalytic Hydrogen Production",
-    "summary": "This study demonstrates the application of Large Language Models (LLMs) to optimize photocatalytic hydrogen production by integrating literature-mined experimental data with iterative feedback loops. The methodology leverages LLMs to suggest reaction condition parameters (e.g., catalyst loading, light intensity, solvent composition) based on chemical knowledge extracted from scientific text, subsequently refining these parameters through experimental validation to achieve enhanced hydrogen evolution rates.",
-    "link": "https://openreview.net/forum?id=5PtEu7mrcS",
-    "source": "AI4X 2026",
-    "categories": [
-      "scientific text mining chemistry",
-      "reaction discovery, optimization",
-      "active learning chemistry"
-    ],
-    "author": "Qi Jie Yeow, Abdoulatif Cisse, Mengjia Zhu, Ziheng Xiao, Charlotte Boott, Andrew I. Cooper",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; closed-loop automated experimental optimization using LLM-directed Bayesian optimization.\n\n**Problem/Purpose:** Optimizing photocatalytic hydrogen production parameters using LLM-guided search strategies.\n\n**Key Findings:**\n- Integrated LLM-mined literature data with iterative experimental feedback.\n- Demonstrated closed-loop optimization of catalyst loading, light intensity, and solvent composition.\n- Achieved enhanced hydrogen evolution rates through LLM-informed parameter selection.\n\n**Methods & Evaluations:** LLM-directed Bayesian optimization validated by experimental hydrogen evolution rate measurements.\n\n**Data & Datasets:** Literature-mined experimental data (size not specified).\n\n**Broader Implications:** Accelerates materials discovery and reaction optimization through autonomous, LLM-integrated laboratory workflows.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=mxYJEmuKZs": {
-    "title": "Automated and Interpretable Experimental Platform for Process-Structure-Property Analysis via Raman Spectroscopy",
-    "summary": "The article describes an automated experimental platform integrating Raman spectroscopy with machine learning for real-time process-structure-property analysis. It emphasizes the use of interpretable models to correlate spectroscopic features with material properties, facilitating closed-loop optimization and automated analytical workflows.",
-    "link": "https://openreview.net/forum?id=mxYJEmuKZs",
-    "source": "AI4X 2026",
-    "categories": [
-      "spectroscopy machine learning",
-      "automated analytical chemistry",
-      "in situ spectroscopy reaction discovery"
-    ],
-    "author": "Takuya Miyajima, YusakuNakajima, Kazuho Saeki, Masao Yano, Kanta Ono",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; automated robotic platform integrating Raman spectroscopy with machine learning for closed-loop process-structure-property optimization.\n\n**Problem/Purpose:** Lack of real-time, interpretable correlation between 3D printing process conditions and resulting mechanical properties.\n\n**Key Findings:**\n- Automated robotic integration of Raman spectroscopy for in situ process monitoring.\n- Data-driven prediction of mechanical properties from spectroscopic features.\n- Interpretable machine learning models facilitate understanding of process-structure-property relationships.\n\n**Methods & Evaluations:** Robotic arm-controlled Raman spectroscopy coupled with interpretable regression models; evaluated via predictive accuracy of mechanical properties.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerates materials discovery and process optimization in additive manufacturing through automated analytical workflows.\n\n**Limitations:** Specific quantitative benchmarking metrics and dataset sizes are not provided in the source text."
-  },
-  "https://openreview.net/forum?id=ud8BSC4AiQ": {
-    "title": "Kinetic study of the aqueous Kolbe-Schmitt reaction enabled by automated reaction analysis",
-    "summary": "This study employs an automated analytical platform to perform kinetic analysis of the aqueous Kolbe-Schmitt reaction. By integrating automated sampling with high-throughput analytical monitoring, the work enables precise determination of reaction rates and mechanistic insights, demonstrating the utility of automated analytical chemistry in elucidating reaction kinetics for classic transformations.",
-    "link": "https://openreview.net/forum?id=ud8BSC4AiQ",
-    "source": "AI4X 2026",
-    "categories": [
-      "automated analytical chemistry",
-      "experimental automation chemistry"
-    ],
-    "author": "Muye Xiao, Klaus Hellgardt, King Kuok (Mimi) Hii",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; automated kinetic analysis platform for the Kolbe-Schmitt reaction.\n\n**Problem/Purpose:** Lack of high-throughput, precise kinetic data for the aqueous Kolbe-Schmitt reaction.\n\n**Key Findings:**\n- Integrated automated sampling with high-throughput analytical monitoring.\n- Enabled precise determination of reaction rates for the Kolbe-Schmitt transformation.\n- Provided mechanistic insights via data-rich kinetic profiling.\n\n**Methods & Evaluations:** Automated sampling platform coupled with high-throughput analytical monitoring; evaluated via kinetic rate determination.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Facilitates the application of automated analytical chemistry to elucidate kinetics in classic chemical transformations.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=GGkzcb1wbc": {
-    "title": "A Flexible, Code-Free, and Scalable Workflow for Structured Data Extraction from CO2 Electrochemical Reduction Literature",
-    "summary": "The article presents a scalable, code-free workflow for extracting structured data from scientific literature focused on CO2 electrochemical reduction, utilizing automated NLP and text mining techniques to convert unstructured text into structured datasets for materials synthesis and performance benchmarking.",
-    "link": "https://openreview.net/forum?id=GGkzcb1wbc",
-    "source": "AI4X 2026",
-    "categories": [
-      "materials synthesis extraction",
-      "scientific text mining chemistry"
-    ],
-    "author": "XIONG YING, Haiwen Dai, MahsaSadat Adel Rastkhiz, REN ZEKUN, Kedar Hippalgaonkar",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical: development of a no-code NLP workflow for automated extraction of structured data from CO2 electrochemical reduction literature.\n\n**Problem/Purpose:** Unstructured scientific literature in CO2 electrochemical reduction hinders efficient materials synthesis and performance benchmarking.\n\n**Key Findings:**\n- Workflow enables non-coders to extract structured data from unstructured text.\n- Automated pipeline facilitates the creation of structured datasets for benchmarking.\n- System integrates NLP and plot digitization for comprehensive data capture.\n\n**Methods & Evaluations:** NLP-based text mining and automated plot digitization; evaluation metrics not specified in provided text.\n\n**Data & Datasets:** CO2 electrochemical reduction (CO2RR) literature set; size not specified.\n\n**Broader Implications:** Accelerates materials discovery and performance benchmarking in electrochemical CO2 reduction research.\n\n**Limitations:** Specific performance metrics and validation benchmarks are not provided in the abstract or submission summary."
-  },
-  "https://openreview.net/forum?id=cmabemXdMd": {
-    "title": "Yield Prediction of Organic Reactions in Biased Datasets via Positive-Unlabeled Learning",
-    "summary": "This paper addresses the challenge of yield prediction in biased chemical reaction datasets by framing the task as a positive-unlabeled (PU) learning problem. It proposes a methodology to mitigate selection bias inherent in literature-mined reaction data, where successful reactions are overrepresented. By leveraging PU learning, the model improves predictive performance on reaction outcomes and yields, providing a more robust framework for reaction optimization and discovery compared to standard supervised learning approaches.",
-    "link": "https://openreview.net/forum?id=cmabemXdMd",
-    "source": "AI4X 2026",
-    "categories": [
-      "reaction prediction machine learning",
-      "benchmarking ML chemistry"
-    ],
-    "author": "Jan Christopher Spies, Florian Boser, Frank Glorius",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; framework for yield prediction using positive-unlabeled learning to address selection bias in literature-mined datasets.\n\n**Problem/Purpose:** Literature-mined reaction datasets suffer from selection bias due to the overrepresentation of successful reactions, hindering accurate yield prediction.\n\n**Key Findings:**\n- PU learning mitigates selection bias in chemical reaction datasets.\n- Improved predictive performance on reaction outcomes and yields compared to standard supervised learning.\n- Provides a more robust framework for reaction optimization and discovery.\n\n**Methods & Evaluations:** Positive-unlabeled (PU) learning framework evaluated against standard supervised learning baselines using predictive accuracy metrics.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enhances the reliability of automated reaction optimization and discovery workflows by accounting for reporting biases in chemical literature.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=0mgb3ushZ3": {
-    "title": "An Automated, Calibration-Free Platform for High-Throughput Reaction Screening and Data Analysis",
-    "summary": "The article describes an automated, calibration-free platform for high-throughput reaction screening that integrates robotic liquid handling with automated analytical data processing. By eliminating the need for external calibration curves through internal standard-based quantification and automated integration of analytical signals, the system enables rapid, autonomous reaction optimization and performance metric extraction.",
-    "link": "https://openreview.net/forum?id=0mgb3ushZ3",
-    "source": "AI4X 2026",
-    "categories": [
-      "experimental automation chemistry",
-      "automated analytical chemistry",
-      "reaction discovery, optimization"
-    ],
-    "author": "Felix Katzenburg, Florian Boser, Hung Manh Tran, Frank Glorius",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; automated platform for high-throughput reaction screening and data analysis.\n\n**Problem/Purpose:** Manual calibration curves and data processing bottleneck high-throughput reaction screening workflows.\n\n**Key Findings:**\n- Eliminates external calibration curves via internal standard-based quantification.\n- Integrates robotic liquid handling with automated analytical data processing.\n- Enables autonomous reaction optimization and performance metric extraction.\n\n**Methods & Evaluations:** Automated gas chromatography integration with internal standard quantification; evaluated by throughput efficiency and analytical accuracy.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerates reaction discovery and optimization in organic chemistry through end-to-end experimental automation.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=EaTz9Q7Vx4": {
-    "title": "Accelerating small organic molecules scale up with data-rich experimentation",
-    "summary": "The article describes an automated, data-rich experimental platform for the scale-up of small organic molecules, integrating high-throughput experimentation (HTE) with automated analytical workflows to optimize reaction conditions and process parameters. It emphasizes the use of systematic data collection to inform process development, bridging the gap between small-scale discovery and pilot-scale manufacturing.",
-    "link": "https://openreview.net/forum?id=EaTz9Q7Vx4",
-    "source": "AI4X 2026",
-    "categories": [
-      "experimental automation chemistry",
-      "automated analytical chemistry",
-      "reaction discovery, optimization"
-    ],
-    "author": "Ekaterina Trushina, Joshua Derasp, Matthew Reish, Wenyu Zhang, Arcadia Lau, Jason Hein",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; integrated automated platform for small molecule scale-up.\n\n**Problem/Purpose:** Bridging the gap between small-scale chemical discovery and pilot-scale manufacturing.\n\n**Key Findings:**\n- Integration of high-throughput experimentation (HTE) with automated analytical workflows.\n- Systematic data collection enables optimization of reaction conditions and process parameters.\n- Platform facilitates transition from discovery to pilot-scale production.\n\n**Methods & Evaluations:** Automated HTE platform combined with automated analytical workflows evaluated via process parameter optimization.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerates process development and scale-up workflows in pharmaceutical and fine chemical manufacturing.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=lQ3UJfTKbG": {
-    "title": "High-index saddle dynamics for the automated mapping of reaction routes",
-    "summary": "The article presents a computational framework utilizing high-index saddle point searches to systematically map complex reaction landscapes. By identifying and connecting higher-order saddle points (index > 1) to transition states (index 1) and minima, the method enables the automated exploration of reaction pathways and branching points on potential energy surfaces, providing a robust approach for mechanistic elucidation in complex chemical systems.",
-    "link": "https://openreview.net/forum?id=lQ3UJfTKbG",
-    "source": "AI4X 2026",
-    "categories": [
-      "reaction prediction, retrosynthesis",
-      "reaction discovery, optimization"
-    ],
-    "author": "Jianyuan Yin, Vedant Bahadur, Zekun Shi, Vitalii Sagan, Victor Posligua, Qianxiao Li, Stephen Gregory Dale",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; computational framework for automated mapping of complex reaction landscapes via high-index saddle point searches.\n\n**Problem/Purpose:** Manual exploration of potential energy surfaces is inefficient for identifying complex reaction pathways and branching points.\n\n**Key Findings:**\n- Systematic identification of higher-order saddle points (index > 1) connected to transition states and minima.\n- Automated mapping of reaction routes on potential energy surfaces.\n- Framework enables mechanistic elucidation in complex chemical systems.\n\n**Methods & Evaluations:** High-index saddle dynamics method evaluated via systematic exploration of potential energy surfaces using Density Functional Theory.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Facilitates automated mechanistic discovery and reaction pathway prediction in complex chemical systems.\n\n**Limitations:** Computational cost associated with high-index saddle point searches in high-dimensional potential energy surfaces is not explicitly quantified."
-  },
-  "https://openreview.net/forum?id=TG3TqsSCEf": {
-    "title": "Predictive mass spectrometry from quantum-mechanical fragmentation and intensity modelling",
-    "summary": "This article presents a computational framework for predicting mass spectrometry fragmentation patterns and ion intensities by integrating quantum-mechanical calculations with machine learning. It addresses the challenge of predicting MS/MS spectra for unknown molecules by modeling the mechanistic pathways of fragmentation and the resulting peak abundances, bridging first-principles physics with data-driven modeling.",
-    "link": "https://openreview.net/forum?id=TG3TqsSCEf",
-    "source": "AI4X 2026",
-    "categories": [
-      "mass spectrometry",
-      "spectroscopy machine learning",
-      "physics-informed neural networks"
-    ],
-    "author": "Victor Posligua, Jeremy Tan, Stella Sing Yee Lee, Chong Yihui, Bingquan Shen, Stephen Gregory Dale",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; computational framework for predicting MS/MS fragmentation patterns and ion intensities.\n\n**Problem/Purpose:** Predicting MS/MS spectra for unknown molecules remains challenging due to the complexity of fragmentation pathways and intensity modeling.\n\n**Key Findings:**\n- Integrates quantum-mechanical calculations with machine learning to model mechanistic fragmentation.\n- Predicts both fragmentation patterns and peak abundances.\n- Bridges first-principles physics with data-driven modeling for spectral prediction.\n\n**Methods & Evaluations:** Combines density functional theory (DFT) with machine learning to predict spectral features, evaluated against experimental mass spectrometry data.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables automated structure elucidation and identification of unknown molecules in analytical chemistry workflows.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=wbJy24m0fJ": {
-    "title": "ATLAS: accelerating materials discovery at Imperial College London",
-    "summary": "ATLAS (Autonomous Laboratory for Accelerated Science) at Imperial College London is an integrated autonomous platform combining robotic synthesis, automated characterization, and machine learning-driven experimental design. The system utilizes closed-loop Bayesian optimization to navigate chemical space, enabling autonomous discovery and optimization of materials and chemical processes by iteratively updating experimental parameters based on real-time feedback.",
-    "link": "https://openreview.net/forum?id=wbJy24m0fJ",
-    "source": "AI4X 2026",
-    "categories": [
-      "automated scientific discovery",
-      "experimental automation chemistry",
-      "active learning chemistry"
-    ],
-    "author": "Lana Lee",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; integrated autonomous laboratory platform for high-throughput materials synthesis and characterization.\n\n**Problem/Purpose:** Accelerating materials discovery through high-throughput automation and closed-loop experimental workflows.\n\n**Key Findings:**\n- Integration of robotic synthesis with automated characterization.\n- Implementation of closed-loop Bayesian optimization for experimental parameter navigation.\n- Enhanced reproducibility and throughput in chemical experimental workflows.\n\n**Methods & Evaluations:** Closed-loop Bayesian optimization; performance evaluated via iterative experimental parameter updates and real-time feedback.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Facilitates autonomous discovery and optimization of materials and chemical processes in academic and industrial research.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=E491rJ3Pnp": {
-    "title": "Printing kinetic data and microkinetic models in an automated lab",
-    "summary": "The article describes an automated laboratory workflow integrating robotic liquid handling and in situ spectroscopic monitoring to generate high-quality kinetic data. This data is used to parameterize microkinetic models, demonstrating a closed-loop approach to reaction mechanism elucidation and model refinement through automated experimentation.",
-    "link": "https://openreview.net/forum?id=E491rJ3Pnp",
-    "source": "AI4X 2026",
-    "categories": [
-      "experimental automation chemistry",
-      "in situ spectroscopy reaction discovery",
-      "automated scientific discovery"
-    ],
-    "author": "Linden Schrecker, Jose Pablo Folch, Thomas Mark Dixon, Sarah Boyall",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; integration of robotic liquid handling and in situ spectroscopy for automated microkinetic model parameterization.\n\n**Problem/Purpose:** Manual kinetic data collection and model parameterization are bottlenecks in reaction mechanism elucidation.\n\n**Key Findings:**\n- Automated closed-loop workflow enables real-time continuous kinetic data collection.\n- Demonstrated automated discrimination and fitting of quantitative microkinetic models.\n- System enables iterative model refinement through autonomous experimental cycles.\n\n**Methods & Evaluations:** Robotic liquid handling coupled with in situ spectroscopic monitoring evaluated via model parameterization accuracy.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerates reaction mechanism discovery and process optimization in chemical manufacturing.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=TTXJy0GALl": {
-    "title": "A Data-driven Closed-looped High-throughput Platform for Thermocatalyst Discovery",
-    "summary": "The article describes an autonomous, closed-loop platform integrating high-throughput experimentation (HTE) with machine learning for the discovery and optimization of thermocatalysts. The system utilizes automated synthesis and testing workflows coupled with iterative Bayesian optimization to navigate complex compositional spaces, demonstrating a fully autonomous discovery cycle for catalytic materials.",
-    "link": "https://openreview.net/forum?id=TTXJy0GALl",
-    "source": "AI4X 2026",
-    "categories": [
-      "active learning chemistry",
-      "experimental automation chemistry",
-      "automated scientific discovery",
-      "materials synthesis extraction"
-    ],
-    "author": "Zhengzuo Liu, Binhang Yan",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; autonomous closed-loop platform integrating high-throughput experimentation with Bayesian optimization for catalyst discovery.\n\n**Problem/Purpose:** Accelerating the discovery and optimization of thermocatalysts within complex compositional spaces.\n\n**Key Findings:**\n- Demonstrated a fully autonomous discovery cycle for catalytic materials.\n- Enabled faster and more atom-efficient identification of effective thermocatalysts.\n- Validated platform performance through formic acid dehydrogenation experiments.\n\n**Methods & Evaluations:** Automated synthesis and testing workflows coupled with iterative Bayesian optimization; evaluated via successful autonomous discovery cycles.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables self-driven laboratory workflows for rapid materials discovery in heterogeneous catalysis.\n\n**Limitations:** N/A"
-  },
   "https://openreview.net/forum?id=X32Dl7tvfI": {
     "title": "On-the-fly reaction monitoring using correlated spectroscopies",
     "summary": "The article presents a framework for real-time reaction monitoring by integrating multiple spectroscopic modalities (e.g., in situ IR and NMR) to track chemical transformations. It utilizes cross-correlation analysis to deconvolute overlapping spectral signals and identify transient intermediates, facilitating the automated extraction of kinetic parameters and mechanistic insights in complex reaction mixtures.",
@@ -355,18 +102,6 @@
     ],
     "author": "Johannes Jan G\u00fcnzl, Philom\u00e8ne L\u00e9onore Koko, Miroslav Polo\u017eij, Mingchao Wang, Thomas Heine",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Empirical; framework for real-time multi-modal spectroscopic reaction monitoring and signal deconvolution.\n\n**Problem/Purpose:** Overlapping spectral signals in complex reaction mixtures hinder the identification of transient intermediates and accurate kinetic parameter extraction.\n\n**Key Findings:**\n- Integration of in situ IR and NMR enables tracking of chemical transformations.\n- Cross-correlation analysis effectively deconvolutes overlapping spectral signals.\n- Framework facilitates automated extraction of kinetic parameters and mechanistic insights.\n\n**Methods & Evaluations:** Multi-modal cross-correlation analysis evaluated via signal deconvolution accuracy in complex reaction mixtures.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables automated mechanistic elucidation and kinetic modeling in self-driving laboratories for organic synthesis.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=RDTccqN78N": {
-    "title": "Evolving collaborative research ideas with multi-agent grounding in lab-specific contexts and literature",
-    "summary": "The article proposes a multi-agent framework that integrates laboratory-specific experimental constraints with large-scale scientific literature mining to facilitate collaborative research ideation. It utilizes grounding mechanisms to ensure that AI-generated hypotheses remain consistent with the physical capabilities and historical data of a specific research environment, bridging the gap between theoretical literature-based discovery and actionable experimental planning.",
-    "link": "https://openreview.net/forum?id=RDTccqN78N",
-    "source": "AI4X 2026",
-    "categories": [
-      "scientific text mining chemistry",
-      "automated scientific discovery"
-    ],
-    "author": "Yu Chinen, Haruka Ozaki",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; multi-agent framework for grounded collaborative research ideation.\n\n**Problem/Purpose:** Bridging the gap between theoretical literature-based discovery and actionable experimental planning within specific laboratory constraints.\n\n**Key Findings:**\n- Multi-agent evolution loop improves ideation quality.\n- Achieved 77.8% pairwise win rate against initial ideas via LLM-as-a-Judge evaluation.\n- Grounding mechanisms successfully align AI hypotheses with lab-specific physical capabilities and historical data.\n\n**Methods & Evaluations:** Multi-agent evolution loop evaluated using LLM-as-a-Judge pairwise win rate.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Facilitates automated, context-aware scientific discovery and collaborative experimental planning across diverse laboratory environments.\n\n**Limitations:** N/A"
   },
   "https://openreview.net/forum?id=5UjTJn9nr5": {
     "title": "Automation and AI-Powered Prediction in Chromatographic Separation",
@@ -421,18 +156,6 @@
     ],
     "author": "Han Hao, Sergio Pablo-Garc\u00eda, Shi Xuan Leong, Yang Cao",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; integrated autonomous platform for electrosynthesis discovery combining NLP-based knowledge mining and robotic experimentation.\n\n**Problem/Purpose:** Manual electrosynthesis discovery is inefficient and lacks systematic exploration of reaction conditions.\n\n**Key Findings:**\n- Automated extraction of reaction conditions and precursors from literature via NLP.\n- Closed-loop robotic platform enables autonomous navigation of electrochemical reaction spaces.\n- Accelerated identification of optimal conditions and novel electrochemical transformations.\n\n**Methods & Evaluations:** Bayesian optimization used for reaction space navigation; performance evaluated by discovery rate of optimal electrochemical conditions.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables high-throughput, autonomous discovery in electrochemical synthesis and materials science.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=DyAqDSbgON": {
-    "title": "Eliminating Cryogenic Constraints in Ipsenol Synthesis through Real-Time Reaction Landscape Mapping",
-    "summary": "The study utilizes in situ IR spectroscopy coupled with Reaction Progress Kinetic Analysis (RPKA) to map the reaction landscape of ipsenol synthesis, enabling the identification of kinetic bottlenecks and the elimination of cryogenic temperature requirements through optimized reagent addition protocols.",
-    "link": "https://openreview.net/forum?id=DyAqDSbgON",
-    "source": "AI4X 2026",
-    "categories": [
-      "in situ spectroscopy reaction discovery",
-      "reaction discovery, optimization"
-    ],
-    "author": "Charlotte Smith",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; optimization of ipsenol synthesis via in situ monitoring and kinetic analysis.\n\n**Problem/Purpose:** Elimination of cryogenic temperature requirements in ipsenol synthesis by identifying and mitigating kinetic bottlenecks.\n\n**Key Findings:**\n- Identification of specific kinetic bottlenecks in ipsenol synthesis.\n- Optimization of reagent addition protocols to enable ambient temperature processing.\n- Successful removal of cryogenic constraints through real-time reaction landscape mapping.\n\n**Methods & Evaluations:** In situ IR spectroscopy and Reaction Progress Kinetic Analysis (RPKA) used to map reaction landscapes and validate process improvements.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Facilitates more sustainable and scalable chemical manufacturing by reducing energy-intensive cooling requirements in flow chemistry.\n\n**Limitations:** N/A"
   },
   "https://arxiv.org/abs/2606.20417": {
     "title": "Neural network surrogates with uncertainty quantification for inverse problems in partial differential equations",
