@@ -1068,42 +1068,6 @@
     "author": "Congcong Chen, \nHuanwei Fu, \nMengke Zhang, \nSonghao Guo, \nJun Luo, \nHongli Xuan, \nKejun Bu, \nYang Liu, \nZhikai Zhu, \nChunhua Chen, \nMeng\u2010Qiu Cai, \nXujie L\u00fc, \nLingling Mao",
     "detailed_analysis": "**TL;DR:** Fluorine-mediated molecular locking kinetically traps high-pressure symmetry-broken phases in hybrid metal halides, maintaining structural distortion at ambient conditions.\n\n**Method:** Fluorine-substitution to induce structural locking via hydrogen bonding.\n\n**Key Results:**\n- Retained high-pressure symmetry-broken phase at 0.1 MPa.\n- Enhanced structural stability compared to non-fluorinated analogues.\n\n**Limitations:** Generalizability to non-halide hybrid materials remains unverified."
   },
-  "https://sebastianraschka.com/blog/2026/kimi-k3-architecture-notes.html": {
-    "title": "Kimi K3 Architecture Notes",
-    "summary": "Short architecture note on Kimi K3, including LatentMoE, Kimi Delta Attention, Attention Residuals, NoPE, multimodality, and inference-efficiency choices.",
-    "abstract": "Short architecture note on Kimi K3, including LatentMoE, Kimi Delta Attention, Attention Residuals, NoPE, multimodality, and inference-efficiency choices.",
-    "link": "https://sebastianraschka.com/blog/2026/kimi-k3-architecture-notes.html",
-    "source": "Raschka Blog",
-    "categories": [
-      "universal"
-    ],
-    "author": "",
-    "detailed_analysis": "**TL;DR:** Kimi K3 scales to 2.8T parameters using LatentMoE, Kimi Delta Attention, and NoPE, achieving frontier-level performance with 2% inference cost increase.\n\n**Method:** LatentMoE, Kimi Delta Attention, Attention Residuals, and NoPE.\n\n**Key Results:**\n- Attention residuals improve validation loss and downstream performance.\n- Architecture incurs 4% training cost and 2% inference cost overhead.\n\n**Limitations:** Architecture is highly complex and lacks specific quantitative benchmark scores in the provided text."
-  },
-  "https://patwalters.github.io/Response-to-Peter-Kenny/": {
-    "title": "My Response to Peter Kenny\u2019s Critique of OpenADMET",
-    "summary": "A recent post on the Molecular Design blog by Peter Kenny critiques the OpenADMET initiative. While constructive debate is essential for open science, the post contains several fundamental misconceptions about the roles of machine learning, structural biology, and ADMET optimization in modern drug discovery that need clarification.",
-    "abstract": "A recent post on the Molecular Design blog by Peter Kenny critiques the OpenADMET initiative. While constructive debate is essential for open science, the post contains several fundamental misconceptions about the roles of machine learning, structural biology, and ADMET optimization in modern drug discovery that need clarification.",
-    "link": "https://patwalters.github.io/Response-to-Peter-Kenny/",
-    "source": "Pat Walters Blog",
-    "categories": [
-      "universal"
-    ],
-    "author": "Pat Walters",
-    "detailed_analysis": "**TL;DR:** This article defends the OpenADMET initiative against critiques, arguing that ML models and structural data are essential for reducing the ~30% of clinical failures caused by preventable ADMET issues.\n\n**Method:** Argumentative synthesis of industry practices and computational drug design.\n\n**Key Results:**\n- Identifies that ~30% of clinical drug failures are attributable to preventable safety and pharmacokinetic flaws.\n- Advocates for active learning to optimize experimental data generation for predictive model training.\n\n**Limitations:** N/A"
-  },
-  "https://www.nature.com/articles/s44160-026-01127-z": {
-    "title": "Aziridination of inert alkanes via photo-mediated double hydrogen atom transfer",
-    "summary": "The article reports a novel methodology for the direct aziridination of unactivated alkanes using a photo-mediated double hydrogen atom transfer (DHAT) process. By utilizing triplet sulfonyl nitrenes generated in situ and iodosobenzene, the method enables bis-functionalization of inert C-H bonds in a single step, representing a significant advancement in C-H activation and synthetic methodology.",
-    "abstract": "Nature Synthesis, Published online: 30 July 2026; doi:10.1038/s44160-026-01127-z\nBis-functionalization of unactivated alkanes is synthetically challenging and typically requires multiple steps. Now, a method for the direct aziridination of unactivated alkanes is reported, using a double hydrogen atom transfer process facilitated by photo-generated triplet sulfonyl nitrenes and iodosobenzene.",
-    "link": "https://www.nature.com/articles/s44160-026-01127-z",
-    "source": "Nature Synthesis",
-    "categories": [
-      "new frontiers chemistry"
-    ],
-    "author": "Ming-Shang Liu, Hwee Ting Ang, Qing-Yang Zhou, Chu Wang, Xiao-Ye Yu, Jun-Li Ao, Gan Wang, Zi-Hao Jiao, Kendall N. Houk, Jie Wu",
-    "detailed_analysis": "**TL;DR:** Direct bis-functionalization of unactivated alkanes via photo-mediated double hydrogen atom transfer using triplet sulfonyl nitrenes and iodosobenzene.\n\n**Method:** Photo-mediated double hydrogen atom transfer (DHAT) catalysis.\n\n**Key Results:**\n- Direct aziridination of unactivated alkanes.\n- Eliminates multi-step synthetic requirements for bis-functionalization.\n\n**Limitations:** N/A"
-  },
   "https://www.nature.com/articles/s44160-026-01125-1": {
     "title": "Scale-aware self-driving laboratories for multiscale process development",
     "summary": "The article proposes a framework for scale-aware self-driving laboratories (SDLs) that integrate multiscale process development by mapping experimental results across different scales. It emphasizes the generation of candidate landscapes that incorporate industrial constraints and uncertainty quantification to guide decision-making for scale-up, bridging the gap between laboratory-scale discovery and process-level implementation.",
