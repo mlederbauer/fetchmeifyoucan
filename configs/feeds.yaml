@@ -33,7 +33,7 @@ rss_feeds:
 #   #   filter: true
   - url: "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
     name: "Angew. Chem. Intl. Ed."
-    filter: false
+    filter: true
   - url: "http://feeds.rsc.org/rss/re"
     name: "RSC - React. Chem. Eng."
     filter: true
