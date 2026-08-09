@@ -454,5 +454,89 @@
     "source": "arxiv-cs-LG",
     "tags": "structure elucidation, analytical chemistry|mass spectrometry|automated structure elucidation|generative models for molecules|spectroscopy machine learning",
     "summary": "**TL;DR:** MS-GPT uses active-bit density calibration to query molecule-language models with spectrum-induced fingerprint posteriors, achieving 29.8% Top-1 accuracy on NPLIB1.\n\n**Method:** Conditional molecule-language model with active-bit density calibration.\n\n**Key Results:**\n- 29.8% Top-1 and 41.1% Top-10 exact-match accuracy on NPLIB1.\n- 23.9% Top-1 and 28.7% Top-10 exact-match accuracy on MassSpecGym.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2608.02157": {
+    "title": "RamanPFN: learning from Raman spectral structure with a tabular foundation model",
+    "source": "arxiv-cs-LG, arxiv-cs-AI",
+    "tags": "spectroscopy machine learning|benchmarking ML chemistry",
+    "summary": "**TL;DR:** RamanPFN encodes spectral dependencies via compositional unmixing and vibrational subspace encoding for TabPFN, reducing regression RMSE by 19.6%.\n\n**Method:** Global compositional unmixing and local vibrational subspace encoding.\n\n**Key Results:**\n- 19.6% average RMSE reduction across 129 regression tasks.\n- 9.0% classification error reduction across 21 tasks.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2608.02595": {
+    "title": "onepot-Bench 0: towards lab-aware in silico chemistry benchmarks",
+    "source": "arxiv-cs-LG",
+    "tags": "benchmarking ML chemistry|reaction prediction machine learning|scientific text mining chemistry",
+    "summary": "**TL;DR:** Introduces onepot-Bench 0, a proprietary benchmark suite using private experimental data to evaluate LLM synthetic chemistry capabilities for wet-lab execution.\n\n**Method:** Proprietary benchmark suite with three distinct evaluation modules.\n\n**Key Results:**\n- Evaluates cheminformatics literacy, safety/refusal behavior, and reaction-outcome prediction.\n- Utilizes private, non-public experimental data to mitigate training data contamination.\n\n**Limitations:** The benchmark is proprietary, limiting external reproducibility and direct comparison by the broader research community."
+  },
+  "https://arxiv.org/abs/2607.10729": {
+    "title": "Beyond Scaffold Splits: Structural-Frontier Evaluation Reveals Hidden Failures in ADMET Models",
+    "source": "arxiv-cs-LG, arxiv-q-bio-QM",
+    "tags": "benchmarking ML chemistry|molecular representations",
+    "summary": "**TL;DR:** Introduced a label-free structural-frontier split for ADMET models, demonstrating that it inflates primary error by a median of 87.0% compared to standard scaffold splits.\n\n**Method:** Label-free structural-frontier splitting and multi-view risk extrapolation.\n\n**Key Results:**\n- Structural-frontier splits increase primary error by 87.0% (median) and 130.3% (mean) over standard 70/10/20 scaffold controls.\n- MV-FREX and robust training penalties failed to mitigate frontier-induced error, showing &lt;2% change in performance.\n\n**Limitations:** Tested training penalties and robust-risk strategies failed to resolve the observed performance degradation on structural frontiers."
+  },
+  "https://www.nature.com/articles/d41586-026-02235-8": {
+    "title": "AI agents are checking the scientific literature — and spotting decades-old errors",
+    "source": "Nature",
+    "tags": "universal",
+    "summary": "**TL;DR:** AI agents identify long-standing errors in scientific literature and reference databases, correcting legacy data inaccuracies.\n\n**Method:** Automated literature scanning and cross-referencing via AI agents.\n\n**Key Results:**\n- Detection of errors in decades-old scientific publications\n- Automated identification of inconsistencies within reference databases\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2608.03855": {
+    "title": "Bi-semantic Chemical Embedder for Joint Representation Learning of SMILES and Natural Language",
+    "source": "arxiv-cs-LG",
+    "tags": "multimodal learning chemistry|molecular representations|scientific text mining chemistry",
+    "summary": "**TL;DR:** CheMatE uses a two-stage training process on 21.9B tokens to unify SMILES and natural language, achieving competitive performance on molecular property and language tasks.\n\n**Method:** ModernBERT backbone with MLM and Matryoshka contrastive learning.\n\n**Key Results:**\n- Trained on 10.4B (FineWeb) and 11.5B (ChemPile) tokens.\n- Maintains competitive performance across both specialized chemistry and general-purpose language baselines.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2603.23647": {
+    "title": "{\\lambda}Split: Self-Supervised Content-Aware Spectral Unmixing for Fluorescence Microscopy",
+    "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-cs-CV",
+    "tags": "physics-informed neural networks|chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** λSplit uses a physics-informed hierarchical VAE to perform spectral unmixing in fluorescence microscopy, outperforming 10 baseline methods across 66 benchmarks.\n\n**Method:** Physics-informed hierarchical VAE with differentiable spectral mixer.\n\n**Key Results:**\n- Achieves state-of-the-art performance in high-noise and high-spectral-overlap regimes.\n- Demonstrated robustness across 66 distinct spectral unmixing benchmarks.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2603.00393": {
+    "title": "Dual-space posterior sampling for Bayesian inference in constrained inverse problems",
+    "source": "arxiv-cs-LG, arxiv-stat-ML",
+    "tags": "uncertainty quantification|physics-informed neural networks",
+    "summary": "**TL;DR:** Integrates ADMM with Stein variational gradient descent to enable Bayesian posterior sampling under hard PDE constraints, validated on the Marmousi II benchmark.\n\n**Method:** ADMM-integrated Stein variational gradient descent (SVGD) in dual space.\n\n**Key Results:**\n- Enables physically consistent uncertainty quantification for constrained inverse problems.\n- Demonstrates posterior contraction with increased data coverage on Marmousi II benchmark.\n\n**Limitations:** Computational cost of particle-based sampling in high-dimensional PDE-constrained spaces remains significant."
+  },
+  "https://doi.org/10.1021/jacs.6c05693": {
+    "title": "Spectroscopic Tracking of Size Selectivity in Crown Ethers: A Unified Molecular Picture of Encapsulation",
+    "source": "ACS Journal of the American Chemical Society",
+    "tags": "structure elucidation, analytical chemistry",
+    "summary": "**TL;DR:** Cryogenic gas-phase IR spectroscopy and anharmonic analysis reveal that K+18-crown-6 selectivity arises from uniform ion-oxygen distance distribution relative to the etheric plane.\n\n**Method:** Cryogenic gas-phase IR spectroscopy with anharmonic CH-stretch analysis.\n\n**Key Results:**\n- 18-crown-6 achieves uniform ion-oxygen distance for K+ but not for Li+ or Na+.\n- 12-crown-4 and 15-crown-5 fail to achieve selective encapsulation due to non-uniform ion positioning relative to the etheric oxygen plane.\n\n**Limitations:** Gas-phase results may not fully account for solvent-mediated conformational effects in condensed-phase chemical environments."
+  },
+  "https://doi.org/10.1021/acs.analchem.5c03465": {
+    "title": "MolDeTr: A Chemistry-Informed Deep Learning Model for Next-Generation Automated Analysis of 1H NMR Spectra",
+    "source": "ACS Analytical Chemistry",
+    "tags": "structure elucidation, analytical chemistry|automated structure elucidation|spectroscopy machine learning",
+    "summary": "**TL;DR:** MolDeTr uses a detection-transformer architecture to extract NMR parameters directly from 1D 1H spectra, achieving 93.5% accuracy in proton counts.\n\n**Method:** Chemistry-informed detection-transformer trained on synthetic spin-dynamics simulations.\n\n**Key Results:**\n- Median absolute error: 0.89 Hz (chemical shifts), 0.20 Hz (coupling constants).\n- 93.5% accuracy for absolute proton counts.\n\n**Limitations:** Targeted at single-component small molecules with up to ten distinct spin groups."
+  },
+  "https://doi.org/10.1021/acs.analchem.5c08047": {
+    "title": "An Analyte-Specific LC-IMS-HRMS Framework for Enhanced Identification Confidence in Target Screening of Contaminants in Complex Matrices",
+    "source": "ACS Analytical Chemistry",
+    "tags": "mass spectrometry|chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** Integrated TIMS into LC-HRMS with an analyte-specific database of 1948 contaminants to improve identification confidence, achieving CCS reproducibility with RSD ≤ 0.70%.\n\n**Method:** LC-TIMS-HRMS with mobility-filtered spectra and mandatory qualifier intensity thresholds.\n\n**Key Results:**\n- CCS repeatability RSD ≤ 0.70% and inter-instrument reproducibility |ΔCCS| ≤ 2%.\n- 89% of ions showed CCS accuracy within 2% compared to literature data.\n\n**Limitations:** Framework relies on the availability of reference standards to populate the analyte-specific database and define mandatory qualifier thresholds."
+  },
+  "https://doi.org/10.1021/acs.chemrev.6c00098": {
+    "title": "Computational Mass Spectrometry Imaging in the Era of AI",
+    "source": "ACS Chemical Reviews",
+    "tags": "universal",
+    "summary": "**TL;DR:** Review of ML/AI integration in mass spectrometry imaging (MSI) to overcome trade-offs in spatial resolution, chemical detail, and acquisition time.\n\n**Method:** Review of ML/AI paradigms applied to MSI workflow stages.\n\n**Key Results:**\n- ML/AI enables accelerated data acquisition and improved dimensionality reduction.\n- Multimodal integration enhances spatial omics analysis and chemical insight extraction.\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.26434/chemrxiv.15007003/v1": {
+    "title": "Learning when to use physical relationships in scientific machine learning",
+    "source": "ChemRxiv",
+    "tags": "physics-informed neural networks|benchmarking ML chemistry",
+    "summary": "**TL;DR:** PhysicsGate architecture dynamically interpolates between direct and physics-informed predictions, achieving a 7.0% reduction in RMSE across 16 material science endpoints.\n\n**Method:** Learnable sample-specific interpolation between direct and physics-informed models.\n\n**Key Results:**\n- PhysicsGate ranked first in 15 of 16 endpoints.\n- 7.0% mean RMSE reduction relative to direct prediction models.\n\n**Limitations:** Performance gains are highly dependent on the recoverability and identifiability of auxiliary errors within the physical relationships."
+  },
+  "https://arxiv.org/abs/2607.12474": {
+    "title": "From Observation to Insight: Mechanistic World Models and the Quest for Autonomous Discovery",
+    "source": "arxiv-cs-AI",
+    "tags": "automated scientific discovery",
+    "summary": "**TL;DR:** Introduces Mechanistic World Models as a conceptual framework to shift AI from predictive mapping to reusable explanatory mechanism discovery.\n\n**Method:** Conceptual framework integrating causal learning, interpretability, and modular architectures.\n\n**Key Results:**\n- Formalized anatomy of mechanism-centric world models for scientific discovery.\n- Unified theoretical blueprint for integrating equation discovery and causal representation learning.\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.26434/chemrxiv.15006884/v1": {
+    "title": "Representing Chemical and Enzymatic Reactions in Fingerprint Space for Applicability Filtering and Classification",
+    "source": "ChemRxiv",
+    "tags": "molecular representations|reaction prediction, retrosynthesis",
+    "summary": "**TL;DR:** Mapped graph-level reaction transformations to affine translations in ECFP space, achieving high predictive accuracy for reaction and enzyme classification.\n\n**Method:** Signed ECFP differences and reaction-center ECFP encoding.\n\n**Key Results:**\n- Functorial mapping established between graph transformations and affine fingerprint displacements.\n- Reaction-center ECFPs provide complementary predictive information for USPTO-50k and MetaNetX datasets.\n\n**Limitations:** Framework relies on template-based definitions which may not capture non-template-based or highly complex reaction mechanisms."
   }
 }
