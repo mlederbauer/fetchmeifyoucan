@@ -419,6 +419,12 @@
     "tags": "generative models for molecules|diffusion models, flow models",
     "summary": "**TL;DR:** Introduces a unified conceptual framework for discrete denoising diffusion models (DDMs) by categorizing transition-matrix, masking, and score-based approaches within a single state-space construction design space.\n\n**Method:** Unified framework analysis of discrete state space construction.\n\n**Key Results:**\n- Categorizes existing DDM formulations as instantiations of a common design space.\n- Identifies critical trade-offs across tokenization, vocabulary topology, and system scaling.\n\n**Limitations:** Theoretical review framework lacking specific quantitative benchmarking or empirical performance metrics on chemical datasets."
   },
+  "https://arxiv.org/abs/2607.12474": {
+    "title": "From Observation to Insight: Mechanistic World Models and the Quest for Autonomous Discovery",
+    "source": "arxiv-cs-AI",
+    "tags": "automated scientific discovery",
+    "summary": "**TL;DR:** Introduces Mechanistic World Models as a conceptual framework to shift AI from predictive mapping to reusable explanatory mechanism discovery.\n\n**Method:** Conceptual framework integrating causal learning, interpretability, and modular architectures.\n\n**Key Results:**\n- Formalized anatomy of mechanism-centric world models for scientific discovery.\n- Unified theoretical blueprint for integrating equation discovery and causal representation learning.\n\n**Limitations:** N/A"
+  },
   "https://doi.org/10.1021/acs.jcim.6c00955": {
     "title": "Iterative Interaction Fingerprints-Guided Multiobjective Molecular Generation",
     "source": "ACS Journal of Chemical Information and Modeling",
@@ -473,6 +479,12 @@
     "tags": "benchmarking ML chemistry|molecular representations",
     "summary": "**TL;DR:** Introduced a label-free structural-frontier split for ADMET models, demonstrating that it inflates primary error by a median of 87.0% compared to standard scaffold splits.\n\n**Method:** Label-free structural-frontier splitting and multi-view risk extrapolation.\n\n**Key Results:**\n- Structural-frontier splits increase primary error by 87.0% (median) and 130.3% (mean) over standard 70/10/20 scaffold controls.\n- MV-FREX and robust training penalties failed to mitigate frontier-induced error, showing &lt;2% change in performance.\n\n**Limitations:** Tested training penalties and robust-risk strategies failed to resolve the observed performance degradation on structural frontiers."
   },
+  "https://doi.org/10.26434/chemrxiv.15006884/v1": {
+    "title": "Representing Chemical and Enzymatic Reactions in Fingerprint Space for Applicability Filtering and Classification",
+    "source": "ChemRxiv",
+    "tags": "molecular representations|reaction prediction, retrosynthesis",
+    "summary": "**TL;DR:** Mapped graph-level reaction transformations to affine translations in ECFP space, achieving high predictive accuracy for reaction and enzyme classification.\n\n**Method:** Signed ECFP differences and reaction-center ECFP encoding.\n\n**Key Results:**\n- Functorial mapping established between graph transformations and affine fingerprint displacements.\n- Reaction-center ECFPs provide complementary predictive information for USPTO-50k and MetaNetX datasets.\n\n**Limitations:** Framework relies on template-based definitions which may not capture non-template-based or highly complex reaction mechanisms."
+  },
   "https://www.nature.com/articles/d41586-026-02235-8": {
     "title": "AI agents are checking the scientific literature — and spotting decades-old errors",
     "source": "Nature",
@@ -485,17 +497,17 @@
     "tags": "multimodal learning chemistry|molecular representations|scientific text mining chemistry",
     "summary": "**TL;DR:** CheMatE uses a two-stage training process on 21.9B tokens to unify SMILES and natural language, achieving competitive performance on molecular property and language tasks.\n\n**Method:** ModernBERT backbone with MLM and Matryoshka contrastive learning.\n\n**Key Results:**\n- Trained on 10.4B (FineWeb) and 11.5B (ChemPile) tokens.\n- Maintains competitive performance across both specialized chemistry and general-purpose language baselines.\n\n**Limitations:** N/A"
   },
-  "https://arxiv.org/abs/2603.23647": {
-    "title": "{\\lambda}Split: Self-Supervised Content-Aware Spectral Unmixing for Fluorescence Microscopy",
-    "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-cs-CV",
-    "tags": "physics-informed neural networks|chemical mixtures, mixture deconvolution",
-    "summary": "**TL;DR:** λSplit uses a physics-informed hierarchical VAE to perform spectral unmixing in fluorescence microscopy, outperforming 10 baseline methods across 66 benchmarks.\n\n**Method:** Physics-informed hierarchical VAE with differentiable spectral mixer.\n\n**Key Results:**\n- Achieves state-of-the-art performance in high-noise and high-spectral-overlap regimes.\n- Demonstrated robustness across 66 distinct spectral unmixing benchmarks.\n\n**Limitations:** N/A"
-  },
   "https://arxiv.org/abs/2603.00393": {
     "title": "Dual-space posterior sampling for Bayesian inference in constrained inverse problems",
     "source": "arxiv-cs-LG, arxiv-stat-ML",
     "tags": "uncertainty quantification|physics-informed neural networks",
     "summary": "**TL;DR:** Integrates ADMM with Stein variational gradient descent to enable Bayesian posterior sampling under hard PDE constraints, validated on the Marmousi II benchmark.\n\n**Method:** ADMM-integrated Stein variational gradient descent (SVGD) in dual space.\n\n**Key Results:**\n- Enables physically consistent uncertainty quantification for constrained inverse problems.\n- Demonstrates posterior contraction with increased data coverage on Marmousi II benchmark.\n\n**Limitations:** Computational cost of particle-based sampling in high-dimensional PDE-constrained spaces remains significant."
+  },
+  "https://arxiv.org/abs/2603.23647": {
+    "title": "{\\lambda}Split: Self-Supervised Content-Aware Spectral Unmixing for Fluorescence Microscopy",
+    "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-cs-CV",
+    "tags": "physics-informed neural networks|chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** λSplit uses a physics-informed hierarchical VAE to perform spectral unmixing in fluorescence microscopy, outperforming 10 baseline methods across 66 benchmarks.\n\n**Method:** Physics-informed hierarchical VAE with differentiable spectral mixer.\n\n**Key Results:**\n- Achieves state-of-the-art performance in high-noise and high-spectral-overlap regimes.\n- Demonstrated robustness across 66 distinct spectral unmixing benchmarks.\n\n**Limitations:** N/A"
   },
   "https://doi.org/10.1021/jacs.6c05693": {
     "title": "Spectroscopic Tracking of Size Selectivity in Crown Ethers: A Unified Molecular Picture of Encapsulation",
@@ -527,16 +539,22 @@
     "tags": "physics-informed neural networks|benchmarking ML chemistry",
     "summary": "**TL;DR:** PhysicsGate architecture dynamically interpolates between direct and physics-informed predictions, achieving a 7.0% reduction in RMSE across 16 material science endpoints.\n\n**Method:** Learnable sample-specific interpolation between direct and physics-informed models.\n\n**Key Results:**\n- PhysicsGate ranked first in 15 of 16 endpoints.\n- 7.0% mean RMSE reduction relative to direct prediction models.\n\n**Limitations:** Performance gains are highly dependent on the recoverability and identifiability of auxiliary errors within the physical relationships."
   },
-  "https://arxiv.org/abs/2607.12474": {
-    "title": "From Observation to Insight: Mechanistic World Models and the Quest for Autonomous Discovery",
-    "source": "arxiv-cs-AI",
-    "tags": "automated scientific discovery",
-    "summary": "**TL;DR:** Introduces Mechanistic World Models as a conceptual framework to shift AI from predictive mapping to reusable explanatory mechanism discovery.\n\n**Method:** Conceptual framework integrating causal learning, interpretability, and modular architectures.\n\n**Key Results:**\n- Formalized anatomy of mechanism-centric world models for scientific discovery.\n- Unified theoretical blueprint for integrating equation discovery and causal representation learning.\n\n**Limitations:** N/A"
+  "https://doi.org/10.1021/acscatal.6c03456": {
+    "title": "Data as the Backbone of Artificial Intelligence: Insights from Heterogeneous Catalysis",
+    "source": "ACS Catalysis",
+    "tags": "benchmarking ML chemistry",
+    "summary": "**TL;DR:** Perspective article defining criteria for AI-ready data in heterogeneous catalysis to address current model performance limitations.\n\n**Method:** Qualitative analysis of data standards and community-level requirements.\n\n**Key Results:**\n- Identified lack of standardized terminology and reporting as primary barriers to model training.\n- Proposed essential properties for AI-ready data to enable robust catalysis modeling.\n\n**Limitations:** Lacks quantitative benchmarking or novel algorithmic implementation."
   },
-  "https://doi.org/10.26434/chemrxiv.15006884/v1": {
-    "title": "Representing Chemical and Enzymatic Reactions in Fingerprint Space for Applicability Filtering and Classification",
+  "https://doi.org/10.26434/chemrxiv.15007205/v1": {
+    "title": "Chemical space separation: Scaffold and UMAP splits are closer to random than we think",
     "source": "ChemRxiv",
-    "tags": "molecular representations|reaction prediction, retrosynthesis",
-    "summary": "**TL;DR:** Mapped graph-level reaction transformations to affine translations in ECFP space, achieving high predictive accuracy for reaction and enzyme classification.\n\n**Method:** Signed ECFP differences and reaction-center ECFP encoding.\n\n**Key Results:**\n- Functorial mapping established between graph transformations and affine fingerprint displacements.\n- Reaction-center ECFPs provide complementary predictive information for USPTO-50k and MetaNetX datasets.\n\n**Limitations:** Framework relies on template-based definitions which may not capture non-template-based or highly complex reaction mechanisms."
+    "tags": "benchmarking ML chemistry|molecular representations",
+    "summary": "**TL;DR:** Evaluation of molecular splitting strategies shows scaffold and UMAP splits often fail to create more challenging out-of-distribution tasks than random splits, with SPECTRA providing superior range.\n\n**Method:** Cross-split overlap (CSO) analysis across eight MoleculeNet datasets.\n\n**Key Results:**\n- Scaffold and UMAP splits fail to produce more challenging tasks than random in 3 of 8 datasets.\n- SPECTRA provides a broader range of train-test dissimilarity than single-split strategies.\n\n**Limitations:** The study focuses on existing splitting methods and does not propose a new predictive model architecture."
+  },
+  "https://doi.org/10.26434/chemrxiv.15003772/v2": {
+    "title": "VizChemoton: Visualization of Quantum Chemical Reaction Networks and Their Cheminformatics Features",
+    "source": "ChemRxiv",
+    "tags": "chemical knowledge graphs|molecular representations",
+    "summary": "**TL;DR:** VizChemoton provides a visualization and cheminformatics interface for quantum chemical reaction networks, achieving &gt;90% conversion of QC-generated compounds to RDKit-compatible representations.\n\n**Method:** RDKit-based conversion of QC structures to string representations.\n\n**Key Results:**\n- &gt;90% conversion rate of QC-generated compounds to RDKit mol objects.\n- Interoperable data export in CSV and JSON formats for ML integration.\n\n**Limitations:** Conversion failures primarily involve complex molecular aggregates and unstable reaction intermediates not found in standard databases."
   }
 }
