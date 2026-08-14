@@ -556,5 +556,11 @@
     "source": "ChemRxiv",
     "tags": "chemical knowledge graphs|molecular representations",
     "summary": "**TL;DR:** VizChemoton provides a visualization and cheminformatics interface for quantum chemical reaction networks, achieving &gt;90% conversion of QC-generated compounds to RDKit-compatible representations.\n\n**Method:** RDKit-based conversion of QC structures to string representations.\n\n**Key Results:**\n- &gt;90% conversion rate of QC-generated compounds to RDKit mol objects.\n- Interoperable data export in CSV and JSON formats for ML integration.\n\n**Limitations:** Conversion failures primarily involve complex molecular aggregates and unstable reaction intermediates not found in standard databases."
+  },
+  "https://arxiv.org/abs/2606.07914": {
+    "title": "Identifiability and Estimation for Unlabeled Finite Mixtures under Marginal Independence",
+    "source": "arxiv-cs-LG, arxiv-stat-ML",
+    "tags": "chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** Introduces a Product-Marginal Maximum Mean Discrepancy (PM-MMD) estimator for recovering latent components from unlabeled mixtures using marginal independence, outperforming standard clustering and factorization baselines.\n\n**Method:** PM-MMD estimator based on marginal independence and affine combinations.\n\n**Key Results:**\n- Identifiability of latent components and mixing matrices under subset-rank and no-cancellation conditions.\n- Improved recovery performance over clustering, factorization, and pairwise mixture-proportion baselines in multi-component experiments.\n\n**Limitations:** Irreducibility is not directly testable from unlabeled mixtures alone."
   }
 }
