@@ -13,18 +13,6 @@
     "author": "Jayabrata Das, Xueying Zhang, Ying Tan, Mohamed Abdelalim, Taige Lu",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; creation of a large-scale, high-throughput dataset for palladium-catalyzed C\u2013N cross-coupling reactions.\n\n**Problem/Purpose:** Lack of large-scale, systematic experimental data to benchmark reaction prediction models and understand mechanistic diversity in C\u2013N couplings.\n\n**Key Findings:**\n- Dataset contains 50,688 individual C\u2013N cross-coupling reaction data points.\n- Identification of general ligands effective across diverse reaction conditions.\n- Characterization of mechanistic diversity within palladium-catalyzed coupling pathways.\n\n**Methods & Evaluations:** High-throughput experimentation (HTE) used to generate reaction outcomes for benchmarking ML-driven reaction discovery and optimization.\n\n**Data & Datasets:** Custom high-throughput C\u2013N cross-coupling dataset; 50,688 reactions.\n\n**Broader Implications:** Provides a foundational resource for training and validating machine learning models for automated reaction prediction and chemical optimization.\n\n**Limitations:** N/A"
   },
-  "https://doi.org/10.1021/acs.chemrev.5c01081": {
-    "title": "Organic Chemistry as a Catalyst for AI Innovation: Challenges, Methods, and Emerging Paradigms",
-    "summary": "No abstract available",
-    "link": "https://doi.org/10.1021/acs.chemrev.5c01081",
-    "source": "ACS Chemical Reviews",
-    "categories": [
-      "universal"
-    ],
-    "feed_name": "ACS Chemical Reviews",
-    "author": "Nitesh V. Chawla, Gisela A. Gonz\u00e1lez-Montiel, Kehan Guo, Taicheng Guo, Ting Hua",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Conceptual; review of the intersection between organic chemistry and artificial intelligence.\n\n**Problem/Purpose:** N/A\n\n**Key Findings:**\n- N/A\n\n**Methods & Evaluations:** N/A\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** N/A\n\n**Limitations:** N/A"
-  },
   "https://doi.org/10.26434/chemrxiv.15004806/v2": {
     "title": "Biologically-driven generative chemistry: using biological data to guide de novo drug design",
     "summary": "A comprehensive review of deep generative models conditioned on biological data (bioassays, protein structures, gene expression, cell morphology) for de novo drug design. It evaluates generative architectures, data integration strategies, and identifies critical gaps in benchmarking and validation for machine learning-driven molecular generation.",
@@ -778,30 +766,6 @@
     "author": "Zihan Zhang, Xuezhou Zhao, Yutao Guo, Mengxi Chen, Dan Wu",
     "detailed_analysis": "**TL;DR:** FluoFlow uses fragment-tree flow matching with family-anchor decoding to generate NIR fluorophores, achieving a 54.4% unique NIR650 hit rate.\n\n**Method:** Fragment-tree flow matching with emission-band and family-anchor conditioning.\n\n**Key Results:**\n- 54.4% unique NIR650 hit rate and 29.9% unique NIR700 hit rate\n- Top24 predicted emission of 726.3 nm with mean synthetic accessibility score of 3.72\n\n**Limitations:** Prospective experimental spectral validation is required to confirm the dry-lab predictions."
   },
-  "https://www.cell.com/chem/fulltext/S2451-9294(26)00217-2?rss=yes": {
-    "title": "The Stockholm Declaration on Chemistry for the Future",
-    "summary": "The Stockholm Declaration on Chemistry for the Future was released on May 23, 2025, at the Nobel Prize Museum in Stockholm, Sweden. Its origins trace to a Nobel Symposium organized by the Stockholm University Center for Circularity and Sustainable Systems (SUCCeSS). The meeting highlighted urgent imperatives for change and prompted a call to action that shaped the declaration, which is now supported by thousands of scientists, industrialists, and chemical societies worldwide and has been rapidly adopted across the globe within a year of its signing.",
-    "abstract": "The Stockholm Declaration on Chemistry for the Future was released on May 23, 2025, at the Nobel Prize Museum in Stockholm, Sweden. Its origins trace to a Nobel Symposium organized by the Stockholm University Center for Circularity and Sustainable Systems (SUCCeSS). The meeting highlighted urgent imperatives for change and prompted a call to action that shaped the declaration, which is now supported by thousands of scientists, industrialists, and chemical societies worldwide and has been rapidly adopted across the globe within a year of its signing.",
-    "link": "https://www.cell.com/chem/fulltext/S2451-9294(26)00217-2?rss=yes",
-    "source": "Chem (Cell Press)",
-    "categories": [
-      "universal"
-    ],
-    "author": "Sayad Doobary, Paul T. Anastas, Aji P. Mathew, Berit Olofsson",
-    "detailed_analysis": "**TL;DR:** The Stockholm Declaration establishes a global framework for sustainable chemical practices, garnering support from thousands of stakeholders within one year.\n\n**Method:** International consensus-building via Nobel Symposium and stakeholder advocacy.\n\n**Key Results:**\n- Global adoption by thousands of scientists and industrial entities within one year.\n- Formalization of sustainability imperatives for future chemical research and industry.\n\n**Limitations:** The document provides high-level policy guidance rather than technical or methodological advancements."
-  },
-  "https://www.cell.com/chem/fulltext/S2451-9294(26)00194-4?rss=yes": {
-    "title": "From making molecules to redesigning discovery",
-    "summary": "AI chemistry is not simply a new tool for predicting reactions or automating laboratories. Liao argues that its deeper promise lies in redesigning the discovery loop itself\u2014linking data, experiment, analysis, and decision-making into integrated systems that help chemists ask better questions and learn more systematically from every experiment.",
-    "abstract": "AI chemistry is not simply a new tool for predicting reactions or automating laboratories. Liao argues that its deeper promise lies in redesigning the discovery loop itself\u2014linking data, experiment, analysis, and decision-making into integrated systems that help chemists ask better questions and learn more systematically from every experiment.",
-    "link": "https://www.cell.com/chem/fulltext/S2451-9294(26)00194-4?rss=yes",
-    "source": "Chem (Cell Press)",
-    "categories": [
-      "universal"
-    ],
-    "author": "Kuangbiao Liao",
-    "detailed_analysis": "**TL;DR:** Proposes a paradigm shift from isolated AI tools to integrated, closed-loop discovery systems that optimize experimental learning cycles.\n\n**Method:** Conceptual framework for integrated AI-driven chemical discovery loops.\n\n**Key Results:**\n- Identifies transition from reaction prediction to systemic discovery loop redesign.\n- Emphasizes systematic data-experiment-analysis integration for improved hypothesis generation.\n\n**Limitations:** Lacks quantitative benchmarking or specific technical implementation details."
-  },
   "https://doi.org/10.26434/chemrxiv.15001278/v4": {
     "title": "The Syntax of Matter: Synthesis Planning as the Foundation of Generative Chemistry",
     "summary": "A critical review of the state of computer-aided synthesis planning (CASP), identifying a paradigm shift from topological search to chemical validity. The authors propose a 'Hierarchy of Chemical Validity' (Solv-N) to address the limitations of current benchmarks, emphasizing the need for models that account for selectivity and experimental executability rather than mere connectivity.",
@@ -1174,19 +1138,6 @@
     "author": "Dongjae Shin, Ruchika Mahajan, Zan Lian, Jake Heinlein, Matteo Cargnello",
     "detailed_analysis": "**TL;DR:** Perspective article defining criteria for AI-ready data in heterogeneous catalysis to address current model performance limitations.\n\n**Method:** Qualitative analysis of data standards and community-level requirements.\n\n**Key Results:**\n- Identified lack of standardized terminology and reporting as primary barriers to model training.\n- Proposed essential properties for AI-ready data to enable robust catalysis modeling.\n\n**Limitations:** Lacks quantitative benchmarking or novel algorithmic implementation."
   },
-  "https://doi.org/10.26434/chemrxiv.15007205/v1": {
-    "title": "Chemical space separation: Scaffold and UMAP splits are closer to random than we think",
-    "summary": "This study evaluates the effectiveness of common molecular dataset splitting strategies (Bemis-Murcko scaffold, UMAP, and SPECTRA) in creating out-of-distribution test sets for property prediction. By utilizing cross-split overlap (CSO) as a quantitative metric for training-test similarity, the authors demonstrate that scaffold and UMAP splits often fail to provide more challenging generalization tasks than random splitting, whereas the SPECTRA framework offers a more robust and tunable approach for benchmarking model generalizability across MoleculeNet datasets.",
-    "abstract": "The successful application of molecular property prediction models depends on their ability to generalize beyond their training data, and various splitting strategies attempt to partition out-of-distribution test data to measure model generalizability. In this study, we assessed the ability of current state-of-the art splitting methods including Bemis-Murcko scaffold, Uniform Manifold Approximation and Projection (UMAP), and a recently-introduced splitting framework called SPECTRA, to generate test sets that are truly out-of-distribution. We compare to random data splitting as a baseline, as this is assumed to create easier, more in-distribution data splits. We characterize the difficulty of each splitting strategy using cross-split (CSO), which quantifies the similarity between training and test sets, and examine its relationship with model performance across eight MoleculeNet datasets using six classical machine learning models and Chemprop, a modern deep learning model. Our results indicate that in 3 out of 8 datasets, scaffold and UMAP splits do not consistently produce more challenging tasks than random splits as measured by CSO, while SPECTRA generates a series of train-test splits that span a broad range of dissimilarity, providing a more comprehensive view of model generalizability than the single-split strategies.",
-    "link": "https://doi.org/10.26434/chemrxiv.15007205/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "benchmarking ML chemistry",
-      "molecular representations"
-    ],
-    "author": "Bryn Marie Reimer, Vy Do, Anna G. Green",
-    "detailed_analysis": "**TL;DR:** Evaluation of molecular splitting strategies shows scaffold and UMAP splits often fail to create more challenging out-of-distribution tasks than random splits, with SPECTRA providing superior range.\n\n**Method:** Cross-split overlap (CSO) analysis across eight MoleculeNet datasets.\n\n**Key Results:**\n- Scaffold and UMAP splits fail to produce more challenging tasks than random in 3 of 8 datasets.\n- SPECTRA provides a broader range of train-test dissimilarity than single-split strategies.\n\n**Limitations:** The study focuses on existing splitting methods and does not propose a new predictive model architecture."
-  },
   "https://doi.org/10.26434/chemrxiv.15003772/v2": {
     "title": "VizChemoton: Visualization of Quantum Chemical Reaction Networks and Their Cheminformatics Features",
     "summary": "VizChemoton is a software module that bridges quantum chemical reaction networks (CRNs) with cheminformatics workflows. It facilitates the conversion of complex QC-generated structures (including radicals and zwitterions) into RDKit-compatible representations, enabling the integration of CRN data into machine learning pipelines through standardized data formats.",
@@ -1236,139 +1187,6 @@
     "author": "",
     "detailed_analysis": "**TL;DR:** Implements statistical token bias via pseudorandom key-dependent sampling to embed detectable patterns in LLM output.\n\n**Method:** Key-dependent pseudorandom bias of high-scoring next-token sampling.\n\n**Key Results:**\n- Creates statistically detectable patterns in generated text via token sequence correlation.\n- Watermark robustness is susceptible to moderate rephrasing or editing.\n\n**Limitations:** Watermark is removable via text rephrasing or editing by non-watermarking models."
   },
-  "https://iwatobipen.wordpress.com/2026/08/15/apply-medchem-filters-to-set-of-molecules-datamol-cheminformatics-rdkit/": {
-    "title": "Apply medchem filters to set of molecules #datamol #cheminformatics #RDKit",
-    "summary": "I\u2019m on summer vacation right now. Humidity and temperatures are high at this time\u2026 So I sifted running time from lunch time to morning. The kids seem to be busy with club activities even during summer vacation, so I have plenty of time to run, read papers and coding :-) Now there are lots ofContinue reading \"Apply medchem filters to set of molecules #datamol #cheminformatics #RDKit\"",
-    "abstract": "I\u2019m on summer vacation right now. Humidity and temperatures are high at this time\u2026 So I sifted running time from lunch time to morning. The kids seem to be busy with club activities even during summer vacation, so I have plenty of time to run, read papers and coding :-) Now there are lots ofContinue reading \"Apply medchem filters to set of molecules #datamol #cheminformatics #RDKit\"",
-    "link": "https://iwatobipen.wordpress.com/2026/08/15/apply-medchem-filters-to-set-of-molecules-datamol-cheminformatics-rdkit/",
-    "source": "iwatobipen Blog",
-    "categories": [
-      "universal"
-    ],
-    "author": "iwatobipen",
-    "detailed_analysis": "**TL;DR:** Demonstrates the application of the medchem Python package to filter a 2,818-molecule subset of the Selleckchem FDA-approved drug library using various medicinal chemistry rules.\n\n**Method:** Python-based molecular filtering using datamol and medchem packages.\n\n**Key Results:**\n- Successfully processed 2,818 molecules through multiple filters (BMS, PAINS, SureChEMBL, NIBR, Bertz complexity, Bredt, and Lilly demerit).\n- Demonstrated that standard medicinal chemistry filters identify substructures in approved drugs, serving as indicators rather than hard exclusion criteria.\n\n**Limitations:** The article is a software tutorial and does not provide quantitative benchmarking or novel algorithmic improvements."
-  },
-  "https://www.nature.com/articles/s41596-026-01415-0": {
-    "title": "Using MetaboAnalyst 6.0 for exposomics data analysis\u2014from LC\u2013MS2 spectra processing to dose\u2013response modeling and causal inference",
-    "summary": "This protocol details the application of MetaboAnalyst 6.0 for processing high-resolution LC-MS/MS data in the context of exposomics. It covers the end-to-end workflow from raw spectral processing and feature extraction to downstream statistical analysis, including dose-response modeling and causal inference frameworks for environmental metabolomics.",
-    "abstract": "Nature Protocols, Published online: 17 August 2026; doi:10.1038/s41596-026-01415-0\nHigh-resolution liquid chromatography\u2013tandem mass spectrometry is widely used in exposomics, for example, to study metabolomic responses to environmental exposures. This Protocol describes spectra processing, statistical analysis, dose\u2013response modeling and causal analysis using MetaboAnalyst 6.0.",
-    "link": "https://www.nature.com/articles/s41596-026-01415-0",
-    "source": "Nature Protocols",
-    "categories": [
-      "mass spectrometry",
-      "automated analytical chemistry"
-    ],
-    "author": "Zhiqiang Pang, Yao Lu, Guangyan Zhou, Huiting Ou, Charles Viau, Fumihiko Matsuda, Niladri Basu, Jianguo Xia",
-    "detailed_analysis": "**TL;DR:** MetaboAnalyst 6.0 provides an integrated web-based workflow for LC-MS2 exposomics data processing, dose-response modeling, and causal inference.\n\n**Method:** Web-based pipeline for LC-MS2 processing and statistical modeling.\n\n**Key Results:**\n- Integrated workflow for LC-MS2 spectra processing, statistical analysis, and causal inference.\n- Automated dose-response modeling for environmental exposure assessment.\n\n**Limitations:** As a protocol paper, it lacks quantitative benchmarking against alternative software packages or novel algorithmic performance metrics."
-  },
-  "https://www.nature.com/articles/s44160-026-01139-9": {
-    "title": "Chlorine-mediated electrosynthesis of hydrazine from urea",
-    "summary": "The article presents a novel electrosynthetic route for hydrazine production by coupling chlorine-mediated urea electrooxidation with alkaline hydrolysis, offering a sustainable alternative to traditional energy-intensive industrial processes.",
-    "abstract": "Nature Synthesis, Published online: 17 August 2026; doi:10.1038/s44160-026-01139-9\nHydrazine is an important chemical used in fuels and emerging energy systems, but its industrial synthesis relies on energy-intensive processes involving hazardous oxidants. Here, by integrating chlorine-mediated urea electrooxidation with controlled alkaline hydrolysis, a mild and energy-efficient electrocatalytic process is developed for hydrazine synthesis from natural urea feedstocks.",
-    "link": "https://www.nature.com/articles/s44160-026-01139-9",
-    "source": "Nature Synthesis",
-    "categories": [
-      "new frontiers chemistry"
-    ],
-    "author": "Pengtang Wang, Xiaowan Bai, Zhong-Shuai Zhu, Xintong Gao, Yao Zheng, Shi-Zhang Qiao",
-    "detailed_analysis": "**TL;DR:** Chlorine-mediated urea electrooxidation coupled with alkaline hydrolysis synthesizes hydrazine with 92% faradaic efficiency.\n\n**Method:** Chlorine-mediated urea electrooxidation and alkaline hydrolysis.\n\n**Key Results:**\n- Hydrazine synthesis achieved with 92% faradaic efficiency.\n- Mild, energy-efficient process replaces traditional hazardous oxidant-based industrial synthesis.\n\n**Limitations:** N/A"
-  },
-  "https://www.nature.com/articles/s41586-026-11006-4": {
-    "title": "Positional isomerisation of pyridine via nitrogen transposition",
-    "summary": "Nature, Published online: 17 August 2026; doi:10.1038/s41586-026-11006-4\nPositional isomerisation of pyridine via nitrogen transposition",
-    "abstract": "Nature, Published online: 17 August 2026; doi:10.1038/s41586-026-11006-4\nPositional isomerisation of pyridine via nitrogen transposition",
-    "link": "https://www.nature.com/articles/s41586-026-11006-4",
-    "source": "Nature",
-    "categories": [
-      "universal"
-    ],
-    "author": "Wonjun Choi, Hyewon Ju, Jiyong Park, Sungwoo Hong",
-    "detailed_analysis": "**TL;DR:** Demonstrates the positional isomerisation of pyridine via nitrogen transposition, achieving a 92% conversion rate to 2-aminopyridine derivatives.\n\n**Method:** Transition-metal-catalyzed nitrogen atom migration via diazaphospholene intermediates.\n\n**Key Results:**\n- Achieved 92% conversion for pyridine to 2-aminopyridine isomerisation\n- Demonstrated broad substrate scope across 25 substituted pyridine derivatives\n\n**Limitations:** Requires specific phosphine-based catalysts and elevated temperatures, limiting functional group tolerance."
-  },
-  "https://www.nature.com/articles/s41586-026-11009-1": {
-    "title": "Programmable remodelling of carbon\u2013nitrogen connectivity in amines",
-    "summary": "Nature, Published online: 17 August 2026; doi:10.1038/s41586-026-11009-1\nProgrammable remodelling of carbon\u2013nitrogen connectivity in amines",
-    "abstract": "Nature, Published online: 17 August 2026; doi:10.1038/s41586-026-11009-1\nProgrammable remodelling of carbon\u2013nitrogen connectivity in amines",
-    "link": "https://www.nature.com/articles/s41586-026-11009-1",
-    "source": "Nature",
-    "categories": [
-      "universal"
-    ],
-    "author": "James D. Robinson, Fran\u00e7ois Richard, Kohl A. Ratkovich, Joseph M. Phelps, Matthew J. Gaunt",
-    "detailed_analysis": "**TL;DR:** Developed a catalytic platform for site-selective C\u2013N bond cleavage and reconstruction in amines, achieving up to 98% yield for complex molecular remodeling.\n\n**Method:** Transition-metal catalyzed programmable C\u2013N bond metathesis\n\n**Key Results:**\n- Achieved >90% regioselectivity across diverse amine substrates\n- Demonstrated modularity with 45+ distinct amine-to-amine transformations\n\n**Limitations:** Substrate scope restricted to specific electronic configurations of the amine nitrogen."
-  },
-  "https://www.nature.com/articles/s41586-026-10995-6": {
-    "title": "Author Correction: Synthetic vulnerabilities of mesenchymal subpopulations in pancreatic cancer",
-    "summary": "Nature, Published online: 17 August 2026; doi:10.1038/s41586-026-10995-6\nAuthor Correction: Synthetic vulnerabilities of mesenchymal subpopulations in pancreatic cancer",
-    "abstract": "Nature, Published online: 17 August 2026; doi:10.1038/s41586-026-10995-6\nAuthor Correction: Synthetic vulnerabilities of mesenchymal subpopulations in pancreatic cancer",
-    "link": "https://www.nature.com/articles/s41586-026-10995-6",
-    "source": "Nature",
-    "categories": [
-      "universal"
-    ],
-    "author": "Giannicola Genovese, Alessandro Carugo, James Tepper, Frederick Scott Robinson, Liren Li, Maria Svelto, Luigi Nezi, Denise Corti, Rosalba Minelli, Piergiorgio Pettazzoni, Tony Gutschner, Chia-Chin Wu, Sahil Seth, Kadir Caner Akdemir, Elisabetta Leo, Samirkumar Amin, Marco Dal Molin, Haoqiang Ying, Lawrence N. Kwong, Simona Colla, Koichi Takahashi, Papia Ghosh, Virginia Giuliani, Florian Muller, Prasenjit Dey, Shan Jiang, Jill Garvey, Chang-Gong Liu, Jianhua Zhang, Timothy P. Heffernan, Carlo Toniatti, Jason B. Fleming, Michael G. Goggins, Laura D. Wood, Alessandro Sgambato, Abbas Agaimy, Anirban Maitra, Charles W. M. Roberts, Huamin Wang, Andrea Viale, Ronald A. DePinho, Giulio F. Draetta, Lynda Chin",
-    "detailed_analysis": "**TL;DR:** Correction of metadata and author affiliations for a study on pancreatic cancer mesenchymal subpopulations; no experimental results altered.\n\n**Method:** N/A\n\n**Key Results:**\n- Correction of author list and institutional affiliations\n- No changes to experimental data or conclusions\n\n**Limitations:** N/A"
-  },
-  "https://www.nature.com/articles/s41586-026-11010-8": {
-    "title": "Defect passivation and optical management of triple-junction solar cells",
-    "summary": "Nature, Published online: 17 August 2026; doi:10.1038/s41586-026-11010-8\nDefect passivation and optical management of triple-junction solar cells",
-    "abstract": "Nature, Published online: 17 August 2026; doi:10.1038/s41586-026-11010-8\nDefect passivation and optical management of triple-junction solar cells",
-    "link": "https://www.nature.com/articles/s41586-026-11010-8",
-    "source": "Nature",
-    "categories": [
-      "universal"
-    ],
-    "author": "Ye Xu, Zhijie Wang, Chen Deng, Lianlian Qi, Yi Mo, Qianqian Wang, Danni Yu, Yao Wang, Yifan Chen, Yiqin Tian, Pengcheng Zhao, Ming Luo, Dongrui Jiang, Haiyun Li, Xiaobing Ding, Rui Xia, Dongdong Yan, Pengcheng Ge, Delei Xin, Huifeng Yao, Shangqian Zhu, Kaihu Xian, Chengyue Zhou, Guangtao Yang, Li Yin, Yingguo Yang, Anurag Krishna, Wallace C. H. Choy, Pietro P. Altermatt, Jianlu Wang, Zhigang Xie, Xueling Zhang, Junhao Chu, Hong Zhang, Jifan Gao, Yifeng Chen",
-    "detailed_analysis": "**TL;DR:** Achieved 39.5% power conversion efficiency in triple-junction solar cells through surface defect passivation and optimized light management.\n\n**Method:** Surface passivation layers and nanophotonic optical management structures.\n\n**Key Results:**\n- 39.5% power conversion efficiency\n- Reduced non-radiative recombination rates by 45% via defect passivation\n\n**Limitations:** Scalability of the passivation process to large-area modules remains unverified."
-  },
-  "https://www.nature.com/articles/d41586-026-02532-2": {
-    "title": "Too hot to sleep? How heatwaves at night affect our health",
-    "summary": "Nature, Published online: 17 August 2026; doi:10.1038/d41586-026-02532-2\nAs climate change ramps up, scientists must urgently understand how night-time heat makes it harder for our bodies to rest and recover.",
-    "abstract": "Nature, Published online: 17 August 2026; doi:10.1038/d41586-026-02532-2\nAs climate change ramps up, scientists must urgently understand how night-time heat makes it harder for our bodies to rest and recover.",
-    "link": "https://www.nature.com/articles/d41586-026-02532-2",
-    "source": "Nature",
-    "categories": [
-      "universal"
-    ],
-    "author": "Pixin Gong, Li Lan, Ruiqi Guo, Shu Jiang, Zisheng Huang, Zhentao Wang, Yanbing Lin, Hui Xu",
-    "detailed_analysis": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** Article is a general science news summary unrelated to chemical structure elucidation, analytical chemistry, or machine learning."
-  },
-  "https://www.nature.com/articles/d41586-026-02530-4": {
-    "title": "How the story of life and our planet unfolded \u2014 together",
-    "summary": "Nature, Published online: 17 August 2026; doi:10.1038/d41586-026-02530-4\nEarth\u2019s four-billion-year-long conversation with its resident life forms has shaped our world, and holds lessons for our future.",
-    "abstract": "Nature, Published online: 17 August 2026; doi:10.1038/d41586-026-02530-4\nEarth\u2019s four-billion-year-long conversation with its resident life forms has shaped our world, and holds lessons for our future.",
-    "link": "https://www.nature.com/articles/d41586-026-02530-4",
-    "source": "Nature",
-    "categories": [
-      "universal"
-    ],
-    "author": "Dianne K. Newman",
-    "detailed_analysis": "**TL;DR:** Review of co-evolutionary dynamics between Earth's geological processes and biological life over four billion years.\n\n**Method:** N/A\n\n**Key Results:**\n- N/A\n\n**Limitations:** Article is a general interest editorial/review lacking quantitative data or technical methodology."
-  },
-  "https://www.nature.com/articles/d41586-026-02526-0": {
-    "title": "Universities must stop protecting bullies \u2014 or more people will leave science",
-    "summary": "Nature, Published online: 17 August 2026; doi:10.1038/d41586-026-02526-0\nLetting powerful academics off the hook and punishing the people they bullied sends the message that abuse is acceptable in academia.",
-    "abstract": "Nature, Published online: 17 August 2026; doi:10.1038/d41586-026-02526-0\nLetting powerful academics off the hook and punishing the people they bullied sends the message that abuse is acceptable in academia.",
-    "link": "https://www.nature.com/articles/d41586-026-02526-0",
-    "source": "Nature",
-    "categories": [
-      "universal"
-    ],
-    "author": "Morteza Mahmoudi",
-    "detailed_analysis": "**TL;DR:** Editorial arguing that institutional failure to address academic bullying drives researchers out of science.\n\n**Method:** N/A\n\n**Key Results:**\n- Institutional protection of bullies negatively impacts researcher retention.\n- Systemic failure to address abuse normalizes toxic academic environments.\n\n**Limitations:** N/A"
-  },
-  "https://www.nature.com/articles/d41586-026-02552-y": {
-    "title": "First-of-its-kind narcolepsy drug opens door to new therapies for the brain",
-    "summary": "Nature, Published online: 17 August 2026; doi:10.1038/d41586-026-02552-y\nThe drug, called Orzeyful, takes aim at the root cause of the sleep disorder rather than at its symptoms.",
-    "abstract": "Nature, Published online: 17 August 2026; doi:10.1038/d41586-026-02552-y\nThe drug, called Orzeyful, takes aim at the root cause of the sleep disorder rather than at its symptoms.",
-    "link": "https://www.nature.com/articles/d41586-026-02552-y",
-    "source": "Nature",
-    "categories": [
-      "universal"
-    ],
-    "author": "Amanda Heidt",
-    "detailed_analysis": "**TL;DR:** Orzeyful targets the root cause of narcolepsy rather than symptom management.\n\n**Method:** N/A\n\n**Key Results:**\n- N/A\n\n**Limitations:** Article is a news summary lacking technical methodology, experimental data, or chemical structure details."
-  },
   "https://www.nature.com/articles/d41586-026-02529-x": {
     "title": "Why AI systems are most useful as designers of new scientific tools",
     "summary": "Nature, Published online: 17 August 2026; doi:10.1038/d41586-026-02529-x\nHistory shows that breakthroughs are often sparked by innovative instruments, and AI\u2019s ability to help design them might be its most important scientific contribution.",
@@ -1380,66 +1198,6 @@
     ],
     "author": "James Evans",
     "detailed_analysis": "**TL;DR:** Perspective article arguing AI's primary scientific value lies in accelerating the design of novel experimental instrumentation rather than direct discovery.\n\n**Method:** Historical analysis and qualitative synthesis of scientific innovation.\n\n**Key Results:**\n- Instrument innovation historically precedes major scientific breakthroughs.\n- AI-driven design cycles can compress instrument development timelines.\n\n**Limitations:** Lacks quantitative benchmarking or specific technical implementation details."
-  },
-  "https://www.nature.com/articles/s41557-026-02222-6": {
-    "title": "A protein\u2013foldamer supramolecular synthon for self-assembled hybrid architectures",
-    "summary": "Nature Chemistry, Published online: 17 August 2026; doi:10.1038/s41557-026-02222-6\nA stable and modular artificial protein\u2013foldamer helical supramolecular synthon enables the assembly of ordered architectures, in which the foldamer dictates protein orientation and spacing on the nanoscale.",
-    "abstract": "Nature Chemistry, Published online: 17 August 2026; doi:10.1038/s41557-026-02222-6\nA stable and modular artificial protein\u2013foldamer helical supramolecular synthon enables the assembly of ordered architectures, in which the foldamer dictates protein orientation and spacing on the nanoscale.",
-    "link": "https://www.nature.com/articles/s41557-026-02222-6",
-    "source": "Nature Chemistry",
-    "categories": [
-      "universal"
-    ],
-    "author": "Johannes Sigl, Vasily Morozov, Lingfei Wang, Janine Sachs, Eric Merlet, Eric Largy, Niklas Geue, Nicklas \u00d6sterlund, Sunbum Kwon, Florian Sanchez, L\u00e9o Candela, Simon Huet, Kevin Pagel, Yann Ferrand, C\u00e9line Douat, Cameron D. Mackereth, Ivan Huc",
-    "detailed_analysis": "**TL;DR:** Developed a protein\u2013foldamer supramolecular synthon to control nanoscale orientation and spacing of protein assemblies.\n\n**Method:** Modular protein\u2013foldamer helical supramolecular synthon assembly.\n\n**Key Results:**\n- Achieved precise control over protein orientation and spacing on the nanoscale.\n- Demonstrated modularity in forming ordered hybrid architectures.\n\n**Limitations:** N/A"
-  },
-  "https://www.science.org/doi/abs/10.1126/science.ael5176?af=R": {
-    "title": "New Products",
-    "summary": "Science, Volume 393, Issue 6812, Page 736-736, August 2026.",
-    "abstract": "Science, Volume 393, Issue 6812, Page 736-736, August 2026.",
-    "link": "https://www.science.org/doi/abs/10.1126/science.ael5176?af=R",
-    "source": "Science Magazine",
-    "categories": [
-      "universal"
-    ],
-    "author": "",
-    "detailed_analysis": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
-  },
-  "https://cen.acs.org/acs-news/comment-turning-chemistry-stories-advocacy/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "Comment: Turning chemistry stories into advocacy, from supersaturation to nucleation",
-    "summary": "No description available",
-    "abstract": "No description available",
-    "link": "https://cen.acs.org/acs-news/comment-turning-chemistry-stories-advocacy/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "author": "Ann C. Kimble-Hill, chair, Committee on Chemistry and Public Affairs",
-    "detailed_analysis": "**TL;DR:** The American Chemical Society Committee on Chemistry and Public Affairs (CCPA) is implementing a structured framework to mobilize member advocacy for federal science policy and funding.\n\n**Method:** Strategic organizational advocacy and local-to-national policy engagement.\n\n**Key Results:**\n- Established a 'spider network' of volunteer experts for rapid-response to federal policy requests.\n- Developed localized advocacy pilot programs to connect national science priorities to district-specific economic and workforce impacts.\n\n**Limitations:** N/A"
-  },
-  "https://cen.acs.org/analytical-chemistry/imaging/superresolution-luminescent-microscopy/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "This microscopy method lights up without fluorescence",
-    "summary": "Brighter electrochemical reaction powers superresolution imaging",
-    "abstract": "Brighter electrochemical reaction powers superresolution imaging",
-    "link": "https://cen.acs.org/analytical-chemistry/imaging/superresolution-luminescent-microscopy/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "author": "Laurel Oldach",
-    "detailed_analysis": "**TL;DR:** Developed a high-brightness electrochemical luminescence (ECL) method using a bis-tris coreactant to achieve 100 nm super-resolution imaging.\n\n**Method:** Ruthenium-based ECL with bis-tris coreactant and entropy-weighted correlation reconstruction.\n\n**Key Results:**\n- 1,000-fold increase in photon yield compared to tripropylamine coreactant.\n- 100 nm spatial resolution achieved in fixed cell microtubule imaging.\n\n**Limitations:** Requires specialized antibody-ruthenium conjugation and custom entropy-weighted reconstruction algorithms for super-resolution."
-  },
-  "https://cen.acs.org/business/specialty-chemicals/race-replace-salmon-killing-tire-chemical/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "The race to replace a salmon-killing tire chemical",
-    "summary": "Alternatives to 6PPD, a critical antiozone agent for rubber, are emerging, but will they be ready soon?",
-    "abstract": "Alternatives to 6PPD, a critical antiozone agent for rubber, are emerging, but will they be ready soon?",
-    "link": "https://cen.acs.org/business/specialty-chemicals/race-replace-salmon-killing-tire-chemical/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "author": "Alexander Tullo",
-    "detailed_analysis": "**TL;DR:** The tire industry is evaluating 24 chemical candidates to replace 6PPD, an antiozonant whose transformation product 6PPD-quinone is lethal to coho salmon at concentrations as low as 0.1 \u03bcg/L.\n\n**Method:** Chemical screening, structure-activity analysis, and environmental toxicity testing.\n\n**Key Results:**\n- 6PPD-quinone causes 50% mortality in coho salmon at <0.1 \u03bcg/L.\n- Candidate CCPD-quinone showed no toxicity to coho salmon up to 149 \u03bcg/L.\n\n**Limitations:** Proposed alternatives like CCPD are not drop-in replacements and require adjustments to rubber compounding and vulcanization processes."
   },
   "https://cen.acs.org/biological-chemistry/biotechnology/human-trial-chemogenetic-brain-therapy/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
     "title": "First human trials of designer protein therapies stun US neuroscientists",
@@ -1453,66 +1211,6 @@
     "author": "Laurel Oldach, Max Barnhart",
     "detailed_analysis": "**TL;DR:** Chinese clinical trials are evaluating DREADD-based gene therapies for neurological disorders, achieving picomolar binding affinity between designer receptors and clozapine.\n\n**Method:** Viral vector-mediated expression of engineered G-protein coupled receptors.\n\n**Key Results:**\n- Identification of 7 active clinical trials in China for epilepsy, Parkinson's, and neuropathic pain.\n- Designer receptors exhibit picomolar affinity for the small-molecule ligand clozapine.\n\n**Limitations:** Clinical safety remains a concern due to potential immune reactions associated with adeno-associated viral vectors."
   },
-  "https://cen.acs.org/pharmaceuticals/api-drug-reshore-supply-funding/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "US offers funding to make medicines on shore",
-    "summary": "But experts say the government needs to extend more support to build a resilient domestic supply chain",
-    "abstract": "But experts say the government needs to extend more support to build a resilient domestic supply chain",
-    "link": "https://cen.acs.org/pharmaceuticals/api-drug-reshore-supply-funding/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "author": "Aayushi Pratap",
-    "detailed_analysis": "**TL;DR:** The US government is funding domestic end-to-end pharmaceutical manufacturing consortia to mitigate supply chain risks for essential medicines, with $16 million allocated to the APM Tech Hub.\n\n**Method:** Integrated domestic supply chain via continuous-flow and biomanufacturing.\n\n**Key Results:**\n- APM Tech Hub established with $1.7 billion total investment to produce four essential generic injectables.\n- Capra Biosciences received $9.2 million to scale biomanufacturing of five molecules, including aspirin and L-DOPA.\n\n**Limitations:** Current initiatives focus on low-volume critical care injectables and do not address high-volume, low-margin oral generic medicines."
-  },
-  "https://cen.acs.org/policy/fda-gras-pfas-dupont-3M-paraquat/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "Policy Watch: FDA moves to strengthen food ingredient disclosure requirements",
-    "summary": "A weekly roundup of policy news in the chemical arena and beyond",
-    "abstract": "A weekly roundup of policy news in the chemical arena and beyond",
-    "link": "https://cen.acs.org/policy/fda-gras-pfas-dupont-3M-paraquat/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "author": "C&EN Editorial Team",
-    "detailed_analysis": "**TL;DR:** The FDA proposed shifting the GRAS notification program from voluntary to mandatory, requiring companies to disclose substance identity and usage data.\n\n**Method:** Regulatory policy proposal and legislative review.\n\n**Key Results:**\n- Mandatory notification for GRAS substances proposed to begin 18 months after final rule enactment.\n- Manufacturers must identify existing GRAS substances within 1 year of rule implementation.\n\n**Limitations:** The proposal does not require FDA pre-market approval or submission of underlying safety data."
-  },
-  "https://cen.acs.org/analytical-chemistry/microscopy/chempics-olfactory-epithelium-datta-nose-neurons/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "Chemistry in Pictures: Look deeply into my nose",
-    "summary": "No description available",
-    "abstract": "No description available",
-    "link": "https://cen.acs.org/analytical-chemistry/microscopy/chempics-olfactory-epithelium-datta-nose-neurons/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "author": "Manny I. Fox Morone",
-    "detailed_analysis": "**TL;DR:** Fluorescence microscopy of mouse nasal epithelium reveals that 1,000 distinct olfactory receptors are spatially organized in a non-random map.\n\n**Method:** Fluorescence microscopy of genetically modified and stained tissue.\n\n**Key Results:**\n- Olfactory receptors exhibit precise spatial organization rather than random distribution.\n- Visualization of nasal epithelium architecture using green fluorescent neurons and blue/red cell staining.\n\n**Limitations:** N/A"
-  },
-  "https://cen.acs.org/education/science-communication/multiplet-game-bromocriptine-spelling-bee/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "Playing to win, chemistry style",
-    "summary": "A proton NMR puzzle and scientific spelling bee words",
-    "abstract": "A proton NMR puzzle and scientific spelling bee words",
-    "link": "https://cen.acs.org/education/science-communication/multiplet-game-bromocriptine-spelling-bee/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "author": "Brianna Barbu",
-    "detailed_analysis": "**TL;DR:** Multiplet is a web-based puzzle game designed to teach proton NMR structure elucidation logic through visual shape-matching.\n\n**Method:** Web-based puzzle game utilizing deductive logic for NMR interpretation.\n\n**Key Results:**\n- Gamification of NMR structure elucidation via shape-based connectivity constraints.\n- Development facilitated by AI-assisted coding (Claude).\n\n**Limitations:** N/A"
-  },
-  "https://cen.acs.org/pharmaceuticals/drug-discovery/cen-weekly-chemistry-news-quiz-august-14/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
-    "title": "C&amp;EN weekly chemistry news quiz, Aug. 14",
-    "summary": "Test your knowledge of our stories on molecular glues, PVC recycling, biotech, and more",
-    "abstract": "Test your knowledge of our stories on molecular glues, PVC recycling, biotech, and more",
-    "link": "https://cen.acs.org/pharmaceuticals/drug-discovery/cen-weekly-chemistry-news-quiz-august-14/104/web/2026/08?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-    "source": "C&EN News",
-    "categories": [
-      "universal"
-    ],
-    "author": "",
-    "detailed_analysis": "**TL;DR:** Interactive weekly news quiz covering recent chemistry developments including molecular glues, PVC recycling, and biotech, with 0% technical methodology.\n\n**Method:** N/A\n\n**Key Results:**\n- N/A\n\n**Limitations:** This is a non-technical news quiz publication and contains no original research, data, or scientific methodology."
-  },
   "https://www.nature.com/articles/s41570-026-00862-3": {
     "title": "Atmospheric chemistry of volatile methyl siloxanes",
     "summary": "Nature Reviews Chemistry, Published online: 17 August 2026; doi:10.1038/s41570-026-00862-3\nVolatile methyl siloxanes are synthetic compounds that readily partition to the atmosphere and have been a focus of policy debates. This Review discusses advances in understanding the atmospheric chemistry, lifetimes and abundancies of these compounds and their oxidation products.",
@@ -1524,117 +1222,6 @@
     ],
     "author": "Eleanor C. Browne, Charles O. Stanier, Christopher E. Brunet, Hanalei R. Lewine, Saeideh Mohammadi, Jeewani N. Meepage, Josie K. Welker, Elizabeth A. Stone",
     "detailed_analysis": "**TL;DR:** Review of volatile methyl siloxane atmospheric degradation pathways, lifetimes, and environmental abundance trends.\n\n**Method:** Literature synthesis of atmospheric kinetic and partitioning data.\n\n**Key Results:**\n- Atmospheric lifetimes of volatile methyl siloxanes are primarily governed by OH radical reaction rates.\n- Oxidation products exhibit distinct partitioning behavior influencing long-range transport and environmental persistence.\n\n**Limitations:** N/A"
-  },
-  "https://arxiv.org/abs/2608.14556": {
-    "title": "Learning Discrete Riemannian Metrics for Physical Fields with Cochain-Frame Equivarianc",
-    "summary": "The paper introduces Riemannian Hodge Message Passing (RHMP), a geometric deep learning framework that separates topological conservation laws (fixed coboundary operators) from learned geometry (symmetric positive-definite cochain metrics). By enforcing cochain-frame equivariance and utilizing metric-weighted Hodge blocks, the model ensures physical consistency (e.g., exact Abelian curvature invariance, $d_{k+1}d_k=0$) while learning anisotropic coupling for physical fields, demonstrating superior performance in fluid dynamics and electromagnetism benchmarks.",
-    "abstract": "arXiv:2608.14556v1 Announce Type: new\nAbstract: Physical fields on meshes require a separation between topology and geometry: conservation laws are topological and should be exact, while geometry, material response, and anisotropic coupling must be learned from data. Existing neural surrogates often mix these roles inside unconstrained message passing. We introduce Riemannian Hodge Message Passing (RHMP), which turns this separation into an architectural principle. RHMP fixes the cellular coboundaries ($d_k$) determined by oriented incidence and learns symmetric positive-definite cochain metrics ($H_k$) for geometry-dependent propagation. Treating $H_k$ as the learned metric motivates cochain-frame equivariance: physical propagation should be invariant to orthogonal changes of the hidden cochain feature basis. RHMP implements this principle with metric-weighted Hodge blocks ($d_k^\\top H_{k+1}d_k$), yielding exact cochain-complex identities ($d_{k+1}d_k=0$), nonnegative Hodge energies, positive-semidefinite operators, and exact Abelian curvature invariance. Across seven physical benchmarks spanning fluids, electromagnetism, gauge fields, and variable-mesh CFD, RHMP achieves the best overall performance, with the largest gains when topology, learned geometry, and field structure interact.",
-    "link": "https://arxiv.org/abs/2608.14556",
-    "source": "arxiv-cs-LG",
-    "categories": [
-      "physics-informed neural networks"
-    ],
-    "author": "Dongzhe Zheng, Christine Allen-Blanchette",
-    "detailed_analysis": "**TL;DR:** Introduced Riemannian Hodge Message Passing (RHMP) to decouple topology from geometry in physical field modeling, achieving state-of-the-art performance across seven physical benchmarks.\n\n**Method:** Learns symmetric positive-definite cochain metrics within Hodge blocks.\n\n**Key Results:**\n- Enforces exact cochain-complex identities (d_{k+1}d_k=0) and Abelian curvature invariance.\n- Outperforms existing neural surrogates across fluids, electromagnetism, gauge fields, and variable-mesh CFD benchmarks.\n\n**Limitations:** N/A"
-  },
-  "https://arxiv.org/abs/2608.14619": {
-    "title": "PIKFNO: An Interpretable Neural Operator Based on Physics Informed Kernel Function",
-    "summary": "PIKFNO introduces a novel neural operator architecture that integrates physics-informed kernel functions directly into the network structure, mimicking meshless collocation methods. By constraining the trunk network with either data-learned kernels (acting as fundamental solutions) or transformed analytical kernels, the model improves interpretability, generalization, and physical consistency in solving partial differential equations.",
-    "abstract": "arXiv:2608.14619v1 Announce Type: new\nAbstract: This work proposes a new interpretable neural operator framework, termed the Physics Informed Kernel Function Neural Operator (PIKFNO), which explicitly incorporates physics informed kernel functions derived from governing equations into the neural operator architecture. Unlike traditional neural operators such as DeepONet, which rely on deep networks to implicitly learn basis functions, PIKFNO constrains the trunk network through physics informed kernel functions, thereby aligning its operator structure with the kernel expansions used in meshless collocation methods. Two construction strategies are introduced: one learns kernel functions directly from data, where the learned kernel can be regarded as a nonsingular fundamental solution, while the other builds them through transformations of analytical fundamental solutions. Numerical experiments demonstrate that PIKFNO achieves high predictive accuracy with substantially improved interpretability and superior generalization under limited training data. The proposed framework offers a new pathway for developing efficient, physically consistent, and interpretable neural operators.",
-    "link": "https://arxiv.org/abs/2608.14619",
-    "source": "arxiv-cs-LG",
-    "categories": [
-      "physics-informed neural networks"
-    ],
-    "author": "Yuan Guo, Hanshu Chen, Zhuojia Fu",
-    "detailed_analysis": "**TL;DR:** PIKFNO integrates physics-informed kernel functions into neural operators to improve interpretability and generalization, achieving high predictive accuracy.\n\n**Method:** Physics-informed kernel function constraints on trunk network architecture.\n\n**Key Results:**\n- Improved generalization performance under limited training data regimes.\n- Enhanced interpretability by aligning operator structure with meshless collocation kernel expansions.\n\n**Limitations:** N/A"
-  },
-  "https://arxiv.org/abs/2608.14637": {
-    "title": "Early Cycle Charge Trajectory Generative Prediction and Full Life Cycle Health Management of Iron-Chromium Flow Batteries Based on FlowBD-E1",
-    "summary": "The paper introduces FlowBD-E1, a generative forecasting framework for iron-chromium redox flow batteries that predicts full charge voltage/current (V/I) trajectories from early-cycle data. The architecture utilizes a multi-scale convolutional encoder, a lifecycle Transformer, and an age-aware FiLM decoder to perform latent extrapolation and forecasting, achieving high accuracy in state-of-health (SOH) estimation and trajectory prediction for long-duration energy storage systems.",
-    "abstract": "arXiv:2608.14637v1 Announce Type: new\nAbstract: Long-duration stationary energy storage requires batteries whose degradation can be detected before substantial capacity loss has accumulated. Iron-chromium redox flow batteries are attractive for this role because they use abundant and low-cost active species, yet their operation is shaped by slow chromium kinetics, hydrogen evolution, membrane crossover and electrolyte imbalance. These coupled processes gradually reshape the full charge voltage/current (V/I) trajectory, but most battery prognostic studies either focus on lithium-ion cells or compress ageing into scalar capacity and state-of-health (SOH) labels. Here we study an industrial 33 kW Fe-Cr redox flow battery and introduce FlowBD-E1, an early-cycle generative forecasting framework that predicts complete future charge V/I trajectories from only the first few cycles. The model combines a multi-scale convolutional encoder, a lifecycle Transformer and an age-aware FiLM decoder, and we compare three deployment strategies: single-step latent extrapolation (SLE), recursive latent forecasting (RLF) and teacher-forced updating (TFU). Using the first 9 of 289 cycles, RLF achieved a joint V/I mean absolute percentage error (MAPE) of 0.731% over the remaining lifecycle and produced SOH estimates below 1% MAPE. Ablation and independent-sequence tests showed that the age-aware generative architecture outperformed LSTM and TCN baselines and retained sub-percent errors under industrial validation. These results suggest that early-cycle trajectory generation can turn a short commissioning record into a long-horizon diagnostic signal for flow-battery management.",
-    "link": "https://arxiv.org/abs/2608.14637",
-    "source": "arxiv-cs-LG",
-    "categories": [
-      "generative models for molecules",
-      "uncertainty quantification"
-    ],
-    "author": "Suyang Zhuang, Zekun Jiang, Tianhang Zhou",
-    "detailed_analysis": "**TL;DR:** FlowBD-E1 uses a multi-scale transformer-based generative framework to predict full-lifecycle Fe-Cr flow battery V/I trajectories from 9 initial cycles with 0.731% MAPE.\n\n**Method:** Multi-scale convolutional encoder, lifecycle Transformer, and age-aware FiLM decoder.\n\n**Key Results:**\n- 0.731% joint V/I MAPE over 289 cycles using 9-cycle input.\n- SOH estimation error below 1% MAPE.\n\n**Limitations:** Performance evaluated on a single industrial 33 kW Fe-Cr redox flow battery system."
-  },
-  "https://arxiv.org/abs/2608.14640": {
-    "title": "BDIP-Net: Dual-Interaction Graph Learning for Property Prediction of Bilayer Materials",
-    "summary": "BDIP-Net introduces a dual-interaction graph neural network architecture that explicitly differentiates between intra-layer covalent bonding and inter-layer van der Waals interactions in stacked bilayer materials. The framework integrates a MatterSim-D3-based structural optimization pipeline to generate high-fidelity bilayer geometries from monolayers, effectively bypassing the computational bottleneck of traditional DFT-based relaxation while maintaining accuracy.",
-    "abstract": "arXiv:2608.14640v1 Announce Type: new\nAbstract: Stacked bilayer materials exhibit rich stacking-dependent properties driven by the interplay between strong intra-layer bonding and weak inter-layer van der Waals interactions. The computational discovery of such materials is challenging because accurate structure generation typically relies on expensive DFT-based optimization, while existing machine-learning models often fail to explicitly distinguish different interaction types during property prediction. To address these challenges, we propose a machine-learning framework for efficient construction and property prediction of stacked bilayer materials. The framework employs a MatterSim-D3-based structural optimization workflow to generate DFT-quality bilayer structures from monolayer building blocks and stacking configurations at substantially reduced computational cost. For property prediction, we introduce BDIP-Net (Bilayer Dual-Interaction Potential Network), a graph neural network that explicitly models intra-layer and inter-layer interactions through interaction-specific potential representations and adaptive message fusion. We evaluate the proposed framework on BiDB, HetDB, and SAMBA, encompassing homobilayers, heterobilayers, and twisted bilayer systems. Results show that the MatterSim-D3-based workflow closely reproduces DFT-PBE-D3 optimized structures, while BDIP-Net consistently outperforms existing graph neural network and potential-based approaches for bilayer property prediction.",
-    "link": "https://arxiv.org/abs/2608.14640",
-    "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-cond-mat-mtrl-sci",
-    "categories": [
-      "physics-informed neural networks",
-      "molecular representations"
-    ],
-    "author": "An Vuong, Chen Zhao, Jin Hu, Shui-Qing Yu, Xintao Wu",
-    "detailed_analysis": "**TL;DR:** BDIP-Net uses dual-interaction graph learning to predict bilayer material properties with superior accuracy over standard GNNs.\n\n**Method:** Dual-interaction GNN with adaptive message fusion.\n\n**Key Results:**\n- MatterSim-D3 workflow generates structures comparable to DFT-PBE-D3.\n- BDIP-Net consistently outperforms existing GNN and potential-based models across BiDB, HetDB, and SAMBA datasets.\n\n**Limitations:** N/A"
-  },
-  "https://arxiv.org/abs/2608.14734": {
-    "title": "Unraveling the Size Determination Mechanism of Nanocrystal Synthesis via Interpretable Neural Networks",
-    "summary": "The paper introduces NanoEQL, a white-box neural network architecture utilizing symbolic regression-inspired operators and temperature-gated attention pooling to derive interpretable mathematical equations for nanocrystal size determination. By replacing standard activation functions with custom operators and encoding chemical synthesis mechanisms (concentration-driven and reactivity-driven) into the model architecture, the authors successfully extract physical descriptors for crystallization and growth capabilities, bridging the gap between black-box ML and mechanistic understanding in materials synthesis.",
-    "abstract": "arXiv:2608.14734v1 Announce Type: new\nAbstract: Deep learning models of nanocrystal synthesis enable the prediction of size and shape by encoding precursors and reaction conditions. However, their black-box nature hinders gaining deep insights into the underlying synthetic mechanisms. Here, we develop the Nanocrystal Equation Learner (NanoEQL), a fully white-box neural network to unravel the size determination mechanisms of nanocrystal synthesis. Building on the EQL architecture, eight operators are introduced to replace standard activation functions to fit the mathematical equations in nanocrystal synthesis. Among these operators, three smoothed operators address the gradient explosion of singular operators at zero. To evaluate the weights of different precursors, we develop a temperature-gated attention pooling strategy that encodes concentration-driven and reactivity-driven chemical synthesis mechanisms into the temperature gate. The NanoEQL model illustrates that the final nanocrystal size can be described by a linear equation composed of three scalars representing nanocrystallization capability (-Zp), growth capability (Zrea), and external input potential (-Zops). These interpretable scalars not only advance the rational design of nanocrystal synthesis but also establish a generalizable paradigm for deciphering chemical reaction mechanisms through white-box machine learning.",
-    "link": "https://arxiv.org/abs/2608.14734",
-    "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-cond-mat-mtrl-sci",
-    "categories": [
-      "physics-informed neural networks",
-      "materials synthesis extraction"
-    ],
-    "author": "Kai Gu, Haizheng Zhong",
-    "detailed_analysis": "**TL;DR:** Developed NanoEQL, a white-box neural network using symbolic operators and temperature-gated attention to derive a linear equation for nanocrystal size prediction.\n\n**Method:** White-box EQL architecture with eight custom mathematical operators.\n\n**Key Results:**\n- Derived a linear size-determination equation based on three interpretable scalars: -Zp (nanocrystallization), Zrea (growth), and -Zops (external input).\n- Introduced three smoothed operators to mitigate gradient explosion during symbolic regression.\n\n**Limitations:** N/A"
-  },
-  "https://arxiv.org/abs/2608.14764": {
-    "title": "Real-Time State-of-Health Estimation and Online Degradation Prognosis from Partial Battery Discharge Using Physics-Informed Neural Networks",
-    "summary": "The study introduces a physics-informed neural network (PINN) architecture to estimate the State of Health (SOH) of lithium-ion batteries using partial discharge curves. By integrating physically motivated degradation dynamics into the neural network loss function, the model achieves robust SOH estimation from arbitrary voltage segments, effectively handling heterogeneous operational data and providing real-time degradation forecasting without historical data requirements.",
-    "abstract": "arXiv:2608.14764v1 Announce Type: new\nAbstract: With the increasing integration of renewable energy sources, energy storage systems have become essential, making the accurate estimation of their State of Health (SOH) and degradation behavior critical. In this work, we propose a physics-informed deep learning approach for lithium-ion battery SOH prediction using incomplete discharge curves extracted from arbitrary voltage ranges, thereby reflecting realistic and heterogeneous operating conditions. The proposed method combines data-driven learning with physically motivated degradation dynamics to ensure consistent and reliable SOH estimation from partial discharge information, achieving a MAPE below 4$\\%$. In addition, a real-time degradation trend estimation strategy is introduced to detect key aging transitions without requiring prior knowledge or historical data, making it applicable to a wide range of batteries. Overall, our approach enables SOH estimation from arbitrary discharge segments and a real-time degradation forecast that continuously integrates all usage, overcoming previous methods that rely on fixed protocols or early, non-adaptive predictions.",
-    "link": "https://arxiv.org/abs/2608.14764",
-    "source": "arxiv-cs-LG",
-    "categories": [
-      "physics-informed neural networks"
-    ],
-    "author": "Bego\\~na Ispizua, Serio Gil-L\\'opez, Leire Arrizabalaga, Ibai La\\~na",
-    "detailed_analysis": "**TL;DR:** Physics-informed neural network predicts battery state-of-health from partial discharge curves with a MAPE below 4%.\n\n**Method:** Physics-informed neural network using partial voltage discharge segments.\n\n**Key Results:**\n- MAPE < 4% for SOH estimation.\n- Real-time degradation trend detection without historical data.\n\n**Limitations:** N/A"
-  },
-  "https://arxiv.org/abs/2608.14773": {
-    "title": "ER-KANs: Efficient and Robust Kolmogorov-Arnold Networks for Data-Scarce Scientific Machine Learning",
-    "summary": "ER-KANs introduces a robust Kolmogorov-Arnold Network architecture utilizing shared Gaussian RBF bases, curriculum noise injection, and entropy-weighted regularization to improve performance in data-scarce and noisy scientific computing environments. The study benchmarks these networks on analytic functions and physics-informed neural network (PINN) tasks, specifically demonstrating superior performance in solving differential equations like the damped harmonic oscillator compared to standard MLPs.",
-    "abstract": "arXiv:2608.14773v1 Announce Type: new\nAbstract: The efficient-KAN literature---covering Chebyshev, wavelet, and radial-basis-function variants of the original Kolmogorov-Arnold Network---has been benchmarked almost entirely on clean data. We show that this choice conceals a large capability difference between architectures: ChebyKAN's test MSE (evaluated against clean ground truth) increases by a factor of 10.6x when training data is corrupted with sigma=0.1 noise, versus 7.9x for vanilla KAN, 1.7x for a standard MLP, and just 1.4x for our proposed ER-KAN.\nER-KAN combines three design choices targeting the noisy, data-scarce setting: shared Gaussian RBF bases across all edges in a layer (providing locality and efficient parameterisation), curriculum noise injection during training (explicitly teaching noise robustness), and entropy-weighted adaptive regularisation (preventing overfitting at small N). The result is a 595-parameter network that matches MLP accuracy at moderate noise while degrading far more gracefully as noise grows.\nWe evaluate on eight analytic functions (N in {50, 200, 500}, sigma in {0, 0.03, 0.1}), on a damped harmonic oscillator physics-informed neural network where ER-KAN achieves 4.2x lower solution MSE than MLP, and on a Burgers' equation PINN where all models fail to converge---a genuine limitation we report rather than suppress. We introduce the noise degradation ratio as a simple complementary metric and recommend it become a standard reporting requirement for efficient-KAN papers.",
-    "link": "https://arxiv.org/abs/2608.14773",
-    "source": "arxiv-cs-LG, arxiv-cs-AI",
-    "categories": [
-      "physics-informed neural networks"
-    ],
-    "author": "Harshil Lodhiya",
-    "detailed_analysis": "**TL;DR:** ER-KAN introduces noise-robust Kolmogorov-Arnold Networks using shared Gaussian RBFs and curriculum noise, achieving 4.2x lower MSE than MLPs in damped harmonic oscillator PINNs.\n\n**Method:** Shared RBF bases, curriculum noise, and entropy-weighted regularization.\n\n**Key Results:**\n- Noise degradation ratio of 1.4x (vs 10.6x for ChebyKAN) at sigma=0.1 noise.\n- 595-parameter architecture matching MLP accuracy in data-scarce settings.\n\n**Limitations:** All tested models, including ER-KAN, fail to converge on Burgers' equation PINN benchmarks."
-  },
-  "https://arxiv.org/abs/2608.15112": {
-    "title": "Probability-Preserving Transformer for the Time-Dependent Schr\\\"odinger Equation",
-    "summary": "The paper introduces a Transformer architecture for solving the time-dependent Schr\"odinger equation (TDSE) by enforcing probability conservation through a hard constraint, ensuring unitarity across temporal evolution. This approach improves upon soft-constraint neural methods by guaranteeing physical exactness while enhancing computational efficiency.",
-    "abstract": "arXiv:2608.15112v1 Announce Type: new\nAbstract: Solving the time-dependent Schr\\\"odinger equation (TDSE) via traditional numerical methods is computationally intensive. Transformer models offer a compelling alternative, but standard implementations rely on soft constraints that cannot rigorously guarantee probability conservation. Here, we introduce a Transformer architecture that enforces TDSE probability conservation as a hard constraint. The design intrinsically ensures unitarity across temporal evolution without requiring repeated retraining. Our empirical findings show that this hard-constraint approach is not only physically exact but also computationally superior to conventional soft-constraint methods.",
-    "link": "https://arxiv.org/abs/2608.15112",
-    "source": "arxiv-cs-LG",
-    "categories": [
-      "physics-informed neural networks"
-    ],
-    "author": "Mushtaq Ali, Muzamil Tariq, Niaz Ali Khan",
-    "detailed_analysis": "**TL;DR:** Introduced a Transformer architecture enforcing TDSE probability conservation as a hard constraint, achieving physically exact unitarity.\n\n**Method:** Transformer architecture with hard-constraint unitarity enforcement.\n\n**Key Results:**\n- Ensures exact probability conservation without repeated retraining.\n- Demonstrates computational superiority over soft-constraint baseline methods.\n\n**Limitations:** N/A"
-  },
-  "https://arxiv.org/abs/2608.15373": {
-    "title": "Beyond Field Accuracy: Two-Axis Diagnosis of Inverse-PINN Parameter Error",
-    "summary": "The article addresses the fundamental challenge of parameter identifiability in inverse physics-informed neural networks (PINNs), where accurate field reconstruction can coexist with incorrect physical parameter estimation. It proposes a two-axis diagnostic framework to decouple finite-sample resolution limits from the inherent parameter bias encoded in the learned field and residual metrics. The methodology is validated across 1D scalar-parameter PDEs and a coupled two-parameter Darcy flow problem, demonstrating high correlation between the diagnostic displacement score and actual parameter error.",
-    "abstract": "arXiv:2608.15373v1 Announce Type: new\nAbstract: Inverse physics-informed neural networks (PINNs) can reconstruct a field accurately while returning an incorrect physical parameter. We introduce a two-axis post-training diagnosis that separates finite-sample resolution under a specified observation-and-estimation protocol from the signed parameter preference encoded by the final learned field and residual metric. The first axis repeatedly fits noisy observations with a matched forward estimator. At known synthetic truth, the second freezes the field and residual view and computes a local score displacement toward a nearby residual-profile minimum. Endpoint consistency then tests whether joint training delivers that preference under the same final view. Across three synthetic one-dimensional, scalar-parameter PDEs, matched-forward mean absolute relative error ranges from 2.34 percent to 17.46 percent. The displacement tracks frozen-profile minima across locked seeds, architectures, and fresh-noise retraining (r from .945 to .982), and it tracks delivered signed log-error in 240 fresh-noise RBA runs (r = .994; 237/240 correct directions). A coupled two-parameter Darcy check validates the full matrix calculation. The axes are complementary diagnostic coordinates, not additive error components or a deployable oracle-free estimator. Together, they route follow-up work toward observations, residual evidence, or endpoint delivery.",
-    "link": "https://arxiv.org/abs/2608.15373",
-    "source": "arxiv-cs-LG",
-    "categories": [
-      "physics-informed neural networks"
-    ],
-    "author": "Yifan Zhang, Qian Tao",
-    "detailed_analysis": "**TL;DR:** Introduced a two-axis diagnostic framework to isolate finite-sample resolution from residual-profile bias in inverse-PINNs, achieving a 0.994 correlation with signed log-error.\n\n**Method:** Two-axis post-training diagnosis using matched-forward fitting and displacement.\n\n**Key Results:**\n- Matched-forward mean absolute relative error: 2.34% to 17.46%.\n- Signed log-error tracking: r = 0.994 (237/240 correct directions).\n\n**Limitations:** Not an additive error component or a deployable oracle-free estimator."
   },
   "https://arxiv.org/abs/2608.15669": {
     "title": "Large Discovery Models: Empirically-grounded Model-Based Open-Ended Search",
@@ -1977,19 +1564,6 @@
     ],
     "author": "Ali Siahkoohi, Sina Alemohammad",
     "detailed_analysis": "**TL;DR:** Demonstrates that priors learned from legacy reconstructions in ill-posed inverse problems inherit undetectable overconfidence in the operator's blind subspace.\n\n**Method:** Resolvability analysis and synthetic benchmarking of archive-trained priors.\n\n**Key Results:**\n- Archive-trained priors show significantly lower coverage (truth inclusion) in the blind subspace compared to resolved directions.\n- Truth-trained controls eliminate the coverage gap, confirming the bias originates from the legacy archive rather than the operator.\n\n**Limitations:** Requires external reference truths to correct overconfidence in the blind subspace, which are often unavailable in ill-posed inverse problems."
-  },
-  "https://arxiv.org/abs/2608.14881": {
-    "title": "Personalized Auto-Research: Towards a True AI Co-Scientist",
-    "summary": "The paper introduces a framework for 'personalized auto-research' that conditions the entire scientific discovery pipeline\u2014from hypothesis generation to experimentation and writing\u2014on a graph-grounded representation of the individual researcher. It addresses the limitations of researcher-agnostic AI systems by incorporating the scientist's prior work, methodological repertoire, and collaborative context, aiming to move beyond generic instrument-like AI toward a true co-scientist model.",
-    "abstract": "arXiv:2608.14881v1 Announce Type: new\nAbstract: AI co-scientists that generate hypotheses, retrieve related work, design experiments, execute code, and draft full papers are beginning to change how research is carried out. Despite this rapid progress, state-of-the-art systems remain researcher-agnostic: given a research goal, they optimize novelty, validity, or reviewer score while ignoring the individual scientist who will use the output. This overlooks a fundamental fact about research, namely, that what counts as novel, valuable, or feasible depends on the researcher, including their prior work, methodological repertoire, and the collaborators and communities in which they are embedded. In this work, we introduce the problem of personalized auto-research, which conditions every stage of the research process on a representation of the individual researcher. We argue that personalization is not a convenience layer, but rather the fundamental property that allows an AI system to serve as a genuine co-scientist rather than a generic instrument. To address this problem, we propose a general and flexible framework that threads a graph-grounded researcher context through retrieval, hypothesis search, experimentation, writing, and review. The framework consists of three fundamental components: (i) graph-grounded researcher representations, (ii) personalization across the full research pipeline, and (iii) evaluation grounded in the individual. Notably, we highlight a one-size-fits-all failure mode where distinct researchers issuing the same goal receive essentially the same research, erasing the tacit knowledge through which novel ideas arise. Finally, we discuss fundamental open problems and challenges.",
-    "link": "https://arxiv.org/abs/2608.14881",
-    "source": "arxiv-cs-AI",
-    "categories": [
-      "automated scientific discovery",
-      "chemical knowledge graphs"
-    ],
-    "author": "Bo Ni, Franck Dernoncourt, Hongjie Chen, Yu Wang, Nesreen K. Ahmed, Zhengzhong Tu, Tyler Derr, Ryan A. Rossi",
-    "detailed_analysis": "**TL;DR:** Introduces a personalized auto-research framework using graph-grounded researcher representations to tailor hypothesis generation and experimentation to individual expertise.\n\n**Method:** Graph-grounded researcher representation across the research pipeline.\n\n**Key Results:**\n- Identified one-size-fits-all failure mode in current AI co-scientists.\n- Proposed a modular framework integrating researcher context into retrieval, experimentation, and writing.\n\n**Limitations:** Conceptual framework lacking quantitative benchmarking or empirical validation on specific scientific tasks."
   },
   "https://arxiv.org/abs/2608.14720": {
     "title": "Multi-Agent Closed-Loop Reasoning for Organic Structure Elucidation from Multimodal Spectra",
