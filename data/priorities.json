@@ -5,12 +5,6 @@
     "tags": "reaction discovery, optimization|benchmarking ML chemistry|reaction prediction machine learning",
     "summary": "**Contribution Type:** empirical; creation of a large-scale, high-throughput dataset for palladium-catalyzed C–N cross-coupling reactions.\n\n**Problem/Purpose:** Lack of large-scale, systematic experimental data to benchmark reaction prediction models and understand mechanistic diversity in C–N couplings.\n\n**Key Findings:**\n- Dataset contains 50,688 individual C–N cross-coupling reaction data points.\n- Identification of general ligands effective across diverse reaction conditions.\n- Characterization of mechanistic diversity within palladium-catalyzed coupling pathways.\n\n**Methods &amp; Evaluations:** High-throughput experimentation (HTE) used to generate reaction outcomes for benchmarking ML-driven reaction discovery and optimization.\n\n**Data &amp; Datasets:** Custom high-throughput C–N cross-coupling dataset; 50,688 reactions.\n\n**Broader Implications:** Provides a foundational resource for training and validating machine learning models for automated reaction prediction and chemical optimization.\n\n**Limitations:** N/A"
   },
-  "https://doi.org/10.1021/acs.chemrev.5c01081": {
-    "title": "Organic Chemistry as a Catalyst for AI Innovation: Challenges, Methods, and Emerging Paradigms",
-    "source": "ACS Chemical Reviews",
-    "tags": "universal",
-    "summary": "**Contribution Type:** Conceptual; review of the intersection between organic chemistry and artificial intelligence.\n\n**Problem/Purpose:** N/A\n\n**Key Findings:**\n- N/A\n\n**Methods &amp; Evaluations:** N/A\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** N/A\n\n**Limitations:** N/A"
-  },
   "https://doi.org/10.26434/chemrxiv.15004806/v2": {
     "title": "Biologically-driven generative chemistry: using biological data to guide de novo drug design",
     "source": "ChemRxiv",
@@ -359,18 +353,6 @@
     "tags": "generative models for molecules|diffusion models, flow models|inverse design",
     "summary": "**TL;DR:** FluoFlow uses fragment-tree flow matching with family-anchor decoding to generate NIR fluorophores, achieving a 54.4% unique NIR650 hit rate.\n\n**Method:** Fragment-tree flow matching with emission-band and family-anchor conditioning.\n\n**Key Results:**\n- 54.4% unique NIR650 hit rate and 29.9% unique NIR700 hit rate\n- Top24 predicted emission of 726.3 nm with mean synthetic accessibility score of 3.72\n\n**Limitations:** Prospective experimental spectral validation is required to confirm the dry-lab predictions."
   },
-  "https://www.cell.com/chem/fulltext/S2451-9294(26)00217-2?rss=yes": {
-    "title": "The Stockholm Declaration on Chemistry for the Future",
-    "source": "Chem (Cell Press)",
-    "tags": "universal",
-    "summary": "**TL;DR:** The Stockholm Declaration establishes a global framework for sustainable chemical practices, garnering support from thousands of stakeholders within one year.\n\n**Method:** International consensus-building via Nobel Symposium and stakeholder advocacy.\n\n**Key Results:**\n- Global adoption by thousands of scientists and industrial entities within one year.\n- Formalization of sustainability imperatives for future chemical research and industry.\n\n**Limitations:** The document provides high-level policy guidance rather than technical or methodological advancements."
-  },
-  "https://www.cell.com/chem/fulltext/S2451-9294(26)00194-4?rss=yes": {
-    "title": "From making molecules to redesigning discovery",
-    "source": "Chem (Cell Press)",
-    "tags": "universal",
-    "summary": "**TL;DR:** Proposes a paradigm shift from isolated AI tools to integrated, closed-loop discovery systems that optimize experimental learning cycles.\n\n**Method:** Conceptual framework for integrated AI-driven chemical discovery loops.\n\n**Key Results:**\n- Identifies transition from reaction prediction to systemic discovery loop redesign.\n- Emphasizes systematic data-experiment-analysis integration for improved hypothesis generation.\n\n**Limitations:** Lacks quantitative benchmarking or specific technical implementation details."
-  },
   "https://doi.org/10.26434/chemrxiv.15001278/v4": {
     "title": "The Syntax of Matter: Synthesis Planning as the Foundation of Generative Chemistry",
     "source": "ChemRxiv",
@@ -544,12 +526,6 @@
     "source": "ACS Catalysis",
     "tags": "benchmarking ML chemistry",
     "summary": "**TL;DR:** Perspective article defining criteria for AI-ready data in heterogeneous catalysis to address current model performance limitations.\n\n**Method:** Qualitative analysis of data standards and community-level requirements.\n\n**Key Results:**\n- Identified lack of standardized terminology and reporting as primary barriers to model training.\n- Proposed essential properties for AI-ready data to enable robust catalysis modeling.\n\n**Limitations:** Lacks quantitative benchmarking or novel algorithmic implementation."
-  },
-  "https://doi.org/10.26434/chemrxiv.15007205/v1": {
-    "title": "Chemical space separation: Scaffold and UMAP splits are closer to random than we think",
-    "source": "ChemRxiv",
-    "tags": "benchmarking ML chemistry|molecular representations",
-    "summary": "**TL;DR:** Evaluation of molecular splitting strategies shows scaffold and UMAP splits often fail to create more challenging out-of-distribution tasks than random splits, with SPECTRA providing superior range.\n\n**Method:** Cross-split overlap (CSO) analysis across eight MoleculeNet datasets.\n\n**Key Results:**\n- Scaffold and UMAP splits fail to produce more challenging tasks than random in 3 of 8 datasets.\n- SPECTRA provides a broader range of train-test dissimilarity than single-split strategies.\n\n**Limitations:** The study focuses on existing splitting methods and does not propose a new predictive model architecture."
   },
   "https://doi.org/10.26434/chemrxiv.15003772/v2": {
     "title": "VizChemoton: Visualization of Quantum Chemical Reaction Networks and Their Cheminformatics Features",
