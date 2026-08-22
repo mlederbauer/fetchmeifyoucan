@@ -142,9 +142,9 @@ rss_feeds:
   - url: "https://rss.arxiv.org/rss/physics.chem-ph"
     name: "arxiv-physics-chem-ph"
     filter: true
-  - url: "https://rss.arxiv.org/rss/cond-mat.mtrl-sci"
-    name: "arxiv-cond-mat-mtrl-sci"
-    filter: true
+  # - url: "https://rss.arxiv.org/rss/cond-mat.mtrl-sci"
+  #   name: "arxiv-cond-mat-mtrl-sci"
+  #   filter: true
   - url: "https://rss.arxiv.org/rss/q-bio.QM"
     name: "arxiv-q-bio-QM"
     filter: true
