@@ -556,5 +556,23 @@
     "source": "Nature Machine Intelligence",
     "tags": "universal",
     "summary": "**TL;DR:** Developed a machine learning pipeline to identify 20 jazz pianists from audio recordings with 94% classification accuracy.\n\n**Method:** Supervised classification of audio features via machine learning pipeline.\n\n**Key Results:**\n- 94% classification accuracy for 20 jazz pianists.\n- Identified melody, harmony, rhythm, and dynamics as key fingerprint features.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2608.27286": {
+    "title": "MM-Spectrum: Multimodal Multi-spectral Molecular Structural Elucidation with a Stable MoE Framework",
+    "source": "arxiv-cs-LG",
+    "tags": "structure elucidation, analytical chemistry|automated structure elucidation|multimodal learning chemistry|spectroscopy machine learning",
+    "summary": "**TL;DR:** MM-Spectrum uses a sparse Mixture-of-Experts framework with modality-aware routing to improve molecular structural elucidation from heterogeneous multispectral data.\n\n**Method:** Sparse Mixture-of-Experts with modality-aware routing mechanism\n\n**Key Results:**\n- Consistent performance improvements across full-modality, bimodal, and missing-modality settings.\n- Mitigates performance degradation caused by multispectral heterogeneity and modality imbalance.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2608.27080": {
+    "title": "Active Diffusion-Based Inference for Ill-Posed Inverse Problems under Incomplete Priors",
+    "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-stat-ML",
+    "tags": "diffusion models, flow models|uncertainty quantification|inverse design|active learning chemistry",
+    "summary": "**TL;DR:** Developed an active diffusion-based inverse solver that iteratively corrects model misspecification via posterior uncertainty, enabling accurate parameter estimation outside initial training bounds.\n\n**Method:** Diffusion-based inverse solver with iterative adaptive domain augmentation.\n\n**Key Results:**\n- Successfully recovers parameters in ill-posed inverse problems where initial training bounds exclude true values.\n- Demonstrated robust inference for quantum correlation functions in nucleon structure analysis.\n\n**Limitations:** Performance metrics and quantitative benchmarking results are not explicitly detailed in the provided abstract."
+  },
+  "https://www.nature.com/articles/s41587-026-03256-4": {
+    "title": "A scalable platform to discover and characterize substrates of molecular glue degraders",
+    "source": "Nature Biotechnology",
+    "tags": "automated analytical chemistry",
+    "summary": "**TL;DR:** Developed a high-throughput pipeline for identifying CRBN-MGD neo-substrates and structural degradation determinants.\n\n**Method:** Integrated proteomics, chemical screening, and structural analysis.\n\n**Key Results:**\n- Identified novel CRBN-MGD neo-substrates\n- Characterized structural determinants of MGD-mediated protein degradation\n\n**Limitations:** N/A"
   }
 }
