@@ -557,6 +557,12 @@
     "tags": "universal",
     "summary": "**TL;DR:** Developed a machine learning pipeline to identify 20 jazz pianists from audio recordings with 94% classification accuracy.\n\n**Method:** Supervised classification of audio features via machine learning pipeline.\n\n**Key Results:**\n- 94% classification accuracy for 20 jazz pianists.\n- Identified melody, harmony, rhythm, and dynamics as key fingerprint features.\n\n**Limitations:** N/A"
   },
+  "https://www.nature.com/articles/s41587-026-03256-4": {
+    "title": "A scalable platform to discover and characterize substrates of molecular glue degraders",
+    "source": "Nature Biotechnology",
+    "tags": "automated analytical chemistry",
+    "summary": "**TL;DR:** Developed a high-throughput pipeline for identifying CRBN-MGD neo-substrates and structural degradation determinants.\n\n**Method:** Integrated proteomics, chemical screening, and structural analysis.\n\n**Key Results:**\n- Identified novel CRBN-MGD neo-substrates\n- Characterized structural determinants of MGD-mediated protein degradation\n\n**Limitations:** N/A"
+  },
   "https://arxiv.org/abs/2608.27286": {
     "title": "MM-Spectrum: Multimodal Multi-spectral Molecular Structural Elucidation with a Stable MoE Framework",
     "source": "arxiv-cs-LG",
@@ -569,10 +575,28 @@
     "tags": "diffusion models, flow models|uncertainty quantification|inverse design|active learning chemistry",
     "summary": "**TL;DR:** Developed an active diffusion-based inverse solver that iteratively corrects model misspecification via posterior uncertainty, enabling accurate parameter estimation outside initial training bounds.\n\n**Method:** Diffusion-based inverse solver with iterative adaptive domain augmentation.\n\n**Key Results:**\n- Successfully recovers parameters in ill-posed inverse problems where initial training bounds exclude true values.\n- Demonstrated robust inference for quantum correlation functions in nucleon structure analysis.\n\n**Limitations:** Performance metrics and quantitative benchmarking results are not explicitly detailed in the provided abstract."
   },
-  "https://www.nature.com/articles/s41587-026-03256-4": {
-    "title": "A scalable platform to discover and characterize substrates of molecular glue degraders",
-    "source": "Nature Biotechnology",
-    "tags": "automated analytical chemistry",
-    "summary": "**TL;DR:** Developed a high-throughput pipeline for identifying CRBN-MGD neo-substrates and structural degradation determinants.\n\n**Method:** Integrated proteomics, chemical screening, and structural analysis.\n\n**Key Results:**\n- Identified novel CRBN-MGD neo-substrates\n- Characterized structural determinants of MGD-mediated protein degradation\n\n**Limitations:** N/A"
+  "https://doi.org/10.1021/jacs.5c22337": {
+    "title": "Mass Spectrometric Footprinting and DFT Calculations Explain the Effect of Curcumin on the Aggregation of Amyloid β 42 (Aβ42)",
+    "source": "ACS Journal of the American Chemical Society",
+    "tags": "mass spectrometry|structure elucidation, analytical chemistry",
+    "summary": "**TL;DR:** FPOP-MS and DFT calculations identify curcumin binding sites on Aβ42, showing one aggregate population nearly disappears upon binding.\n\n**Method:** FPOP-MS footprinting combined with DFT (B3LYP/6-311G(d,p) with GD3/CPCM).\n\n**Key Results:**\n- Curcumin binds to N-terminal and middle regions of Aβ42.\n- Kinetic modeling indicates near-complete disappearance of one Aβ42 aggregate population.\n\n**Limitations:** In vitro study lacks validation in complex biological matrices or cellular environments."
+  },
+  "https://arxiv.org/abs/2608.19121": {
+    "title": "PGFS++: Molecular Property Improvement under Synthesis and Diversity Constraints",
+    "source": "arxiv-cs-AI",
+    "tags": "generative models for molecules|reaction prediction, retrosynthesis",
+    "summary": "**TL;DR:** PGFS++ uses synthesis-aware reinforcement learning to optimize molecular properties while maintaining structural diversity and explicit synthesis routes.\n\n**Method:** Reinforcement learning with trainable reaction template and reactant embeddings.\n\n**Key Results:**\n- Mitigates reward-hacking by preventing collapse to 'magnet' molecules.\n- Maintains high output diversity while improving target molecular properties.\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/s44160-026-01145-x": {
+    "title": "Machine learning-empowered enzyme evolution unlocks all stereoisomers of chiral alcohols",
+    "source": "Nature Synthesis",
+    "tags": "reaction discovery, optimization|active learning chemistry",
+    "summary": "**TL;DR:** ML-guided protein engineering evolved a single alcohol dehydrogenase into eight stereocomplementary variants to access all 8 stereoisomers of 2,2-disubstituted cyclodiketones.\n\n**Method:** ML-empowered stereodivergent protein engineering platform\n\n**Key Results:**\n- Generated 8 stereocomplementary enzyme variants from a single scaffold\n- Achieved access to all possible stereoisomers for 2,2-disubstituted cyclodiketone reduction\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/s41570-026-00871-2": {
+    "title": "Permeable by design",
+    "source": "Nature Reviews Chemistry",
+    "tags": "universal",
+    "summary": "**TL;DR:** Machine-learning model identifies mycomembrane permeability-promoting molecular features to guide antibacterial drug design.\n\n**Method:** Experimentally enabled machine-learning feature identification\n\n**Key Results:**\n- Identified specific molecular features driving mycomembrane penetration\n- Provides predictive guidance for antibacterial candidate optimization\n\n**Limitations:** N/A"
   }
 }
