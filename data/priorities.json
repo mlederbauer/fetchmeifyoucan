@@ -563,29 +563,17 @@
     "tags": "automated analytical chemistry",
     "summary": "**TL;DR:** Developed a high-throughput pipeline for identifying CRBN-MGD neo-substrates and structural degradation determinants.\n\n**Method:** Integrated proteomics, chemical screening, and structural analysis.\n\n**Key Results:**\n- Identified novel CRBN-MGD neo-substrates\n- Characterized structural determinants of MGD-mediated protein degradation\n\n**Limitations:** N/A"
   },
-  "https://arxiv.org/abs/2608.27286": {
-    "title": "MM-Spectrum: Multimodal Multi-spectral Molecular Structural Elucidation with a Stable MoE Framework",
-    "source": "arxiv-cs-LG",
-    "tags": "structure elucidation, analytical chemistry|automated structure elucidation|multimodal learning chemistry|spectroscopy machine learning",
-    "summary": "**TL;DR:** MM-Spectrum uses a sparse Mixture-of-Experts framework with modality-aware routing to improve molecular structural elucidation from heterogeneous multispectral data.\n\n**Method:** Sparse Mixture-of-Experts with modality-aware routing mechanism\n\n**Key Results:**\n- Consistent performance improvements across full-modality, bimodal, and missing-modality settings.\n- Mitigates performance degradation caused by multispectral heterogeneity and modality imbalance.\n\n**Limitations:** N/A"
-  },
-  "https://arxiv.org/abs/2608.27080": {
-    "title": "Active Diffusion-Based Inference for Ill-Posed Inverse Problems under Incomplete Priors",
-    "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-stat-ML",
-    "tags": "diffusion models, flow models|uncertainty quantification|inverse design|active learning chemistry",
-    "summary": "**TL;DR:** Developed an active diffusion-based inverse solver that iteratively corrects model misspecification via posterior uncertainty, enabling accurate parameter estimation outside initial training bounds.\n\n**Method:** Diffusion-based inverse solver with iterative adaptive domain augmentation.\n\n**Key Results:**\n- Successfully recovers parameters in ill-posed inverse problems where initial training bounds exclude true values.\n- Demonstrated robust inference for quantum correlation functions in nucleon structure analysis.\n\n**Limitations:** Performance metrics and quantitative benchmarking results are not explicitly detailed in the provided abstract."
+  "https://arxiv.org/abs/2608.19121": {
+    "title": "PGFS++: Molecular Property Improvement under Synthesis and Diversity Constraints",
+    "source": "arxiv-cs-AI",
+    "tags": "generative models for molecules|reaction prediction, retrosynthesis",
+    "summary": "**TL;DR:** PGFS++ uses synthesis-aware reinforcement learning to optimize molecular properties while maintaining structural diversity and explicit synthesis routes.\n\n**Method:** Reinforcement learning with trainable reaction template and reactant embeddings.\n\n**Key Results:**\n- Mitigates reward-hacking by preventing collapse to 'magnet' molecules.\n- Maintains high output diversity while improving target molecular properties.\n\n**Limitations:** N/A"
   },
   "https://doi.org/10.1021/jacs.5c22337": {
     "title": "Mass Spectrometric Footprinting and DFT Calculations Explain the Effect of Curcumin on the Aggregation of Amyloid β 42 (Aβ42)",
     "source": "ACS Journal of the American Chemical Society",
     "tags": "mass spectrometry|structure elucidation, analytical chemistry",
     "summary": "**TL;DR:** FPOP-MS and DFT calculations identify curcumin binding sites on Aβ42, showing one aggregate population nearly disappears upon binding.\n\n**Method:** FPOP-MS footprinting combined with DFT (B3LYP/6-311G(d,p) with GD3/CPCM).\n\n**Key Results:**\n- Curcumin binds to N-terminal and middle regions of Aβ42.\n- Kinetic modeling indicates near-complete disappearance of one Aβ42 aggregate population.\n\n**Limitations:** In vitro study lacks validation in complex biological matrices or cellular environments."
-  },
-  "https://arxiv.org/abs/2608.19121": {
-    "title": "PGFS++: Molecular Property Improvement under Synthesis and Diversity Constraints",
-    "source": "arxiv-cs-AI",
-    "tags": "generative models for molecules|reaction prediction, retrosynthesis",
-    "summary": "**TL;DR:** PGFS++ uses synthesis-aware reinforcement learning to optimize molecular properties while maintaining structural diversity and explicit synthesis routes.\n\n**Method:** Reinforcement learning with trainable reaction template and reactant embeddings.\n\n**Key Results:**\n- Mitigates reward-hacking by preventing collapse to 'magnet' molecules.\n- Maintains high output diversity while improving target molecular properties.\n\n**Limitations:** N/A"
   },
   "https://www.nature.com/articles/s44160-026-01145-x": {
     "title": "Machine learning-empowered enzyme evolution unlocks all stereoisomers of chiral alcohols",
@@ -598,5 +586,29 @@
     "source": "Nature Reviews Chemistry",
     "tags": "universal",
     "summary": "**TL;DR:** Machine-learning model identifies mycomembrane permeability-promoting molecular features to guide antibacterial drug design.\n\n**Method:** Experimentally enabled machine-learning feature identification\n\n**Key Results:**\n- Identified specific molecular features driving mycomembrane penetration\n- Provides predictive guidance for antibacterial candidate optimization\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2608.27286": {
+    "title": "MM-Spectrum: Multimodal Multi-spectral Molecular Structural Elucidation with a Stable MoE Framework",
+    "source": "arxiv-cs-LG",
+    "tags": "structure elucidation, analytical chemistry|automated structure elucidation|multimodal learning chemistry|spectroscopy machine learning",
+    "summary": "**TL;DR:** MM-Spectrum uses a sparse Mixture-of-Experts framework with modality-aware routing to improve molecular structural elucidation from heterogeneous multispectral data.\n\n**Method:** Sparse Mixture-of-Experts with modality-aware routing mechanism\n\n**Key Results:**\n- Consistent performance improvements across full-modality, bimodal, and missing-modality settings.\n- Mitigates performance degradation caused by multispectral heterogeneity and modality imbalance.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2608.27080": {
+    "title": "Active Diffusion-Based Inference for Ill-Posed Inverse Problems under Incomplete Priors",
+    "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-stat-ML",
+    "tags": "diffusion models, flow models|uncertainty quantification|inverse design|active learning chemistry",
+    "summary": "**TL;DR:** Developed an active diffusion-based inverse solver that iteratively corrects model misspecification via posterior uncertainty, enabling accurate parameter estimation outside initial training bounds.\n\n**Method:** Diffusion-based inverse solver with iterative adaptive domain augmentation.\n\n**Key Results:**\n- Successfully recovers parameters in ill-posed inverse problems where initial training bounds exclude true values.\n- Demonstrated robust inference for quantum correlation functions in nucleon structure analysis.\n\n**Limitations:** Performance metrics and quantitative benchmarking results are not explicitly detailed in the provided abstract."
+  },
+  "https://arxiv.org/abs/2604.24357": {
+    "title": "DPRM: A Plug-in Doob h transform-induced Token-Ordering Module for Discrete Diffusion Models",
+    "source": "arxiv-cs-LG, arxiv-cs-AI",
+    "tags": "generative models for molecules|diffusion models, flow models",
+    "summary": "**TL;DR:** DPRM uses Doob h-transform to optimize token-ordering in discrete diffusion models, achieving a 15.0% improvement in GenMol QED scores.\n\n**Method:** Plug-in Doob h-transform for terminal-reward-tilted trajectory distribution.\n\n**Key Results:**\n- 15.0% improvement in GenMol QED (molecular property optimization).\n- 8.3% improvement in DCM nonzero recovery and 53.3% in SDPO-DNA total utility.\n\n**Limitations:** Requires a pre-defined terminal reward function to guide the token-ordering process."
+  },
+  "https://doi.org/10.26434/chemrxiv.15007728/v1": {
+    "title": "Learning from Nature: De novo Generative Design of Natural-Product-Inspired Opioid Agonists",
+    "source": "ChemRxiv",
+    "tags": "generative models for molecules|inverse design",
+    "summary": "**TL;DR:** Generative de novo design of opioid agonists inspired by mitragynine pseudoindoxyl yielded a 33% hit rate for potent receptor activation.\n\n**Method:** Deep learning-based de novo generative design\n\n**Key Results:**\n- 33% of synthesized compounds demonstrated potent µ-opioid receptor activation\n- Lead designs exhibited G protein signaling bias without β-arrestin recruitment\n\n**Limitations:** The study focuses on a specific natural product scaffold, potentially limiting the generalizability of the generative model to structurally diverse chemical spaces."
   }
 }
