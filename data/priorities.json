@@ -538,5 +538,23 @@
     "source": "arxiv-cs-LG, arxiv-stat-ML",
     "tags": "chemical mixtures, mixture deconvolution",
     "summary": "**TL;DR:** Introduces a Product-Marginal Maximum Mean Discrepancy (PM-MMD) estimator for recovering latent components from unlabeled mixtures using marginal independence, outperforming standard clustering and factorization baselines.\n\n**Method:** PM-MMD estimator based on marginal independence and affine combinations.\n\n**Key Results:**\n- Identifiability of latent components and mixing matrices under subset-rank and no-cancellation conditions.\n- Improved recovery performance over clustering, factorization, and pairwise mixture-proportion baselines in multi-component experiments.\n\n**Limitations:** Irreducibility is not directly testable from unlabeled mixtures alone."
+  },
+  "https://arxiv.org/abs/2608.15928": {
+    "title": "Synthesizing like a chemist: an iterative, feedback-driven loop for materials discovery",
+    "source": "arxiv-cond-mat-mtrl-sci",
+    "tags": "materials synthesis extraction|active learning chemistry|experimental automation chemistry|automated scientific discovery",
+    "summary": "**TL;DR:** Closed-loop framework using LLM-distilled knowledge and Bayesian optimization synthesized Rb3BiI6, achieving higher Pareto hypervolume than Latin hypercube sampling.\n\n**Method:** LLM-guided Bayesian optimization with hyperspectral imaging feedback loop.\n\n**Key Results:**\n- LLM-assisted initialization outperformed Latin hypercube sampling in Pareto-optimal sample count.\n- Successfully synthesized previously unreported perovskite-inspired compound Rb3BiI6.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2608.16644": {
+    "title": "Data-driven discovery and rapid, direct synthesis of MXenes",
+    "source": "arxiv-cond-mat-mtrl-sci",
+    "tags": "materials synthesis extraction|scientific text mining chemistry",
+    "summary": "**TL;DR:** ML-assisted database mining identified 38 unrecognized MXene candidates, leading to the experimental synthesis of 11 novel rare-earth-based M2CT2 MXenes.\n\n**Method:** ML-assisted database mining and self-propagating high-temperature synthesis.\n\n**Key Results:**\n- Identified 38 previously unrecognized multilayer MXene candidates.\n- Synthesized 11 previously unexplored rare-earth-based M2CT2 MXenes.\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/s42256-026-01279-9": {
+    "title": "Machine learning of artistic fingerprints in jazz",
+    "source": "Nature Machine Intelligence",
+    "tags": "universal",
+    "summary": "**TL;DR:** Developed a machine learning pipeline to identify 20 jazz pianists from audio recordings with 94% classification accuracy.\n\n**Method:** Supervised classification of audio features via machine learning pipeline.\n\n**Key Results:**\n- 94% classification accuracy for 20 jazz pianists.\n- Identified melody, harmony, rhythm, and dynamics as key fingerprint features.\n\n**Limitations:** N/A"
   }
 }
