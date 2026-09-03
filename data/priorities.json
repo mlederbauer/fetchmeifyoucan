@@ -587,18 +587,6 @@
     "tags": "universal",
     "summary": "**TL;DR:** Machine-learning model identifies mycomembrane permeability-promoting molecular features to guide antibacterial drug design.\n\n**Method:** Experimentally enabled machine-learning feature identification\n\n**Key Results:**\n- Identified specific molecular features driving mycomembrane penetration\n- Provides predictive guidance for antibacterial candidate optimization\n\n**Limitations:** N/A"
   },
-  "https://arxiv.org/abs/2608.27286": {
-    "title": "MM-Spectrum: Multimodal Multi-spectral Molecular Structural Elucidation with a Stable MoE Framework",
-    "source": "arxiv-cs-LG",
-    "tags": "structure elucidation, analytical chemistry|automated structure elucidation|multimodal learning chemistry|spectroscopy machine learning",
-    "summary": "**TL;DR:** MM-Spectrum uses a sparse Mixture-of-Experts framework with modality-aware routing to improve molecular structural elucidation from heterogeneous multispectral data.\n\n**Method:** Sparse Mixture-of-Experts with modality-aware routing mechanism\n\n**Key Results:**\n- Consistent performance improvements across full-modality, bimodal, and missing-modality settings.\n- Mitigates performance degradation caused by multispectral heterogeneity and modality imbalance.\n\n**Limitations:** N/A"
-  },
-  "https://arxiv.org/abs/2608.27080": {
-    "title": "Active Diffusion-Based Inference for Ill-Posed Inverse Problems under Incomplete Priors",
-    "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-stat-ML",
-    "tags": "diffusion models, flow models|uncertainty quantification|inverse design|active learning chemistry",
-    "summary": "**TL;DR:** Developed an active diffusion-based inverse solver that iteratively corrects model misspecification via posterior uncertainty, enabling accurate parameter estimation outside initial training bounds.\n\n**Method:** Diffusion-based inverse solver with iterative adaptive domain augmentation.\n\n**Key Results:**\n- Successfully recovers parameters in ill-posed inverse problems where initial training bounds exclude true values.\n- Demonstrated robust inference for quantum correlation functions in nucleon structure analysis.\n\n**Limitations:** Performance metrics and quantitative benchmarking results are not explicitly detailed in the provided abstract."
-  },
   "https://arxiv.org/abs/2604.24357": {
     "title": "DPRM: A Plug-in Doob h transform-induced Token-Ordering Module for Discrete Diffusion Models",
     "source": "arxiv-cs-LG, arxiv-cs-AI",
@@ -610,5 +598,17 @@
     "source": "ChemRxiv",
     "tags": "generative models for molecules|inverse design",
     "summary": "**TL;DR:** Generative de novo design of opioid agonists inspired by mitragynine pseudoindoxyl yielded a 33% hit rate for potent receptor activation.\n\n**Method:** Deep learning-based de novo generative design\n\n**Key Results:**\n- 33% of synthesized compounds demonstrated potent µ-opioid receptor activation\n- Lead designs exhibited G protein signaling bias without β-arrestin recruitment\n\n**Limitations:** The study focuses on a specific natural product scaffold, potentially limiting the generalizability of the generative model to structurally diverse chemical spaces."
+  },
+  "https://arxiv.org/abs/2608.27286": {
+    "title": "MM-Spectrum: Multimodal Multi-spectral Molecular Structural Elucidation with a Stable MoE Framework",
+    "source": "arxiv-cs-LG",
+    "tags": "structure elucidation, analytical chemistry|automated structure elucidation|multimodal learning chemistry|spectroscopy machine learning",
+    "summary": "**TL;DR:** MM-Spectrum uses a sparse Mixture-of-Experts framework with modality-aware routing to improve molecular structural elucidation from heterogeneous multispectral data.\n\n**Method:** Sparse Mixture-of-Experts with modality-aware routing mechanism\n\n**Key Results:**\n- Consistent performance improvements across full-modality, bimodal, and missing-modality settings.\n- Mitigates performance degradation caused by multispectral heterogeneity and modality imbalance.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2608.27080": {
+    "title": "Active Diffusion-Based Inference for Ill-Posed Inverse Problems under Incomplete Priors",
+    "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-stat-ML",
+    "tags": "diffusion models, flow models|uncertainty quantification|inverse design|active learning chemistry",
+    "summary": "**TL;DR:** Developed an active diffusion-based inverse solver that iteratively corrects model misspecification via posterior uncertainty, enabling accurate parameter estimation outside initial training bounds.\n\n**Method:** Diffusion-based inverse solver with iterative adaptive domain augmentation.\n\n**Key Results:**\n- Successfully recovers parameters in ill-posed inverse problems where initial training bounds exclude true values.\n- Demonstrated robust inference for quantum correlation functions in nucleon structure analysis.\n\n**Limitations:** Performance metrics and quantitative benchmarking results are not explicitly detailed in the provided abstract."
   }
 }
