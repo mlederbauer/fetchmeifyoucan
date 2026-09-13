@@ -610,5 +610,11 @@
     "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-stat-ML",
     "tags": "diffusion models, flow models|uncertainty quantification|inverse design|active learning chemistry",
     "summary": "**TL;DR:** Developed an active diffusion-based inverse solver that iteratively corrects model misspecification via posterior uncertainty, enabling accurate parameter estimation outside initial training bounds.\n\n**Method:** Diffusion-based inverse solver with iterative adaptive domain augmentation.\n\n**Key Results:**\n- Successfully recovers parameters in ill-posed inverse problems where initial training bounds exclude true values.\n- Demonstrated robust inference for quantum correlation functions in nucleon structure analysis.\n\n**Limitations:** Performance metrics and quantitative benchmarking results are not explicitly detailed in the provided abstract."
+  },
+  "https://doi.org/10.26434/chemrxiv.15001461/v3": {
+    "title": "Numerical simulation-guided development of dynamic kinetic resolution reactions",
+    "source": "ChemRxiv",
+    "tags": "reaction discovery, optimization",
+    "summary": "**TL;DR:** Developed a numerical simulation framework using four dimensionless parameters to decouple catalyst stereoselectivity from reaction conditions, enabling accurate intrinsic stereoselectivity assessment.\n\n**Method:** Numerical simulation of kinetic models using dimensionless parameters.\n\n**Key Results:**\n- Identified four dimensionless parameters governing DKR stereochemical outcomes.\n- Demonstrated eeinit is primarily governed by catalyst stereoselectivity and insensitive to reaction conditions.\n\n**Limitations:** Applicability is restricted to reaction systems where the kinetic model assumptions hold."
   }
 }
