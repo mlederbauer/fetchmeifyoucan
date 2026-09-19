@@ -616,5 +616,11 @@
     "source": "ChemRxiv",
     "tags": "reaction discovery, optimization",
     "summary": "**TL;DR:** Developed a numerical simulation framework using four dimensionless parameters to decouple catalyst stereoselectivity from reaction conditions, enabling accurate intrinsic stereoselectivity assessment.\n\n**Method:** Numerical simulation of kinetic models using dimensionless parameters.\n\n**Key Results:**\n- Identified four dimensionless parameters governing DKR stereochemical outcomes.\n- Demonstrated eeinit is primarily governed by catalyst stereoselectivity and insensitive to reaction conditions.\n\n**Limitations:** Applicability is restricted to reaction systems where the kinetic model assumptions hold."
+  },
+  "https://doi.org/10.26434/chemrxiv.15008307/v1": {
+    "title": "From Proteins and Molecules to Cats and Dogs: Visualization as Scalable Minimum Spanning Trees",
+    "source": "ChemRxiv",
+    "tags": "molecular representations",
+    "summary": "**TL;DR:** TMAP2 maps high-dimensional data as a minimum spanning tree, achieving 95–99% nearest-neighbor recall on datasets up to 1 million points.\n\n**Method:** Minimum spanning tree construction for high-dimensional data visualization.\n\n**Key Results:**\n- 95–99% nearest-neighbor recall on 1 million points.\n- Spearman correlation of 0.90 for developmental age and 0.86 for sequence collection date.\n\n**Limitations:** Tree-based visualization may obscure global structure compared to traditional manifold learning techniques."
   }
 }
