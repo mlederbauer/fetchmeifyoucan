@@ -234,7 +234,7 @@ crossref_feeds:
     filter: true
   - issn: "1549-9596"
     name: "ACS Journal of Chemical Information and Modeling"
-    filter: false
+    filter: true
   - issn: "1044-0305"
     name: "ACS Journal of American Society for Mass Spectrometry"
     filter: false
