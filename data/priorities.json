@@ -622,5 +622,11 @@
     "source": "ChemRxiv",
     "tags": "molecular representations",
     "summary": "**TL;DR:** TMAP2 maps high-dimensional data as a minimum spanning tree, achieving 95–99% nearest-neighbor recall on datasets up to 1 million points.\n\n**Method:** Minimum spanning tree construction for high-dimensional data visualization.\n\n**Key Results:**\n- 95–99% nearest-neighbor recall on 1 million points.\n- Spearman correlation of 0.90 for developmental age and 0.86 for sequence collection date.\n\n**Limitations:** Tree-based visualization may obscure global structure compared to traditional manifold learning techniques."
+  },
+  "https://www.nature.com/articles/s41586-026-10468-w": {
+    "title": "Integrated signatures define mutational processes in prostate cancer",
+    "source": "Nature",
+    "tags": "universal",
+    "summary": "**TL;DR:** Identified eight integrated mutational footprints explaining 85% of mutational processes in primary prostate cancer genomes.\n\n**Method:** Integrated mutational signature analysis of prostate cancer genomes.\n\n**Key Results:**\n- 8 integrated mutational footprints identified\n- 85% of mutational processes explained in primary prostate cancer\n\n**Limitations:** N/A"
   }
 }
