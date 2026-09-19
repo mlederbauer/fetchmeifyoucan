@@ -66,11 +66,11 @@ categories:
   # "scientific text mining chemistry":
   #   description: "Articles using NLP or text mining to extract chemical information from scientific literature, patents, or databases. Must involve named entity recognition for chemicals, relationship extraction, synthesis procedure mining, or automatic paper summarization for chemistry. Focuses on extracting structured chemical knowledge from unstructured text beyond simple keyword searching."
 
-  "molecular representations":
-    description: "Articles developing or comparing molecular representation methods for machine learning. Must focus on how molecules are encoded (SMILES, graphs, fingerprints, 3D coordinates, quantum descriptors, learned embeddings) and how representation choice affects model performance. Includes development of new molecular featurization schemes, benchmark studies of representations, or representation learning approaches."
+  # "molecular representations":
+  #   description: "Articles developing or comparing molecular representation methods for machine learning. Must focus on how molecules are encoded (SMILES, graphs, fingerprints, 3D coordinates, quantum descriptors, learned embeddings) and how representation choice affects model performance. Includes development of new molecular featurization schemes, benchmark studies of representations, or representation learning approaches."
 
-  "benchmarking ML chemistry":
-    description: "Articles providing systematic comparisons, benchmarks, or datasets for evaluating ML models in chemistry. Must involve creation of standardized datasets, comparison of multiple ML methods on common tasks, or establishing best practices for model evaluation. Includes dataset papers (with >1000 data points), community challenges, and methodological comparisons that advance reproducibility and standardization."
+  # "benchmarking ML chemistry":
+  #   description: "Articles providing systematic comparisons, benchmarks, or datasets for evaluating ML models in chemistry. Must involve creation of standardized datasets, comparison of multiple ML methods on common tasks, or establishing best practices for model evaluation. Includes dataset papers (with >1000 data points), community challenges, and methodological comparisons that advance reproducibility and standardization."
 
   "mass spectrometry reaction monitoring":
     description: "Articles using mass spectrometry for real-time reaction monitoring, screening, or optimization. Must involve online MS, ambient ionization MS (DESI, DART, paper spray), acoustic droplet ejection MS (ADE-MS), rapid injection NMR/MS, or automated MS-based reaction analysis. Includes MS for reaction kinetics, mechanism elucidation through intermediate detection, high-throughput reaction screening via MS, or MS feedback for reaction optimization. Must combine MS instrumentation with reaction discovery/optimization workflows, not just product characterization."
