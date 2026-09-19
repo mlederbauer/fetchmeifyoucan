@@ -51,8 +51,8 @@ categories:
   "inverse design":
     description: "Articles about designing molecules or materials with target properties by working backwards from desired specifications. Must involve inverse approaches where properties/functions are specified first and structures are generated to match, using methods like optimization algorithms, generative models conditioned on properties, or evolutionary strategies. Distinct from forward prediction (structure→property); must explicitly solve the inverse problem (property→structure)."
 
-  "chemical knowledge graphs":
-    description: "Articles building or using knowledge graph representations of chemical information, connecting entities like molecules, reactions, properties, and literature. Must involve graph databases, ontologies, semantic networks, or linked data structures specifically for chemistry/materials. Includes extraction of chemical relationships from text, construction of reaction networks, and graph-based reasoning for chemical discovery."
+  # "chemical knowledge graphs":
+  #   description: "Articles building or using knowledge graph representations of chemical information, connecting entities like molecules, reactions, properties, and literature. Must involve graph databases, ontologies, semantic networks, or linked data structures specifically for chemistry/materials. Includes extraction of chemical relationships from text, construction of reaction networks, and graph-based reasoning for chemical discovery."
 
   "active learning chemistry":
     description: "Articles using active learning strategies to efficiently explore chemical space or optimize experiments. Must involve iterative selection of experiments or data points based on model uncertainty, expected improvement, or information gain. Includes Bayesian optimization, query-by-committee, and uncertainty-based sampling applied to molecule discovery, reaction screening, or materials optimization. Must demonstrate closed-loop learning, not just one-shot predictions."
@@ -63,8 +63,8 @@ categories:
   "experimental automation chemistry":
     description: "Articles describing automated or robotic systems for chemical experimentation, synthesis, or analysis. Must involve hardware automation (liquid handlers, robotic synthesizers, automated reactors), laboratory automation workflows, or self-driving laboratories. Includes integration of ML with automated platforms for autonomous experimentation. Excludes purely computational automation; must involve physical experimental automation."
 
-  "scientific text mining chemistry":
-    description: "Articles using NLP or text mining to extract chemical information from scientific literature, patents, or databases. Must involve named entity recognition for chemicals, relationship extraction, synthesis procedure mining, or automatic paper summarization for chemistry. Focuses on extracting structured chemical knowledge from unstructured text beyond simple keyword searching."
+  # "scientific text mining chemistry":
+  #   description: "Articles using NLP or text mining to extract chemical information from scientific literature, patents, or databases. Must involve named entity recognition for chemicals, relationship extraction, synthesis procedure mining, or automatic paper summarization for chemistry. Focuses on extracting structured chemical knowledge from unstructured text beyond simple keyword searching."
 
   "molecular representations":
     description: "Articles developing or comparing molecular representation methods for machine learning. Must focus on how molecules are encoded (SMILES, graphs, fingerprints, 3D coordinates, quantum descriptors, learned embeddings) and how representation choice affects model performance. Includes development of new molecular featurization schemes, benchmark studies of representations, or representation learning approaches."
