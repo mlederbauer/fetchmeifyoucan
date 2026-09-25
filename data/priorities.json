@@ -113,12 +113,6 @@
     "tags": "generative models for molecules|inverse design|active learning chemistry|benchmarking ML chemistry",
     "summary": "**TL;DR:** SEGO integrates generative modeling with Bayesian optimization to achieve state-of-the-art performance on the PMO benchmark using 10x fewer oracle calls.\n\n**Method:** Generative surrogate model coupled with Bayesian optimization\n\n**Key Results:**\n- Achieved state-of-the-art on Practical Molecular Optimization (PMO) benchmark\n- Reduced oracle call requirement by 90% compared to existing methods\n\n**Limitations:** N/A"
   },
-  "https://openreview.net/forum?id=ABHGQLinun": {
-    "title": "MatDeplot: Agent-Ready Materials-Curve Understanding for Scientific Reasoning",
-    "source": "ICML AI4Science 2026",
-    "tags": "materials synthesis extraction|scientific text mining chemistry",
-    "summary": "**TL;DR:** MatDeplot extracts calibrated (x, y) curves from scientific plots, achieving 45.8% IoU success and reducing LLM reasoning error from 54.3% to 4.2%.\n\n**Method:** Local pipeline for axis-calibrated curve extraction from line plots.\n\n**Key Results:**\n- 38x improvement in curve-level IoU over hosted VLMs (45.8% vs 1.2%)\n- Reduces LLM median relative error on scientific reasoning tasks from 54.3% to 4.2%\n\n**Limitations:** Performance relies on the accuracy of axis calibration and curve segmentation within the local pipeline."
-  },
   "https://openreview.net/forum?id=Ciew5Vsq23": {
     "title": "From Literature to Experimental Conditions:  Large Language Models for Co-Crystal Synthesis Design",
     "source": "ICML AI4Science 2026",
@@ -173,30 +167,6 @@
     "tags": "benchmarking ML chemistry|molecular representations",
     "summary": "**TL;DR:** Proposes 'misaligned baselines' to detect spurious feature learning in AIDD models, demonstrating that simple heuristics often match complex model performance.\n\n**Method:** Systematic evaluation using purposely misaligned input signals/heuristics.\n\n**Key Results:**\n- Misaligned baselines consistently expose failure modes where models rely on dataset biases rather than chemical/biological features.\n- Competitive performance of reductionist baselines indicates lack of genuine model generalizability.\n\n**Limitations:** Provides a diagnostic framework rather than a specific algorithmic solution to eliminate learned biases."
   },
-  "https://arxiv.org/abs/2606.20756": {
-    "title": "A large-scale foundation model enables simulation-to-real adaptation for nuclear magnetic resonance-based molecular structure analysis",
-    "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-physics-chem-ph",
-    "tags": "structure elucidation, analytical chemistry|automated structure elucidation|spectroscopy machine learning",
-    "summary": "**TL;DR:** UltraNMR, a foundation model trained on 158 million simulated NMR spectra, achieves state-of-the-art performance in real-world molecular structure elucidation.\n\n**Method:** Large-scale simulation pre-training with domain-specific objectives.\n\n**Key Results:**\n- Pre-trained on 158M paired 1H/13C NMR spectra.\n- Successfully elucidated two previously unknown natural products.\n\n**Limitations:** Reliance on simulated data quality for simulation-to-real adaptation."
-  },
-  "https://arxiv.org/abs/2606.21005": {
-    "title": "Building Agent Harnesses for Scientific Curation from Multimodal Sources",
-    "source": "arxiv-cs-AI",
-    "tags": "scientific text mining chemistry|multimodal learning chemistry",
-    "summary": "**TL;DR:** Beaver, an agent harness for multimodal scientific curation, achieves 81.0 GRAS, outperforming frontier agents by 23 absolute points.\n\n**Method:** Multimodal agent harness with task scaffolding and autoresearch loops.\n\n**Key Results:**\n- 81.0 GRAS score on scientific curation tasks.\n- 23+ point improvement over baseline frontier agents.\n\n**Limitations:** N/A"
-  },
-  "https://arxiv.org/abs/2606.04579": {
-    "title": "SCI-PRM: A Tool Aware Process Reward Model for Scientific Reasoning Verification",
-    "source": "arxiv-cs-AI",
-    "tags": "automated scientific discovery|automated analytical chemistry",
-    "summary": "**TL;DR:** Introduced SCIPRM70K dataset and Sci-PRM reward model to verify scientific tool-use reasoning, improving foundation model performance via Best-of-N and RL.\n\n**Method:** Process reward modeling on Chain-of-Tool scientific reasoning trajectories.\n\n**Key Results:**\n- Created SCIPRM70K dataset featuring interleaved reasoning and tool execution. - Enabled dense reward signals for RL to mitigate advantage disappearance.\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.1021/acs.jcim.6c01719": {
-    "title": "Mapping the Molecular Universe: Exploring Chemical Compound Space by Multiscale High-Throughput Screening and Machine Learning",
-    "source": "ACS Journal of Chemical Information and Modeling",
-    "tags": "universal",
-    "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
-  },
   "https://doi.org/10.1021/jasms.6c00099": {
     "title": "Unveiling Ciprofloxacin Protonation Isomers: an Integrated Approach with Mass Spectrometry, Ion Mobility Spectrometry and Infrared Ion Spectroscopy",
     "source": "ACS Journal of American Society for Mass Spectrometry",
@@ -214,12 +184,6 @@
     "source": "ChemRxiv",
     "tags": "mass spectrometry|reaction discovery, optimization|exciting chemistry",
     "summary": "**TL;DR:** Hydroxycarbene-derived pyridinium-zwitterion intermediates enable chemoselective cross-benzoin reactions with high yields.\n\n**Method:** Nucleophilic trapping of hydroxycarbenes using pyridine probes.\n\n**Key Results:**\n- First experimental characterization of hydroxycarbene-derived zwitterionic intermediates via mass spectrometry.\n- Enables cross-benzoin reactions with high chemoselectivity and yields.\n\n**Limitations:** N/A"
-  },
-  "https://www.science.org/doi/abs/10.1126/science.adp4440?af=R": {
-    "title": "Superconducting phase diagram of multilayer square-planar nickelates",
-    "source": "Science Magazine",
-    "tags": "universal",
-    "summary": "**TL;DR:** Mapped the superconducting phase diagram of multilayer square-planar nickelates, identifying a maximum superconducting transition temperature (Tc) of 31 K.\n\n**Method:** Synthesis of multilayer nickelate thin films via pulsed laser deposition.\n\n**Key Results:**\n- Identified dome-shaped superconducting phase diagram as a function of doping.\n- Achieved maximum Tc of 31 K in the n=3 multilayer phase.\n\n**Limitations:** Superconductivity is highly sensitive to precise oxygen stoichiometry and layer-stacking uniformity."
   },
   "https://doi.org/10.26434/chemrxiv.15005188/v1": {
     "title": "Real-time chemical reaction monitoring with 25 MHz low-field NMR",
@@ -244,12 +208,6 @@
     "source": "arxiv-cs-LG, arxiv-cs-AI",
     "tags": "generative models for molecules|inverse design",
     "summary": "**TL;DR:** Pepti-drift uses a toxicity-aware latent refinement framework to generate antigen-specific peptides 1,092x faster than PepTune.\n\n**Method:** Toxicity-aware latent space refinement via antigen-conditioned drift.\n\n**Key Results:**\n- 16.2x faster than PepMLM; 1,092x faster than PepTune\n- 100% validity and 98.1% uniqueness in generated sequences\n\n**Limitations:** The framework relies on the overlap of binding and toxicity features in latent space, requiring a warm-up strategy to stabilize optimization."
-  },
-  "https://arxiv.org/abs/2606.29667": {
-    "title": "Unlocking the Visual Record of Materials Science: A Large-Scale Multimodal Dataset from Scientific Literature",
-    "source": "arxiv-cs-CV, arxiv-cond-mat-mtrl-sci",
-    "tags": "multimodal learning chemistry|scientific text mining chemistry|benchmarking ML chemistry",
-    "summary": "**TL;DR:** Developed MatMMExtract to decompose compound scientific figures into 391,606 annotated panel-level image-text pairs, achieving a 4.4x improvement in R@1 retrieval performance over zero-shot CLIP.\n\n**Method:** End-to-end pipeline using YOLO12-m detection and LLM annotation.\n\n**Key Results:**\n- YOLO12-m achieved 0.9227 mAP_50 on MaterialScope dataset.\n- Gemini 3.1 Flash Lite yielded 82% good outputs with 4.8% hallucination rate.\n\n**Limitations:** Performance relies on the accuracy of the underlying LLM for generating grounded sub-captions from visual data."
   },
   "https://doi.org/10.1021/acs.analchem.6c02164": {
     "title": "High-Throughput Screening of Isomeric Reaction Products by Droplet Microfluidics Coupled to Cyclic Ion Mobility-Mass Spectrometry",
@@ -634,5 +592,11 @@
     "source": "arxiv-cs-AI",
     "tags": "generative models for molecules|molecular representations",
     "summary": "**TL;DR:** Fraglingo uses attachment-aware latent space retrieval for fragment-based molecular design, achieving superior joint property control compared to fixed-vocabulary baselines.\n\n**Method:** Autoregressive fragment generation via latent-space nearest-neighbor search.\n\n**Key Results:**\n- Generalizes to fragment libraries 4x larger than training set without retraining.\n- Demonstrates stronger joint property control than baseline methods.\n\n**Limitations:** N/A"
+  },
+  "https://doi.org/10.1021/acs.analchem.6c02449": {
+    "title": "InSitu Untargeted Metabolite Identification and Spatial Mapping by Clustering Resampling Mass Spectrometry Imaging",
+    "source": "ACS Analytical Chemistry",
+    "tags": "mass spectrometry|automated analytical chemistry",
+    "summary": "**TL;DR:** Developed clustering resampling mass spectrometry imaging (CR-MSI) to automate MS2 acquisition, identifying 1,175 species in rat brain tissue.\n\n**Method:** Clustering-based representative point sampling for automated MS2 acquisition.\n\n**Key Results:**\n- 1,175 MS2 species identified in rat brain tissue\n- 410% increase in MS2 species identification compared to conventional methods\n\n**Limitations:** Relies on representative point selection which may miss low-abundance metabolites not captured in the initial clustering phase."
   }
 }
