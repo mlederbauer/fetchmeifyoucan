@@ -628,5 +628,11 @@
     "source": "Nature",
     "tags": "universal",
     "summary": "**TL;DR:** Identified eight integrated mutational footprints explaining 85% of mutational processes in primary prostate cancer genomes.\n\n**Method:** Integrated mutational signature analysis of prostate cancer genomes.\n\n**Key Results:**\n- 8 integrated mutational footprints identified\n- 85% of mutational processes explained in primary prostate cancer\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2609.13519": {
+    "title": "Fraglingo: Molecular Design via Attachment-Aware Autoregressive Fragment Generation",
+    "source": "arxiv-cs-AI",
+    "tags": "generative models for molecules|molecular representations",
+    "summary": "**TL;DR:** Fraglingo uses attachment-aware latent space retrieval for fragment-based molecular design, achieving superior joint property control compared to fixed-vocabulary baselines.\n\n**Method:** Autoregressive fragment generation via latent-space nearest-neighbor search.\n\n**Key Results:**\n- Generalizes to fragment libraries 4x larger than training set without retraining.\n- Demonstrates stronger joint property control than baseline methods.\n\n**Limitations:** N/A"
   }
 }
