@@ -598,5 +598,29 @@
     "source": "ACS Analytical Chemistry",
     "tags": "mass spectrometry|automated analytical chemistry",
     "summary": "**TL;DR:** Developed clustering resampling mass spectrometry imaging (CR-MSI) to automate MS2 acquisition, identifying 1,175 species in rat brain tissue.\n\n**Method:** Clustering-based representative point sampling for automated MS2 acquisition.\n\n**Key Results:**\n- 1,175 MS2 species identified in rat brain tissue\n- 410% increase in MS2 species identification compared to conventional methods\n\n**Limitations:** Relies on representative point selection which may miss low-abundance metabolites not captured in the initial clustering phase."
+  },
+  "https://sebastianraschka.com/blog/2026/jev-classification-generalization.html": {
+    "title": "It's Easy to Dismiss Jev as Just a Classifier",
+    "source": "Raschka Blog",
+    "tags": "universal",
+    "summary": "**TL;DR:** Speculative analysis of Jev's architecture suggests a generalized encoder-style model trained via reinforcement learning with calibration rewards.\n\n**Method:** Encoder-style architecture trained with Reinforcement Learning with Calibration Reward.\n\n**Key Results:**\n- Generalization across diverse domains (email, gaming, finance) exceeds typical special-purpose encoder models.\n- Performance gains attributed primarily to data quality and API design rather than novel training algorithms.\n\n**Limitations:** Model architecture and training algorithms are not officially disclosed, rendering the analysis speculative."
+  },
+  "https://arxiv.org/abs/2308.05527": {
+    "title": "UQSA -- An R-Package for Uncertainty Quantification and Sensitivity Analysis for Biochemical Reaction Network Models",
+    "source": "arxiv-q-bio-QM",
+    "tags": "uncertainty quantification",
+    "summary": "**TL;DR:** Developed the UQSA R-package for integrated uncertainty quantification and sensitivity analysis in reaction networks, demonstrated to scale up to 2000 compute cores.\n\n**Method:** MCMC sampling with Vine-copulas and SMMALA backend.\n\n**Key Results:**\n- Integrated likelihood-based and likelihood-free (ABC) uncertainty quantification.\n- Scalable performance tested on up to 2000 parallel cores.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/1812.09632": {
+    "title": "Distribution-Free Uncertainty Quantification for Kernel Methods by Gradient Perturbations",
+    "source": "arxiv-cs-LG, arxiv-stat-ML",
+    "tags": "uncertainty quantification",
+    "summary": "**TL;DR:** Developed a distribution-free uncertainty quantification method for kernel methods by perturbing objective function gradients, providing non-asymptotic confidence regions.\n\n**Method:** Gradient perturbation of residuals for kernel-based model uncertainty.\n\n**Key Results:**\n- Provides exact, non-asymptotic, distribution-free confidence regions for noise-free function representations.\n- Yields star-convex regions for convex quadratic problems with efficient ellipsoidal outer approximations.\n\n**Limitations:** Requires mild regularity assumptions on measurement noise, such as symmetry or exchangeability."
+  },
+  "https://doi.org/10.1021/jacs.6c14628": {
+    "title": "Rate Coefficients by Integration of Total Reaction NMR Spectra",
+    "source": "ACS Journal of the American Chemical Society",
+    "tags": "in situ spectroscopy reaction discovery|automated analytical chemistry",
+    "summary": "**TL;DR:** Proposed Total Reaction NMR Spectrum (TRS) and Cumulative Temporal Concentrations (CTC) method estimates kinetic rate coefficients without curve fitting across six chemical reaction types.\n\n**Method:** Integration of total reaction NMR spectra to derive CTCs.\n\n**Key Results:**\n- Eliminates requirement for nonlinear regression or numerical parameter estimation.\n- Applicable to intermediates, equilibria, catalysis, branching, and bimolecular processes.\n\n**Limitations:** Requires high-quality, time-resolved NMR data and assumes well-resolved peaks for accurate integration."
   }
 }
