@@ -605,22 +605,34 @@
     "tags": "universal",
     "summary": "**TL;DR:** Speculative analysis of Jev's architecture suggests a generalized encoder-style model trained via reinforcement learning with calibration rewards.\n\n**Method:** Encoder-style architecture trained with Reinforcement Learning with Calibration Reward.\n\n**Key Results:**\n- Generalization across diverse domains (email, gaming, finance) exceeds typical special-purpose encoder models.\n- Performance gains attributed primarily to data quality and API design rather than novel training algorithms.\n\n**Limitations:** Model architecture and training algorithms are not officially disclosed, rendering the analysis speculative."
   },
-  "https://arxiv.org/abs/2308.05527": {
-    "title": "UQSA -- An R-Package for Uncertainty Quantification and Sensitivity Analysis for Biochemical Reaction Network Models",
-    "source": "arxiv-q-bio-QM",
-    "tags": "uncertainty quantification",
-    "summary": "**TL;DR:** Developed the UQSA R-package for integrated uncertainty quantification and sensitivity analysis in reaction networks, demonstrated to scale up to 2000 compute cores.\n\n**Method:** MCMC sampling with Vine-copulas and SMMALA backend.\n\n**Key Results:**\n- Integrated likelihood-based and likelihood-free (ABC) uncertainty quantification.\n- Scalable performance tested on up to 2000 parallel cores.\n\n**Limitations:** N/A"
-  },
   "https://arxiv.org/abs/1812.09632": {
     "title": "Distribution-Free Uncertainty Quantification for Kernel Methods by Gradient Perturbations",
     "source": "arxiv-cs-LG, arxiv-stat-ML",
     "tags": "uncertainty quantification",
     "summary": "**TL;DR:** Developed a distribution-free uncertainty quantification method for kernel methods by perturbing objective function gradients, providing non-asymptotic confidence regions.\n\n**Method:** Gradient perturbation of residuals for kernel-based model uncertainty.\n\n**Key Results:**\n- Provides exact, non-asymptotic, distribution-free confidence regions for noise-free function representations.\n- Yields star-convex regions for convex quadratic problems with efficient ellipsoidal outer approximations.\n\n**Limitations:** Requires mild regularity assumptions on measurement noise, such as symmetry or exchangeability."
   },
+  "https://arxiv.org/abs/2308.05527": {
+    "title": "UQSA -- An R-Package for Uncertainty Quantification and Sensitivity Analysis for Biochemical Reaction Network Models",
+    "source": "arxiv-q-bio-QM",
+    "tags": "uncertainty quantification",
+    "summary": "**TL;DR:** Developed the UQSA R-package for integrated uncertainty quantification and sensitivity analysis in reaction networks, demonstrated to scale up to 2000 compute cores.\n\n**Method:** MCMC sampling with Vine-copulas and SMMALA backend.\n\n**Key Results:**\n- Integrated likelihood-based and likelihood-free (ABC) uncertainty quantification.\n- Scalable performance tested on up to 2000 parallel cores.\n\n**Limitations:** N/A"
+  },
   "https://doi.org/10.1021/jacs.6c14628": {
     "title": "Rate Coefficients by Integration of Total Reaction NMR Spectra",
     "source": "ACS Journal of the American Chemical Society",
     "tags": "in situ spectroscopy reaction discovery|automated analytical chemistry",
     "summary": "**TL;DR:** Proposed Total Reaction NMR Spectrum (TRS) and Cumulative Temporal Concentrations (CTC) method estimates kinetic rate coefficients without curve fitting across six chemical reaction types.\n\n**Method:** Integration of total reaction NMR spectra to derive CTCs.\n\n**Key Results:**\n- Eliminates requirement for nonlinear regression or numerical parameter estimation.\n- Applicable to intermediates, equilibria, catalysis, branching, and bimolecular processes.\n\n**Limitations:** Requires high-quality, time-resolved NMR data and assumes well-resolved peaks for accurate integration."
+  },
+  "https://www.science.org/doi/abs/10.1126/science.ady2388?af=R": {
+    "title": "Enhancing Europe’s competitiveness by empowering researchers as innovators",
+    "source": "Science Magazine",
+    "tags": "universal",
+    "summary": "**TL;DR:** Policy analysis of European research competitiveness and researcher empowerment strategies with zero quantitative performance metrics.\n\n**Method:** Qualitative policy review and strategic framework analysis.\n\n**Key Results:**\n- N/A\n\n**Limitations:** Lacks technical methodology, quantitative benchmarking, or empirical data relevant to chemical or computational research."
+  },
+  "https://doi.org/10.26434/chemrxiv.15008991/v1": {
+    "title": "Chemistry-Informed Multimodal Model for Structure Elucidation in Automated Reaction Discovery",
+    "source": "ChemRxiv",
+    "tags": "automated structure elucidation|mass spectrometry|multimodal learning chemistry|automated analytical chemistry|chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** DynaMAIK multimodal transformer integrates GC-MS spectra with reaction SMILES to achieve 87% top-1 structure identification accuracy.\n\n**Method:** Multimodal transformer encoding GC-MS spectra and reaction SMILES context.\n\n**Key Results:**\n- 87% top-1 and 94% top-10 structure identification accuracy on experimental test set.\n- Demonstrated successful product assignment in high-throughput thiolation screening.\n\n**Limitations:** Performance relies on the quality and coverage of the three-million-pair training dataset derived from curated databases and simulations."
   }
 }
