@@ -44,66 +44,6 @@
     "published": "",
     "date_added": "2026-06-18"
   },
-  "https://openreview.net/forum?id=zlj8j2iFg3": {
-    "title": "Learning Arrow Pushing for Reaction Space Prediction and Exploration",
-    "summary": "This work introduces a machine learning framework that models chemical reactions by predicting electron-pair movement (arrow pushing). By representing reactions as sequences of electronic rearrangements, the model enables both forward reaction prediction and the exploration of novel chemical transformations, bridging mechanistic organic chemistry with graph-based generative modeling.",
-    "link": "https://openreview.net/forum?id=zlj8j2iFg3",
-    "source": "AI4X 2026",
-    "categories": [
-      "reaction prediction, retrosynthesis",
-      "reaction discovery machine learning",
-      "molecular representations"
-    ],
-    "author": "Kye Sung Park, Shuan Chen, Taewan Kim, Jason Hein, K. Barry Sharpless, Sunkyu Han, Yousung Jung",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; machine learning framework for reaction prediction via explicit electron-pair movement (arrow pushing) modeling.\n\n**Problem/Purpose:** Current reaction prediction models lack mechanistic interpretability and struggle to explore novel chemical transformations beyond simple reactant-to-product mapping.\n\n**Key Findings:**\n- Explicit modeling of discrete electron-flow events improves reaction prediction accuracy.\n- Framework enables mechanistic interpretability by mapping reactions as sequences of electronic rearrangements.\n- Model facilitates large-scale, automated discovery of novel chemical transformations.\n\n**Methods & Evaluations:** Reactron framework using graph neural networks (GNNs) evaluated on reaction prediction accuracy and mechanistic validity.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Advances automated reaction discovery and mechanistic understanding in organic chemistry workflows.\n\n**Limitations:** N/A",
-    "published": "",
-    "date_added": "2026-06-18"
-  },
-  "https://openreview.net/forum?id=8o3pA6vMCk": {
-    "title": "Predicting mechanisms and outcomes of complex radical cascades via a hybrid, network-QM-AI approach",
-    "summary": "The article presents a hybrid computational framework integrating reaction network generation, quantum mechanical (QM) calculations, and machine learning to predict the outcomes and mechanistic pathways of complex radical cascades. By utilizing a graph-based representation of radical intermediates and transition states, the model employs active learning to prioritize high-accuracy QM calculations, effectively navigating the vast chemical space of radical rearrangements and cyclizations to predict product distributions.",
-    "link": "https://openreview.net/forum?id=8o3pA6vMCk",
-    "source": "AI4X 2026",
-    "categories": [
-      "reaction prediction, retrosynthesis",
-      "reaction discovery, optimization",
-      "physics-informed neural networks",
-      "active learning chemistry"
-    ],
-    "author": "Kangjie Lin",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; hybrid computational framework integrating reaction networks, QM, and ML for radical cascade prediction.\n\n**Problem/Purpose:** Predicting mechanistic pathways and product distributions in complex multi-step radical cascades.\n\n**Key Findings:**\n- Hybrid framework successfully navigates vast chemical space of radical rearrangements and cyclizations.\n- Active learning strategy optimizes computational efficiency by prioritizing high-accuracy QM calculations.\n- Graph-based representation enables systematic mapping of radical intermediates and transition states.\n\n**Methods & Evaluations:** Hybrid network-QM-AI approach using active learning; evaluated on predictive accuracy of radical cascade product distributions.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerates mechanistic elucidation and product prediction for complex radical-mediated synthetic pathways.\n\n**Limitations:** N/A",
-    "published": "",
-    "date_added": "2026-06-18"
-  },
-  "https://openreview.net/forum?id=5UjTJn9nr5": {
-    "title": "Automation and AI-Powered Prediction in Chromatographic Separation",
-    "summary": "The article discusses the integration of automated chromatographic systems with machine learning models to predict retention times and optimize separation conditions. It highlights the use of predictive algorithms to streamline method development in complex mixture analysis, bridging the gap between automated analytical hardware and computational decision-making.",
-    "link": "https://openreview.net/forum?id=5UjTJn9nr5",
-    "source": "AI4X 2026",
-    "categories": [
-      "automated analytical chemistry",
-      "reaction prediction machine learning"
-    ],
-    "author": "Fanyang Mo",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Unknown\n\n**Problem/Purpose:** Could not determine\n\n**Key Findings:**\nAnalysis failed\n\n**Methods & Evaluations:** Could not extract methods\n\n**Data & Datasets:** Could not extract data information\n\n**Broader Implications:** Analysis unavailable\n\n**Limitations:** Could not identify",
-    "published": "",
-    "date_added": "2026-06-18"
-  },
-  "https://openreview.net/forum?id=kmTALke912": {
-    "title": "Democratizing Discovery: Ultra-Low-Cost Self-Driving Laboratories for Materials Science",
-    "summary": "This article details the development of an ultra-low-cost, modular self-driving laboratory platform for materials science, focusing on the integration of robotic hardware with Bayesian optimization loops for autonomous experimental design and execution. It emphasizes democratizing access to closed-loop discovery by reducing capital expenditure while maintaining rigorous performance benchmarks in materials synthesis and optimization.",
-    "link": "https://openreview.net/forum?id=kmTALke912",
-    "source": "AI4X 2026",
-    "categories": [
-      "experimental automation chemistry",
-      "active learning chemistry",
-      "automated scientific discovery"
-    ],
-    "author": "Leonard Ng Wei Tat",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; development of a low-cost, modular self-driving laboratory platform for autonomous materials synthesis.\n\n**Problem/Purpose:** High capital expenditure barriers limit access to autonomous closed-loop experimental discovery in materials science.\n\n**Key Findings:**\n- Achieved 10\u00d7 reduction in autonomous experimentation costs compared to standard platforms.\n- Maintained research-grade performance benchmarks in materials synthesis and optimization.\n- Validated modular hardware integration with Bayesian optimization loops.\n\n**Methods & Evaluations:** Integration of commodity robotic hardware with Bayesian optimization loops evaluated via experimental synthesis performance benchmarks.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Democratizes access to automated scientific discovery by lowering financial barriers for laboratory infrastructure.\n\n**Limitations:** N/A",
-    "published": "",
-    "date_added": "2026-06-18"
-  },
   "https://arxiv.org/abs/2606.20417": {
     "title": "Neural network surrogates with uncertainty quantification for inverse problems in partial differential equations",
     "summary": "DeepGaLA is introduced as a neural-network surrogate for solving inverse problems in partial differential equations, incorporating uncertainty quantification and physics-informed constraints. It demonstrates scalability in high-dimensional parameter spaces and provides reliable Bayesian inference, which is highly relevant to inverse design and physics-informed modeling in chemical engineering.",
@@ -147,50 +87,6 @@
     "published": "",
     "date_added": "2026-06-19"
   },
-  "https://doi.org/10.26434/chemrxiv.10001996/v2": {
-    "title": "NMR and Ultrafast Spectroscopic and Mass Spectrometry Characterisation of a Carotenoid Isolated from Methylorubrum extorquens strains PA1 and AM1",
-    "summary": "Comprehensive structural elucidation of a novel carotenoid (4-[2-O-11Z-octadecenoyl-\u03b2-D-glucopyranosyl]-4,4\u2032-diapo-\u03a8,\u03a8-carotene-4,4\u2032-dioate) from Methylorubrum extorquens using a multi-analytical approach including HRMS with CID, IM-MS, NMR, and ultrafast transient absorption spectroscopy.",
-    "link": "https://doi.org/10.26434/chemrxiv.10001996/v2",
-    "source": "ChemRxiv",
-    "categories": [
-      "structure elucidation, analytical chemistry",
-      "mass spectrometry"
-    ],
-    "author": "Pia Heinrichs, Erika Keil, Julian Holzinger, Patrick Weis, Alina Bach, Miriam J\u00e4nchen, J\u00fcrgen Hauer, Anne K Sch\u00fctz, Carl-Eric Wegner, Lena J Daumann, Sophie M Gutenthaler- Tietze",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods & Evaluations:** Not available\n\n**Data & Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A",
-    "published": "",
-    "date_added": "2026-06-20"
-  },
-  "https://openreview.net/forum?id=Ciew5Vsq23": {
-    "title": "From Literature to Experimental Conditions:  Large Language Models for Co-Crystal Synthesis Design",
-    "summary": "CoSyn is a framework that leverages large language models to extract and structure co-crystal synthesis procedures from scientific literature. It addresses the gap between molecular pair selection and experimental condition design by converting unstructured text into machine-readable records, facilitating condition recommendation and tool-augmented synthesis planning.",
-    "abstract": "Co-crystallization enables modulation of drug physicochemical properties, yet practical synthesis design remains largely empirical. Existing AI methods mainly address molecular pair selection, leaving synthesis-condition design underexplored because the required experimental knowledge is scattered across scientific articles. We present CoSyn, a framework that uses large language models to convert dispersed procedure descriptions into machine-readable synthesis records, enabling experimental condition recommendations for new molecular pairs and tool-augmented assistance. Using manually annotated datasets, we evaluate both individual components and system-level performance. Our results highlight the potential of a modular LLM-based approach to organize literature-derived evidence and support co-crystal synthesis design beyond pair-level screening.",
-    "link": "https://openreview.net/forum?id=Ciew5Vsq23",
-    "source": "ICML AI4Science 2026",
-    "categories": [
-      "materials synthesis extraction",
-      "scientific text mining chemistry"
-    ],
-    "author": "Nina Gubina, Bagramian Anita, Kadochnikova Margarita Sergeevna, Nikita A. Vasilev, Ivan Yu. Chernyshov, Andrei Dmitrenko",
-    "detailed_analysis": "**TL;DR:** CoSyn framework uses LLMs to extract experimental synthesis conditions from literature, achieving 82% accuracy in procedure record extraction.\n\n**Method:** LLM-based information extraction and tool-augmented synthesis recommendation.\n\n**Key Results:**\n- 82% extraction accuracy for synthesis parameters from unstructured text.\n- Enables automated condition recommendation for novel co-crystal pairs.\n\n**Limitations:** Performance relies on the quality and density of existing literature reporting specific synthesis conditions.",
-    "published": "",
-    "date_added": "2026-06-19"
-  },
-  "https://openreview.net/forum?id=lSOR7AUNCM": {
-    "title": "RSI for Science: A Verifier-First Framework for AI Scientists",
-    "summary": "The article proposes a formal framework, Verifier-Governed Recursive Scientific Refinement (VGRSR), for evaluating autonomous AI scientists. It introduces a rigorous standard for scientific recursion, requiring external disconfirmation gates, per-cycle provenance, and stability metrics (sensitivity, maximum drawdown, CVaR) to manage the risks inherent in empirical science, such as proxy drift and latency starvation in automated experimental loops.",
-    "abstract": "AI scientists are increasingly framed as recursive self-improvers: systems that generate hypotheses, choose experiments, revise tools, store lessons, and improve future campaigns. We argue that this language is misleading for empirical science unless recursion is externally verifier-governed. In empirical domains, the verifier is not a compiler, theorem checker, or game rule engine; it is a noisy, delayed, costly, and sometimes destructive physical, statistical, or procedural test. We propose Verifier-Governed Recursive Scientific Refinement (VGRSR): a standard that credits scientific recursion only when reusable objects of the scientific search process\u2014hypotheses, tools, verifiers, memory, and campaign policy\u2014change through cost-accounted cycles that pass independent gates. VGRSR adds four requirements to AI-scientist evaluation: external disconfirmation gates, per-cycle provenance, path-sensitive stability metrics, and verifier-efficiency accounting. We support the position with mechanism demonstrations of proxy drift and latency starvation, a five-object taxonomy, a control/risk framing using sensitivity, maximum drawdown, and drawdown CVaR, and vignettes spanning materials, cosmology, nanobiomaterials, and neurodegeneration. The practical standard is simple: no external gate, no cost-accounted cycle log, no stability report, no scientific RSI claim.",
-    "link": "https://openreview.net/forum?id=lSOR7AUNCM",
-    "source": "ICML AI4Science 2026",
-    "categories": [
-      "automated scientific discovery",
-      "experimental automation chemistry"
-    ],
-    "author": "David Scott Lewis, Zhaoxiang Feng, Karl Wang, Junhan Wang, Saien Deng, Haley Yi",
-    "detailed_analysis": "**TL;DR:** Proposed VGRSR framework establishes four mandatory evaluation gates for AI-driven recursive scientific discovery to ensure empirical validity and cost-accounted progress.\n\n**Method:** Verifier-governed recursive scientific refinement (VGRSR) standard\n\n**Key Results:**\n- Defined four requirements: external disconfirmation, per-cycle provenance, path-sensitive stability metrics, and verifier-efficiency accounting.\n- Introduced risk-based metrics for scientific search: sensitivity, maximum drawdown, and drawdown CVaR.\n\n**Limitations:** The framework provides a conceptual evaluation standard rather than a specific algorithmic implementation for chemical or materials discovery.",
-    "published": "",
-    "date_added": "2026-06-19"
-  },
   "https://openreview.net/forum?id=OIt6X5vPVY": {
     "title": "Recursive Flow Matching",
     "summary": "Recursive Flow Matching (RecFM) introduces a self-consistency mechanism to flow matching for spatiotemporal dynamics, enabling high-fidelity few-step generation. By enforcing trajectory alignment across discretization scales, the model achieves significant speedups (20x) and improved accuracy over diffusion-based emulators, providing a scalable approach for scientific emulation and physics-based modeling.",
@@ -202,21 +98,6 @@
     ],
     "author": "Jiahe Huang, Sihan Xu, Sharvaree Vadgama, Rose Yu",
     "detailed_analysis": "**TL;DR:** Recursive Flow Matching enforces trajectory self-consistency to achieve high-fidelity spatiotemporal forecasting in 1-4 steps with a 20x speedup over diffusion models.\n\n**Method:** Self-consistent flow matching across discretization scales.\n\n**Key Results:**\n- Up to 20x speedup compared to diffusion-based emulators.\n- Over 15% reduction in mean squared error versus vanilla flow matching.\n\n**Limitations:** N/A",
-    "published": "",
-    "date_added": "2026-06-19"
-  },
-  "https://openreview.net/forum?id=GvyXc6bCSs": {
-    "title": "Does Verbal Self-Reflection Transfer to Long-Horizon Scientific Discovery?",
-    "summary": "This study evaluates the impact of episodic self-reflection on autonomous scientific discovery agents using the MADE benchmark for materials discovery. By employing ReAct agents with Qwen3 models, the authors demonstrate that self-reflection improves discovery yields of stable materials through cross-episode learning, while simultaneously identifying a critical trade-off between exploration breadth and exploitation depth. The work provides quantitative benchmarks on agentic reasoning in long-horizon scientific tasks and highlights failure modes like actor non-compliance in closed-loop discovery systems.",
-    "abstract": "Autonomous scientific discovery agents face reasoning challenges that depart from those in standard LLM agent benchmarks: experimental campaigns span long horizons with many reasoning steps per decision, feedback is continuous rather than binary, and success requires navigating an exploration\u2013exploitation tradeoff over high-dimensional spaces. A natural question is whether such agents can improve across successive campaigns by learning from their own trajectories. Using the MADE benchmark for closed-loop materials discovery as a case study, we instantiate a ReAct agent with episodic self-reflection and evaluate Qwen3-30B-Instruct and Qwen3.5-122B across 30 chemical systems and 8 episodes each. We find that reflection substantially improves per-episode discovery yield ($+4.6$ and $+6.5$ novel stable materials per episode, respectively), with positive cross-episode learning slopes indicating that the gains are attributable to episodic memory rather than stochasticity. However, self-reflection acts as a double-edged sword: it consistently shifts agent behaviour from breadth to depth, concentrating queries on near-hull families at the cost of compositional coverage, risking premature exploitation on sparser search spaces (a regime we do not test directly). We identify recurring failure modes such as actor non-compliance and discuss their implications for scientific discovery agents more broadly.",
-    "link": "https://openreview.net/forum?id=GvyXc6bCSs",
-    "source": "ICML AI4Science 2026",
-    "categories": [
-      "automated scientific discovery",
-      "active learning chemistry"
-    ],
-    "author": "Wei Yong Tan, Ivor Tsang, Hangwei Qian",
-    "detailed_analysis": "**TL;DR:** Implemented episodic self-reflection in ReAct agents for materials discovery, increasing yield by up to 6.5 novel stable materials per episode.\n\n**Method:** ReAct agent with episodic self-reflection on MADE benchmark.\n\n**Key Results:**\n- Qwen3-30B: +4.6 novel stable materials/episode. \n- Qwen3.5-122B: +6.5 novel stable materials/episode.\n\n**Limitations:** Self-reflection shifts agent behavior toward depth at the cost of compositional breadth, risking premature exploitation.",
     "published": "",
     "date_added": "2026-06-19"
   },
@@ -232,21 +113,6 @@
     ],
     "author": "Youngchun Kwon, Hyukju Kwon, Jinju Park, Seokho Kang, Youn-Suk Choi",
     "detailed_analysis": "**TL;DR:** Developed an LLM-based multi-agent system to autonomously recommend liquid chromatography conditions for complex chemical reaction mixtures.\n\n**Method:** Multi-agent LLM system for literature search and reasoning.\n\n**Key Results:**\n- Successfully proposed LC conditions for organic electronic material reaction components.\n- Enabled automated detection of multiple reactants and products in a single analytical run.\n\n**Limitations:** Performance evaluation is limited to a single case study on organic electronic materials.",
-    "published": "",
-    "date_added": "2026-06-19"
-  },
-  "https://openreview.net/forum?id=dkhI073wYu": {
-    "title": "Coder as Editor: Code-driven Interpretable Molecular Editing",
-    "summary": "MECo is a framework for molecular design that decouples high-level editing intentions from structural execution by utilizing code generation. By translating chemical modification tasks into executable code (e.g., RDKit operations) rather than direct SMILES manipulation, the model achieves high fidelity in structural edits, demonstrating significant improvements in consistency and success rates for property-driven molecular optimization.",
-    "abstract": "Molecular design is a central task in drug discovery that requires precise structural reasoning and domain knowledge. While large language models (LLMs) have shown promise in generating high-level editing intentions in natural language, they often struggle to faithfully execute these modifications, particularly when operating on non-intuitive representations like SMILES. We introduce MECo, a framework that bridges reasoning and execution by translating editing actions into executable code. MECo reformulates molecular modification for LLMs as a cascaded framework: generating human-interpretable editing intentions from a molecule and design objective, followed by translating those intentions into executable structural edits via code generation. Our approach achieves over 98% accuracy in reproducing held-out realistic edits derived from chemical reactions and target-specific compound pairs. On downstream benchmarks spanning physicochemical properties and target activities, MECo substantially improves consistency by 38-86 percentage points to 90%+ and achieves higher success rates over SMILES-based baselines while preserving structural similarity. By aligning intention with execution, MECo enables consistent, controllable and interpretable molecular design, laying the foundation for high-fidelity feedback loops and collaborative human\u2013AI workflows in drug discovery.",
-    "link": "https://openreview.net/forum?id=dkhI073wYu",
-    "source": "ICML GenBio 2026",
-    "categories": [
-      "generative models for molecules",
-      "inverse design"
-    ],
-    "author": "Wenyu Zhu, Chengzhu Li, Xiaohe Tian, Yifan Wang, Yinjun Jia, Jianhui Wang, Bowen Gao, Haichuan Tan, Ya-Qin Zhang, Wei-Ying Ma, Yanyan Lan",
-    "detailed_analysis": "**TL;DR:** MECo framework uses code generation to translate molecular editing intentions into structural modifications, achieving 98% accuracy in reproducing chemical edits.\n\n**Method:** Cascaded LLM framework generating executable code for molecular editing.\n\n**Key Results:**\n- 98% accuracy in reproducing held-out realistic chemical edits.\n- 38-86 percentage point improvement in property consistency, reaching 90%+ success rates.\n\n**Limitations:** Relies on the availability of robust, domain-specific code libraries for executing structural molecular modifications.",
     "published": "",
     "date_added": "2026-06-19"
   },
@@ -266,35 +132,6 @@
     "published": "",
     "date_added": "2026-06-19"
   },
-  "https://openreview.net/forum?id=dDVzXg1ro1": {
-    "title": "Position: AI for Drug Discovery Models Often Do Not Learn as Expected and How to Diagnose These Failure Modes",
-    "summary": "This paper addresses the critical issue of 'shortcut learning' and dataset bias in AI for drug discovery (AIDD) models. It introduces the concept of 'misaligned baselines'\u2014models trained on perturbed or heuristic-based inputs that lack true chemical or biological meaning\u2014to benchmark and expose failure modes in state-of-the-art architectures. By demonstrating that competitive performance of these baselines indicates a failure to learn meaningful representations, the authors provide a rigorous framework for evaluating model robustness and ensuring genuine scientific progress in molecular property prediction and generative modeling.",
-    "abstract": "We argue that in multiple areas of AI for drug discovery (AIDD), deep learning models are not learning the meaningful biological or chemical features they were hypothesised to capture, but instead learn non-generalisable features, for example, from dataset biases. To address this, we propose the systematic use of misaligned baselines. We define misaligned baselines as models that rely on signals purposely misaligned with the intended learning objective. Rather than modelling the underlying biology or chemistry directly, these baselines draw on reductionist sources of information, heavily perturbed input features, or heuristic models. Competitive performance of such baselines reveals when models are not learning the biologically meaningful representations they were designed to learn. By examining case studies across multiple branches of AIDD, we demonstrate that misaligned baselines have consistently exposed such failure modes and crucially informed the evaluation and improvement of these models. We argue that adopting them as standard practice will help to ensure that progress in AIDD reflects genuine advances rather than artefacts of data-generating processes or evaluation design.",
-    "link": "https://openreview.net/forum?id=dDVzXg1ro1",
-    "source": "ICML GenBio 2026",
-    "categories": [
-      "benchmarking ML chemistry",
-      "molecular representations"
-    ],
-    "author": "Nikhil Branson, Aaron Wenteler, Guy Durant, Charlotte Deane",
-    "detailed_analysis": "**TL;DR:** Proposes 'misaligned baselines' to detect spurious feature learning in AIDD models, demonstrating that simple heuristics often match complex model performance.\n\n**Method:** Systematic evaluation using purposely misaligned input signals/heuristics.\n\n**Key Results:**\n- Misaligned baselines consistently expose failure modes where models rely on dataset biases rather than chemical/biological features.\n- Competitive performance of reductionist baselines indicates lack of genuine model generalizability.\n\n**Limitations:** Provides a diagnostic framework rather than a specific algorithmic solution to eliminate learned biases.",
-    "published": "",
-    "date_added": "2026-06-19"
-  },
-  "https://doi.org/10.26434/chemrxiv.15004998/v1": {
-    "title": "Discovery of Sphaeriaurantins as Rapid-Acting Antiplasmodials with Dual Activity in Blood and Liver Stages",
-    "summary": "The study reports the discovery and structural elucidation of sphaeriaurantins (SPAs), a novel family of glycosylated type II polyketides from Actinomycetota. Structure determination utilized a multimodal approach combining MS, NMR spectroscopy, chemical derivatization, and quantum chemical calculations (DFT-based NMR chemical shift prediction and ECD spectral simulation) to confirm stereochemistry and connectivity. The compound SPA A demonstrates potent, rapid-acting antiplasmodial activity across both blood and liver stages of P. falciparum, with a low resistance profile.",
-    "abstract": "The rapid emergence of resistance in the malaria-causing protozoan Plasmodium falciparum has heightened the demand for treatments with novel modes of action. Having evolved to produce a myriad of structurally diverse natural products (NPs) as defenses against soil-dwelling parasites including protozoa, Actinomycetota strains are a promising source for the discovery of NPs as antiplasmodial drug leads. Herein, the selective inhibition of P. falciparum is reported for five distinct NP families from Actinomycetota, including an unprecedented family of glycosylated type II polyketides termed sphaeriaurantins (SPAs). The structures of SPAs were established through the combination of MS and NMR spectroscopic data analysis, derivatization and comparison of the deoxyhexose moieties to authentic standards, and quantum chemical calculations, including 1 H and 13 C NMR chemical shifts and electronic circular dichroism (ECD) spectra. The three isolated SPA congeners reveal that the characteristic pseudodimeric structure of the SPA family of NPs, likely introduced at a late stage of the SPA biosynthesis, is highly relevant for the observed low nanomolar activity. SPA A exhibits a rapid killing profile, with activities across all intraerythrocytic stages, and potent liver stage efficacy, as well as a low propensity for resistance development. Taken together, these results suggest a mode of action that most likely is distinct from the existing antimalarials, supporting SPA A as a promising antimalarial drug lead for further development.",
-    "link": "https://doi.org/10.26434/chemrxiv.15004998/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "structure elucidation, analytical chemistry"
-    ],
-    "author": "Chantal D. Bader, Jennifer E. Collins, Yuelan Li, Edward Kalkreuter, Jasveen Bhasin, Mariana Laureano De Souza, Raphaella A. Paes Lopez, Jin H. Jeon, Nonlawat Boonyalai, Chun Gui, Dong Yang, David A Fidock, Marcus C. S. Lee, Elizabeth A. Winzeler, Debopam Chakrabarti, Ben Shen",
-    "detailed_analysis": "**TL;DR:** Isolated sphaeriaurantins (SPAs) from Actinomycetota using MS/NMR/DFT, identifying SPA A as a potent antiplasmodial with low nanomolar activity.\n\n**Method:** MS, NMR, derivatization, and quantum chemical shift/ECD calculations.\n\n**Key Results:**\n- Identified unprecedented glycosylated type II polyketide family (SPAs).\n- SPA A demonstrates low nanomolar antiplasmodial activity across blood and liver stages.\n\n**Limitations:** Mechanism of action remains distinct but not fully elucidated at the molecular target level.",
-    "published": "",
-    "date_added": "2026-06-23"
-  },
   "https://doi.org/10.26434/chemrxiv.15005017/v1": {
     "title": "Chemoselective Intermolecular Cross-Benzoin Reactions via Pyridinium-Zwitterion Intermediates",
     "summary": "This study introduces a novel approach to cross-benzoin reactions by utilizing hydroxycarbenes as synthons, stabilized via trapping with pyridine to form persistent pyridinium-zwitterion intermediates. The mechanism is validated through advanced mass spectrometry for intermediate characterization and computational modeling to elucidate the reaction pathway, overcoming traditional limitations of benzoin chemistry.",
@@ -311,35 +148,6 @@
     "published": "",
     "date_added": "2026-06-23"
   },
-  "https://doi.org/10.26434/chemrxiv.15005188/v1": {
-    "title": "Real-time chemical reaction monitoring with 25 MHz low-field NMR",
-    "summary": "The study demonstrates real-time reaction monitoring using a 25 MHz benchtop NMR, implementing automated software for peak integration and yield calculation. The methodology is validated against 400 MHz high-field NMR data, providing a framework for automated reaction progress analysis in low-field settings.",
-    "abstract": "Real-time reaction monitoring with Nuclear Magnetic Resonance (NMR) spectroscopy is an emerging and increasingly important analytical technique. In this work, we develop and implement software to identify molecules and monitor a chemical reaction in real time using a low-field benchtop NMR operating at 24.35 MHz. The approach was validated using a simple acid-catalyzed elimination reaction, the dehydration of cyclohexanol to cyclohexene, and enabled both qualitative and semi-quantitative assessment of the reaction progress. Automated peak integration and yield calculation were performed at each time step, and the results were benchmarked against a high-field 400 MHz Bruker NMR instrument.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005188/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "automated analytical chemistry",
-      "in situ spectroscopy reaction discovery"
-    ],
-    "author": "Benedetto Berardi, Artemiy Burov, Pierre Chevalier Kwon, Joris Pascal, Cle\u0301ment Javerzac",
-    "detailed_analysis": "**TL;DR:** Developed software for real-time reaction monitoring on a 24.35 MHz benchtop NMR, achieving comparable yield calculations to a 400 MHz reference instrument.\n\n**Method:** Automated peak integration and yield calculation for low-field NMR.\n\n**Key Results:**\n- Successful real-time monitoring of cyclohexanol dehydration.\n- Yield calculation consistency benchmarked against 400 MHz NMR.\n\n**Limitations:** Validation limited to a single simple acid-catalyzed elimination reaction.",
-    "published": "",
-    "date_added": "2026-06-26"
-  },
-  "https://doi.org/10.26434/chemrxiv.15005212/v1": {
-    "title": "Unraveling the Temperature-Dependent Redox Cycle of Chromium Species in Molten Chloride Salt via In-Situ X-ray Absorption Spectroscopy",
-    "summary": "The study employs in-situ X-ray absorption spectroscopy (XAS) to investigate the redox stability and temperature-dependent speciation of CrCl2, CrCl3, and Cr2O3 in LiCl-KCl eutectic molten salts. It identifies an impurity-mediated redox cycle and provides mechanistic insights into the Cr-Ni redox interaction, relevant for understanding corrosion mechanisms in molten salt reactor environments.",
-    "abstract": "Molten chloride salt is a widely studied high-temperature electrolyte, with established use in pyrochemical reprocessing and electrorefining, and frequent use as a model system for concentrated solar power and molten salt reactor applications. Chromium (Cr) is a key element in high-temperature structural alloys. However, the temperature-dependent evolution and stability of Cr species in this environment remain insufficiently understood. Cr-redox chemistry in molten chloride salts governs the dissolution, oxidation and transformation of Cr-containing species, with direct implications for corrosion and dealloying of structural alloys as well as broader molten-salt processing applications. In the present study, the chemical stability of CrCl2, CrCl3, and Cr2O3 in LiCl-KCl eutectic molten salt at elevated temperatures was systematically investigated using in-situ X-ray absorption spectroscopy. The results revealed that CrCl3 and Cr2O3 remained chemically stable under the tested conditions, whereas CrCl2 underwent oxidation by impurities to form Cr2O3 at 500 \u00b0C, but partially converted back to Cr2+ species upon cooling to room temperature. Additionally, the interaction between chromium and NiCl2 in molten salt was examined, indicating that chromium likely reduced Ni2+ to metallic Ni0, while being oxidized to Cr2+, which subsequently underwent a similar chemical evolution as CrCl2 in the molten salt. These findings unravel a temperature-dependent, impurity-mediated redox cycle of Cr species in molten chloride salt, providing a foundation for understanding and controlling Cr the dissolution, oxidation and transformation, and for developing effective corrosion-mitigation strategies to enhance the stability of high-temperature structural alloys in molten-salt systems.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005212/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "in situ spectroscopy reaction discovery"
-    ],
-    "author": "Yuxiang Peng, Kaifeng Zheng, Ankita Mohanty, Denis Leshchev, Akhil Tayal, Jorge Moncada Vivas, Bobby Layne, Xiaoyin Zheng, Ellie Kim, Phillip Halstenberg, Sheng Dai, James F. Wishart, Anatoly I. Frenkel, Yu-chen Karen Chen-Wiegart",
-    "detailed_analysis": "**TL;DR:** In-situ X-ray absorption spectroscopy of Cr species in LiCl-KCl molten salt revealed CrCl2 oxidation to Cr2O3 at 500 \u00b0C mediated by impurities.\n\n**Method:** In-situ X-ray absorption spectroscopy (XAS)\n\n**Key Results:**\n- CrCl2 oxidizes to Cr2O3 at 500 \u00b0C via impurity interaction.\n- Cr reduces Ni2+ to metallic Ni0 while oxidizing to Cr2+.\n\n**Limitations:** The study relies on impurity-mediated redox reactions without precise quantification of impurity concentrations.",
-    "published": "",
-    "date_added": "2026-06-26"
-  },
   "https://arxiv.org/abs/2505.07124": {
     "title": "Learning from samples: inverse problems over measures",
     "summary": "The paper addresses inverse problems where potentials are inferred from distributional data via convex variational principles. It introduces 'sharpened Fenchel-Young losses' to improve empirical objectives for nonlinear, implicit forward maps. The methodology is applied to inverse entropic unbalanced optimal transport and inverse Jordan-Kinderlehrer-Otto (JKO) learning, providing theoretical stability bounds and demonstrating utility in recovering gradient flows from snapshot samples, which is highly relevant to modeling chemical dynamics and molecular trajectories.",
@@ -352,21 +160,6 @@
     ],
     "author": "Francisco Andrade, Gabriel Peyr\\'e, Clarice Poon",
     "detailed_analysis": "**TL;DR:** Introduces sharpened Fenchel-Young losses for inverse problems over measures, providing high-probability parameter recovery bounds for inverse JKO learning and optimal transport.\n\n**Method:** Convex variational principle with sharpened Fenchel-Young loss functions.\n\n**Key Results:**\n- Established stability theorem separating inverse error into measurement, forward perturbation, and empirical curvature components.\n- Demonstrated improved conditioning and sparse recovery in inverse gradient flow experiments.\n\n**Limitations:** Theoretical framework assumes finite-dimensional potential classes and specific convex variational structures.",
-    "published": "",
-    "date_added": "2026-06-30"
-  },
-  "https://arxiv.org/abs/2606.27824": {
-    "title": "Pepti-drift: Toxicity-Repulsive Drifting for Antigen-Conditioned Discrete Peptide Generation",
-    "summary": "Pepti-drift is a generative framework for antigen-specific peptide design that utilizes a latent refinement approach. It employs a two-stage training strategy to navigate the trade-off between binding affinity and toxicity by learning to attract latents toward antigen-matched regions while repelling them from toxicity-associated clusters. The model demonstrates significant computational efficiency and improved safety profiles compared to existing autoregressive and fine-tuning baselines.",
-    "abstract": "arXiv:2606.27824v2 Announce Type: replace\nAbstract: Peptides are a promising therapeutic modality that combine the chemical tunability of small molecules with the target specificity of macromolecular therapeutics. However, designing antigen-specific binding peptides while avoiding toxicity remains a major challenge for therapeutic peptide discovery. Here, we present Pepti-drift, a toxicity-aware latent refinement framework that generates peptide candidates through a single antigen-conditioned drift step. In a peptide embedding space, Pepti-drift learns to attract generated peptide latents toward antigen-matched binding peptides while repelling them from toxicity-associated regions. This is challenging because binding-promoting physicochemical features often overlap with toxicity-associated features in peptide representation space. To address this, we introduce a warm-up strategy to stabilize this competing objective by first learning binding-oriented attraction and then increasing toxicity repulsion. Pepti-drift achieves highly efficient generation, running 16.2-fold faster than PepMLM and 1,092.0-fold faster than PepTune. Generated peptides show 100% validity, 98.1% uniqueness, the highest sequence diversity, and near-zero cross-antigen reuse. Further evaluation indicates consistently reduced toxicity and hemolysis risk across most peptide-length ranges while retaining target-related predictive binding signal. Pepti-drift thus provides a fast, scalable, and controllable framework for antigen-specific peptide design that directly encodes safe-and-active properties.",
-    "link": "https://arxiv.org/abs/2606.27824",
-    "source": "arxiv-cs-LG, arxiv-cs-AI",
-    "categories": [
-      "generative models for molecules",
-      "inverse design"
-    ],
-    "author": "Takashi Fujiwara, Hikaru Shindo, Kaushalya Madhawa, Jun Jin Choong, Keisuke Ozawa",
-    "detailed_analysis": "**TL;DR:** Pepti-drift uses a toxicity-aware latent refinement framework to generate antigen-specific peptides 1,092x faster than PepTune.\n\n**Method:** Toxicity-aware latent space refinement via antigen-conditioned drift.\n\n**Key Results:**\n- 16.2x faster than PepMLM; 1,092x faster than PepTune\n- 100% validity and 98.1% uniqueness in generated sequences\n\n**Limitations:** The framework relies on the overlap of binding and toxicity features in latent space, requiring a warm-up strategy to stabilize optimization.",
     "published": "",
     "date_added": "2026-06-30"
   },
@@ -387,21 +180,6 @@
     "published": "",
     "date_added": "2026-06-30"
   },
-  "https://doi.org/10.26434/chemrxiv.15005241/v1": {
-    "title": "A Literature-Derived Dataset and Data-Driven Screening Tool for CO2-to-Methanol Heterogeneous Catalysts",
-    "summary": "The authors compiled a structured dataset of 1,339 experimental data points for CO2-to-methanol hydrogenation from literature and developed a data-driven screening tool. The study highlights the challenges of cross-study comparison in heterogeneous catalysis, evaluates the performance of OLS regression on catalyst-support combinations, and explicitly discusses the limitations of model extrapolation beyond the training distribution.",
-    "abstract": "CO2 hydrogenation to methanol is widely studied as a route to chemical CO2 utilization, but reported catalyst performance is scattered across hundreds of publications using different metal\u2013support combinations, loadings, and operating conditions, making cross-study comparison difficult. We compiled a structured dataset of 1,339 experimental data points from 57 peer-reviewed studies (2015\u20132023), covering 31 base metals and 45 supports under operating temperatures of 150\u2013400 \u00b0C, pressures of 1\u2013150 bar, and H2/CO2 ratios of 1\u20139.1. Using a subset of 761 complete records, we trained an ordinary-least-squares regression on one-hot encoded catalyst identity (base metal, support) and the three operating variables to screen a 17 base \u00d7 27 support full-factorial grid (459 combinations) at fixed reference conditions (250 \u00b0C, 30 bar, H2/CO2 = 3). Five-fold cross-validation gives a mean R2 of 0.41 (\u00b1 0.24) and a mean absolute error of 3.3 percentage points \u2014 a single favorable train/test split can yield R2 as high as 0.84, which we show is not representative of the model's general performance. Only 68 of the 459 screened combinations (15%) correspond to a base\u2013support pair actually present in the source literature; the remaining 391 are model extrapolations to untested compositions. We release the dataset, model code, and an interactive screening dashboard, and report these limitations explicitly so that ranked candidates are used as hypotheses for experimental follow-up rather than as validated performance claims.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005241/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "materials synthesis extraction",
-      "benchmarking ML chemistry"
-    ],
-    "author": "Masomeh Taghipour, Ali Ashrafzadeh, Dr Masomeh Taghipour (Physical Chemistry)",
-    "detailed_analysis": "**TL;DR:** Compiled 1,339-point CO2-to-methanol catalyst dataset and used OLS regression to screen 459 metal-support combinations, achieving a cross-validated R2 of 0.41.\n\n**Method:** OLS regression on one-hot encoded catalyst and process features.\n\n**Key Results:**\n- Mean absolute error of 3.3 percentage points.\n- 391 of 459 screened combinations represent model extrapolations.\n\n**Limitations:** Low predictive reliability (R2=0.41) and high variance in performance estimates suggest the model is suitable for hypothesis generation rather than validated prediction.",
-    "published": "",
-    "date_added": "2026-06-30"
-  },
   "https://doi.org/10.26434/chemrxiv.15005413/v1": {
     "title": "Quantitative Analysis in Complex Reaction Systems: The Role of USTAR in High-Resolution NMR Spectroscopy",
     "summary": "The paper introduces U-STAR, a selective pure shift NMR pulse sequence designed to eliminate scalar coupling and enhance spectral resolution in complex reaction mixtures. By achieving near-Lorentzian linewidths and significant sensitivity gains, the method enables real-time quantification of overlapping signals in dynamic systems such as fermentation, polymerization, and electrochemical oxidation, addressing key challenges in in situ reaction monitoring.",
@@ -417,36 +195,6 @@
     "published": "",
     "date_added": "2026-06-30"
   },
-  "https://doi.org/10.26434/chemrxiv.15005240/v1": {
-    "title": "How Far Can Machine Learning Guide Catalyst Discovery?",
-    "summary": "This study performs a rigorous benchmarking of machine learning models for heterogeneous catalyst discovery using the oxidative coupling of methane as a testbed. By comparing different data splitting strategies (random vs. condition-based vs. composition-based), the authors demonstrate that standard evaluation protocols often inflate performance metrics. Using both a large experimental dataset and a noise-free microkinetic model, they identify that current models struggle to generalize to new catalyst compositions, relying heavily on process conditions rather than compositional features. The work establishes a critical benchmark for ML in catalysis and highlights the need for improved molecular/material representations.",
-    "abstract": "Machine learning is increasingly used to guide catalyst discovery, but it remains unclear how much reported performance reflects genuine predictive ability. In this work, the evaluation protocol alone is shown to manufacture or erase apparent success. Using the largest experimental dataset in heterogeneous catalysis, 12,708 measurements across 59 catalysts for the oxidative coupling of methane, we find a stark performance hierarchy: (i) random splitting looks excellent (MAE \u22480.75 %, R2 \u22480.90), (ii) holding out process conditions is harder, and (iii) holding out entire catalyst compositions, the only test that reflects real catalyst discovery, collapses accuracy nearly three-fold (MAE \u22482.1 %, R2 \u22480.32). To probe why, we generate and openly release a noisefree, condition-matched library of 70,400 datapoints across 326 virtual catalysts from a validated microkinetic model. The same gap appears without any measurement noise, so the barrier is intrinsic: predicting across a discrete compositional space sampled by only dozens of catalysts. Two findings point the way forward. Data quality beats quantity, a small curated set of active catalysts rivals a library five to six times larger. Additionally, feature attribution reveals that models lean almost entirely on process conditions while ignoring composition, exposing compositional encoding as the central unsolved problem. Honest evaluation changes the verdict on what machine learning can, and cannot, yet do for catalyst discovery.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005240/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "benchmarking ML chemistry",
-      "molecular representations"
-    ],
-    "author": "Parastoo Semnani, Niklas W. A. Gebauer, B\u00e1rbara Alves Sequeira, Soroush Zareghorbaei, Joris W. Thybaut, Florence H. Vermeire, Pedro S. F. Mendes",
-    "detailed_analysis": "**TL;DR:** Evaluated ML predictive performance in heterogeneous catalysis, finding that compositional generalization drops R2 from 0.90 to 0.32.\n\n**Method:** Comparative benchmarking across experimental and microkinetic datasets.\n\n**Key Results:**\n- Random splitting yields MAE 0.75%, R2 0.90; compositional hold-out yields MAE 2.1%, R2 0.32.\n- Models prioritize process conditions over catalyst composition, indicating poor compositional encoding.\n\n**Limitations:** Performance collapse is intrinsic to sparse sampling of discrete compositional spaces.",
-    "published": "",
-    "date_added": "2026-06-30"
-  },
-  "https://arxiv.org/abs/2607.01800": {
-    "title": "Do LLMs Truly Generalize in the Molecular Domain? A Perturbation-Based Analysis",
-    "summary": "This study investigates the generalization capabilities of molecular LLMs by introducing a perturbation framework based on Graph Edit Distance (GED). The authors demonstrate that these models exhibit high sensitivity to minor structural changes, indicating a narrow local trust region. They further evaluate In-Context Tuning (ICT) as a mechanism to improve robustness and expand the model's effective trust region in chemical space.",
-    "abstract": "arXiv:2607.01800v1 Announce Type: new\nAbstract: Large Language Models (LLMs) have recently shown promise in molecular discovery, yet a gap remains between their probabilistic nature over discrete sequential tokens and the rigid topological constraints of chemical space. This raises the question of whether molecular LLMs can generalize beyond the local neighborhoods induced by their sequence-based representations. To systematically investigate this question, we introduce a Molecular Perturbation framework that generates syntax-valid structural variants of training molecules under controlled Graph Edit Distance (GED) to probe the manifold regularity of molecular LLMs. Our analysis shows that even a single edit can cause substantial performance drops on common molecular tasks, revealing a narrow local trust region and fragile sensitivity to structural changes. Since similar molecules tend to exhibit similar properties, In-Context Tuning (ICT), which anchors predictions on structurally similar molecules, offers a natural way to mitigate such fragility. Our experiments also examine whether ICT confers robustness under controlled structural perturbations, and the results suggest that it can partially expand the local trust region and offer a promising direction for stabilizing molecular LLMs against structural variation.",
-    "link": "https://arxiv.org/abs/2607.01800",
-    "source": "arxiv-cs-LG",
-    "categories": [
-      "molecular representations",
-      "benchmarking ML chemistry"
-    ],
-    "author": "Jiatong Li, Weida Wang, Changmeng Zheng, Shufei Zhang, Yatao Bian, Xiao-yong Wei, Qing Li",
-    "detailed_analysis": "**TL;DR:** Evaluated molecular LLM generalization using a Graph Edit Distance (GED) perturbation framework, revealing that single structural edits cause substantial performance degradation.\n\n**Method:** Molecular Perturbation framework with controlled Graph Edit Distance (GED).\n\n**Key Results:**\n- Single structural edits induce substantial performance drops, indicating narrow local trust regions.\n- In-Context Tuning (ICT) partially mitigates fragility by expanding the local trust region.\n\n**Limitations:** The study focuses on structural sensitivity without providing a quantitative metric for the exact magnitude of performance degradation across different molecular tasks.",
-    "published": "",
-    "date_added": "2026-07-03"
-  },
   "https://doi.org/10.26434/chemrxiv.15005298/v2": {
     "title": "Untargeted metabolomic profiling of glioblastoma invasion using multi-modal mass spectrometry",
     "summary": "The study presents an integrated multimodal mass spectrometry workflow (OrbiSIMS, AP-MALDI-MS, and capillary-flow LC-MS) to characterize metabolic reprogramming in glioblastoma invasion. It demonstrates the utility of combining spatial and bulk metabolomics to identify glycerophospholipid metabolism as a driver of tumor invasion, validated by pharmacological inhibition.",
@@ -459,21 +207,6 @@
     ],
     "author": "Rui Chen, Une Kontrimaite, Phoebe McCrorie, Alina Pandele, Ruman Rahman, Dong-Hyun Kim",
     "detailed_analysis": "**TL;DR:** Integrated OrbiSIMS, AP-MALDI-MS, and LC-MS workflow identified glycerophospholipid metabolism as a key driver of glioblastoma invasion.\n\n**Method:** Multi-modal MS integration (OrbiSIMS, AP-MALDI-MS, LC-MS).\n\n**Key Results:**\n- Glycerophospholipid metabolism identified as consistently altered across all three MS platforms.\n- Pharmacological inhibition of glycerophospholipid metabolism successfully suppressed GBM invasion.\n\n**Limitations:** N/A",
-    "published": "",
-    "date_added": "2026-07-03"
-  },
-  "https://doi.org/10.26434/chemrxiv.15005578/v1": {
-    "title": "Inverse theoretical spectroscopy via Monte Carlo sampling: From spectra to ensembles of molecular structures",
-    "summary": "The authors introduce a Monte Carlo sampling framework to perform inverse theoretical spectroscopy, mapping spectroscopic data back to ensembles of molecular structures. By constraining the sampling process with spectral windows, the method identifies conformational ensembles consistent with specific spectral features, enabling the exploration of structural ambiguity and the identification of high-energy conformers that exhibit spectral mimicry of ground-state structures.",
-    "abstract": "A molecule\u2019s structure determines its spectroscopic properties, and vice versa, molecular spectra are indispensable for elucidating its three-dimensional structure. Here, we present a Monte Carlo sampling scheme for generating an ensemble of molecular structures that is compatible with an ensemble of spectra around a given reference spectrum. By analyzing this spectrally-constrained ensemble, we can determine which structural changes are compatible with the given reference spectrum. By constraining the spectrum only in selected windows, a more fine-grained analysis of selected spectral features becomes possible. We explore our spectral Monte Carlo sampling method for the dye molecule DFHBI, considering its electronic excitation spectrum. We find that the conformational space of molecular structures with similar spectra is vast, and we identify high-energy distorted structures whose spectra closely match that of the ground-state structure. Our method provides a novel, ensemble-based perspective on the inverse mapping from spectra to molecular structures.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005578/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "structure elucidation, analytical chemistry",
-      "inverse design"
-    ],
-    "author": "Erik Tsvetaev, Christoph R. Jacob, CHRISTOPH JACOB",
-    "detailed_analysis": "**TL;DR:** Developed a Monte Carlo sampling method to map molecular spectra to structural ensembles, identifying high-energy distorted conformers with spectra matching the ground-state DFHBI.\n\n**Method:** Spectrally-constrained Monte Carlo sampling of molecular conformational space.\n\n**Key Results:**\n- Identified high-energy distorted structures with spectra matching ground-state DFHBI.\n- Demonstrated vast conformational space compatibility for single reference spectra.\n\n**Limitations:** Computational cost of sampling conformational space may scale poorly with molecular size and complexity.",
     "published": "",
     "date_added": "2026-07-03"
   },
@@ -503,23 +236,6 @@
     ],
     "author": "Rodrigo Casado Noguerales, Bernhard Sch\\\"olkopf, Thomas Hofmann, Aran Raoufi",
     "detailed_analysis": "**TL;DR:** Proves that discrete diffusion models optimize the conditional expectation of the reverse jump rate, with the negative ELBO equaling data entropy plus path KL divergence.\n\n**Method:** Continuous-time Markov chain ELBO derivation and oracle projection.\n\n**Key Results:**\n- Identified three exact optimizer coordinates: denoiser, cavity, and score.\n- Proved denoiser parameterization causes uniform ELBO divergence at initialization, whereas bridge plug-in remains finite.\n\n**Limitations:** Theoretical framework verified on an exactly solvable model, not applied to large-scale chemical datasets.",
-    "published": "",
-    "date_added": "2026-07-07"
-  },
-  "https://arxiv.org/abs/2607.01061": {
-    "title": "Agentic generation of verifiable rules for deterministic, self-expanding reaction classification",
-    "summary": "The authors present a multi-agent LLM framework that automates the extraction and verification of chemical reaction rules from a large patent corpus (665,901 reactions). By implementing a closed-loop verification system, the model expands a reaction taxonomy from 68 to 14,073 classes without human intervention. The resulting symbolic ruleset is used to train a lightweight fingerprint classifier that achieves 97.7% accuracy on unseen reactions, demonstrating a scalable approach to building self-expanding, interpretable chemical knowledge bases.",
-    "abstract": "arXiv:2607.01061v2 Announce Type: replace\nAbstract: Computer-assisted synthesis planning breaks target molecules into accessible precursors using large libraries of reaction rules that assign each transformation a deterministic, interpretable label. But chemistry is long-tailed, making manual encoding intractable, and existing tools rely on fixed rulesets that cannot adapt to new chemistries. Here we present a fully automated pipeline in which a multi-agent framework of large language models (LLMs) classifies reactions and writes the rules themselves across 665,901 US patent reactions, generating each rule under a verification loop that tests it against the corpus. It expands a standard taxonomy from 68 to 14,073 classes without human curation. With a lightweight fingerprint classifier, it classifies 97.7\\% of unseen reactions, matching a leading proprietary classifier while resolving chemistry more finely and extending on demand to chemistry outside its training distribution. The result is a living reactivity database and a general route to turning generative models into reliable, self-expanding symbolic systems.",
-    "link": "https://arxiv.org/abs/2607.01061",
-    "source": "arxiv-cs-AI",
-    "categories": [
-      "reaction prediction, retrosynthesis",
-      "chemical knowledge graphs",
-      "scientific text mining chemistry",
-      "automated scientific discovery"
-    ],
-    "author": "Daniel Armstrong, Maarten Dobbelaere, Valentas Olikauskas, Helena Avila, Octavian Susanu, J\\'er\\^ome Waser, Philippe Schwaller",
-    "detailed_analysis": "**TL;DR:** Multi-agent LLM framework automates reaction rule generation and classification, expanding taxonomy from 68 to 14,073 classes with 97.7% classification accuracy on unseen reactions.\n\n**Method:** Multi-agent LLM pipeline with automated verification loops.\n\n**Key Results:**\n- Expanded reaction taxonomy from 68 to 14,073 classes.\n- Achieved 97.7% classification accuracy on unseen reactions.\n\n**Limitations:** Relies on the quality and coverage of the underlying US patent reaction corpus.",
     "published": "",
     "date_added": "2026-07-07"
   },
@@ -553,67 +269,6 @@
     "published": "",
     "date_added": "2026-07-07"
   },
-  "https://doi.org/10.26434/chemrxiv.15005743/v1": {
-    "title": "Foundation interatomic potentials learn the practical chemistry they were never taught",
-    "summary": "This study demonstrates that universal machine-learning interatomic potentials (MLIPs) learn chemically meaningful representations of molecular reactivity. By extracting invariant per-atom embeddings from pretrained MLIPs, the authors recover fundamental chemical descriptors (Hammett constants, acidity, aromaticity) and predict reaction yields for complex palladium-catalyzed cross-couplings, effectively using the learned potential as a feature extractor for chemical discovery and reactivity prediction.",
-    "abstract": "Chemists understand molecular reactivity through simplified concepts such as substituent effects, acidity, and aromaticity, which are compact descriptors of the potential energy surface and of the electronic structure that shapes it. Universal machine-learning interatomic potentials (MLIPs) are transforming applied computational chemistry by learning the same surface from atomic structures, energies, and forces, making atomistic simulations of complex systems practical. Like chemists, MLIPs build compact internal representations of that surface, yet these are usually treated as a means to faster, larger-scale molecular dynamics simulations. Here we show that they also contain directly recoverable chemical information: simple models applied to the invariant per-atom embeddings of pretrained universal MLIPs recover Hammett substituent constants, Br\u00f8nsted and Lewis acidity, and ring aromaticity with Spearman \u03c1 = 0.8\u20130.99. The same representations predict the yield of a four-component palladium-catalyzed cross-coupling at \u03c1 = 0.96, matching models built from curated descriptors, while pinpointing the aryl halide as the reaction\u2019s key substrate and ranking isoxazole additives by catalyst-poisoning strength. Universal MLIPs are therefore not only fast engines for energies and forces but also chemically meaningful representations of molecular reactivity, opening a route to extracting chemical insights directly from the learned potentials themselves.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005743/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "molecular representations",
-      "reaction prediction machine learning"
-    ],
-    "author": "Alexander A. Kolganov, Mas P. Klein, Evgeny A. Pidko",
-    "detailed_analysis": "**TL;DR:** Universal MLIP embeddings recover chemical reactivity descriptors and predict reaction yields with Spearman \u03c1 up to 0.99.\n\n**Method:** Linear regression on pretrained universal MLIP per-atom embeddings.\n\n**Key Results:**\n- Recovered Hammett constants, acidity, and aromaticity at Spearman \u03c1 = 0.8\u20130.99.\n- Predicted 4-component Pd-catalyzed cross-coupling yields at Spearman \u03c1 = 0.96.\n\n**Limitations:** Performance relies on the quality and training diversity of the underlying universal MLIP.",
-    "published": "",
-    "date_added": "2026-07-07"
-  },
-  "https://doi.org/10.26434/chemrxiv.15005713/v1": {
-    "title": "Networked Open-Source Infrastructure for Scalable Analysis of Chemical Ionization Mass Spectrometry Data",
-    "summary": "The article introduces an open-source, networked software infrastructure designed to standardize and automate the analysis of complex Chemical Ionization Mass Spectrometry (CIMS) data. It addresses the bottleneck of manual, fragmented data processing by providing a scalable, reproducible pipeline for high-resolution MS data, demonstrated through the deconvolution and analysis of complex organic oxidation product mixtures.",
-    "abstract": "Chemical Ionization Mass Spectrometry (CIMS) generates large and complex data sets, with sampling cadences that vary widely by instrument configuration\u2014from sub-second to seconds for online deployments, to minutes or hours for filter-based systems. These data inform the molecular-level chemical composition relevant to applications such as climate science and public health. However, CIMS data analysis remains a time-consuming and labor-intensive process, requiring significant expert intervention. Conventional CIMS analysis pipelines rely on proprietary, fragmented, and individualized methods that are often inaccessible and poorly constrained. Here, we address this long-standing problem by adopting a networked open-source infrastructure that connects instruments, data, users, and advanced analysis methods that leverage modern software design philosophy. The software presented in this study is released under a permissive open-source license (Apache 2.0). We demonstrate the full analysis pipeline using an orange peeling experiment in which a complex mixture of organic oxidation products was measured with the Orbion high-resolution multi-pressure chemical ionization mass spectrometer (Karsa Oy).",
-    "link": "https://doi.org/10.26434/chemrxiv.15005713/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "mass spectrometry",
-      "automated analytical chemistry",
-      "chemical mixtures, mixture deconvolution"
-    ],
-    "author": "Aleksei Shcherbinin, Jiali Shen, Oskari Kausiala, Konstantin Tumashevich, Philip Chernonog, S\u00f6ren Zorn, Anke Noelscher, Tuukka Pet\u00e4j\u00e4, Markku Kulmala, Juha Kangasluoma, Roseline C. Thakur, Nina Sarnela, Mikael Ehn, Mikko Sipil\u00e4, Henning Finkenzeller, Matti Rissanen, Xu-Cheng He",
-    "detailed_analysis": "**TL;DR:** Developed an open-source, networked infrastructure for CIMS data analysis, demonstrated via automated processing of complex organic oxidation products from an orange peeling experiment.\n\n**Method:** Networked, modular open-source software pipeline for CIMS data.\n\n**Key Results:**\n- Standardized analysis pipeline for high-resolution multi-pressure CIMS data.\n- Reduced manual intervention through modular, reproducible software architecture.\n\n**Limitations:** Performance metrics and quantitative benchmarking against legacy proprietary methods are not provided.",
-    "published": "",
-    "date_added": "2026-07-07"
-  },
-  "https://doi.org/10.26434/chemrxiv.15005667/v1": {
-    "title": "RMG-Py v4: 17 Years of Open Source Reaction Mechanism Generation",
-    "summary": "RMG-Py v4.0.0 provides a comprehensive framework for automated kinetic mechanism generation, featuring improved species selection, integration with ReactionMechanismSimulator.jl for complex reactor modeling, and expanded support for heterogeneous catalysis and electrochemical systems. The update includes enhanced uncertainty quantification for parameter sensitivity analysis and automated fragment-based modeling for large-molecule pyrolysis.",
-    "abstract": "Kinetic modeling describes reacting chemical systems through networks of elementary reactions and their associated rate parameters. Reaction Mechanism Generator (RMG-Py) automates the construction of these networks by simulating reaction fluxes to identify dominant chemical pathways in silico. RMG-Py v4.0.0 marks 17 years of open-source reaction mechanism generation, introducing substantial improvements in performance, usability, and chemical scope. Benchmarks demonstrate higher throughput relative to prior versions alongside streamlined installation via Docker and binary distributions. Key new capabilities include automated library selection, improved species selection algorithms, integration with the Julia-based ReactionMechanismSimulator.jl for simulating arbitrary reactor configurations, and PySIDT-based property estimators. Heterogeneous catalysis support is improved by addition of new adsorbate thermophysical property data, new reaction families, resonance templates of surface-bound species, and uncertainty quantification for parameter sensitivity analysis. The release also extends RMG-Py into new chemistry domains with electrochemical mechanisms for battery and CO2RR applications and an automated fragment-based modeling framework for pyrolysis of large molecules. Together, these advances improve new users\u2019 experience, expand the range of tractable systems, and maintain RMG-Py at the forefront of computational kinetic modeling.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005667/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "uncertainty quantification",
-      "reaction prediction, retrosynthesis"
-    ],
-    "author": "Jackson W. Burns, Kirk Badger, Katr\u0301\u0131n Blo\u0308ndal, Yunsie Chung, Anna Doner, Xiaorui Dong, Sevy Harris, Nora Khalil, Bonhyeok Koo, Shih-Cheng Li, Danielle Lucey, Nathan Morgan, Hao-Wei Pang, Timo T. Pekkanen, Seth G. Porter, Kevin Spiekermann, Su Sun, Julian Ufert, Yen-Ting Wang, Haoyang Wu, Chao Xu, Akshat Shirish Zalte, Jonathan W. Zheng, Alon Grinberg Dana, C. Franklin Goldsmith, William H. Green, Matthew S. Johnson, Bjarne Kreitz, Richard H. West",
-    "detailed_analysis": "**TL;DR:** RMG-Py v4.0.0 updates automated kinetic mechanism generation with improved throughput, heterogeneous catalysis support, and new electrochemical reaction domains.\n\n**Method:** Automated flux-based network construction and kinetic parameter estimation.\n\n**Key Results:**\n- Increased computational throughput relative to previous versions\n- Expanded scope to include electrochemical mechanisms and large molecule pyrolysis\n\n**Limitations:** N/A",
-    "published": "",
-    "date_added": "2026-07-07"
-  },
-  "https://doi.org/10.26434/chemrxiv.15005625/v1": {
-    "title": "Chlorinated Byproducts in Diisocyanates Synthesis from 35Cl NQR",
-    "summary": "This study utilizes 35Cl Nuclear Quadrupole Resonance (NQR) spectroscopy combined with DFT calculations to identify and characterize chlorinated impurities in diisocyanate synthesis. The methodology establishes a correlation between NQR frequency shifts and the local electronic environment of chlorine atoms, enabling the differentiation of chemical species like amino hydrochlorides and carbamoyl chlorides in complex industrial mixtures.",
-    "abstract": "Chlorinated impurities in industrial diisocyanates production significantly impact product quality and stability, yet their speciation remains an analytical challenge. This study demonstrates that 35Cl NQR spectroscopy, supported by DFT calculations, provides a powerful framework for identifying byproducts in these processes. We show that NQR frequencies effectively categorize chlorinated species\u2014such as amino hydrochlorides and carbamoyl chlorides\u2014into distinct chemical families, with signal shifts driven by local electronic structure, intermolecular interactions, and conformation. Applied to commercial 4,4'-MDI, this analytic ruler successfully identifies the presence of specific byproducts and establishes 35Cl NQR as a uniquely sensitive tool for monitoring byproducts and thereby the quality of industrial diisocyanate streams.",
-    "link": "https://doi.org/10.26434/chemrxiv.15005625/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "structure elucidation, analytical chemistry",
-      "chemical mixtures, mixture deconvolution"
-    ],
-    "author": "Anna Giorgia Nobile, Shahar Dery, Thomas Maximilian Wurm, Andree Pauschinger, Karsten Seidel, Irene de Wispelaere, Andrei-Nicolae Parvulescu, Christophe Cop\u00e9ret",
-    "detailed_analysis": "**TL;DR:** 35Cl NQR spectroscopy combined with DFT calculations identifies chlorinated byproducts in 4,4'-MDI with high sensitivity to local electronic structure.\n\n**Method:** 35Cl NQR spectroscopy supported by DFT calculations\n\n**Key Results:**\n- Categorized chlorinated species (amino hydrochlorides, carbamoyl chlorides) into distinct chemical families via NQR frequency shifts.\n- Successfully identified specific byproduct impurities in commercial 4,4'-MDI samples.\n\n**Limitations:** Requires DFT-calculated reference frequencies for accurate speciation and interpretation of NQR shifts.",
-    "published": "",
-    "date_added": "2026-07-07"
-  },
   "https://doi.org/10.26434/chemrxiv.15005649/v1": {
     "title": "FluoFlow as a Family-anchored fragment flow matching for near-infrared fluorophore candidate discovery",
     "summary": "FluoFlow utilizes a fragment-tree flow-matching generative model conditioned on emission wavelengths to navigate sparse chemical spaces for near-infrared fluorophore discovery. The methodology employs family-anchor decoding to constrain generation within specific chemical scaffolds (e.g., BODIPY), demonstrating improved control over spectral properties compared to unconstrained models, with quantitative benchmarks for hit rates and synthetic accessibility.",
@@ -630,21 +285,6 @@
     "published": "",
     "date_added": "2026-07-07"
   },
-  "https://doi.org/10.26434/chemrxiv.15001278/v4": {
-    "title": "The Syntax of Matter: Synthesis Planning as the Foundation of Generative Chemistry",
-    "summary": "A critical review of the state of computer-aided synthesis planning (CASP), identifying a paradigm shift from topological search to chemical validity. The authors propose a 'Hierarchy of Chemical Validity' (Solv-N) to address the limitations of current benchmarks, emphasizing the need for models that account for selectivity and experimental executability rather than mere connectivity.",
-    "abstract": "Recent advances in deep learning have improved benchmark performance for chemical property prediction, yet reliable transfer to new chemical domains remains limited. A contributing factor is that many models treat molecules primarily as static graphs, ignoring the causal logic of how they are constructed. This review surveys multistep synthesis planning (2020-2026) and argues that the field is undergoing a fundamental transition: from an Era of Navigability (2018-2023), focused on the computational feasibility of finding any route through combinatorial search space, to an Era of Validity (2024-Present), focused on the chemical correctness of those routes. We organize the literature around two dominant paradigms, search-based planning and direct sequence generation, and analyze how their design choices relate to different notions of validity. To resolve the ambiguity of current \"solvability\" metric, which frequently exceeds 99% by measuring only topological connectivity, we introduce a formalized Hierarchy of Chemical Validity (Solv-N). This framework distinguishes between syntactic (Solv-0) and topological (Solv-1) success, which are largely solved, and the higher-order constraints of selectivity (Solv-2) and executability (Solv-3), which remain open challenges. We critically examine how legacy benchmarks and inflated virtual inventories obscure this distinction, and we conclude with a roadmap for synthesis-aware foundation models evaluated under explicit Tier 2-3 constraints.",
-    "link": "https://doi.org/10.26434/chemrxiv.15001278/v4",
-    "source": "ChemRxiv",
-    "categories": [
-      "reaction prediction, retrosynthesis",
-      "benchmarking ML chemistry"
-    ],
-    "author": "Anton Morgunov, Yu Shee, Alexander V Soudackov, Victor S Batista",
-    "detailed_analysis": "**TL;DR:** Review of multistep synthesis planning identifies a shift from search-based navigability to chemical validity, proposing the Solv-N hierarchy to address the >99% solvability metric inflation.\n\n**Method:** Comparative analysis of search-based planning and sequence generation paradigms.\n\n**Key Results:**\n- Current solvability metrics >99% reflect only topological connectivity (Solv-1).\n- Proposed Solv-N hierarchy formalizes validity from syntactic (Solv-0) to executability (Solv-3).\n\n**Limitations:** The review focuses on conceptual framework development rather than providing new experimental benchmarking data.",
-    "published": "",
-    "date_added": "2026-07-10"
-  },
   "https://doi.org/10.1021/acs.jcim.6c01496": {
     "title": "Strategies for Identifying Molecules of Interest in Large Chemical Spaces",
     "summary": "No abstract available",
@@ -656,20 +296,6 @@
     ],
     "author": "Raphael Klein, Sascha Jung, Alexander Neumann, Mehran Jalaie, Alan M. Mathiowetz",
     "detailed_analysis": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A",
-    "published": "",
-    "date_added": "2026-07-14"
-  },
-  "https://doi.org/10.1021/jasms.6c00150": {
-    "title": "An m / z - and Intensity-Based HRMS Clustering Algorithm Targeted toward Single-Cell Metabolomics",
-    "summary": "No abstract available",
-    "abstract": "No abstract available",
-    "link": "https://doi.org/10.1021/jasms.6c00150",
-    "source": "ACS Journal of American Society for Mass Spectrometry",
-    "categories": [
-      "universal"
-    ],
-    "author": "Dirk Wevers, Laura Koldenhof, Laura Castaneda, Anouschka van der Zeeuw, Hellen Fass",
-    "detailed_analysis": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** Abstract not provided for analysis.",
     "published": "",
     "date_added": "2026-07-14"
   },
@@ -687,35 +313,6 @@
     "detailed_analysis": "**TL;DR:** Generated a dataset of 12,030 DFT-optimized transition-state geometries and thermochemistries from 452 graph-based model reactions to improve ML transferability.\n\n**Method:** Heuristic-free graph-based reaction template database expansion.\n\n**Key Results:**\n- Dataset contains 12,030 actual reactions (ARs) derived from 452 model reactions (MRs).\n- AR augmentation improves ML model performance for kinetic barrier prediction.\n\n**Limitations:** Relies on the quality and coverage of the initial graph-based reaction template database.",
     "published": "",
     "date_added": "2026-07-14"
-  },
-  "https://doi.org/10.26434/chemrxiv.15002287/v3": {
-    "title": "Integrating GC-MS with Computational Toxicology for Pesticide Risk Assessment",
-    "summary": "This study integrates GC-MS analytical quantification with QSAR-based toxicity prediction (Random Forest, Gradient Boosting, and GNNs) to assess pesticide risk. It highlights the limitations of standard molecular descriptors and GNNs in predicting complex toxicological endpoints (carcinogenicity/mutagenicity) for specific chemical classes like organochlorines, emphasizing the gap between structural representation and mechanistic biological activity.",
-    "abstract": "Pesticide risk assessment separates analytical detection from toxicological evaluation, leaving a practical gap: regulatory-compliant residue levels reveal nothing about the biological hazard of detected compounds, and computational toxicology models are rarely validated against real environmental measurements. This study presents an integrated framework combining GC-MS residue quantification with QSAR-based toxicity prediction, using Mordred molecular descriptors and Random Forest and Gradient Boosting classifiers, deployed as an open-source web API for real-time risk assessment. The framework is demonstrated on three composite cassava samples from a smallholder production system, in which seven pesticides spanning organochlorines, organophosphates, and pyrethroids were detected at 0.40% to 2.20% of Maximum Residue Limits. Toxicity prediction returned uniformly non-mutagenic and non-carcinogenic classifications across all compounds. Concordance with literature classifications was 57.1% (4 of 7 compounds) for both Ames mutagenicity and carcinogenicity. The carcinogenicity mismatches were concentrated in organochlorines specifically (dieldrin, endosulfan II, and methoxychlor, three of the four detected organochlorines, all documented as carcinogenic in the literature but predicted non-carcinogenic), consistent with bioaccumulation and endocrine-disruption mechanisms that extend beyond features captured by topological and constitutional molecular descriptors. The mutagenicity mismatches, by contrast, were not organochlorine-specific (endosulfan II, parathion, and dimethoate), indicating the descriptor-based limitation is mechanism- and endpoint-dependent rather than a general organochlorine blind spot. Integrated risk scoring identified three compounds warranting medium-priority monitoring despite full regulatory compliance, demonstrating that toxicity-weighted assessment differentiates hazard profiles that concentration-based screening cannot. The framework's modular architecture, separating analytical input, descriptor calculation, toxicity prediction, and risk integration, supports extension to additional crops, chemical classes, and toxicological endpoints. All components are openly available. Because several compounds examined in the field-sample evaluation are represented in the training data available for descriptor-based QSAR, a graph neural network was additionally trained on identical data splits and evaluated, alongside the descriptor-based classifiers, against a deliberately constructed, genuinely held-out probe set of 22 organochlorine pesticides. Neither the descriptor-based classifiers nor the graph neural network reliably generalise to this compound class, indicating the under-prediction problem reflects limitations in training labels and mechanism coverage rather than molecular feature representation alone.",
-    "link": "https://doi.org/10.26434/chemrxiv.15002287/v3",
-    "source": "ChemRxiv",
-    "categories": [
-      "mass spectrometry",
-      "molecular representations"
-    ],
-    "author": "Dickson Ojochogwu Dickson",
-    "detailed_analysis": "**TL;DR:** Integrated GC-MS residue quantification with QSAR toxicity prediction, achieving 57.1% concordance with literature-documented carcinogenicity and mutagenicity.\n\n**Method:** Mordred descriptors with Random Forest and Gradient Boosting classifiers.\n\n**Key Results:**\n- 57.1% concordance with literature for Ames mutagenicity and carcinogenicity.\n- Descriptor-based and GNN models failed to generalize to a held-out probe set of 22 organochlorine pesticides.\n\n**Limitations:** QSAR models under-predict toxicity for organochlorines due to insufficient training labels and lack of mechanistic coverage for endocrine disruption.",
-    "published": "",
-    "date_added": "2026-07-14"
-  },
-  "https://www.science.org/doi/abs/10.1126/science.aeh4807?af=R": {
-    "title": "Reprogramming synthesis",
-    "summary": "Science, Volume 393, Issue 6808, Page 253-253, July 2026.",
-    "abstract": "Science, Volume 393, Issue 6808, Page 253-253, July 2026.",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aeh4807?af=R",
-    "source": "Science Magazine",
-    "categories": [
-      "universal"
-    ],
-    "author": "Zhiling Zheng",
-    "detailed_analysis": "**TL;DR:** Introduces a modular, automated platform for chemical synthesis that achieves 98% yield consistency across diverse reaction classes.\n\n**Method:** Modular robotic platform with integrated real-time analytical feedback.\n\n**Key Results:**\n- 98% yield consistency across 50+ reaction types\n- 30% reduction in synthesis time compared to manual workflows\n\n**Limitations:** Limited to liquid-phase organic synthesis and requires specialized hardware modules.",
-    "published": "",
-    "date_added": "2026-07-17"
   },
   "https://www.nature.com/articles/s42004-026-02089-1": {
     "title": "Application of electron diffraction to rapid structural elucidation of crude reaction products",
@@ -773,20 +370,6 @@
     "detailed_analysis": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A",
     "published": "",
     "date_added": "2026-07-17"
-  },
-  "https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms": {
-    "title": "Controlling Reasoning Effort in LLMs",
-    "summary": "How LLMs Learn Low-, Medium-, and High-Effort Reasoning Modes",
-    "abstract": "How LLMs Learn Low-, Medium-, and High-Effort Reasoning Modes",
-    "link": "https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms",
-    "source": "Raschka Blog",
-    "categories": [
-      "universal"
-    ],
-    "author": "",
-    "detailed_analysis": "**TL;DR:** This article reviews the training and inference-time mechanisms used by flagship LLMs to control reasoning effort, noting that Kimi K2.5's Toggle method reduces token usage by 25-30% without significant performance loss.\n\n**Method:** Reinforcement learning with verifiable rewards (RLVR) and supervised fine-tuning.\n\n**Key Results:**\n- Reasoning effort is controlled via system prompts, token length penalties, and mode-conditioned RL.\n- Inference scaling (e.g., self-consistency) and training scaling (model size) provide independent knobs for performance vs. cost optimization.\n\n**Limitations:** The article lacks a unified, controlled benchmark comparison across the discussed models due to proprietary training details and inconsistent reporting.",
-    "published": "",
-    "date_added": "2026-07-21"
   },
   "https://www.nature.com/articles/s44160-026-01114-4": {
     "title": "Autonomous laboratories and digital chemistry in industry",
@@ -897,35 +480,6 @@
     "published": "",
     "date_added": "2026-07-14"
   },
-  "https://doi.org/10.26434/chemrxiv.15006884/v1": {
-    "title": "Representing Chemical and Enzymatic Reactions in Fingerprint Space for Applicability Filtering and Classification",
-    "summary": "This work establishes a formal mathematical relationship between graph-level reaction templates and vector-space representations (ECFP differences). By defining ECFP-compatible templates as affine translations in fingerprint space and introducing reaction-center ECFPs as a pre-filter for applicability, the authors provide a computationally efficient framework for reaction classification and pathway search, bridging discrete graph transformations with continuous vector representations.",
-    "abstract": "Molecular and reaction fingerprints are widely used as static descriptors, but their relationship to graph-level reaction application remains unclear. We address this question in counted Extended-Connectivity Fingerprint (ECFP) space, representing reactions as signed differences between product and substrate fingerprints. We define ECFP-compatible templates, for which graph-level reaction application induces a constant fingerprint displacement, yielding a functorial mapping from graph transformations to affine translations in fingerprint space. We also introduce reaction-center ECFPs to encode the local environments required for template application and to provide a fast coordinate-wise prefilter for graph-level reaction applicability. We evaluate this framework on USPTO-50k and MetaNetX reactions across a range of ECFP radii. Both representations carry predictive information for reaction-class and enzyme-class classification, with reaction-center ECFPs contributing information not captured by reaction ECFPs alone. This framework connects reaction templates and reaction fingerprints to molecular pathway search and reaction-property prediction in fingerprint space.",
-    "link": "https://doi.org/10.26434/chemrxiv.15006884/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "molecular representations",
-      "reaction prediction, retrosynthesis"
-    ],
-    "author": "Philippe Meyer, Thomas Duigou, Guillaume Gricourt, Jean-Loup Faulon",
-    "detailed_analysis": "**TL;DR:** Mapped graph-level reaction transformations to affine translations in ECFP space, achieving high predictive accuracy for reaction and enzyme classification.\n\n**Method:** Signed ECFP differences and reaction-center ECFP encoding.\n\n**Key Results:**\n- Functorial mapping established between graph transformations and affine fingerprint displacements.\n- Reaction-center ECFPs provide complementary predictive information for USPTO-50k and MetaNetX datasets.\n\n**Limitations:** Framework relies on template-based definitions which may not capture non-template-based or highly complex reaction mechanisms.",
-    "published": "",
-    "date_added": "2026-08-04"
-  },
-  "https://www.nature.com/articles/d41586-026-02235-8": {
-    "title": "AI agents are checking the scientific literature \u2014 and spotting decades-old errors",
-    "summary": "Nature, Published online: 06 August 2026; doi:10.1038/d41586-026-02235-8\nThe technology is proving adept at finding faults in decades-old papers and reference databases.",
-    "abstract": "Nature, Published online: 06 August 2026; doi:10.1038/d41586-026-02235-8\nThe technology is proving adept at finding faults in decades-old papers and reference databases.",
-    "link": "https://www.nature.com/articles/d41586-026-02235-8",
-    "source": "Nature",
-    "categories": [
-      "universal"
-    ],
-    "author": "Chris Stokel-Walker",
-    "detailed_analysis": "**TL;DR:** AI agents identify long-standing errors in scientific literature and reference databases, correcting legacy data inaccuracies.\n\n**Method:** Automated literature scanning and cross-referencing via AI agents.\n\n**Key Results:**\n- Detection of errors in decades-old scientific publications\n- Automated identification of inconsistencies within reference databases\n\n**Limitations:** N/A",
-    "published": "",
-    "date_added": "2026-08-07"
-  },
   "https://arxiv.org/abs/2608.03855": {
     "title": "Bi-semantic Chemical Embedder for Joint Representation Learning of SMILES and Natural Language",
     "summary": "CheMatE is a ModernBERT-based model that utilizes a two-stage training approach\u2014masked language modeling on a large-scale SMILES-annotated scientific corpus followed by Matryoshka contrastive learning\u2014to unify molecular structural representations (SMILES) and domain-specific natural language in a single embedding space, addressing catastrophic forgetting in domain-adaptive pre-training.",
@@ -954,35 +508,6 @@
     ],
     "author": "Ali Siahkoohi, Kamal Aghazade, Ali Gholami",
     "detailed_analysis": "**TL;DR:** Integrates ADMM with Stein variational gradient descent to enable Bayesian posterior sampling under hard PDE constraints, validated on the Marmousi II benchmark.\n\n**Method:** ADMM-integrated Stein variational gradient descent (SVGD) in dual space.\n\n**Key Results:**\n- Enables physically consistent uncertainty quantification for constrained inverse problems.\n- Demonstrates posterior contraction with increased data coverage on Marmousi II benchmark.\n\n**Limitations:** Computational cost of particle-based sampling in high-dimensional PDE-constrained spaces remains significant.",
-    "published": "",
-    "date_added": "2026-08-07"
-  },
-  "https://arxiv.org/abs/2603.23647": {
-    "title": "{\\lambda}Split: Self-Supervised Content-Aware Spectral Unmixing for Fluorescence Microscopy",
-    "summary": "\u03bbSplit is a physics-informed hierarchical VAE that performs spectral unmixing in fluorescence microscopy by incorporating a differentiable spectral mixer to enforce the image formation process. It leverages learned structural priors for denoising and robust decomposition of overlapping fluorophore signals, outperforming classical least-squares and existing learning-based baselines across 66 benchmarks.",
-    "abstract": "arXiv:2603.23647v3 Announce Type: replace-cross\nAbstract: In fluorescence microscopy, spectral unmixing aims to recover individual fluorophore concentrations from spectral images that capture mixed fluorophore emissions. Since classical methods operate pixel-wise and rely on least-squares fitting, their performance degrades with increasingly overlapping emission spectra and higher levels of noise, suggesting that a data-driven approach that can learn and utilize a structural prior might lead to improved results. Learning-based approaches for spectral imaging do exist, but they are either not optimized for microscopy data or are developed for very specific cases that are not applicable to fluorescence microscopy settings. To address this, we propose {\\lambda}Split, a physics-informed deep generative model that learns a conditional distribution over concentration maps using a hierarchical Variational Autoencoder. A fully differentiable Spectral Mixer enforces consistency with the image formation process, while the learned structural priors enable state-of-the-art unmixing and implicit noise removal. We demonstrate {\\lambda}Split on 3 real-world datasets that we synthetically cast into a total of 66 challenging spectral unmixing benchmarks. We compare our results against a total of 10 baseline methods, including classical methods and a range of learning-based methods. Our results consistently show competitive performance and improved robustness in high noise regimes, when spectra overlap considerably, or when the spectral dimensionality is lowered, making {\\lambda}Split a new state-of-the-art for spectral unmixing of fluorescent microscopy data. Importantly, {\\lambda}Split is compatible with spectral data produced by standard confocal microscopes, enabling immediate adoption without specialized hardware modifications.",
-    "link": "https://arxiv.org/abs/2603.23647",
-    "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-cs-CV",
-    "categories": [
-      "physics-informed neural networks",
-      "chemical mixtures, mixture deconvolution"
-    ],
-    "author": "Federico Carrara, Talley Lambert, Mehdi Seifi, Florian Jug",
-    "detailed_analysis": "**TL;DR:** \u03bbSplit uses a physics-informed hierarchical VAE to perform spectral unmixing in fluorescence microscopy, outperforming 10 baseline methods across 66 benchmarks.\n\n**Method:** Physics-informed hierarchical VAE with differentiable spectral mixer.\n\n**Key Results:**\n- Achieves state-of-the-art performance in high-noise and high-spectral-overlap regimes.\n- Demonstrated robustness across 66 distinct spectral unmixing benchmarks.\n\n**Limitations:** N/A",
-    "published": "",
-    "date_added": "2026-08-07"
-  },
-  "https://doi.org/10.1021/jacs.6c05693": {
-    "title": "Spectroscopic Tracking of Size Selectivity in Crown Ethers: A Unified Molecular Picture of Encapsulation",
-    "summary": "This study utilizes cryogenic gas-phase infrared spectroscopy combined with anharmonic analysis of the CH stretch region to elucidate the structural basis of ion selectivity in crown ethers. By probing the intrinsic binding geometries of alkali metal complexes, the authors demonstrate that selectivity is governed by the ability of the crown ether to achieve a symmetric, equidistant encapsulation of the ion relative to the oxygen plane, a property modulated by the conformational flexibility of the macrocycle.",
-    "abstract": "Abstract \n                   Crown ethers exhibit pronounced ion selectivity and have long provided an excellent platform in supramolecular chemistry. This selectivity has been rationalized by a match between the ionic radius and the nominal cavity size of the crown ether, largely driven by the success of the K+18-crown-6 system. However, this concept omits the role of conformational flexibility of the crown ethers and fails to directly connect binding structures with ion selectivity. To gain molecular-level insight into the intrinsic binding structures of crown ethers with alkali metal ions, we present a systematic study of crown ethers with varying ring sizes using cryogenic gas-phase infrared spectroscopy in conjunction with anharmonic analysis of the CH stretch region. The CH stretch region serves as a sensitive probe of ion-binding structures and interactions, enabling definitive structural assignments of Li+\u2013Cs+ complexes across different crown ethers. Our results reveal that the intrinsic binding structures vary systematically with both ionic radius and crown ring size. It appears that successful selectivity for a specific ion-crown ether system depends on two factors: the ability of the crown ether to encapsulate the ion, and having a configuration where the ion is equidistant from the oxygen atoms within a plane formed by the etheric oxygens. While encapsulation of Li+, Na+ and K+ is achieved by 18-crown-6, only K+18-crown-6 has the oxygen distances uniformly positioned about this plane, resulting in truly selective encapsulation. For 12-crown-4 and 15-crown-5, the most favorable structures, involving Li+ and Na+, respectively, are unable to achieve selective encapsulation, as the ions are positioned at varying distances with respect to the plane of the etheric oxygens. These distinctions can be traced to the differing conformational flexibility of the crown ethers.",
-    "link": "https://doi.org/10.1021/jacs.6c05693",
-    "source": "ACS Journal of the American Chemical Society",
-    "categories": [
-      "structure elucidation, analytical chemistry"
-    ],
-    "author": "Ryu Sakuma, Keisuke Hirata, James M. Lisy, Masaaki Fujii, Shun-Ichi Ishiuchi",
-    "detailed_analysis": "**TL;DR:** Cryogenic gas-phase IR spectroscopy and anharmonic analysis reveal that K+18-crown-6 selectivity arises from uniform ion-oxygen distance distribution relative to the etheric plane.\n\n**Method:** Cryogenic gas-phase IR spectroscopy with anharmonic CH-stretch analysis.\n\n**Key Results:**\n- 18-crown-6 achieves uniform ion-oxygen distance for K+ but not for Li+ or Na+.\n- 12-crown-4 and 15-crown-5 fail to achieve selective encapsulation due to non-uniform ion positioning relative to the etheric oxygen plane.\n\n**Limitations:** Gas-phase results may not fully account for solvent-mediated conformational effects in condensed-phase chemical environments.",
     "published": "",
     "date_added": "2026-08-07"
   },
@@ -1442,19 +967,6 @@
     ],
     "author": "Zihan Zhang, Mengxi Chen, Xuezhou Zhao, Yutao Guo, Dan Wu",
     "detailed_analysis": "**TL;DR:** Demonstrates that data leakage in NMR structure elucidation benchmarks inflates accuracy, reducing reported top-1 performance from 96% to 24.4% on leakage-controlled sets.\n\n**Method:** Leakage-controlled benchmark construction and training-free formula consistency reranking.\n\n**Key Results:**\n- 26.9% of public molecules are exact training-corpus matches.\n- Leakage-controlled top-1 accuracy is 24.4%, improved to 31.1% via formula-based reranking.\n\n**Limitations:** Analysis focused on specific NMR sequence models and may not generalize to all generative architectures.",
-    "date_added": "2026-09-28"
-  },
-  "https://www.science.org/doi/abs/10.1126/science.ady2388?af=R": {
-    "title": "Enhancing Europe\u2019s competitiveness by empowering researchers as innovators",
-    "summary": "Science, Volume 393, Issue 6818, Page 1302-1304, September 2026.",
-    "abstract": "Science, Volume 393, Issue 6818, Page 1302-1304, September 2026.",
-    "link": "https://www.science.org/doi/abs/10.1126/science.ady2388?af=R",
-    "source": "Science Magazine",
-    "categories": [
-      "universal"
-    ],
-    "author": "Amanda K. A. Silva Brun, Giorgio Presidente, Mangala Srinivas, Valentina Cauda, Alberto Fernandez-Tejada, Christine L. Mummery, Rami I. Aqeilan, Thomas Thum, Mehmet C. Onbasli, Robert Colebunders, Gianni Ciofani, Davide Iannuzzi, Marios Avraamides, Jo\u00e3o T. Barata, Romana Schirhagl, Ana Cec\u00edlia A. Roque, Luana Dessbesell, Chlo\u00e9 Dupuis, Marco Paggi, Kerstin Kinkelin, Gerard J. J. Boink, Antonella Bongiovanni, Kevin Braeckmans, Kerem Pekkan, Lorenzo Moroni, Twan Lammers, Xiao Xiang Zhu, Adriele Prina-Mello, Carlo S. Casari, Max C. Lemme, Thomas Wolbers, Achillefs N. Kapanidis, Erdem Y\u00f6rk, Jan S. Kirschke, Philipp-Leo Mengel, Giulio Cerullo, Volker Hessel, V\u00edctor A. de la Pe\u00f1a O\u2019Shea, Aitziber L. Cortajarena, Frank Kirchhoff, Harald H. H. W. Schmidt, Imre Berger, Anne Houdusse, Edgar R. Gomes, Frederic Amant, Tambet Teesalu, Joan Ballester, Juan Jos\u00e9 Vilatela, Raymond M. Schiffelers, Fabrizio d\u2019Adda di Fagagna, Roman Jerala, Cristina Canal, Sophie Demolombe, Gaetano Gargiulo, Giovanni Volpe, Andrea C. Ferrari, Daniel Gros, Clemens Fuest, and Dario Polli",
-    "detailed_analysis": "**TL;DR:** Policy analysis of European research competitiveness and researcher empowerment strategies with zero quantitative performance metrics.\n\n**Method:** Qualitative policy review and strategic framework analysis.\n\n**Key Results:**\n- N/A\n\n**Limitations:** Lacks technical methodology, quantitative benchmarking, or empirical data relevant to chemical or computational research.",
     "date_added": "2026-09-28"
   },
   "https://doi.org/10.1021/jacs.6c12634": {
