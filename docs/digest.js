@@ -18,6 +18,7 @@ function buildCard(article) {
   var url = article.link || '';
   var title = article.title || '';
   var authors = article.author || '';
+  var dateShown = article.published || article.date_added || '';
   var source = article.source || '';
   var categories = article.categories || [];
   var rawSummary = (article.summary || '').replace(/^[^.!?]*(?:,\s*[A-Z][a-z]+\s+[A-Z]+[^.!?]*){2,}[\n\r]+/, '');
@@ -28,6 +29,7 @@ function buildCard(article) {
   var tagsHtml = categories.map(function(c) { return '<span class="tag">' + esc(c) + '</span>'; }).join('');
   var venueHtml = source ? '<span class="venue">' + esc(source) + '</span>' : '';
   var meta = authors ? esc(authors) + ' &middot; ' + venueHtml : venueHtml;
+  var dateHtml = dateShown ? '<div class="meta date">' + esc(dateShown) + '</div>' : '';
   var dataTags = categories.join('|');
   var priorityAttr = priority ? ' data-priority="' + esc(priority) + '"' : '';
 
@@ -63,6 +65,7 @@ function buildCard(article) {
       '</div>' +
     '</div>' +
     '<div class="meta">' + meta + ' ' + tagsHtml + '</div>' +
+    dateHtml +
     abstractHtml +
     summarySection;
 

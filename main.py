@@ -9,6 +9,7 @@ Usage:
 import argparse
 import json
 import os
+from datetime import datetime, timezone
 import config
 import db
 from fetcher import fetch_rss_feeds
@@ -155,6 +156,8 @@ def fetch_and_analyze():
                 "source": article["source"],
                 "categories": ["universal"],
                 "author": article.get("author", ""),
+                "published": article.get("published") or "",
+                "date_added": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
             }
             article_db[article["link"]] = entry
             relevant_new.append(entry)
@@ -181,6 +184,8 @@ def fetch_and_analyze():
                 "source": article["source"],
                 "categories": result.categories,
                 "author": article.get("author", ""),
+                "published": article.get("published") or "",
+                "date_added": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
             }
             article_db[article["link"]] = entry
             relevant_new.append(entry)
