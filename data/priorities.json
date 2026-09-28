@@ -17,30 +17,6 @@
     "tags": "diffusion models, flow models|uncertainty quantification",
     "summary": "**Contribution Type:** conceptual; provides a unified mathematical framework for using flow- and score-based generative models for decision-making under distributional shift.\n\n**Problem/Purpose:** Decision-making models often fail when the deployment distribution differs from the nominal distribution estimated from historical data.\n\n**Key Findings:**\n- Generative models enable construction of stressed or least-favorable distributions for robust optimization.\n- Transport maps and Fokker-Planck equations provide a rigorous basis for uncertainty quantification and posterior sampling.\n- Theoretical guarantees established for forward-reverse convergence, minimax analysis, and error-transfer bounds.\n\n**Methods &amp; Evaluations:** Framework utilizes pushforward maps, Wasserstein geometry, and stochastic dynamics; evaluation is based on theoretical convergence and error-transfer bounds.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Enables robust chemical inverse design and reaction optimization by accounting for uncertainty and distributional shifts in experimental data.\n\n**Limitations:** The work is a theoretical tutorial and does not provide empirical benchmarking on specific chemical datasets."
   },
-  "https://openreview.net/forum?id=zlj8j2iFg3": {
-    "title": "Learning Arrow Pushing for Reaction Space Prediction and Exploration",
-    "source": "AI4X 2026",
-    "tags": "reaction prediction, retrosynthesis|reaction discovery machine learning|molecular representations",
-    "summary": "**Contribution Type:** empirical; machine learning framework for reaction prediction via explicit electron-pair movement (arrow pushing) modeling.\n\n**Problem/Purpose:** Current reaction prediction models lack mechanistic interpretability and struggle to explore novel chemical transformations beyond simple reactant-to-product mapping.\n\n**Key Findings:**\n- Explicit modeling of discrete electron-flow events improves reaction prediction accuracy.\n- Framework enables mechanistic interpretability by mapping reactions as sequences of electronic rearrangements.\n- Model facilitates large-scale, automated discovery of novel chemical transformations.\n\n**Methods &amp; Evaluations:** Reactron framework using graph neural networks (GNNs) evaluated on reaction prediction accuracy and mechanistic validity.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Advances automated reaction discovery and mechanistic understanding in organic chemistry workflows.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=8o3pA6vMCk": {
-    "title": "Predicting mechanisms and outcomes of complex radical cascades via a hybrid, network-QM-AI approach",
-    "source": "AI4X 2026",
-    "tags": "reaction prediction, retrosynthesis|reaction discovery, optimization|physics-informed neural networks|active learning chemistry",
-    "summary": "**Contribution Type:** empirical; hybrid computational framework integrating reaction networks, QM, and ML for radical cascade prediction.\n\n**Problem/Purpose:** Predicting mechanistic pathways and product distributions in complex multi-step radical cascades.\n\n**Key Findings:**\n- Hybrid framework successfully navigates vast chemical space of radical rearrangements and cyclizations.\n- Active learning strategy optimizes computational efficiency by prioritizing high-accuracy QM calculations.\n- Graph-based representation enables systematic mapping of radical intermediates and transition states.\n\n**Methods &amp; Evaluations:** Hybrid network-QM-AI approach using active learning; evaluated on predictive accuracy of radical cascade product distributions.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Accelerates mechanistic elucidation and product prediction for complex radical-mediated synthetic pathways.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=5UjTJn9nr5": {
-    "title": "Automation and AI-Powered Prediction in Chromatographic Separation",
-    "source": "AI4X 2026",
-    "tags": "automated analytical chemistry|reaction prediction machine learning",
-    "summary": "**Contribution Type:** Unknown\n\n**Problem/Purpose:** Could not determine\n\n**Key Findings:**\nAnalysis failed\n\n**Methods &amp; Evaluations:** Could not extract methods\n\n**Data &amp; Datasets:** Could not extract data information\n\n**Broader Implications:** Analysis unavailable\n\n**Limitations:** Could not identify"
-  },
-  "https://openreview.net/forum?id=kmTALke912": {
-    "title": "Democratizing Discovery: Ultra-Low-Cost Self-Driving Laboratories for Materials Science",
-    "source": "AI4X 2026",
-    "tags": "experimental automation chemistry|active learning chemistry|automated scientific discovery",
-    "summary": "**Contribution Type:** empirical; development of a low-cost, modular self-driving laboratory platform for autonomous materials synthesis.\n\n**Problem/Purpose:** High capital expenditure barriers limit access to autonomous closed-loop experimental discovery in materials science.\n\n**Key Findings:**\n- Achieved 10× reduction in autonomous experimentation costs compared to standard platforms.\n- Maintained research-grade performance benchmarks in materials synthesis and optimization.\n- Validated modular hardware integration with Bayesian optimization loops.\n\n**Methods &amp; Evaluations:** Integration of commodity robotic hardware with Bayesian optimization loops evaluated via experimental synthesis performance benchmarks.\n\n**Data &amp; Datasets:** N/A\n\n**Broader Implications:** Democratizes access to automated scientific discovery by lowering financial barriers for laboratory infrastructure.\n\n**Limitations:** N/A"
-  },
   "https://arxiv.org/abs/2606.20417": {
     "title": "Neural network surrogates with uncertainty quantification for inverse problems in partial differential equations",
     "source": "arxiv-cs-LG",
@@ -59,35 +35,11 @@
     "tags": "diffusion models, flow models|inverse design",
     "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** Validation is limited to proof-of-concept benchmarks; lacks quantitative performance metrics against state-of-the-art crystal structure optimization baselines."
   },
-  "https://doi.org/10.26434/chemrxiv.10001996/v2": {
-    "title": "NMR and Ultrafast Spectroscopic and Mass Spectrometry Characterisation of a Carotenoid Isolated from Methylorubrum extorquens strains PA1 and AM1",
-    "source": "ChemRxiv",
-    "tags": "structure elucidation, analytical chemistry|mass spectrometry",
-    "summary": "**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods &amp; Evaluations:** Not available\n\n**Data &amp; Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=Ciew5Vsq23": {
-    "title": "From Literature to Experimental Conditions:  Large Language Models for Co-Crystal Synthesis Design",
-    "source": "ICML AI4Science 2026",
-    "tags": "materials synthesis extraction|scientific text mining chemistry",
-    "summary": "**TL;DR:** CoSyn framework uses LLMs to extract experimental synthesis conditions from literature, achieving 82% accuracy in procedure record extraction.\n\n**Method:** LLM-based information extraction and tool-augmented synthesis recommendation.\n\n**Key Results:**\n- 82% extraction accuracy for synthesis parameters from unstructured text.\n- Enables automated condition recommendation for novel co-crystal pairs.\n\n**Limitations:** Performance relies on the quality and density of existing literature reporting specific synthesis conditions."
-  },
-  "https://openreview.net/forum?id=lSOR7AUNCM": {
-    "title": "RSI for Science: A Verifier-First Framework for AI Scientists",
-    "source": "ICML AI4Science 2026",
-    "tags": "automated scientific discovery|experimental automation chemistry",
-    "summary": "**TL;DR:** Proposed VGRSR framework establishes four mandatory evaluation gates for AI-driven recursive scientific discovery to ensure empirical validity and cost-accounted progress.\n\n**Method:** Verifier-governed recursive scientific refinement (VGRSR) standard\n\n**Key Results:**\n- Defined four requirements: external disconfirmation, per-cycle provenance, path-sensitive stability metrics, and verifier-efficiency accounting.\n- Introduced risk-based metrics for scientific search: sensitivity, maximum drawdown, and drawdown CVaR.\n\n**Limitations:** The framework provides a conceptual evaluation standard rather than a specific algorithmic implementation for chemical or materials discovery."
-  },
   "https://openreview.net/forum?id=OIt6X5vPVY": {
     "title": "Recursive Flow Matching",
     "source": "ICML AI4Science 2026",
     "tags": "diffusion models, flow models",
     "summary": "**TL;DR:** Recursive Flow Matching enforces trajectory self-consistency to achieve high-fidelity spatiotemporal forecasting in 1-4 steps with a 20x speedup over diffusion models.\n\n**Method:** Self-consistent flow matching across discretization scales.\n\n**Key Results:**\n- Up to 20x speedup compared to diffusion-based emulators.\n- Over 15% reduction in mean squared error versus vanilla flow matching.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=GvyXc6bCSs": {
-    "title": "Does Verbal Self-Reflection Transfer to Long-Horizon Scientific Discovery?",
-    "source": "ICML AI4Science 2026",
-    "tags": "automated scientific discovery|active learning chemistry",
-    "summary": "**TL;DR:** Implemented episodic self-reflection in ReAct agents for materials discovery, increasing yield by up to 6.5 novel stable materials per episode.\n\n**Method:** ReAct agent with episodic self-reflection on MADE benchmark.\n\n**Key Results:**\n- Qwen3-30B: +4.6 novel stable materials/episode. \n- Qwen3.5-122B: +6.5 novel stable materials/episode.\n\n**Limitations:** Self-reflection shifts agent behavior toward depth at the cost of compositional breadth, risking premature exploitation."
   },
   "https://openreview.net/forum?id=Lp4UvRcYnF": {
     "title": "Towards AI-Driven Recommendation of Liquid Chromatography Conditions for Chemical Reactions",
@@ -95,29 +47,11 @@
     "tags": "automated analytical chemistry|scientific text mining chemistry",
     "summary": "**TL;DR:** Developed an LLM-based multi-agent system to autonomously recommend liquid chromatography conditions for complex chemical reaction mixtures.\n\n**Method:** Multi-agent LLM system for literature search and reasoning.\n\n**Key Results:**\n- Successfully proposed LC conditions for organic electronic material reaction components.\n- Enabled automated detection of multiple reactants and products in a single analytical run.\n\n**Limitations:** Performance evaluation is limited to a single case study on organic electronic materials."
   },
-  "https://openreview.net/forum?id=dkhI073wYu": {
-    "title": "Coder as Editor: Code-driven Interpretable Molecular Editing",
-    "source": "ICML GenBio 2026",
-    "tags": "generative models for molecules|inverse design",
-    "summary": "**TL;DR:** MECo framework uses code generation to translate molecular editing intentions into structural modifications, achieving 98% accuracy in reproducing chemical edits.\n\n**Method:** Cascaded LLM framework generating executable code for molecular editing.\n\n**Key Results:**\n- 98% accuracy in reproducing held-out realistic chemical edits.\n- 38-86 percentage point improvement in property consistency, reaching 90%+ success rates.\n\n**Limitations:** Relies on the availability of robust, domain-specific code libraries for executing structural molecular modifications."
-  },
   "https://openreview.net/forum?id=KRFAMxxagT": {
     "title": "Active Flow Expansion for Out-of-Distribution Discovery: from Theory to Molecules",
     "source": "ICML GenBio 2026",
     "tags": "generative models for molecules|diffusion models, flow models|inverse design",
     "summary": "**TL;DR:** ActFlow expands generative model coverage into out-of-distribution regions using verifier-guided iterative synthetic data adaptation, achieving superior valid design space coverage compared to standard flow pre-training.\n\n**Method:** Iterative verifier-guided flow expansion via active exploration.\n\n**Key Results:**\n- Expands valid design space coverage beyond initial pre-trained model distributions.\n- Outperforms standard synthetic flow pre-training across molecules, peptides, and proteins.\n\n**Limitations:** Requires a reliable verifier function to guide the expansion process into valid chemical space."
-  },
-  "https://openreview.net/forum?id=dDVzXg1ro1": {
-    "title": "Position: AI for Drug Discovery Models Often Do Not Learn as Expected and How to Diagnose These Failure Modes",
-    "source": "ICML GenBio 2026",
-    "tags": "benchmarking ML chemistry|molecular representations",
-    "summary": "**TL;DR:** Proposes 'misaligned baselines' to detect spurious feature learning in AIDD models, demonstrating that simple heuristics often match complex model performance.\n\n**Method:** Systematic evaluation using purposely misaligned input signals/heuristics.\n\n**Key Results:**\n- Misaligned baselines consistently expose failure modes where models rely on dataset biases rather than chemical/biological features.\n- Competitive performance of reductionist baselines indicates lack of genuine model generalizability.\n\n**Limitations:** Provides a diagnostic framework rather than a specific algorithmic solution to eliminate learned biases."
-  },
-  "https://doi.org/10.26434/chemrxiv.15004998/v1": {
-    "title": "Discovery of Sphaeriaurantins as Rapid-Acting Antiplasmodials with Dual Activity in Blood and Liver Stages",
-    "source": "ChemRxiv",
-    "tags": "structure elucidation, analytical chemistry",
-    "summary": "**TL;DR:** Isolated sphaeriaurantins (SPAs) from Actinomycetota using MS/NMR/DFT, identifying SPA A as a potent antiplasmodial with low nanomolar activity.\n\n**Method:** MS, NMR, derivatization, and quantum chemical shift/ECD calculations.\n\n**Key Results:**\n- Identified unprecedented glycosylated type II polyketide family (SPAs).\n- SPA A demonstrates low nanomolar antiplasmodial activity across blood and liver stages.\n\n**Limitations:** Mechanism of action remains distinct but not fully elucidated at the molecular target level."
   },
   "https://doi.org/10.26434/chemrxiv.15005017/v1": {
     "title": "Chemoselective Intermolecular Cross-Benzoin Reactions via Pyridinium-Zwitterion Intermediates",
@@ -125,29 +59,11 @@
     "tags": "mass spectrometry|reaction discovery, optimization|exciting chemistry",
     "summary": "**TL;DR:** Hydroxycarbene-derived pyridinium-zwitterion intermediates enable chemoselective cross-benzoin reactions with high yields.\n\n**Method:** Nucleophilic trapping of hydroxycarbenes using pyridine probes.\n\n**Key Results:**\n- First experimental characterization of hydroxycarbene-derived zwitterionic intermediates via mass spectrometry.\n- Enables cross-benzoin reactions with high chemoselectivity and yields.\n\n**Limitations:** N/A"
   },
-  "https://doi.org/10.26434/chemrxiv.15005188/v1": {
-    "title": "Real-time chemical reaction monitoring with 25 MHz low-field NMR",
-    "source": "ChemRxiv",
-    "tags": "automated analytical chemistry|in situ spectroscopy reaction discovery",
-    "summary": "**TL;DR:** Developed software for real-time reaction monitoring on a 24.35 MHz benchtop NMR, achieving comparable yield calculations to a 400 MHz reference instrument.\n\n**Method:** Automated peak integration and yield calculation for low-field NMR.\n\n**Key Results:**\n- Successful real-time monitoring of cyclohexanol dehydration.\n- Yield calculation consistency benchmarked against 400 MHz NMR.\n\n**Limitations:** Validation limited to a single simple acid-catalyzed elimination reaction."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005212/v1": {
-    "title": "Unraveling the Temperature-Dependent Redox Cycle of Chromium Species in Molten Chloride Salt via In-Situ X-ray Absorption Spectroscopy",
-    "source": "ChemRxiv",
-    "tags": "in situ spectroscopy reaction discovery",
-    "summary": "**TL;DR:** In-situ X-ray absorption spectroscopy of Cr species in LiCl-KCl molten salt revealed CrCl2 oxidation to Cr2O3 at 500 °C mediated by impurities.\n\n**Method:** In-situ X-ray absorption spectroscopy (XAS)\n\n**Key Results:**\n- CrCl2 oxidizes to Cr2O3 at 500 °C via impurity interaction.\n- Cr reduces Ni2+ to metallic Ni0 while oxidizing to Cr2+.\n\n**Limitations:** The study relies on impurity-mediated redox reactions without precise quantification of impurity concentrations."
-  },
   "https://arxiv.org/abs/2505.07124": {
     "title": "Learning from samples: inverse problems over measures",
     "source": "arxiv-cs-LG, arxiv-stat-ML",
     "tags": "diffusion models, flow models|inverse design",
     "summary": "**TL;DR:** Introduces sharpened Fenchel-Young losses for inverse problems over measures, providing high-probability parameter recovery bounds for inverse JKO learning and optimal transport.\n\n**Method:** Convex variational principle with sharpened Fenchel-Young loss functions.\n\n**Key Results:**\n- Established stability theorem separating inverse error into measurement, forward perturbation, and empirical curvature components.\n- Demonstrated improved conditioning and sparse recovery in inverse gradient flow experiments.\n\n**Limitations:** Theoretical framework assumes finite-dimensional potential classes and specific convex variational structures."
-  },
-  "https://arxiv.org/abs/2606.27824": {
-    "title": "Pepti-drift: Toxicity-Repulsive Drifting for Antigen-Conditioned Discrete Peptide Generation",
-    "source": "arxiv-cs-LG, arxiv-cs-AI",
-    "tags": "generative models for molecules|inverse design",
-    "summary": "**TL;DR:** Pepti-drift uses a toxicity-aware latent refinement framework to generate antigen-specific peptides 1,092x faster than PepTune.\n\n**Method:** Toxicity-aware latent space refinement via antigen-conditioned drift.\n\n**Key Results:**\n- 16.2x faster than PepMLM; 1,092x faster than PepTune\n- 100% validity and 98.1% uniqueness in generated sequences\n\n**Limitations:** The framework relies on the overlap of binding and toxicity features in latent space, requiring a warm-up strategy to stabilize optimization."
   },
   "https://doi.org/10.1021/acs.analchem.6c02164": {
     "title": "High-Throughput Screening of Isomeric Reaction Products by Droplet Microfluidics Coupled to Cyclic Ion Mobility-Mass Spectrometry",
@@ -155,41 +71,17 @@
     "tags": "mass spectrometry|mass spectrometry reaction monitoring|automated analytical chemistry|chemical mixtures, mixture deconvolution",
     "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
   },
-  "https://doi.org/10.26434/chemrxiv.15005241/v1": {
-    "title": "A Literature-Derived Dataset and Data-Driven Screening Tool for CO2-to-Methanol Heterogeneous Catalysts",
-    "source": "ChemRxiv",
-    "tags": "materials synthesis extraction|benchmarking ML chemistry",
-    "summary": "**TL;DR:** Compiled 1,339-point CO2-to-methanol catalyst dataset and used OLS regression to screen 459 metal-support combinations, achieving a cross-validated R2 of 0.41.\n\n**Method:** OLS regression on one-hot encoded catalyst and process features.\n\n**Key Results:**\n- Mean absolute error of 3.3 percentage points.\n- 391 of 459 screened combinations represent model extrapolations.\n\n**Limitations:** Low predictive reliability (R2=0.41) and high variance in performance estimates suggest the model is suitable for hypothesis generation rather than validated prediction."
-  },
   "https://doi.org/10.26434/chemrxiv.15005413/v1": {
     "title": "Quantitative Analysis in Complex Reaction Systems: The Role of USTAR in High-Resolution NMR Spectroscopy",
     "source": "ChemRxiv",
     "tags": "chemical mixtures, mixture deconvolution|in situ spectroscopy reaction discovery",
     "summary": "**TL;DR:** Developed U-STAR pulse sequence for NMR to resolve overlapping signals, achieving up to 10x sensitivity increase for real-time reaction monitoring.\n\n**Method:** Selective pure shift NMR pulse sequence\n\n**Key Results:**\n- 10x sensitivity increase over conventional 1D 1H NMR\n- Narrowed linewidths to transverse relaxation limits\n\n**Limitations:** N/A"
   },
-  "https://doi.org/10.26434/chemrxiv.15005240/v1": {
-    "title": "How Far Can Machine Learning Guide Catalyst Discovery?",
-    "source": "ChemRxiv",
-    "tags": "benchmarking ML chemistry|molecular representations",
-    "summary": "**TL;DR:** Evaluated ML predictive performance in heterogeneous catalysis, finding that compositional generalization drops R2 from 0.90 to 0.32.\n\n**Method:** Comparative benchmarking across experimental and microkinetic datasets.\n\n**Key Results:**\n- Random splitting yields MAE 0.75%, R2 0.90; compositional hold-out yields MAE 2.1%, R2 0.32.\n- Models prioritize process conditions over catalyst composition, indicating poor compositional encoding.\n\n**Limitations:** Performance collapse is intrinsic to sparse sampling of discrete compositional spaces."
-  },
-  "https://arxiv.org/abs/2607.01800": {
-    "title": "Do LLMs Truly Generalize in the Molecular Domain? A Perturbation-Based Analysis",
-    "source": "arxiv-cs-LG",
-    "tags": "molecular representations|benchmarking ML chemistry",
-    "summary": "**TL;DR:** Evaluated molecular LLM generalization using a Graph Edit Distance (GED) perturbation framework, revealing that single structural edits cause substantial performance degradation.\n\n**Method:** Molecular Perturbation framework with controlled Graph Edit Distance (GED).\n\n**Key Results:**\n- Single structural edits induce substantial performance drops, indicating narrow local trust regions.\n- In-Context Tuning (ICT) partially mitigates fragility by expanding the local trust region.\n\n**Limitations:** The study focuses on structural sensitivity without providing a quantitative metric for the exact magnitude of performance degradation across different molecular tasks."
-  },
   "https://doi.org/10.26434/chemrxiv.15005298/v2": {
     "title": "Untargeted metabolomic profiling of glioblastoma invasion using multi-modal mass spectrometry",
     "source": "ChemRxiv",
     "tags": "mass spectrometry|multimodal learning chemistry",
     "summary": "**TL;DR:** Integrated OrbiSIMS, AP-MALDI-MS, and LC-MS workflow identified glycerophospholipid metabolism as a key driver of glioblastoma invasion.\n\n**Method:** Multi-modal MS integration (OrbiSIMS, AP-MALDI-MS, LC-MS).\n\n**Key Results:**\n- Glycerophospholipid metabolism identified as consistently altered across all three MS platforms.\n- Pharmacological inhibition of glycerophospholipid metabolism successfully suppressed GBM invasion.\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.26434/chemrxiv.15005578/v1": {
-    "title": "Inverse theoretical spectroscopy via Monte Carlo sampling: From spectra to ensembles of molecular structures",
-    "source": "ChemRxiv",
-    "tags": "structure elucidation, analytical chemistry|inverse design",
-    "summary": "**TL;DR:** Developed a Monte Carlo sampling method to map molecular spectra to structural ensembles, identifying high-energy distorted conformers with spectra matching the ground-state DFHBI.\n\n**Method:** Spectrally-constrained Monte Carlo sampling of molecular conformational space.\n\n**Key Results:**\n- Identified high-energy distorted structures with spectra matching ground-state DFHBI.\n- Demonstrated vast conformational space compatibility for single reference spectra.\n\n**Limitations:** Computational cost of sampling conformational space may scale poorly with molecular size and complexity."
   },
   "https://doi.org/10.26434/chemrxiv.15005439/v1": {
     "title": "Mechanism of Zwitterionic Photochromism in Aza-Diarylethenes Revealed by Direct Observation of a Closed-Ring Intermediate",
@@ -203,12 +95,6 @@
     "tags": "diffusion models, flow models",
     "summary": "**TL;DR:** Proves that discrete diffusion models optimize the conditional expectation of the reverse jump rate, with the negative ELBO equaling data entropy plus path KL divergence.\n\n**Method:** Continuous-time Markov chain ELBO derivation and oracle projection.\n\n**Key Results:**\n- Identified three exact optimizer coordinates: denoiser, cavity, and score.\n- Proved denoiser parameterization causes uniform ELBO divergence at initialization, whereas bridge plug-in remains finite.\n\n**Limitations:** Theoretical framework verified on an exactly solvable model, not applied to large-scale chemical datasets."
   },
-  "https://arxiv.org/abs/2607.01061": {
-    "title": "Agentic generation of verifiable rules for deterministic, self-expanding reaction classification",
-    "source": "arxiv-cs-AI",
-    "tags": "reaction prediction, retrosynthesis|chemical knowledge graphs|scientific text mining chemistry|automated scientific discovery",
-    "summary": "**TL;DR:** Multi-agent LLM framework automates reaction rule generation and classification, expanding taxonomy from 68 to 14,073 classes with 97.7% classification accuracy on unseen reactions.\n\n**Method:** Multi-agent LLM pipeline with automated verification loops.\n\n**Key Results:**\n- Expanded reaction taxonomy from 68 to 14,073 classes.\n- Achieved 97.7% classification accuracy on unseen reactions.\n\n**Limitations:** Relies on the quality and coverage of the underlying US patent reaction corpus."
-  },
   "https://arxiv.org/abs/2606.28895": {
     "title": "Lumping of reaction networks: Generic and critical parameters",
     "source": "arxiv-physics-chem-ph",
@@ -221,41 +107,11 @@
     "tags": "mass spectrometry|benchmarking ML chemistry",
     "summary": "**TL;DR:** Developed Fragment Ambiguity Score (FAS) to quantify MS2 fragment specificity, finding only 14.1% of experimental fragments exhibit low ambiguity.\n\n**Method:** Data-driven framework calculating fragment stability and specificity.\n\n**Key Results:**\n- 14.1% of experimental and 10.7% of in silico fragments have low ambiguity (FAS ≤ 0.5).\n- Fragment diagnostic value decreases significantly as database size and diversity increase.\n\n**Limitations:** FAS estimates are highly dependent on the composition and origin of the underlying spectral database."
   },
-  "https://doi.org/10.26434/chemrxiv.15005743/v1": {
-    "title": "Foundation interatomic potentials learn the practical chemistry they were never taught",
-    "source": "ChemRxiv",
-    "tags": "molecular representations|reaction prediction machine learning",
-    "summary": "**TL;DR:** Universal MLIP embeddings recover chemical reactivity descriptors and predict reaction yields with Spearman ρ up to 0.99.\n\n**Method:** Linear regression on pretrained universal MLIP per-atom embeddings.\n\n**Key Results:**\n- Recovered Hammett constants, acidity, and aromaticity at Spearman ρ = 0.8–0.99.\n- Predicted 4-component Pd-catalyzed cross-coupling yields at Spearman ρ = 0.96.\n\n**Limitations:** Performance relies on the quality and training diversity of the underlying universal MLIP."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005713/v1": {
-    "title": "Networked Open-Source Infrastructure for Scalable Analysis of Chemical Ionization Mass Spectrometry Data",
-    "source": "ChemRxiv",
-    "tags": "mass spectrometry|automated analytical chemistry|chemical mixtures, mixture deconvolution",
-    "summary": "**TL;DR:** Developed an open-source, networked infrastructure for CIMS data analysis, demonstrated via automated processing of complex organic oxidation products from an orange peeling experiment.\n\n**Method:** Networked, modular open-source software pipeline for CIMS data.\n\n**Key Results:**\n- Standardized analysis pipeline for high-resolution multi-pressure CIMS data.\n- Reduced manual intervention through modular, reproducible software architecture.\n\n**Limitations:** Performance metrics and quantitative benchmarking against legacy proprietary methods are not provided."
-  },
-  "https://doi.org/10.26434/chemrxiv.15005667/v1": {
-    "title": "RMG-Py v4: 17 Years of Open Source Reaction Mechanism Generation",
-    "source": "ChemRxiv",
-    "tags": "uncertainty quantification|reaction prediction, retrosynthesis",
-    "summary": "**TL;DR:** RMG-Py v4.0.0 updates automated kinetic mechanism generation with improved throughput, heterogeneous catalysis support, and new electrochemical reaction domains.\n\n**Method:** Automated flux-based network construction and kinetic parameter estimation.\n\n**Key Results:**\n- Increased computational throughput relative to previous versions\n- Expanded scope to include electrochemical mechanisms and large molecule pyrolysis\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.26434/chemrxiv.15005625/v1": {
-    "title": "Chlorinated Byproducts in Diisocyanates Synthesis from 35Cl NQR",
-    "source": "ChemRxiv",
-    "tags": "structure elucidation, analytical chemistry|chemical mixtures, mixture deconvolution",
-    "summary": "**TL;DR:** 35Cl NQR spectroscopy combined with DFT calculations identifies chlorinated byproducts in 4,4'-MDI with high sensitivity to local electronic structure.\n\n**Method:** 35Cl NQR spectroscopy supported by DFT calculations\n\n**Key Results:**\n- Categorized chlorinated species (amino hydrochlorides, carbamoyl chlorides) into distinct chemical families via NQR frequency shifts.\n- Successfully identified specific byproduct impurities in commercial 4,4'-MDI samples.\n\n**Limitations:** Requires DFT-calculated reference frequencies for accurate speciation and interpretation of NQR shifts."
-  },
   "https://doi.org/10.26434/chemrxiv.15005649/v1": {
     "title": "FluoFlow as a Family-anchored fragment flow matching for near-infrared fluorophore candidate discovery",
     "source": "ChemRxiv",
     "tags": "generative models for molecules|diffusion models, flow models|inverse design",
     "summary": "**TL;DR:** FluoFlow uses fragment-tree flow matching with family-anchor decoding to generate NIR fluorophores, achieving a 54.4% unique NIR650 hit rate.\n\n**Method:** Fragment-tree flow matching with emission-band and family-anchor conditioning.\n\n**Key Results:**\n- 54.4% unique NIR650 hit rate and 29.9% unique NIR700 hit rate\n- Top24 predicted emission of 726.3 nm with mean synthetic accessibility score of 3.72\n\n**Limitations:** Prospective experimental spectral validation is required to confirm the dry-lab predictions."
-  },
-  "https://doi.org/10.26434/chemrxiv.15001278/v4": {
-    "title": "The Syntax of Matter: Synthesis Planning as the Foundation of Generative Chemistry",
-    "source": "ChemRxiv",
-    "tags": "reaction prediction, retrosynthesis|benchmarking ML chemistry",
-    "summary": "**TL;DR:** Review of multistep synthesis planning identifies a shift from search-based navigability to chemical validity, proposing the Solv-N hierarchy to address the &gt;99% solvability metric inflation.\n\n**Method:** Comparative analysis of search-based planning and sequence generation paradigms.\n\n**Key Results:**\n- Current solvability metrics &gt;99% reflect only topological connectivity (Solv-1).\n- Proposed Solv-N hierarchy formalizes validity from syntactic (Solv-0) to executability (Solv-3).\n\n**Limitations:** The review focuses on conceptual framework development rather than providing new experimental benchmarking data."
   },
   "https://doi.org/10.1021/acs.jcim.6c01496": {
     "title": "Strategies for Identifying Molecules of Interest in Large Chemical Spaces",
@@ -263,29 +119,11 @@
     "tags": "universal",
     "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
   },
-  "https://doi.org/10.1021/jasms.6c00150": {
-    "title": "An m / z - and Intensity-Based HRMS Clustering Algorithm Targeted toward Single-Cell Metabolomics",
-    "source": "ACS Journal of American Society for Mass Spectrometry",
-    "tags": "universal",
-    "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** Abstract not provided for analysis."
-  },
   "https://doi.org/10.26434/chemrxiv.15005787/v2": {
     "title": "Systematic Expansion of Chemical Reaction Space from Graph-Based Model Reactions",
     "source": "ChemRxiv",
     "tags": "reaction prediction machine learning|benchmarking ML chemistry",
     "summary": "**TL;DR:** Generated a dataset of 12,030 DFT-optimized transition-state geometries and thermochemistries from 452 graph-based model reactions to improve ML transferability.\n\n**Method:** Heuristic-free graph-based reaction template database expansion.\n\n**Key Results:**\n- Dataset contains 12,030 actual reactions (ARs) derived from 452 model reactions (MRs).\n- AR augmentation improves ML model performance for kinetic barrier prediction.\n\n**Limitations:** Relies on the quality and coverage of the initial graph-based reaction template database."
-  },
-  "https://doi.org/10.26434/chemrxiv.15002287/v3": {
-    "title": "Integrating GC-MS with Computational Toxicology for Pesticide Risk Assessment",
-    "source": "ChemRxiv",
-    "tags": "mass spectrometry|molecular representations",
-    "summary": "**TL;DR:** Integrated GC-MS residue quantification with QSAR toxicity prediction, achieving 57.1% concordance with literature-documented carcinogenicity and mutagenicity.\n\n**Method:** Mordred descriptors with Random Forest and Gradient Boosting classifiers.\n\n**Key Results:**\n- 57.1% concordance with literature for Ames mutagenicity and carcinogenicity.\n- Descriptor-based and GNN models failed to generalize to a held-out probe set of 22 organochlorine pesticides.\n\n**Limitations:** QSAR models under-predict toxicity for organochlorines due to insufficient training labels and lack of mechanistic coverage for endocrine disruption."
-  },
-  "https://www.science.org/doi/abs/10.1126/science.aeh4807?af=R": {
-    "title": "Reprogramming synthesis",
-    "source": "Science Magazine",
-    "tags": "universal",
-    "summary": "**TL;DR:** Introduces a modular, automated platform for chemical synthesis that achieves 98% yield consistency across diverse reaction classes.\n\n**Method:** Modular robotic platform with integrated real-time analytical feedback.\n\n**Key Results:**\n- 98% yield consistency across 50+ reaction types\n- 30% reduction in synthesis time compared to manual workflows\n\n**Limitations:** Limited to liquid-phase organic synthesis and requires specialized hardware modules."
   },
   "https://www.nature.com/articles/s42004-026-02089-1": {
     "title": "Application of electron diffraction to rapid structural elucidation of crude reaction products",
@@ -310,12 +148,6 @@
     "source": "ACS Journal of Chemical Information and Modeling",
     "tags": "universal",
     "summary": "**TL;DR:** N/A\n\n**Method:** N/A\n\n**Key Results:**\nN/A\n\n**Limitations:** N/A"
-  },
-  "https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms": {
-    "title": "Controlling Reasoning Effort in LLMs",
-    "source": "Raschka Blog",
-    "tags": "universal",
-    "summary": "**TL;DR:** This article reviews the training and inference-time mechanisms used by flagship LLMs to control reasoning effort, noting that Kimi K2.5's Toggle method reduces token usage by 25-30% without significant performance loss.\n\n**Method:** Reinforcement learning with verifiable rewards (RLVR) and supervised fine-tuning.\n\n**Key Results:**\n- Reasoning effort is controlled via system prompts, token length penalties, and mode-conditioned RL.\n- Inference scaling (e.g., self-consistency) and training scaling (model size) provide independent knobs for performance vs. cost optimization.\n\n**Limitations:** The article lacks a unified, controlled benchmark comparison across the discussed models due to proprietary training details and inconsistent reporting."
   },
   "https://www.nature.com/articles/s44160-026-01114-4": {
     "title": "Autonomous laboratories and digital chemistry in industry",
@@ -359,18 +191,6 @@
     "tags": "benchmarking ML chemistry|molecular representations",
     "summary": "**TL;DR:** Introduced a label-free structural-frontier split for ADMET models, demonstrating that it inflates primary error by a median of 87.0% compared to standard scaffold splits.\n\n**Method:** Label-free structural-frontier splitting and multi-view risk extrapolation.\n\n**Key Results:**\n- Structural-frontier splits increase primary error by 87.0% (median) and 130.3% (mean) over standard 70/10/20 scaffold controls.\n- MV-FREX and robust training penalties failed to mitigate frontier-induced error, showing &lt;2% change in performance.\n\n**Limitations:** Tested training penalties and robust-risk strategies failed to resolve the observed performance degradation on structural frontiers."
   },
-  "https://doi.org/10.26434/chemrxiv.15006884/v1": {
-    "title": "Representing Chemical and Enzymatic Reactions in Fingerprint Space for Applicability Filtering and Classification",
-    "source": "ChemRxiv",
-    "tags": "molecular representations|reaction prediction, retrosynthesis",
-    "summary": "**TL;DR:** Mapped graph-level reaction transformations to affine translations in ECFP space, achieving high predictive accuracy for reaction and enzyme classification.\n\n**Method:** Signed ECFP differences and reaction-center ECFP encoding.\n\n**Key Results:**\n- Functorial mapping established between graph transformations and affine fingerprint displacements.\n- Reaction-center ECFPs provide complementary predictive information for USPTO-50k and MetaNetX datasets.\n\n**Limitations:** Framework relies on template-based definitions which may not capture non-template-based or highly complex reaction mechanisms."
-  },
-  "https://www.nature.com/articles/d41586-026-02235-8": {
-    "title": "AI agents are checking the scientific literature — and spotting decades-old errors",
-    "source": "Nature",
-    "tags": "universal",
-    "summary": "**TL;DR:** AI agents identify long-standing errors in scientific literature and reference databases, correcting legacy data inaccuracies.\n\n**Method:** Automated literature scanning and cross-referencing via AI agents.\n\n**Key Results:**\n- Detection of errors in decades-old scientific publications\n- Automated identification of inconsistencies within reference databases\n\n**Limitations:** N/A"
-  },
   "https://arxiv.org/abs/2608.03855": {
     "title": "Bi-semantic Chemical Embedder for Joint Representation Learning of SMILES and Natural Language",
     "source": "arxiv-cs-LG",
@@ -382,18 +202,6 @@
     "source": "arxiv-cs-LG, arxiv-stat-ML",
     "tags": "uncertainty quantification|physics-informed neural networks",
     "summary": "**TL;DR:** Integrates ADMM with Stein variational gradient descent to enable Bayesian posterior sampling under hard PDE constraints, validated on the Marmousi II benchmark.\n\n**Method:** ADMM-integrated Stein variational gradient descent (SVGD) in dual space.\n\n**Key Results:**\n- Enables physically consistent uncertainty quantification for constrained inverse problems.\n- Demonstrates posterior contraction with increased data coverage on Marmousi II benchmark.\n\n**Limitations:** Computational cost of particle-based sampling in high-dimensional PDE-constrained spaces remains significant."
-  },
-  "https://arxiv.org/abs/2603.23647": {
-    "title": "{\\lambda}Split: Self-Supervised Content-Aware Spectral Unmixing for Fluorescence Microscopy",
-    "source": "arxiv-cs-LG, arxiv-cs-AI, arxiv-cs-CV",
-    "tags": "physics-informed neural networks|chemical mixtures, mixture deconvolution",
-    "summary": "**TL;DR:** λSplit uses a physics-informed hierarchical VAE to perform spectral unmixing in fluorescence microscopy, outperforming 10 baseline methods across 66 benchmarks.\n\n**Method:** Physics-informed hierarchical VAE with differentiable spectral mixer.\n\n**Key Results:**\n- Achieves state-of-the-art performance in high-noise and high-spectral-overlap regimes.\n- Demonstrated robustness across 66 distinct spectral unmixing benchmarks.\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.1021/jacs.6c05693": {
-    "title": "Spectroscopic Tracking of Size Selectivity in Crown Ethers: A Unified Molecular Picture of Encapsulation",
-    "source": "ACS Journal of the American Chemical Society",
-    "tags": "structure elucidation, analytical chemistry",
-    "summary": "**TL;DR:** Cryogenic gas-phase IR spectroscopy and anharmonic analysis reveal that K+18-crown-6 selectivity arises from uniform ion-oxygen distance distribution relative to the etheric plane.\n\n**Method:** Cryogenic gas-phase IR spectroscopy with anharmonic CH-stretch analysis.\n\n**Key Results:**\n- 18-crown-6 achieves uniform ion-oxygen distance for K+ but not for Li+ or Na+.\n- 12-crown-4 and 15-crown-5 fail to achieve selective encapsulation due to non-uniform ion positioning relative to the etheric oxygen plane.\n\n**Limitations:** Gas-phase results may not fully account for solvent-mediated conformational effects in condensed-phase chemical environments."
   },
   "https://doi.org/10.1021/acs.analchem.5c03465": {
     "title": "MolDeTr: A Chemistry-Informed Deep Learning Model for Next-Generation Automated Analysis of 1H NMR Spectra",
@@ -580,12 +388,6 @@
     "source": "ACS Journal of Chemical Information and Modeling",
     "tags": "structure elucidation, analytical chemistry|automated structure elucidation|spectroscopy machine learning",
     "summary": "**TL;DR:** Demonstrates that data leakage in NMR structure elucidation benchmarks inflates accuracy, reducing reported top-1 performance from 96% to 24.4% on leakage-controlled sets.\n\n**Method:** Leakage-controlled benchmark construction and training-free formula consistency reranking.\n\n**Key Results:**\n- 26.9% of public molecules are exact training-corpus matches.\n- Leakage-controlled top-1 accuracy is 24.4%, improved to 31.1% via formula-based reranking.\n\n**Limitations:** Analysis focused on specific NMR sequence models and may not generalize to all generative architectures."
-  },
-  "https://www.science.org/doi/abs/10.1126/science.ady2388?af=R": {
-    "title": "Enhancing Europe’s competitiveness by empowering researchers as innovators",
-    "source": "Science Magazine",
-    "tags": "universal",
-    "summary": "**TL;DR:** Policy analysis of European research competitiveness and researcher empowerment strategies with zero quantitative performance metrics.\n\n**Method:** Qualitative policy review and strategic framework analysis.\n\n**Key Results:**\n- N/A\n\n**Limitations:** Lacks technical methodology, quantitative benchmarking, or empirical data relevant to chemical or computational research."
   },
   "https://doi.org/10.1021/jacs.6c12634": {
     "title": "Total Synthesis and Structure Determination of Mutanolins Detected in a Human Oral Microbiome Symbiont",
