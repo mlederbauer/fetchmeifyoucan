@@ -26,19 +26,6 @@
     "author": "Philip John Harrison, Roc\u00edo Mercado",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** conceptual; comprehensive review of deep generative models conditioned on biological data for de novo drug design.\n\n**Problem/Purpose:** Lack of standardized benchmarking and validation frameworks for generative models conditioned on complex biological data.\n\n**Key Findings:**\n- Identified critical gaps in current data integration strategies for bioassays, protein structures, and cell morphology.\n- Categorized generative architectures based on their ability to incorporate multi-modal biological constraints.\n- Highlighted the necessity for improved reproducibility in ML-driven molecular generation workflows.\n\n**Methods & Evaluations:** Qualitative synthesis of generative architectures and data integration strategies; evaluation metrics focus on benchmarking standards.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerates de novo drug discovery by aligning generative molecular design with multi-scale biological feedback.\n\n**Limitations:** Review lacks quantitative benchmarking of the discussed models against a unified dataset."
   },
-  "https://doi.org/10.26434/chemrxiv.15004861/v1": {
-    "title": "Generative AI and Structure-Based Workflow for the De Novo Design and Optimization of DprE1 Inhibitor Candidates",
-    "summary": "The study presents a de novo molecular design workflow integrating generative AI models with structure-based drug design (SBDD) to identify novel DprE1 inhibitors. The methodology utilizes a generative framework to explore chemical space, constrained by docking scores and pharmacophore features, followed by ADMET filtering to optimize lead candidates for antitubercular activity.",
-    "link": "https://doi.org/10.26434/chemrxiv.15004861/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "generative models for molecules",
-      "inverse design"
-    ],
-    "feed_name": "ChemRxiv",
-    "author": "Alexandre Cabay\u00e9, Anne Goupil-Lamy, Bojana Popovic, Rupesh V. Chikhale",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; integrated generative AI and structure-based drug design workflow for DprE1 inhibitor discovery.\n\n**Problem/Purpose:** Identification of novel DprE1 inhibitors for antitubercular activity using constrained generative design.\n\n**Key Findings:**\n- Generative framework successfully explored chemical space for DprE1 binding.\n- Workflow integrated docking scores and pharmacophore constraints to filter lead candidates.\n- ADMET filtering applied to optimize lead candidates for drug-like properties.\n\n**Methods & Evaluations:** Generative model constrained by molecular docking and pharmacophore features evaluated via ADMET property filtering.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerates lead optimization in antitubercular drug discovery through automated de novo design.\n\n**Limitations:** Lack of experimental validation or quantitative benchmarking against non-generative SBDD baselines."
-  },
   "https://arxiv.org/abs/2604.04342": {
     "title": "Generative models for decision-making under distributional shift",
     "summary": "This tutorial provides a rigorous mathematical framework for using flow- and score-based generative models to address decision-making under distributional shift. It focuses on the use of transport maps, Fokker-Planck equations, and Wasserstein geometry to perform uncertainty quantification, robust optimization, and posterior sampling under partial observation, which are highly relevant to chemical inverse design and reaction optimization under uncertainty.",
@@ -78,19 +65,6 @@
     "author": "Kangjie Lin",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; hybrid computational framework integrating reaction networks, QM, and ML for radical cascade prediction.\n\n**Problem/Purpose:** Predicting mechanistic pathways and product distributions in complex multi-step radical cascades.\n\n**Key Findings:**\n- Hybrid framework successfully navigates vast chemical space of radical rearrangements and cyclizations.\n- Active learning strategy optimizes computational efficiency by prioritizing high-accuracy QM calculations.\n- Graph-based representation enables systematic mapping of radical intermediates and transition states.\n\n**Methods & Evaluations:** Hybrid network-QM-AI approach using active learning; evaluated on predictive accuracy of radical cascade product distributions.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Accelerates mechanistic elucidation and product prediction for complex radical-mediated synthetic pathways.\n\n**Limitations:** N/A"
   },
-  "https://openreview.net/forum?id=X32Dl7tvfI": {
-    "title": "On-the-fly reaction monitoring using correlated spectroscopies",
-    "summary": "The article presents a framework for real-time reaction monitoring by integrating multiple spectroscopic modalities (e.g., in situ IR and NMR) to track chemical transformations. It utilizes cross-correlation analysis to deconvolute overlapping spectral signals and identify transient intermediates, facilitating the automated extraction of kinetic parameters and mechanistic insights in complex reaction mixtures.",
-    "link": "https://openreview.net/forum?id=X32Dl7tvfI",
-    "source": "AI4X 2026",
-    "categories": [
-      "in situ spectroscopy reaction discovery",
-      "chemical mixtures, mixture deconvolution",
-      "automated analytical chemistry"
-    ],
-    "author": "Johannes Jan G\u00fcnzl, Philom\u00e8ne L\u00e9onore Koko, Miroslav Polo\u017eij, Mingchao Wang, Thomas Heine",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Empirical; framework for real-time multi-modal spectroscopic reaction monitoring and signal deconvolution.\n\n**Problem/Purpose:** Overlapping spectral signals in complex reaction mixtures hinder the identification of transient intermediates and accurate kinetic parameter extraction.\n\n**Key Findings:**\n- Integration of in situ IR and NMR enables tracking of chemical transformations.\n- Cross-correlation analysis effectively deconvolutes overlapping spectral signals.\n- Framework facilitates automated extraction of kinetic parameters and mechanistic insights.\n\n**Methods & Evaluations:** Multi-modal cross-correlation analysis evaluated via signal deconvolution accuracy in complex reaction mixtures.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables automated mechanistic elucidation and kinetic modeling in self-driving laboratories for organic synthesis.\n\n**Limitations:** N/A"
-  },
   "https://openreview.net/forum?id=5UjTJn9nr5": {
     "title": "Automation and AI-Powered Prediction in Chromatographic Separation",
     "summary": "The article discusses the integration of automated chromatographic systems with machine learning models to predict retention times and optimize separation conditions. It highlights the use of predictive algorithms to streamline method development in complex mixture analysis, bridging the gap between automated analytical hardware and computational decision-making.",
@@ -116,35 +90,6 @@
     "author": "Leonard Ng Wei Tat",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; development of a low-cost, modular self-driving laboratory platform for autonomous materials synthesis.\n\n**Problem/Purpose:** High capital expenditure barriers limit access to autonomous closed-loop experimental discovery in materials science.\n\n**Key Findings:**\n- Achieved 10\u00d7 reduction in autonomous experimentation costs compared to standard platforms.\n- Maintained research-grade performance benchmarks in materials synthesis and optimization.\n- Validated modular hardware integration with Bayesian optimization loops.\n\n**Methods & Evaluations:** Integration of commodity robotic hardware with Bayesian optimization loops evaluated via experimental synthesis performance benchmarks.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Democratizes access to automated scientific discovery by lowering financial barriers for laboratory infrastructure.\n\n**Limitations:** N/A"
   },
-  "https://openreview.net/forum?id=a20ilq5l9G": {
-    "title": "Machine learning analysis of literature dataset on the CO2 reduction toward prediction of high activity multi-elemental catalysts",
-    "summary": "The study employs machine learning to analyze literature-derived data on CO2 reduction catalysts, focusing on predicting high-activity multi-elemental compositions. It utilizes text mining and data extraction to build a dataset of catalytic performance, subsequently applying predictive modeling to identify promising multi-metallic catalyst candidates for CO2 electroreduction.",
-    "link": "https://openreview.net/forum?id=a20ilq5l9G",
-    "source": "AI4X 2026",
-    "categories": [
-      "materials synthesis extraction",
-      "scientific text mining chemistry",
-      "reaction prediction machine learning"
-    ],
-    "author": "UMI SHIN, Shinya Mine, Toshiaki Taira",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; development of a machine learning framework for predicting multi-elemental catalyst activity in CO2 electroreduction.\n\n**Problem/Purpose:** Predicting high-activity multi-elemental catalyst compositions for CO2 reduction using literature-derived data.\n\n**Key Findings:**\n- Developed predictive models for multi-metallic catalyst performance.\n- Identified promising catalyst candidates for CO2 electroreduction.\n- Demonstrated feasibility of using text-mined literature data for catalysis informatics.\n\n**Methods & Evaluations:** Text mining and data extraction from literature followed by predictive modeling; performance evaluated via identification of high-activity candidates.\n\n**Data & Datasets:** Literature-derived dataset of CO2 reduction catalytic performance; size not specified.\n\n**Broader Implications:** Accelerates the discovery of multi-elemental catalysts for sustainable CO2 conversion technologies.\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=MQhQQsKFmj": {
-    "title": "Integrating Multimodal Knowledge Mining and Autonomous Experimentation for  Accelerated Electrosynthesis Discovery",
-    "summary": "The article presents an autonomous platform for electrosynthesis discovery that integrates multimodal knowledge mining from literature (using NLP to extract reaction conditions and precursors) with a closed-loop robotic experimentation system. It utilizes Bayesian optimization to navigate the reaction space, demonstrating accelerated discovery of optimal electrochemical conditions and novel transformations.",
-    "link": "https://openreview.net/forum?id=MQhQQsKFmj",
-    "source": "AI4X 2026",
-    "categories": [
-      "materials synthesis extraction",
-      "reaction discovery, optimization",
-      "active learning chemistry",
-      "experimental automation chemistry",
-      "scientific text mining chemistry",
-      "automated scientific discovery"
-    ],
-    "author": "Han Hao, Sergio Pablo-Garc\u00eda, Shi Xuan Leong, Yang Cao",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** empirical; integrated autonomous platform for electrosynthesis discovery combining NLP-based knowledge mining and robotic experimentation.\n\n**Problem/Purpose:** Manual electrosynthesis discovery is inefficient and lacks systematic exploration of reaction conditions.\n\n**Key Findings:**\n- Automated extraction of reaction conditions and precursors from literature via NLP.\n- Closed-loop robotic platform enables autonomous navigation of electrochemical reaction spaces.\n- Accelerated identification of optimal conditions and novel electrochemical transformations.\n\n**Methods & Evaluations:** Bayesian optimization used for reaction space navigation; performance evaluated by discovery rate of optimal electrochemical conditions.\n\n**Data & Datasets:** N/A\n\n**Broader Implications:** Enables high-throughput, autonomous discovery in electrochemical synthesis and materials science.\n\n**Limitations:** N/A"
-  },
   "https://arxiv.org/abs/2606.20417": {
     "title": "Neural network surrogates with uncertainty quantification for inverse problems in partial differential equations",
     "summary": "DeepGaLA is introduced as a neural-network surrogate for solving inverse problems in partial differential equations, incorporating uncertainty quantification and physics-informed constraints. It demonstrates scalability in high-dimensional parameter spaces and provides reliable Bayesian inference, which is highly relevant to inverse design and physics-informed modeling in chemical engineering.",
@@ -157,17 +102,6 @@
     ],
     "author": "Christian Jimenez-Beltran, Aretha L. Teckentrup, Antonio Vergari, Konstantinos C. Zygalakis",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods & Evaluations:** Not available\n\n**Data & Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** Requires diagnostic validation via delayed-acceptance Markov chain Monte Carlo to ensure posterior fidelity."
-  },
-  "https://arxiv.org/abs/2606.20442": {
-    "title": "Evolutionary Two-Stage Hyperparameter Optimization Strategies for Physics-Informed Neural Networks",
-    "summary": "The paper presents a two-stage evolutionary hyperparameter optimization strategy for Physics-Informed Neural Networks (PINNs) to address the challenges of non-convex loss landscapes and hyperparameter sensitivity. By employing a low-fidelity screening stage followed by high-fidelity refinement, the approach improves convergence stability and solution accuracy for PDEs like Advection, Klein-Gordon, and Helmholtz equations.",
-    "link": "https://arxiv.org/abs/2606.20442",
-    "source": "arxiv-cs-LG",
-    "categories": [
-      "physics-informed neural networks"
-    ],
-    "author": "Fedor Buzaev (HSE University), Dmitry Efremenko (HSE University), Egor Bugaev (HSE University), Andrei Ermakov (HSE University, AXXX), Denis Derkach (HSE University), Daria Pugacheva (HSE University, AXXX), Fedor Ratnikov (HSE University)",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods & Evaluations:** Not available\n\n**Data & Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
   },
   "https://arxiv.org/abs/2601.22107": {
     "title": "Prior-Informed Flow Matching for Graph Reconstruction",
@@ -193,29 +127,6 @@
     "author": "Zhuo Cao, Lena Krieger, Fernanda Nader, Xuan Zhao, Hanno Scharr, Ira Assent",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods & Evaluations:** Not available\n\n**Data & Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** Validation is limited to proof-of-concept benchmarks; lacks quantitative performance metrics against state-of-the-art crystal structure optimization baselines."
   },
-  "https://doi.org/10.1021/jacs.6c02004": {
-    "title": "Visualization of Cu-Cluster-Driven CO 2 Electroreduction by Spatiotemporally Coupled In-Situ Electrochemical Mass Spectrometry",
-    "summary": "This study utilizes spatiotemporally coupled in-situ electrochemical mass spectrometry to visualize the role of Cu-clusters in CO2 electroreduction. By integrating real-time mass spectrometric monitoring with electrochemical control, the work provides mechanistic insights into the catalytic activity of copper clusters during the reduction process, bridging the gap between surface-level observation and reaction dynamics.",
-    "link": "https://doi.org/10.1021/jacs.6c02004",
-    "source": "ACS Journal of the American Chemical Society",
-    "categories": [
-      "mass spectrometry reaction monitoring",
-      "in operando spectroscopy"
-    ],
-    "author": "Chengbiao Zhu, Zhangwu Chen, Zimo Zhang, Ru Jia, Chen Zeng",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods & Evaluations:** Not available\n\n**Data & Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.1021/acs.jcim.6c01787": {
-    "title": "Efficient Prediction of Transition-Metal NMR Chemical Shifts Using Machine Learning: Do Two-Dimensional Descriptors Suffice?",
-    "summary": "No abstract available",
-    "link": "https://doi.org/10.1021/acs.jcim.6c01787",
-    "source": "ACS Journal of Chemical Information and Modeling",
-    "categories": [
-      "universal"
-    ],
-    "author": "Yaroslav I. Isaev, Alexey E. Kovalev, Alexander A. Ksenofontov, Dmitriy M. Makarov, Ilya A. Khodov",
-    "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods & Evaluations:** Not available\n\n**Data & Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
-  },
   "https://doi.org/10.26434/chemrxiv.10001996/v2": {
     "title": "NMR and Ultrafast Spectroscopic and Mass Spectrometry Characterisation of a Carotenoid Isolated from Methylorubrum extorquens strains PA1 and AM1",
     "summary": "Comprehensive structural elucidation of a novel carotenoid (4-[2-O-11Z-octadecenoyl-\u03b2-D-glucopyranosyl]-4,4\u2032-diapo-\u03a8,\u03a8-carotene-4,4\u2032-dioate) from Methylorubrum extorquens using a multi-analytical approach including HRMS with CID, IM-MS, NMR, and ultrafast transient absorption spectroscopy.",
@@ -227,21 +138,6 @@
     ],
     "author": "Pia Heinrichs, Erika Keil, Julian Holzinger, Patrick Weis, Alina Bach, Miriam J\u00e4nchen, J\u00fcrgen Hauer, Anne K Sch\u00fctz, Carl-Eric Wegner, Lena J Daumann, Sophie M Gutenthaler- Tietze",
     "detailed_analysis": "Literature Review Analysis\n\n**Contribution Type:** Not available\n\n**Problem/Purpose:** Not available\n\n**Key Findings:**\nNot available\n\n**Methods & Evaluations:** Not available\n\n**Data & Datasets:** Not available\n\n**Broader Implications:** Not available\n\n**Limitations:** N/A"
-  },
-  "https://openreview.net/forum?id=3bX3wl0fmd": {
-    "title": "Sample Efficient Generative Optimization for Molecular Design",
-    "summary": "SEGO integrates generative modeling with Bayesian optimization to balance chemical space exploration and sample efficiency. By using a surrogate model to constrain the generative process to high-potential regions and applying BO for acquisition, the framework significantly reduces the number of oracle calls required for molecular optimization, demonstrating state-of-the-art performance on the Practical Molecular Optimization benchmark.",
-    "abstract": "Discovering optimal molecules, whether in drug discovery, materials design, or catalyst optimization, often requires navigating large chemical spaces with very limited data. Two families of methods have emerged: Bayesian Optimization (BO), which is highly sample efficient but typically operates over fixed, user-defined libraries, and goal-directed generative models, which can explore chemical space freely but often require hundreds or thousands of oracle calls to find promising candidates. This creates a practical tension between sample efficiency and chemical space coverage, yet both are essential for real-world campaigns in which the target region of chemical space is unknown and data is expensive to collect. We introduce Sample Efficient Generative Optimization (SEGO), a framework combining generative modeling with Bayesian optimization for molecular discovery. At each iteration, SEGO uses a surrogate model to focus generation on promising regions of chemical space, then applies BO over the resulting candidates to select the most informative molecules for evaluation. SEGO attains state-of-the-art on the Practical Molecular Optimization benchmark in only one tenth of the oracle calls consumed by other methods, opening the door to optimization campaigns driven by direct experimental feedback.",
-    "link": "https://openreview.net/forum?id=3bX3wl0fmd",
-    "source": "ICML AI4Science 2026",
-    "categories": [
-      "generative models for molecules",
-      "inverse design",
-      "active learning chemistry",
-      "benchmarking ML chemistry"
-    ],
-    "author": "Sarina Kopf, cristina nevado, Philippe Schwaller",
-    "detailed_analysis": "**TL;DR:** SEGO integrates generative modeling with Bayesian optimization to achieve state-of-the-art performance on the PMO benchmark using 10x fewer oracle calls.\n\n**Method:** Generative surrogate model coupled with Bayesian optimization\n\n**Key Results:**\n- Achieved state-of-the-art on Practical Molecular Optimization (PMO) benchmark\n- Reduced oracle call requirement by 90% compared to existing methods\n\n**Limitations:** N/A"
   },
   "https://openreview.net/forum?id=Ciew5Vsq23": {
     "title": "From Literature to Experimental Conditions:  Large Language Models for Co-Crystal Synthesis Design",
@@ -268,19 +164,6 @@
     ],
     "author": "David Scott Lewis, Zhaoxiang Feng, Karl Wang, Junhan Wang, Saien Deng, Haley Yi",
     "detailed_analysis": "**TL;DR:** Proposed VGRSR framework establishes four mandatory evaluation gates for AI-driven recursive scientific discovery to ensure empirical validity and cost-accounted progress.\n\n**Method:** Verifier-governed recursive scientific refinement (VGRSR) standard\n\n**Key Results:**\n- Defined four requirements: external disconfirmation, per-cycle provenance, path-sensitive stability metrics, and verifier-efficiency accounting.\n- Introduced risk-based metrics for scientific search: sensitivity, maximum drawdown, and drawdown CVaR.\n\n**Limitations:** The framework provides a conceptual evaluation standard rather than a specific algorithmic implementation for chemical or materials discovery."
-  },
-  "https://openreview.net/forum?id=AqtQc7KO77": {
-    "title": "Retro-Forge: A Multi-Step Pairwise Retrosynthesis Framework for Solid-State Materials Synthesis",
-    "summary": "Retro-Forge addresses the solid-state materials synthesis planning problem by reframing precursor prediction as a recursive, multi-step pairwise reaction task. It utilizes a curated Pairwise Reaction Dataset (PRD) and tree search algorithms to generate multi-step synthetic pathways, moving beyond single-step prediction models and improving chemical validity in retrosynthetic route discovery.",
-    "abstract": "AI-driven materials discovery has made remarkable strides in generating stable, unique, and novel structures at unprecedented scale, yet a critical gap remains between generation and realization: without valid synthesis routes, proposed materials stay in silico. Existing approaches to precursor prediction (PP)---the first and most consequential step of material synthesis planning (MSP)---formulate it as a single-step problem, overlooking the well-established domain knowledge that solid-state reactions proceed pairwise, while relying on text-mined datasets known to suffer from extraction errors, chemical invalidity, and systematic compositional bias. We introduce Retro-Forge, a multi-step pairwise retrosynthesis framework that for the first time casts PP as a sequence of learnable pairwise reactions. Built on a chemically valid Pairwise Reaction Dataset (PRD, $\\sim$6k entries) and expanded through synthetic data augmentation to address data scarcity, a single-step pairwise reactant prediction model is trained and composed recursively via tree search to produce complete synthesis routes. Retro-Forge matches state-of-the-art PP baselines under a contamination-free evaluation protocol, demonstrating that the multi-step pairwise formulation is both learnable and effective---and that further advances in pairwise reactant prediction will directly\ntranslate to improved synthesis route discovery.",
-    "link": "https://openreview.net/forum?id=AqtQc7KO77",
-    "source": "ICML AI4Science 2026",
-    "categories": [
-      "reaction prediction, retrosynthesis",
-      "materials synthesis extraction"
-    ],
-    "author": "Juhan Hong, Hyunsung Jang, Woojin Bae, Jaewon Bae, Chanyoung Park",
-    "detailed_analysis": "**TL;DR:** Retro-Forge models solid-state retrosynthesis as a sequence of pairwise reactions using tree search, achieving performance parity with state-of-the-art single-step precursor prediction models.\n\n**Method:** Recursive tree search over learned pairwise solid-state reactions.\n\n**Key Results:**\n- Matches state-of-the-art precursor prediction performance under contamination-free protocols.\n- Utilizes a curated 6k-entry Pairwise Reaction Dataset (PRD) with synthetic augmentation.\n\n**Limitations:** Performance is constrained by the accuracy of the underlying pairwise reactant prediction model."
   },
   "https://openreview.net/forum?id=OIt6X5vPVY": {
     "title": "Recursive Flow Matching",
@@ -359,18 +242,6 @@
     ],
     "author": "Nikhil Branson, Aaron Wenteler, Guy Durant, Charlotte Deane",
     "detailed_analysis": "**TL;DR:** Proposes 'misaligned baselines' to detect spurious feature learning in AIDD models, demonstrating that simple heuristics often match complex model performance.\n\n**Method:** Systematic evaluation using purposely misaligned input signals/heuristics.\n\n**Key Results:**\n- Misaligned baselines consistently expose failure modes where models rely on dataset biases rather than chemical/biological features.\n- Competitive performance of reductionist baselines indicates lack of genuine model generalizability.\n\n**Limitations:** Provides a diagnostic framework rather than a specific algorithmic solution to eliminate learned biases."
-  },
-  "https://doi.org/10.1021/jasms.6c00099": {
-    "title": "Unveiling Ciprofloxacin Protonation Isomers: an Integrated Approach with Mass Spectrometry, Ion Mobility Spectrometry and Infrared Ion Spectroscopy",
-    "summary": "No abstract available",
-    "abstract": "No abstract available",
-    "link": "https://doi.org/10.1021/jasms.6c00099",
-    "source": "ACS Journal of American Society for Mass Spectrometry",
-    "categories": [
-      "universal"
-    ],
-    "author": "Lara van Tetering, Jelle L. Schuurman, Jens Soltwisch, Klaus Dreisewerd, Laura Righetti",
-    "detailed_analysis": "**TL;DR:** Integrated MS, IMS, and IRIS to resolve ciprofloxacin protonation isomers, identifying three distinct tautomeric populations.\n\n**Method:** Combined IMS-MS and IRIS with DFT calculations.\n\n**Key Results:**\n- Identification of three distinct protonation isomers for ciprofloxacin.\n- Structural assignment confirmed via IRIS fingerprint matching with DFT-calculated spectra.\n\n**Limitations:** N/A"
   },
   "https://doi.org/10.26434/chemrxiv.15004998/v1": {
     "title": "Discovery of Sphaeriaurantins as Rapid-Acting Antiplasmodials with Dual Activity in Blood and Liver Stages",
