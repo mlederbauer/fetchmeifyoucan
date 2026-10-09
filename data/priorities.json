@@ -316,5 +316,11 @@
     "source": "ACS Industrial & Engineering Chemistry Research",
     "tags": "physics-informed neural networks",
     "summary": "**TL;DR:** Review of SciML architectures for chemical kinetics inverse problems, identifying physics-informed constraints as the primary method for improving model reliability and interpretability.\n\n**Method:** PINNs, Neural ODEs, CRNNs, and hybrid constrained neural architectures.\n\n**Key Results:**\n- Integration of mass conservation, stoichiometry, and thermodynamics improves physical consistency.\n- SciML architectures enhance kinetic parameter estimation and reaction network reconstruction in small-data regimes.\n\n**Limitations:** Black-box neural networks still struggle with extrapolation performance and data requirements compared to hybrid constrained models."
+  },
+  "https://arxiv.org/abs/2606.27824": {
+    "title": "Pepti-drift: Scalable Safe-Active Peptide Generation Without Inference-Time Guidance",
+    "source": "arxiv-cs-LG, arxiv-cs-AI",
+    "tags": "generative models for molecules|diffusion models, flow models|inverse design",
+    "summary": "**TL;DR:** Pepti-drift uses single-step latent refinement for peptide generation, achieving 18.37% Safe-Active yield without inference-time guidance.\n\n**Method:** One-step latent refinement with parallel decoding.\n\n**Key Results:**\n- 18.37% predicted Safe-Active yield across 88 held-out targets.\n- 468x lower generation cost compared to multi-property-guided baselines.\n\n**Limitations:** Relies on predicted safety and binding metrics within the BindSafe-PepBench framework."
   }
 }
