@@ -322,5 +322,11 @@
     "source": "arxiv-cs-LG, arxiv-cs-AI",
     "tags": "generative models for molecules|diffusion models, flow models|inverse design",
     "summary": "**TL;DR:** Pepti-drift uses single-step latent refinement for peptide generation, achieving 18.37% Safe-Active yield without inference-time guidance.\n\n**Method:** One-step latent refinement with parallel decoding.\n\n**Key Results:**\n- 18.37% predicted Safe-Active yield across 88 held-out targets.\n- 468x lower generation cost compared to multi-property-guided baselines.\n\n**Limitations:** Relies on predicted safety and binding metrics within the BindSafe-PepBench framework."
+  },
+  "https://arxiv.org/abs/2609.34887": {
+    "title": "Conformal Prediction and Conditional Coverage for Tabular Foundation Models",
+    "source": "arxiv-cs-LG, arxiv-stat-ML",
+    "tags": "uncertainty quantification",
+    "summary": "**TL;DR:** Introduced C-USIM, a post-hoc conformal prediction method for tabular foundation models that improves marginal coverage accuracy and reduces conditional coverage errors without additional training.\n\n**Method:** Highest predictive density split conformal prediction via C-USIM.\n\n**Key Results:**\n- Improved marginal coverage accuracy for TabPFN and TabICL.\n- Reduced average conditional and group coverage errors compared to standard methods.\n\n**Limitations:** Relies on assumptions of finite-sample marginal validity and is sensitive to score discreteness and distribution-estimation error."
   }
 }
