@@ -317,16 +317,46 @@
     "tags": "physics-informed neural networks",
     "summary": "**TL;DR:** Review of SciML architectures for chemical kinetics inverse problems, identifying physics-informed constraints as the primary method for improving model reliability and interpretability.\n\n**Method:** PINNs, Neural ODEs, CRNNs, and hybrid constrained neural architectures.\n\n**Key Results:**\n- Integration of mass conservation, stoichiometry, and thermodynamics improves physical consistency.\n- SciML architectures enhance kinetic parameter estimation and reaction network reconstruction in small-data regimes.\n\n**Limitations:** Black-box neural networks still struggle with extrapolation performance and data requirements compared to hybrid constrained models."
   },
-  "https://arxiv.org/abs/2606.27824": {
-    "title": "Pepti-drift: Scalable Safe-Active Peptide Generation Without Inference-Time Guidance",
-    "source": "arxiv-cs-LG, arxiv-cs-AI",
-    "tags": "generative models for molecules|diffusion models, flow models|inverse design",
-    "summary": "**TL;DR:** Pepti-drift uses single-step latent refinement for peptide generation, achieving 18.37% Safe-Active yield without inference-time guidance.\n\n**Method:** One-step latent refinement with parallel decoding.\n\n**Key Results:**\n- 18.37% predicted Safe-Active yield across 88 held-out targets.\n- 468x lower generation cost compared to multi-property-guided baselines.\n\n**Limitations:** Relies on predicted safety and binding metrics within the BindSafe-PepBench framework."
+  "https://arxiv.org/abs/2609.33377": {
+    "title": "Optimal Transport Dropout for Structured Predictive Uncertainty",
+    "source": "arxiv-cs-LG",
+    "tags": "uncertainty quantification",
+    "summary": "**TL;DR:** Introduces Optimal Transport Dropout (OTD) to learn structured predictive uncertainty via learnable latent perturbation flows, achieving superior calibration and narrower intervals than Monte Carlo dropout.\n\n**Method:** Learnable flow-based latent perturbation transport with Energy Score training.\n\n**Key Results:**\n- Outperforms Monte Carlo dropout in predictive accuracy and interval calibration for PDE surrogates.\n- Captures multimodal predictive distributions and exhibits contracting dispersion with increased training data.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2609.33482": {
+    "title": "How Synthetic Labels Improve Conformal Prediction: A Perspective on Conditional Coverage",
+    "source": "arxiv-cs-LG",
+    "tags": "uncertainty quantification",
+    "summary": "**TL;DR:** Introduces prediction-powered quantile learning to improve conditional coverage using synthetic labels, achieving more compact prediction sets across eight regression benchmarks.\n\n**Method:** Prediction-powered quantile learning using synthetic-labeled pool and trusted data.\n\n**Key Results:**\n- Substantially improves downstream conditional coverage while maintaining marginal validity.\n- Produces more compact prediction sets compared to standard conformal prediction.\n\n**Limitations:** Requires a benefit-cost tradeoff analysis between synthetic label quality, quantity, and acquisition cost."
   },
   "https://arxiv.org/abs/2609.34887": {
     "title": "Conformal Prediction and Conditional Coverage for Tabular Foundation Models",
     "source": "arxiv-cs-LG, arxiv-stat-ML",
     "tags": "uncertainty quantification",
     "summary": "**TL;DR:** Introduced C-USIM, a post-hoc conformal prediction method for tabular foundation models that improves marginal coverage accuracy and reduces conditional coverage errors without additional training.\n\n**Method:** Highest predictive density split conformal prediction via C-USIM.\n\n**Key Results:**\n- Improved marginal coverage accuracy for TabPFN and TabICL.\n- Reduced average conditional and group coverage errors compared to standard methods.\n\n**Limitations:** Relies on assumptions of finite-sample marginal validity and is sensitive to score discreteness and distribution-estimation error."
+  },
+  "https://arxiv.org/abs/2605.12980": {
+    "title": "CoRe-Gen: Robust Spectrum-to-Structure Generation under Imperfect Fingerprint Conditions",
+    "source": "arxiv-cs-LG, arxiv-cs-AI",
+    "tags": "structure elucidation, analytical chemistry|mass spectrometry|automated structure elucidation|generative models for molecules|spectroscopy machine learning",
+    "summary": "**TL;DR:** CoRe-Gen uses a differentiable fingerprint-to-memory bridge to enable joint encoder-decoder training for MS/MS structure elucidation, achieving 21.49% Top-1 exact-match accuracy on NPLIB1.\n\n**Method:** Differentiable fingerprint-to-memory bridge with frequency-aware corruption.\n\n**Key Results:**\n- 21.49% Top-1 and 35.42% Top-10 exact-match accuracy on NPLIB1.\n- 20.02% Top-1 and 22.45% Top-10 exact-match accuracy on MassSpecGym.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2609.34071": {
+    "title": "SNaP: One-Step Posterior Sampling for Noisy Inverse Problems",
+    "source": "arxiv-cs-CV",
+    "tags": "diffusion models, flow models|inverse design",
+    "summary": "**TL;DR:** SNaP enables one-step posterior sampling for linear inverse problems using a measurement-adapted source, achieving up to 2250x speedup over iterative samplers.\n\n**Method:** One-step MeanFlow posterior sampling with measurement-adapted Gaussian source.\n\n**Key Results:**\n- One network evaluation per sample generation.\n- 30x to 2250x faster than iterative diffusion/flow-matching samplers.\n\n**Limitations:** Restricted to linear inverse problems with Gaussian noise."
+  },
+  "https://www.nature.com/articles/s41592-026-03243-2": {
+    "title": "Times are changing but order matters: transferable prediction of small-molecule liquid chromatography retention times",
+    "source": "Nature Methods",
+    "tags": "automated analytical chemistry|chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** Two-step model predicts retention order index followed by absolute retention time mapping, achieving a median absolute error of 0.12 minutes across diverse chromatographic conditions.\n\n**Method:** Condition-aware retention order index mapping to absolute time.\n\n**Key Results:**\n- Median absolute error of 0.12 minutes across diverse compound classes.\n- Demonstrated transferability across varying chromatographic conditions.\n\n**Limitations:** N/A"
+  },
+  "https://arxiv.org/abs/2606.27824": {
+    "title": "Pepti-drift: Scalable Safe-Active Peptide Generation Without Inference-Time Guidance",
+    "source": "arxiv-cs-LG, arxiv-cs-AI",
+    "tags": "generative models for molecules|diffusion models, flow models|inverse design",
+    "summary": "**TL;DR:** Pepti-drift uses single-step latent refinement for peptide generation, achieving 18.37% Safe-Active yield without inference-time guidance.\n\n**Method:** One-step latent refinement with parallel decoding.\n\n**Key Results:**\n- 18.37% predicted Safe-Active yield across 88 held-out targets.\n- 468x lower generation cost compared to multi-property-guided baselines.\n\n**Limitations:** Relies on predicted safety and binding metrics within the BindSafe-PepBench framework."
   }
 }
