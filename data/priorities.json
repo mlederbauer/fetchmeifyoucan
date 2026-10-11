@@ -95,12 +95,6 @@
     "tags": "diffusion models, flow models",
     "summary": "**TL;DR:** Proves that discrete diffusion models optimize the conditional expectation of the reverse jump rate, with the negative ELBO equaling data entropy plus path KL divergence.\n\n**Method:** Continuous-time Markov chain ELBO derivation and oracle projection.\n\n**Key Results:**\n- Identified three exact optimizer coordinates: denoiser, cavity, and score.\n- Proved denoiser parameterization causes uniform ELBO divergence at initialization, whereas bridge plug-in remains finite.\n\n**Limitations:** Theoretical framework verified on an exactly solvable model, not applied to large-scale chemical datasets."
   },
-  "https://arxiv.org/abs/2606.28895": {
-    "title": "Lumping of reaction networks: Generic and critical parameters",
-    "source": "arxiv-physics-chem-ph",
-    "tags": "reaction prediction, retrosynthesis|reaction discovery, optimization",
-    "summary": "**TL;DR:** Developed an algorithmic method to identify critical parameter sets for exact linear lumping in mass action reaction networks, reducing the problem to a finite system of polynomial equations.\n\n**Method:** Algebraic subvariety identification via polynomial equation systems.\n\n**Key Results:**\n- Proved generic parameters only allow trivial lumping (elimination of non-reactants or stoichiometric projections).\n- Established algorithmic framework for identifying non-trivial lumping maps at critical parameter subvarieties.\n\n**Limitations:** Applicability is primarily theoretical and focused on exact lumping, with implications for approximate lumping only when parameters are near critical values."
-  },
   "https://doi.org/10.26434/chemrxiv.15005624/v1": {
     "title": "Quantifying Fragment Ambiguity in LC-HRMS/MS Spectral Databases",
     "source": "ChemRxiv",
@@ -202,12 +196,6 @@
     "source": "arxiv-cs-LG, arxiv-stat-ML",
     "tags": "chemical mixtures, mixture deconvolution",
     "summary": "**TL;DR:** Introduces a Product-Marginal Maximum Mean Discrepancy (PM-MMD) estimator for recovering latent components from unlabeled mixtures using marginal independence, outperforming standard clustering and factorization baselines.\n\n**Method:** PM-MMD estimator based on marginal independence and affine combinations.\n\n**Key Results:**\n- Identifiability of latent components and mixing matrices under subset-rank and no-cancellation conditions.\n- Improved recovery performance over clustering, factorization, and pairwise mixture-proportion baselines in multi-component experiments.\n\n**Limitations:** Irreducibility is not directly testable from unlabeled mixtures alone."
-  },
-  "https://arxiv.org/abs/2608.16644": {
-    "title": "Data-driven discovery and rapid, direct synthesis of MXenes",
-    "source": "arxiv-cond-mat-mtrl-sci",
-    "tags": "materials synthesis extraction|scientific text mining chemistry",
-    "summary": "**TL;DR:** ML-assisted database mining identified 38 unrecognized MXene candidates, leading to the experimental synthesis of 11 novel rare-earth-based M2CT2 MXenes.\n\n**Method:** ML-assisted database mining and self-propagating high-temperature synthesis.\n\n**Key Results:**\n- Identified 38 previously unrecognized multilayer MXene candidates.\n- Synthesized 11 previously unexplored rare-earth-based M2CT2 MXenes.\n\n**Limitations:** N/A"
   },
   "https://www.nature.com/articles/s41587-026-03256-4": {
     "title": "A scalable platform to discover and characterize substrates of molecular glue degraders",
@@ -389,12 +377,6 @@
     "tags": "structure elucidation, analytical chemistry|spectroscopy machine learning|chemical mixtures, mixture deconvolution",
     "summary": "**TL;DR:** Developed GoBleNs SERS substrate combined with XGBoost for forensic identification of controlled substance surrogates in complex mixtures, achieving identification limits &lt;0.1 wt%.\n\n**Method:** Gold-blended nanoparticle SERS with extreme gradient boosting discriminant analysis.\n\n**Key Results:**\n- Identification limits &lt;0.1 to 0.1 wt% for trace analytes.\n- Analysis time &lt;1 minute using portable 830 nm Raman spectrometer.\n\n**Limitations:** Performance validated only on surrogates (phenylethylamine, serotonin, dopamine) rather than actual controlled substances."
   },
-  "https://doi.org/10.26434/chemrxiv.15010145/v1": {
-    "title": "Designing organic photoredox catalysts as a fragment-based puzzle solved by reinforcement learning",
-    "source": "ChemRxiv",
-    "tags": "generative models for molecules|inverse design|reaction discovery, optimization",
-    "summary": "**TL;DR:** Reinforcement learning agent assembles molecular fragments to design photoredox catalysts, achieving superior catalytic activity compared to 4CzIPN.\n\n**Method:** Fragment-based reinforcement learning using 4CzIPN property similarity rewards.\n\n**Key Results:**\n- Rediscovery of known high-performance OPCs.\n- Experimental validation of a novel OPC with superior catalytic activity in photoreactions.\n\n**Limitations:** Reward function relies on similarity to a single reference molecule (4CzIPN), potentially limiting chemical space exploration."
-  },
   "https://doi.org/10.26434/chemrxiv.15010060/v1": {
     "title": "The Problem of NMR Data Analysis in Synthetic Chemistry: Why Is It Important to Understand Spectra?",
     "source": "ChemRxiv",
@@ -406,5 +388,11 @@
     "source": "ChemRxiv",
     "tags": "active learning chemistry|inverse design",
     "summary": "**TL;DR:** Active learning workflow identified synthesizable pyridine[1,5]imidazolium salts from a 395 million candidate space, predicting 4.78% feasibility.\n\n**Method:** Active learning with supervised ML on 127 synthesis attempts.\n\n**Key Results:**\n- Identified 4.78% (approx. 18.8 million) of 394 million candidates as synthetically feasible.\n- Validated model performance using literature data and extreme-space holdout sets.\n\n**Limitations:** Predictions rely on a small initial experimental dataset of 127 compounds, potentially limiting generalizability to chemically diverse structural motifs."
+  },
+  "https://doi.org/10.26434/chemrxiv.15010145/v1": {
+    "title": "Designing organic photoredox catalysts as a fragment-based puzzle solved by reinforcement learning",
+    "source": "ChemRxiv",
+    "tags": "generative models for molecules|inverse design|reaction discovery, optimization",
+    "summary": "**TL;DR:** Reinforcement learning agent assembles molecular fragments to design photoredox catalysts, achieving superior catalytic activity compared to 4CzIPN.\n\n**Method:** Fragment-based reinforcement learning using 4CzIPN property similarity rewards.\n\n**Key Results:**\n- Rediscovery of known high-performance OPCs.\n- Experimental validation of a novel OPC with superior catalytic activity in photoreactions.\n\n**Limitations:** Reward function relies on similarity to a single reference molecule (4CzIPN), potentially limiting chemical space exploration."
   }
 }
