@@ -394,5 +394,17 @@
     "source": "ChemRxiv",
     "tags": "generative models for molecules|inverse design|reaction discovery, optimization",
     "summary": "**TL;DR:** Reinforcement learning agent assembles molecular fragments to design photoredox catalysts, achieving superior catalytic activity compared to 4CzIPN.\n\n**Method:** Fragment-based reinforcement learning using 4CzIPN property similarity rewards.\n\n**Key Results:**\n- Rediscovery of known high-performance OPCs.\n- Experimental validation of a novel OPC with superior catalytic activity in photoreactions.\n\n**Limitations:** Reward function relies on similarity to a single reference molecule (4CzIPN), potentially limiting chemical space exploration."
+  },
+  "https://doi.org/10.26434/chemrxiv.15010060/v1": {
+    "title": "The Problem of NMR Data Analysis in Synthetic Chemistry: Why Is It Important to Understand Spectra?",
+    "source": "ChemRxiv",
+    "tags": "structure elucidation, analytical chemistry",
+    "summary": "**TL;DR:** Analyzes recurring NMR assignment errors in six retracted papers to propose two validation criteria for structural reporting.\n\n**Method:** Comparative analysis of retracted literature and spectral consistency heuristics.\n\n**Key Results:**\n- Proposed two criteria: solvent signal resolution visibility and coupling constant-multiplicity internal consistency.\n- Identified that automated NMR assignment tools propagate rather than resolve human-centric interpretation errors.\n\n**Limitations:** Lacks quantitative benchmarking of automated tools and relies on qualitative case studies rather than a systematic error rate analysis."
+  },
+  "https://doi.org/10.26434/chemrxiv.15010127/v1": {
+    "title": "Active synthesizability prediction for a virtual space of 395 million catalyst candidates with small data",
+    "source": "ChemRxiv",
+    "tags": "active learning chemistry|inverse design",
+    "summary": "**TL;DR:** Active learning workflow identified synthesizable pyridine[1,5]imidazolium salts from a 395 million candidate space, predicting 4.78% feasibility.\n\n**Method:** Active learning with supervised ML on 127 synthesis attempts.\n\n**Key Results:**\n- Identified 4.78% (approx. 18.8 million) of 394 million candidates as synthetically feasible.\n- Validated model performance using literature data and extreme-space holdout sets.\n\n**Limitations:** Predictions rely on a small initial experimental dataset of 127 compounds, potentially limiting generalizability to chemically diverse structural motifs."
   }
 }
