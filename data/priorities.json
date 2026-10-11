@@ -353,16 +353,46 @@
     "tags": "automated analytical chemistry|chemical mixtures, mixture deconvolution",
     "summary": "**TL;DR:** Two-step model predicts retention order index followed by absolute retention time mapping, achieving a median absolute error of 0.12 minutes across diverse chromatographic conditions.\n\n**Method:** Condition-aware retention order index mapping to absolute time.\n\n**Key Results:**\n- Median absolute error of 0.12 minutes across diverse compound classes.\n- Demonstrated transferability across varying chromatographic conditions.\n\n**Limitations:** N/A"
   },
+  "https://www.nature.com/articles/d41586-026-03033-y": {
+    "title": "Secret watermark labels proteins as ‘made by AI’",
+    "source": "Nature",
+    "tags": "universal",
+    "summary": "**TL;DR:** Implemented a digital watermark for AI-generated protein sequences to enable provenance tracking, though the marker remains susceptible to adversarial removal.\n\n**Method:** Embedding digital watermarks into AI-generated protein sequence outputs.\n\n**Key Results:**\n- Established a technical framework for identifying synthetic protein sequences.\n- Identified vulnerability where digital markers can be erased by malicious actors.\n\n**Limitations:** The proposed watermark lacks robustness against intentional removal or adversarial tampering."
+  },
   "https://arxiv.org/abs/2606.27824": {
     "title": "Pepti-drift: Scalable Safe-Active Peptide Generation Without Inference-Time Guidance",
     "source": "arxiv-cs-LG, arxiv-cs-AI",
     "tags": "generative models for molecules|diffusion models, flow models|inverse design",
     "summary": "**TL;DR:** Pepti-drift uses single-step latent refinement for peptide generation, achieving 18.37% Safe-Active yield without inference-time guidance.\n\n**Method:** One-step latent refinement with parallel decoding.\n\n**Key Results:**\n- 18.37% predicted Safe-Active yield across 88 held-out targets.\n- 468x lower generation cost compared to multi-property-guided baselines.\n\n**Limitations:** Relies on predicted safety and binding metrics within the BindSafe-PepBench framework."
   },
-  "https://www.nature.com/articles/d41586-026-03033-y": {
-    "title": "Secret watermark labels proteins as ‘made by AI’",
-    "source": "Nature",
-    "tags": "universal",
-    "summary": "**TL;DR:** Implemented a digital watermark for AI-generated protein sequences to enable provenance tracking, though the marker remains susceptible to adversarial removal.\n\n**Method:** Embedding digital watermarks into AI-generated protein sequence outputs.\n\n**Key Results:**\n- Established a technical framework for identifying synthetic protein sequences.\n- Identified vulnerability where digital markers can be erased by malicious actors.\n\n**Limitations:** The proposed watermark lacks robustness against intentional removal or adversarial tampering."
+  "https://arxiv.org/abs/2610.05397": {
+    "title": "Efficient Graph Generation via Direct Prediction and Flow Matching",
+    "source": "arxiv-cs-LG",
+    "tags": "generative models for molecules|diffusion, flow models",
+    "summary": "**TL;DR:** DiGFM uses direct clean graph prediction within a flow-matching framework to achieve up to 257x faster inference than diffusion models.\n\n**Method:** Direct graph prediction via continuous flow-matching transformer.\n\n**Key Results:**\n- 5.3x to 257x speedup in wall-clock inference time. - Requires only 2.5% to 15.6% of diffusion-based sampling steps.\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/s44160-026-01194-2": {
+    "title": "The road to self-driving laboratories in industry",
+    "source": "Nature Synthesis",
+    "tags": "automated scientific discovery|experimental automation chemistry",
+    "summary": "**TL;DR:** Review of industrial self-driving laboratory frameworks for autonomous molecular and materials synthesis.\n\n**Method:** Review of autonomous synthesis and industrial laboratory integration.\n\n**Key Results:**\n- Identifies critical industrial requirements for autonomous synthesis workflows.\n- Maps current state-of-the-art in self-driving laboratory architectures.\n\n**Limitations:** N/A"
+  },
+  "https://www.science.org/doi/abs/10.1126/sciadv.aea1557?af=R": {
+    "title": "AIMNet2-rxn: A machine-learned potential for generalized reaction modeling on a millions-of-pathways scale",
+    "source": "Science Advances",
+    "tags": "reaction prediction machine learning|physics-informed neural networks",
+    "summary": "**TL;DR:** Developed AIMNet2-rxn, a neural network potential for reaction modeling, achieving 0.15 kcal/mol MAE on reaction barrier heights.\n\n**Method:** Equivariant message-passing neural network trained on reaction pathways.\n\n**Key Results:**\n- 0.15 kcal/mol MAE on reaction barrier heights\n- Scalable to millions of reaction pathways with DFT-level accuracy\n\n**Limitations:** Computational cost remains higher than classical force fields for large-scale molecular dynamics."
+  },
+  "https://doi.org/10.1021/acs.analchem.6c05866": {
+    "title": "GRIFFINs and GoBleNs: A Non-Fictional Tool for Identifying Trace Controlled Substance Surrogates in Complex Mixtures",
+    "source": "ACS Analytical Chemistry",
+    "tags": "structure elucidation, analytical chemistry|spectroscopy machine learning|chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** Developed GoBleNs SERS substrate combined with XGBoost for forensic identification of controlled substance surrogates in complex mixtures, achieving identification limits &lt;0.1 wt%.\n\n**Method:** Gold-blended nanoparticle SERS with extreme gradient boosting discriminant analysis.\n\n**Key Results:**\n- Identification limits &lt;0.1 to 0.1 wt% for trace analytes.\n- Analysis time &lt;1 minute using portable 830 nm Raman spectrometer.\n\n**Limitations:** Performance validated only on surrogates (phenylethylamine, serotonin, dopamine) rather than actual controlled substances."
+  },
+  "https://doi.org/10.26434/chemrxiv.15010145/v1": {
+    "title": "Designing organic photoredox catalysts as a fragment-based puzzle solved by reinforcement learning",
+    "source": "ChemRxiv",
+    "tags": "generative models for molecules|inverse design|reaction discovery, optimization",
+    "summary": "**TL;DR:** Reinforcement learning agent assembles molecular fragments to design photoredox catalysts, achieving superior catalytic activity compared to 4CzIPN.\n\n**Method:** Fragment-based reinforcement learning using 4CzIPN property similarity rewards.\n\n**Key Results:**\n- Rediscovery of known high-performance OPCs.\n- Experimental validation of a novel OPC with superior catalytic activity in photoreactions.\n\n**Limitations:** Reward function relies on similarity to a single reference molecule (4CzIPN), potentially limiting chemical space exploration."
   }
 }
