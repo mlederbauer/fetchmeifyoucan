@@ -358,5 +358,11 @@
     "source": "arxiv-cs-LG, arxiv-cs-AI",
     "tags": "generative models for molecules|diffusion models, flow models|inverse design",
     "summary": "**TL;DR:** Pepti-drift uses single-step latent refinement for peptide generation, achieving 18.37% Safe-Active yield without inference-time guidance.\n\n**Method:** One-step latent refinement with parallel decoding.\n\n**Key Results:**\n- 18.37% predicted Safe-Active yield across 88 held-out targets.\n- 468x lower generation cost compared to multi-property-guided baselines.\n\n**Limitations:** Relies on predicted safety and binding metrics within the BindSafe-PepBench framework."
+  },
+  "https://www.nature.com/articles/d41586-026-03033-y": {
+    "title": "Secret watermark labels proteins as ‘made by AI’",
+    "source": "Nature",
+    "tags": "universal",
+    "summary": "**TL;DR:** Implemented a digital watermark for AI-generated protein sequences to enable provenance tracking, though the marker remains susceptible to adversarial removal.\n\n**Method:** Embedding digital watermarks into AI-generated protein sequence outputs.\n\n**Key Results:**\n- Established a technical framework for identifying synthetic protein sequences.\n- Identified vulnerability where digital markers can be erased by malicious actors.\n\n**Limitations:** The proposed watermark lacks robustness against intentional removal or adversarial tampering."
   }
 }
