@@ -24,8 +24,8 @@ categories:
   "uncertainty quantification":
     description: "Articles focusing on quantifying uncertainty or confidence in predictions for chemistry or materials models. Must explicitly address uncertainty estimation through methods like Bayesian neural networks, ensemble models, conformal prediction, Monte Carlo dropout, Gaussian processes, or calibration techniques. Must go beyond reporting standard errors and involve principled uncertainty quantification frameworks for decision-making."
 
-  "physics-informed neural networks":
-    description: "Articles integrating physical laws, constraints, or domain knowledge directly into neural network architectures or loss functions for chemistry/materials applications. Must encode physical principles (conservation laws, quantum mechanics, thermodynamics, symmetries) into the model structure or training objective. Includes graph neural networks with physical message passing, equivariant networks, and models with physics-based inductive biases."
+  # "physics-informed neural networks":
+  #   description: "Articles integrating physical laws, constraints, or domain knowledge directly into neural network architectures or loss functions for chemistry/materials applications. Must encode physical principles (conservation laws, quantum mechanics, thermodynamics, symmetries) into the model structure or training objective. Includes graph neural networks with physical message passing, equivariant networks, and models with physics-based inductive biases."
 
   "spectroscopy machine learning":
     description: "Articles applying machine learning to spectroscopic data interpretation, prediction, or simulation. Must involve ML models for spectroscopy applications including NMR chemical shift prediction, IR/Raman spectrum prediction, UV-Vis spectra analysis, mass spectrum prediction (fragmentation patterns, EI-MS, MS/MS), or spectral deconvolution. Must focus on spectrum-structure relationships or spectral feature learning."
