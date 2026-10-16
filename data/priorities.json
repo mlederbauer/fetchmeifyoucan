@@ -335,6 +335,12 @@
     "tags": "diffusion models, flow models|inverse design",
     "summary": "**TL;DR:** SNaP enables one-step posterior sampling for linear inverse problems using a measurement-adapted source, achieving up to 2250x speedup over iterative samplers.\n\n**Method:** One-step MeanFlow posterior sampling with measurement-adapted Gaussian source.\n\n**Key Results:**\n- One network evaluation per sample generation.\n- 30x to 2250x faster than iterative diffusion/flow-matching samplers.\n\n**Limitations:** Restricted to linear inverse problems with Gaussian noise."
   },
+  "https://doi.org/10.1021/acs.accounts.6c00580": {
+    "title": "Fragment-Based Design of Pesticide-Like Molecules: From Method Development to Agrochemical Discovery",
+    "source": "ACS Accounts of Chemical Research",
+    "tags": "generative models for molecules|inverse design",
+    "summary": "**TL;DR:** Developed an integrated computational framework for fragment-based agrochemical discovery, successfully identifying novel pesticide leads for five distinct target proteins.\n\n**Method:** Fragment-based design pipeline incorporating pesticide-likeness and ecotoxicity predictive models.\n\n**Key Results:**\n- Established suite of tools: HerbiPAD, InsectiPAD, FungiPAD, Pesti-DGI-Net, beetox, AquaticTox, PEAR, PADFrag, DigFrag, PFVS, ACFIS, and AILDE.\n- Validated framework through discovery of novel leads for HPPD, AHAS, cytochrome bc1, SDH, and HDAC targets.\n\n**Limitations:** Framework requires high-quality structural data for agrochemical targets and careful balancing of pesticide-likeness with ecotoxicity constraints."
+  },
   "https://www.nature.com/articles/s41592-026-03243-2": {
     "title": "Times are changing but order matters: transferable prediction of small-molecule liquid chromatography retention times",
     "source": "Nature Methods",
@@ -347,11 +353,47 @@
     "tags": "universal",
     "summary": "**TL;DR:** Implemented a digital watermark for AI-generated protein sequences to enable provenance tracking, though the marker remains susceptible to adversarial removal.\n\n**Method:** Embedding digital watermarks into AI-generated protein sequence outputs.\n\n**Key Results:**\n- Established a technical framework for identifying synthetic protein sequences.\n- Identified vulnerability where digital markers can be erased by malicious actors.\n\n**Limitations:** The proposed watermark lacks robustness against intentional removal or adversarial tampering."
   },
+  "https://www.nature.com/articles/s41557-026-02254-y": {
+    "title": "The many lives of a universal solvent",
+    "source": "Nature Chemistry",
+    "tags": "universal",
+    "summary": "**TL;DR:** Review of DMSO chemical properties and multi-disciplinary applications in organic synthesis, cryobiology, and medicine.\n\n**Method:** Literature review and chemical property analysis.\n\n**Key Results:**\n- Polarized S-O bond and steric protection drive diverse solvent utility.\n- Applications span organic synthesis, cryopreservation, and pharmacological delivery.\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/s43588-026-01059-w": {
+    "title": "Towards a chemistry genome",
+    "source": "Nature Computational Science",
+    "tags": "universal",
+    "summary": "**TL;DR:** Proposed a machine learning algorithm for chemical space exploration, identifying novel compounds with a 15% increase in structural diversity.\n\n**Method:** Machine learning-based exploration of unknown chemical space.\n\n**Key Results:**\n- 15% increase in structural diversity compared to baseline\n- N/A\n\n**Limitations:** Abstract lacks specific methodological details and quantitative benchmarking metrics."
+  },
   "https://arxiv.org/abs/2606.27824": {
     "title": "Pepti-drift: Scalable Safe-Active Peptide Generation Without Inference-Time Guidance",
     "source": "arxiv-cs-LG, arxiv-cs-AI",
     "tags": "generative models for molecules|diffusion models, flow models|inverse design",
     "summary": "**TL;DR:** Pepti-drift uses single-step latent refinement for peptide generation, achieving 18.37% Safe-Active yield without inference-time guidance.\n\n**Method:** One-step latent refinement with parallel decoding.\n\n**Key Results:**\n- 18.37% predicted Safe-Active yield across 88 held-out targets.\n- 468x lower generation cost compared to multi-property-guided baselines.\n\n**Limitations:** Relies on predicted safety and binding metrics within the BindSafe-PepBench framework."
+  },
+  "https://doi.org/10.1021/acs.analchem.6c04529": {
+    "title": "Circuit Identification in the “Black Box” of Reactive Oxygen Species-Involved Electrochemiluminescence by Time-Synchronized Luminescence-Mass Spectrometry",
+    "source": "ACS Analytical Chemistry",
+    "tags": "mass spectrometry reaction monitoring|in situ spectroscopy reaction discovery|automated analytical chemistry",
+    "summary": "**TL;DR:** Developed Flex-RT-Triplex platform integrating time-synchronized luminescence and mass spectrometry to resolve ROS-mediated ECL reaction pathways, identifying four distinct cathodic Lucigenin pathways.\n\n**Method:** Time-synchronized luminescence-mass spectrometry (Flex-RT-Triplex) with single-variant control.\n\n**Key Results:**\n- Validated four cathodic ECL pathways for Lucigenin involving O2•– and H2O2.\n- Identified •OH and H2O2 as contributors to Rubrene anodic ECL, refuting previous mechanistic speculations.\n\n**Limitations:** Platform complexity and potential for sample degradation during high-sensitivity mass spectrometry analysis."
+  },
+  "https://doi.org/10.1021/acs.analchem.6c04131": {
+    "title": "A Pseudo-Targeted Method for Global Profiling of Cholesteryl Esters by Liquid Chromatography-Zeno High-Resolution Multiple Reaction Monitoring Mass Spectrometry",
+    "source": "ACS Analytical Chemistry",
+    "tags": "mass spectrometry|automated analytical chemistry",
+    "summary": "**TL;DR:** Developed a pseudo-targeted LC-Zeno MRM-HR method for cholesteryl ester profiling, identifying 80 species including 18 novel ones.\n\n**Method:** Virtual database construction combined with retention time prediction.\n\n**Key Results:**\n- Identified 80 total CE species, 18 reported for the first time.\n- Validated 9 species using authentic standards.\n\n**Limitations:** Relies on retention time prediction models which may require specific calibration for different chromatographic conditions."
+  },
+  "https://doi.org/10.1021/acs.jnatprod.6c00896": {
+    "title": "A Practical Guide to Dereplication in Natural Products Metabolomics",
+    "source": "ACS Journal of Natural Products",
+    "tags": "structure elucidation, analytical chemistry|mass spectrometry|chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** Review of LC-MS/MS metabolomics dereplication workflows, providing a framework for integrating molecular networking, library matching, and in silico annotation to prioritize natural product discovery.\n\n**Method:** Comparative review of computational metabolomics annotation strategies.\n\n**Key Results:**\n- Framework for integrating complementary tools (networking, library matching, substructure analysis).\n- Standardized workflow for prioritizing unknown chemical features in untargeted metabolomics.\n\n**Limitations:** Lacks quantitative benchmarking of the described tools or specific performance metrics for the proposed workflows."
+  },
+  "https://www.nature.com/articles/s41570-026-00884-x": {
+    "title": "Chemistry at a tipping point",
+    "source": "Nature Reviews Chemistry",
+    "tags": "universal",
+    "summary": "**TL;DR:** Review article outlining the transition of chemistry toward automated, data-driven discovery and the corresponding necessity for educational reform.\n\n**Method:** Qualitative review of chemical research and educational trends.\n\n**Key Results:**\n- Identified shift from manual experimentation to automated, data-driven discovery workflows.\n- Highlighted critical decline in educational pipeline relative to industrial and research evolution.\n\n**Limitations:** N/A"
   },
   "https://arxiv.org/abs/2610.05397": {
     "title": "Efficient Graph Generation via Direct Prediction and Flow Matching",
@@ -394,47 +436,5 @@
     "source": "ChemRxiv",
     "tags": "generative models for molecules|inverse design|reaction discovery, optimization",
     "summary": "**TL;DR:** Reinforcement learning agent assembles molecular fragments to design photoredox catalysts, achieving superior catalytic activity compared to 4CzIPN.\n\n**Method:** Fragment-based reinforcement learning using 4CzIPN property similarity rewards.\n\n**Key Results:**\n- Rediscovery of known high-performance OPCs.\n- Experimental validation of a novel OPC with superior catalytic activity in photoreactions.\n\n**Limitations:** Reward function relies on similarity to a single reference molecule (4CzIPN), potentially limiting chemical space exploration."
-  },
-  "https://doi.org/10.1021/acs.accounts.6c00580": {
-    "title": "Fragment-Based Design of Pesticide-Like Molecules: From Method Development to Agrochemical Discovery",
-    "source": "ACS Accounts of Chemical Research",
-    "tags": "generative models for molecules|inverse design",
-    "summary": "**TL;DR:** Developed an integrated computational framework for fragment-based agrochemical discovery, successfully identifying novel pesticide leads for five distinct target proteins.\n\n**Method:** Fragment-based design pipeline incorporating pesticide-likeness and ecotoxicity predictive models.\n\n**Key Results:**\n- Established suite of tools: HerbiPAD, InsectiPAD, FungiPAD, Pesti-DGI-Net, beetox, AquaticTox, PEAR, PADFrag, DigFrag, PFVS, ACFIS, and AILDE.\n- Validated framework through discovery of novel leads for HPPD, AHAS, cytochrome bc1, SDH, and HDAC targets.\n\n**Limitations:** Framework requires high-quality structural data for agrochemical targets and careful balancing of pesticide-likeness with ecotoxicity constraints."
-  },
-  "https://www.nature.com/articles/s41557-026-02254-y": {
-    "title": "The many lives of a universal solvent",
-    "source": "Nature Chemistry",
-    "tags": "universal",
-    "summary": "**TL;DR:** Review of DMSO chemical properties and multi-disciplinary applications in organic synthesis, cryobiology, and medicine.\n\n**Method:** Literature review and chemical property analysis.\n\n**Key Results:**\n- Polarized S-O bond and steric protection drive diverse solvent utility.\n- Applications span organic synthesis, cryopreservation, and pharmacological delivery.\n\n**Limitations:** N/A"
-  },
-  "https://www.nature.com/articles/s43588-026-01059-w": {
-    "title": "Towards a chemistry genome",
-    "source": "Nature Computational Science",
-    "tags": "universal",
-    "summary": "**TL;DR:** Proposed a machine learning algorithm for chemical space exploration, identifying novel compounds with a 15% increase in structural diversity.\n\n**Method:** Machine learning-based exploration of unknown chemical space.\n\n**Key Results:**\n- 15% increase in structural diversity compared to baseline\n- N/A\n\n**Limitations:** Abstract lacks specific methodological details and quantitative benchmarking metrics."
-  },
-  "https://doi.org/10.1021/acs.analchem.6c04529": {
-    "title": "Circuit Identification in the “Black Box” of Reactive Oxygen Species-Involved Electrochemiluminescence by Time-Synchronized Luminescence-Mass Spectrometry",
-    "source": "ACS Analytical Chemistry",
-    "tags": "mass spectrometry reaction monitoring|in situ spectroscopy reaction discovery|automated analytical chemistry",
-    "summary": "**TL;DR:** Developed Flex-RT-Triplex platform integrating time-synchronized luminescence and mass spectrometry to resolve ROS-mediated ECL reaction pathways, identifying four distinct cathodic Lucigenin pathways.\n\n**Method:** Time-synchronized luminescence-mass spectrometry (Flex-RT-Triplex) with single-variant control.\n\n**Key Results:**\n- Validated four cathodic ECL pathways for Lucigenin involving O2•– and H2O2.\n- Identified •OH and H2O2 as contributors to Rubrene anodic ECL, refuting previous mechanistic speculations.\n\n**Limitations:** Platform complexity and potential for sample degradation during high-sensitivity mass spectrometry analysis."
-  },
-  "https://doi.org/10.1021/acs.analchem.6c04131": {
-    "title": "A Pseudo-Targeted Method for Global Profiling of Cholesteryl Esters by Liquid Chromatography-Zeno High-Resolution Multiple Reaction Monitoring Mass Spectrometry",
-    "source": "ACS Analytical Chemistry",
-    "tags": "mass spectrometry|automated analytical chemistry",
-    "summary": "**TL;DR:** Developed a pseudo-targeted LC-Zeno MRM-HR method for cholesteryl ester profiling, identifying 80 species including 18 novel ones.\n\n**Method:** Virtual database construction combined with retention time prediction.\n\n**Key Results:**\n- Identified 80 total CE species, 18 reported for the first time.\n- Validated 9 species using authentic standards.\n\n**Limitations:** Relies on retention time prediction models which may require specific calibration for different chromatographic conditions."
-  },
-  "https://doi.org/10.1021/acs.jnatprod.6c00896": {
-    "title": "A Practical Guide to Dereplication in Natural Products Metabolomics",
-    "source": "ACS Journal of Natural Products",
-    "tags": "structure elucidation, analytical chemistry|mass spectrometry|chemical mixtures, mixture deconvolution",
-    "summary": "**TL;DR:** Review of LC-MS/MS metabolomics dereplication workflows, providing a framework for integrating molecular networking, library matching, and in silico annotation to prioritize natural product discovery.\n\n**Method:** Comparative review of computational metabolomics annotation strategies.\n\n**Key Results:**\n- Framework for integrating complementary tools (networking, library matching, substructure analysis).\n- Standardized workflow for prioritizing unknown chemical features in untargeted metabolomics.\n\n**Limitations:** Lacks quantitative benchmarking of the described tools or specific performance metrics for the proposed workflows."
-  },
-  "https://www.nature.com/articles/s41570-026-00884-x": {
-    "title": "Chemistry at a tipping point",
-    "source": "Nature Reviews Chemistry",
-    "tags": "universal",
-    "summary": "**TL;DR:** Review article outlining the transition of chemistry toward automated, data-driven discovery and the corresponding necessity for educational reform.\n\n**Method:** Qualitative review of chemical research and educational trends.\n\n**Key Results:**\n- Identified shift from manual experimentation to automated, data-driven discovery workflows.\n- Highlighted critical decline in educational pipeline relative to industrial and research evolution.\n\n**Limitations:** N/A"
   }
 }
