@@ -30,8 +30,8 @@ categories:
   "spectroscopy machine learning":
     description: "Articles applying machine learning to spectroscopic data interpretation, prediction, or simulation. Must involve ML models for spectroscopy applications including NMR chemical shift prediction, IR/Raman spectrum prediction, UV-Vis spectra analysis, mass spectrum prediction (fragmentation patterns, EI-MS, MS/MS), or spectral deconvolution. Must focus on spectrum-structure relationships or spectral feature learning."
 
-  "materials synthesis extraction":
-    description: "Articles about extracting synthesis procedures, conditions, or recipes from scientific literature or experimental data for materials. Must involve automated extraction, text mining, or NLP methods to identify synthesis parameters (precursors, temperatures, times, atmospheres, etc.) from papers, patents, or lab notebooks. Includes synthesis action extraction, recipe standardization, and synthesis knowledge graphs."
+  # "materials synthesis extraction":
+  #   description: "Articles about extracting synthesis procedures, conditions, or recipes from scientific literature or experimental data for materials. Must involve automated extraction, text mining, or NLP methods to identify synthesis parameters (precursors, temperatures, times, atmospheres, etc.) from papers, patents, or lab notebooks. Includes synthesis action extraction, recipe standardization, and synthesis knowledge graphs."
 
   "reaction prediction, retrosynthesis":
     description: "Articles predicting chemical reaction outcomes or planning synthetic routes through retrosynthetic analysis. Must involve computational methods for forward reaction prediction (predicting products from reactants), retrosynthesis (planning routes from target to starting materials), reaction condition prediction, or reagent selection. Includes template-based and template-free approaches, ML-based reaction models, and computer-aided synthesis planning."
