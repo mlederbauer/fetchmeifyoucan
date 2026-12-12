@@ -436,5 +436,23 @@
     "source": "ChemRxiv",
     "tags": "generative models for molecules|inverse design|reaction discovery, optimization",
     "summary": "**TL;DR:** Reinforcement learning agent assembles molecular fragments to design photoredox catalysts, achieving superior catalytic activity compared to 4CzIPN.\n\n**Method:** Fragment-based reinforcement learning using 4CzIPN property similarity rewards.\n\n**Key Results:**\n- Rediscovery of known high-performance OPCs.\n- Experimental validation of a novel OPC with superior catalytic activity in photoreactions.\n\n**Limitations:** Reward function relies on similarity to a single reference molecule (4CzIPN), potentially limiting chemical space exploration."
+  },
+  "https://arxiv.org/abs/2606.28895": {
+    "title": "Lumping of reaction networks: Generic and critical parameters",
+    "source": "arxiv-physics-chem-ph",
+    "tags": "reaction prediction, retrosynthesis",
+    "summary": "**TL;DR:** Developed an algorithmic framework to identify critical parameter sets in mass action networks where non-trivial linear lumping is mathematically possible.\n\n**Method:** Algebraic subvariety identification via polynomial equation systems.\n\n**Key Results:**\n- Generic parameters only allow trivial lumping (stoichiometric projections or non-reactant elimination).\n- Non-trivial lumping requires fine-tuned parameter sets defined by specific algebraic subvarieties.\n\n**Limitations:** Applicability is restricted to linear lumping scenarios and mass action or product-form kinetics."
+  },
+  "https://arxiv.org/abs/2608.19121": {
+    "title": "PGFS++: Molecular Property Improvement under Synthesis and Diversity Constraints",
+    "source": "arxiv-cs-LG, arxiv-cs-AI",
+    "tags": "generative models for molecules|reaction prediction, retrosynthesis|inverse design",
+    "summary": "**TL;DR:** PGFS++ uses reinforcement learning with trainable reactant embedding tables to optimize molecular properties while maintaining synthesis feasibility and output diversity.\n\n**Method:** Synthesis-aware reinforcement learning with trainable reactant embedding lookup tables.\n\n**Key Results:**\n- Mitigates reward-hacking (mode collapse) observed in PGFS+.\n- Enables input-specific molecular optimization with explicit, synthesis-compatible routes.\n\n**Limitations:** N/A"
+  },
+  "https://www.nature.com/articles/s41592-026-03247-y": {
+    "title": "MassNet: billion-scale AI-ready mass spectral corpus empowering scalable deep learning in proteomics",
+    "source": "Nature Methods",
+    "tags": "mass spectrometry|spectroscopy machine learning|automated structure elucidation",
+    "summary": "**TL;DR:** MassNet provides a 1.5 billion MS/MS spectrum corpus and MSDT format, enabling XuanjiNovo to achieve superior de novo peptide sequencing performance.\n\n**Method:** Non-autoregressive transformer architecture trained on large-scale spectral corpus.\n\n**Key Results:**\n- Corpus size: 1.5 billion MS/MS spectra across 35 species.\n- Standardized data format: Mass Spectrometry DDA Tensor (MSDT).\n\n**Limitations:** N/A"
   }
 }
