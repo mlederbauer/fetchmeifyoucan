@@ -443,6 +443,12 @@
     "tags": "mass spectrometry|spectroscopy machine learning|automated structure elucidation",
     "summary": "**TL;DR:** MassNet provides a 1.5 billion MS/MS spectrum corpus and MSDT format, enabling XuanjiNovo to achieve superior de novo peptide sequencing performance.\n\n**Method:** Non-autoregressive transformer architecture trained on large-scale spectral corpus.\n\n**Key Results:**\n- Corpus size: 1.5 billion MS/MS spectra across 35 species.\n- Standardized data format: Mass Spectrometry DDA Tensor (MSDT).\n\n**Limitations:** N/A"
   },
+  "https://doi.org/10.1021/acs.analchem.6c05924": {
+    "title": "Isotope-Coded Click Chemistry-Enabled Enrichment for Reliable Profiling and Quantification of Carboxyl Metabolites",
+    "source": "ACS Analytical Chemistry",
+    "tags": "mass spectrometry|automated analytical chemistry",
+    "summary": "**TL;DR:** Developed a click chemistry-enabled enrichment (CCEE) strategy for carboxyl metabolite profiling, achieving up to 100-fold increase in detection sensitivity.\n\n**Method:** Isotope-coded derivatization combined with chemoselective enrichment for LC-MS.\n\n**Key Results:**\n- Detection sensitivity improved by 10- to 100-fold.\n- Identified significant reduction of serum bilirubin in MAFLD patients.\n\n**Limitations:** Requires chemical derivatization steps which may introduce sample preparation bias or incomplete reaction efficiency."
+  },
   "https://arxiv.org/abs/2606.28895": {
     "title": "Lumping of reaction networks: Generic and critical parameters",
     "source": "arxiv-physics-chem-ph",
@@ -454,11 +460,5 @@
     "source": "arxiv-cs-LG, arxiv-cs-AI",
     "tags": "generative models for molecules|reaction prediction, retrosynthesis|inverse design",
     "summary": "**TL;DR:** PGFS++ uses reinforcement learning with trainable reactant embedding tables to optimize molecular properties while maintaining synthesis feasibility and output diversity.\n\n**Method:** Synthesis-aware reinforcement learning with trainable reactant embedding lookup tables.\n\n**Key Results:**\n- Mitigates reward-hacking (mode collapse) observed in PGFS+.\n- Enables input-specific molecular optimization with explicit, synthesis-compatible routes.\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.1021/acs.analchem.6c05924": {
-    "title": "Isotope-Coded Click Chemistry-Enabled Enrichment for Reliable Profiling and Quantification of Carboxyl Metabolites",
-    "source": "ACS Analytical Chemistry",
-    "tags": "mass spectrometry|automated analytical chemistry",
-    "summary": "**TL;DR:** Developed a click chemistry-enabled enrichment (CCEE) strategy for carboxyl metabolite profiling, achieving up to 100-fold increase in detection sensitivity.\n\n**Method:** Isotope-coded derivatization combined with chemoselective enrichment for LC-MS.\n\n**Key Results:**\n- Detection sensitivity improved by 10- to 100-fold.\n- Identified significant reduction of serum bilirubin in MAFLD patients.\n\n**Limitations:** Requires chemical derivatization steps which may introduce sample preparation bias or incomplete reaction efficiency."
   }
 }
