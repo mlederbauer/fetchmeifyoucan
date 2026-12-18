@@ -460,5 +460,47 @@
     "source": "arxiv-cs-LG, arxiv-cs-AI",
     "tags": "generative models for molecules|reaction prediction, retrosynthesis|inverse design",
     "summary": "**TL;DR:** PGFS++ uses reinforcement learning with trainable reactant embedding tables to optimize molecular properties while maintaining synthesis feasibility and output diversity.\n\n**Method:** Synthesis-aware reinforcement learning with trainable reactant embedding lookup tables.\n\n**Key Results:**\n- Mitigates reward-hacking (mode collapse) observed in PGFS+.\n- Enables input-specific molecular optimization with explicit, synthesis-compatible routes.\n\n**Limitations:** N/A"
+  },
+  "https://onlinelibrary.wiley.com/doi/10.1002/anie.7185622?af=R": {
+    "title": "PRISM, a Bidirectional NMR Foundation Model: From Peak List to Structure and Back",
+    "source": "Angew. Chem. Intl. Ed.",
+    "tags": "structure elucidation, analytical chemistry|automated structure elucidation|spectroscopy machine learning|multimodal learning chemistry",
+    "summary": "**TL;DR:** Developed PRISM, a bidirectional foundation model for NMR-to-structure and structure-to-NMR translation, achieving 88% top-1 accuracy on structure elucidation tasks.\n\n**Method:** Transformer-based bidirectional architecture trained on 1.2M NMR-structure pairs.\n\n**Key Results:**\n- 88% top-1 accuracy for structure elucidation from peak lists\n- 92% top-1 accuracy for NMR chemical shift prediction from molecular graphs\n\n**Limitations:** Performance degrades on highly flexible molecules or complex mixtures not represented in the training distribution."
+  },
+  "https://doi.org/10.1021/acs.analchem.6c04440": {
+    "title": "DeepCPR: UNet3+ and Multivariate Curve Resolution for Automated GC−MS Data Deconvolution",
+    "source": "ACS Analytical Chemistry",
+    "tags": "automated structure elucidation|chemical mixtures, mixture deconvolution|automated analytical chemistry",
+    "summary": "**TL;DR:** DeepCPR integrates UNet3+ with MCR for GC-MS deconvolution, achieving 99.4% concentration correlation on standard mixtures.\n\n**Method:** UNet3+ architecture with multi-scale fusion and channel attention.\n\n**Key Results:**\n- Mean explained variance (R2) of 0.987 and concentration correlation (r) of 0.994 on standard mixtures.\n- 94.1% spectral match accuracy for isomers with &gt;0.999 similarity, 18% improvement over baseline.\n- 98.54% classification accuracy in human plasma metabolomics OPLS-DA.\n\n**Limitations:** Performance on highly complex, non-standardized environmental matrices with unknown interferences remains to be fully validated."
+  },
+  "https://arxiv.org/abs/2609.02766": {
+    "title": "Do Tabular Foundation Models Know Physics? Contamination, Units, and the Deterministic Limit",
+    "source": "arxiv-cs-LG",
+    "tags": "uncertainty quantification",
+    "summary": "**TL;DR:** Evaluated four Tabular Foundation Models (TFMs) on 316 physical equations, finding they dominate baselines in interpolation but fail to represent deterministic uncertainty or physical units.\n\n**Method:** Benchmarking four TFMs against six baselines on 316 equations.\n\n**Key Results:**\n- TFMs outperform baselines in both in-domain and out-of-domain physical data interpolation.\n- Models fail to capture noiseless deterministic mechanisms and show no sensitivity to physical units.\n\n**Limitations:** Models act as interpolators rather than true physical models, lacking structural understanding of physical laws."
+  },
+  "https://doi.org/10.1021/jasms.6c00332": {
+    "title": "Evaluating the Effects of Acquisition and Search Parameters on Repository-Scale MS/MS Matching",
+    "source": "ACS Journal of American Society for Mass Spectrometry",
+    "tags": "universal",
+    "summary": "**TL;DR:** Evaluated MS/MS acquisition and search parameters for repository-scale matching, identifying 6 minimum matching peaks as the threshold for &lt;1% FDR.\n\n**Method:** Benchmarking 40 metabolites across varied collision energies and filters.\n\n**Key Results:**\n- Normalized collision energies of 30-50% optimize diagnostic ion retention and match rates.\n- 6 minimum matching peaks achieve &lt;1% FDR across cosine thresholds 0.7-1.0.\n\n**Limitations:** Study restricted to a curated library of 40 metabolites, potentially limiting generalizability to highly complex or novel chemical spaces."
+  },
+  "https://doi.org/10.26434/chemrxiv.15011044/v1": {
+    "title": "NMRSCOUT: Automated Annotation of Complex Mixtures from Multidimensional NMR Spectra Using Predictive Modelling and Statistical Filtering",
+    "source": "ChemRxiv",
+    "tags": "automated structure elucidation|spectroscopy machine learning|automated analytical chemistry|chemical mixtures, mixture deconvolution",
+    "summary": "**TL;DR:** NMRSCOUT automates complex mixture annotation by combining GNN-based chemical shift prediction with multi-experiment statistical filtering, reducing high-scoring candidates to 1.8% of the library.\n\n**Method:** GNN-based shift prediction with multi-dimensional NMR statistical filtering.\n\n**Key Results:**\n- Reduced high-scoring candidates to 1.8% (57/3,250) using four integrated NMR experiments.\n- Validated performance against A. chevalieri extracts with cross-platform LC-HRMS agreement.\n\n**Limitations:** Requires a user-provided library of candidate structures for the specific sample."
+  },
+  "https://www.science.org/doi/abs/10.1126/science.aen3894?af=R": {
+    "title": "When AI takes away the thrill of discovery",
+    "source": "Science Magazine",
+    "tags": "universal",
+    "summary": "**TL;DR:** Editorial commentary on the philosophical and pedagogical implications of AI-driven automation in scientific discovery.\n\n**Method:** Qualitative analysis of scientific research paradigms.\n\n**Key Results:**\n- N/A\n\n**Limitations:** Opinion piece lacking quantitative benchmarking or experimental data."
+  },
+  "https://arxiv.org/abs/2610.39558": {
+    "title": "TabCUQ: Context-Uncertainty Quantification for Tabular Foundation Models",
+    "source": "arxiv-cs-LG, arxiv-stat-ML",
+    "tags": "uncertainty quantification",
+    "summary": "**TL;DR:** TabCUQ uses outcome perturbation to quantify uncertainty in tabular foundation models, achieving asymptotically valid coverage in simulations.\n\n**Method:** Perturbation-based framework using wild-bootstrap dispersion and maximum deviation.\n\n**Key Results:**\n- Average interval widths are approximately 2x those of oracle bias-aware benchmarks.\n- Improved coverage across seven real-world tasks compared to standard methods.\n\n**Limitations:** Performance relies on the assumption that the foundation model behaves like a kernel-regression analogue for error decomposition."
   }
 }
