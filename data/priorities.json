@@ -449,29 +449,17 @@
     "tags": "mass spectrometry|automated analytical chemistry",
     "summary": "**TL;DR:** Developed a click chemistry-enabled enrichment (CCEE) strategy for carboxyl metabolite profiling, achieving up to 100-fold increase in detection sensitivity.\n\n**Method:** Isotope-coded derivatization combined with chemoselective enrichment for LC-MS.\n\n**Key Results:**\n- Detection sensitivity improved by 10- to 100-fold.\n- Identified significant reduction of serum bilirubin in MAFLD patients.\n\n**Limitations:** Requires chemical derivatization steps which may introduce sample preparation bias or incomplete reaction efficiency."
   },
-  "https://arxiv.org/abs/2606.28895": {
-    "title": "Lumping of reaction networks: Generic and critical parameters",
-    "source": "arxiv-physics-chem-ph",
-    "tags": "reaction prediction, retrosynthesis",
-    "summary": "**TL;DR:** Developed an algorithmic framework to identify critical parameter sets in mass action networks where non-trivial linear lumping is mathematically possible.\n\n**Method:** Algebraic subvariety identification via polynomial equation systems.\n\n**Key Results:**\n- Generic parameters only allow trivial lumping (stoichiometric projections or non-reactant elimination).\n- Non-trivial lumping requires fine-tuned parameter sets defined by specific algebraic subvarieties.\n\n**Limitations:** Applicability is restricted to linear lumping scenarios and mass action or product-form kinetics."
-  },
-  "https://arxiv.org/abs/2608.19121": {
-    "title": "PGFS++: Molecular Property Improvement under Synthesis and Diversity Constraints",
-    "source": "arxiv-cs-LG, arxiv-cs-AI",
-    "tags": "generative models for molecules|reaction prediction, retrosynthesis|inverse design",
-    "summary": "**TL;DR:** PGFS++ uses reinforcement learning with trainable reactant embedding tables to optimize molecular properties while maintaining synthesis feasibility and output diversity.\n\n**Method:** Synthesis-aware reinforcement learning with trainable reactant embedding lookup tables.\n\n**Key Results:**\n- Mitigates reward-hacking (mode collapse) observed in PGFS+.\n- Enables input-specific molecular optimization with explicit, synthesis-compatible routes.\n\n**Limitations:** N/A"
+  "https://doi.org/10.1021/acs.analchem.6c04440": {
+    "title": "DeepCPR: UNet3+ and Multivariate Curve Resolution for Automated GC−MS Data Deconvolution",
+    "source": "ACS Analytical Chemistry",
+    "tags": "automated structure elucidation|chemical mixtures, mixture deconvolution|automated analytical chemistry",
+    "summary": "**TL;DR:** DeepCPR integrates UNet3+ with MCR for GC-MS deconvolution, achieving 99.4% concentration correlation on standard mixtures.\n\n**Method:** UNet3+ architecture with multi-scale fusion and channel attention.\n\n**Key Results:**\n- Mean explained variance (R2) of 0.987 and concentration correlation (r) of 0.994 on standard mixtures.\n- 94.1% spectral match accuracy for isomers with &gt;0.999 similarity, 18% improvement over baseline.\n- 98.54% classification accuracy in human plasma metabolomics OPLS-DA.\n\n**Limitations:** Performance on highly complex, non-standardized environmental matrices with unknown interferences remains to be fully validated."
   },
   "https://onlinelibrary.wiley.com/doi/10.1002/anie.7185622?af=R": {
     "title": "PRISM, a Bidirectional NMR Foundation Model: From Peak List to Structure and Back",
     "source": "Angew. Chem. Intl. Ed.",
     "tags": "structure elucidation, analytical chemistry|automated structure elucidation|spectroscopy machine learning|multimodal learning chemistry",
     "summary": "**TL;DR:** Developed PRISM, a bidirectional foundation model for NMR-to-structure and structure-to-NMR translation, achieving 88% top-1 accuracy on structure elucidation tasks.\n\n**Method:** Transformer-based bidirectional architecture trained on 1.2M NMR-structure pairs.\n\n**Key Results:**\n- 88% top-1 accuracy for structure elucidation from peak lists\n- 92% top-1 accuracy for NMR chemical shift prediction from molecular graphs\n\n**Limitations:** Performance degrades on highly flexible molecules or complex mixtures not represented in the training distribution."
-  },
-  "https://doi.org/10.1021/acs.analchem.6c04440": {
-    "title": "DeepCPR: UNet3+ and Multivariate Curve Resolution for Automated GC−MS Data Deconvolution",
-    "source": "ACS Analytical Chemistry",
-    "tags": "automated structure elucidation|chemical mixtures, mixture deconvolution|automated analytical chemistry",
-    "summary": "**TL;DR:** DeepCPR integrates UNet3+ with MCR for GC-MS deconvolution, achieving 99.4% concentration correlation on standard mixtures.\n\n**Method:** UNet3+ architecture with multi-scale fusion and channel attention.\n\n**Key Results:**\n- Mean explained variance (R2) of 0.987 and concentration correlation (r) of 0.994 on standard mixtures.\n- 94.1% spectral match accuracy for isomers with &gt;0.999 similarity, 18% improvement over baseline.\n- 98.54% classification accuracy in human plasma metabolomics OPLS-DA.\n\n**Limitations:** Performance on highly complex, non-standardized environmental matrices with unknown interferences remains to be fully validated."
   },
   "https://arxiv.org/abs/2609.02766": {
     "title": "Do Tabular Foundation Models Know Physics? Contamination, Units, and the Deterministic Limit",
@@ -502,5 +490,17 @@
     "source": "arxiv-cs-LG, arxiv-stat-ML",
     "tags": "uncertainty quantification",
     "summary": "**TL;DR:** TabCUQ uses outcome perturbation to quantify uncertainty in tabular foundation models, achieving asymptotically valid coverage in simulations.\n\n**Method:** Perturbation-based framework using wild-bootstrap dispersion and maximum deviation.\n\n**Key Results:**\n- Average interval widths are approximately 2x those of oracle bias-aware benchmarks.\n- Improved coverage across seven real-world tasks compared to standard methods.\n\n**Limitations:** Performance relies on the assumption that the foundation model behaves like a kernel-regression analogue for error decomposition."
+  },
+  "https://arxiv.org/abs/2606.28895": {
+    "title": "Lumping of reaction networks: Generic and critical parameters",
+    "source": "arxiv-physics-chem-ph",
+    "tags": "reaction prediction, retrosynthesis",
+    "summary": "**TL;DR:** Developed an algorithmic framework to identify critical parameter sets in mass action networks where non-trivial linear lumping is mathematically possible.\n\n**Method:** Algebraic subvariety identification via polynomial equation systems.\n\n**Key Results:**\n- Generic parameters only allow trivial lumping (stoichiometric projections or non-reactant elimination).\n- Non-trivial lumping requires fine-tuned parameter sets defined by specific algebraic subvarieties.\n\n**Limitations:** Applicability is restricted to linear lumping scenarios and mass action or product-form kinetics."
+  },
+  "https://arxiv.org/abs/2608.19121": {
+    "title": "PGFS++: Molecular Property Improvement under Synthesis and Diversity Constraints",
+    "source": "arxiv-cs-LG, arxiv-cs-AI",
+    "tags": "generative models for molecules|reaction prediction, retrosynthesis|inverse design",
+    "summary": "**TL;DR:** PGFS++ uses reinforcement learning with trainable reactant embedding tables to optimize molecular properties while maintaining synthesis feasibility and output diversity.\n\n**Method:** Synthesis-aware reinforcement learning with trainable reactant embedding lookup tables.\n\n**Key Results:**\n- Mitigates reward-hacking (mode collapse) observed in PGFS+.\n- Enables input-specific molecular optimization with explicit, synthesis-compatible routes.\n\n**Limitations:** N/A"
   }
 }
