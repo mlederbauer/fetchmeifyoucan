@@ -24,7 +24,7 @@ categories:
   # "uncertainty quantification":
   #   description: "Articles focusing on quantifying uncertainty or confidence in predictions for chemistry or materials models. Must explicitly address uncertainty estimation through methods like Bayesian neural networks, ensemble models, conformal prediction, Monte Carlo dropout, Gaussian processes, or calibration techniques. Must go beyond reporting standard errors and involve principled uncertainty quantification frameworks for decision-making."
 
-"tabular foundation models, prior-fitted neural networks":
+  "tabular foundation models, prior-fitted neural networks":
     description: "Articles using tabular foundation models or prior-fitted neural networks"
 
   # "physics-informed neural networks":
