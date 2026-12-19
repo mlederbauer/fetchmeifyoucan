@@ -21,8 +21,11 @@ categories:
   "multimodal learning chemistry":
     description: "Articles combining multiple data modalities (text, images, spectra, graphs, 3D structures) for chemistry tasks using machine learning. Must integrate at least two distinct data types (e.g., molecular graphs + text, spectra + structures, images + property data) in a unified model or framework. Includes vision-language models, graph-text models, and multimodal fusion approaches for chemical prediction or generation."
 
-  "uncertainty quantification":
-    description: "Articles focusing on quantifying uncertainty or confidence in predictions for chemistry or materials models. Must explicitly address uncertainty estimation through methods like Bayesian neural networks, ensemble models, conformal prediction, Monte Carlo dropout, Gaussian processes, or calibration techniques. Must go beyond reporting standard errors and involve principled uncertainty quantification frameworks for decision-making."
+  # "uncertainty quantification":
+  #   description: "Articles focusing on quantifying uncertainty or confidence in predictions for chemistry or materials models. Must explicitly address uncertainty estimation through methods like Bayesian neural networks, ensemble models, conformal prediction, Monte Carlo dropout, Gaussian processes, or calibration techniques. Must go beyond reporting standard errors and involve principled uncertainty quantification frameworks for decision-making."
+
+"tabular foundation models, prior-fitted neural networks":
+    description: "Articles using tabular foundation models or prior-fitted neural networks"
 
   # "physics-informed neural networks":
   #   description: "Articles integrating physical laws, constraints, or domain knowledge directly into neural network architectures or loss functions for chemistry/materials applications. Must encode physical principles (conservation laws, quantum mechanics, thermodynamics, symmetries) into the model structure or training objective. Includes graph neural networks with physical message passing, equivariant networks, and models with physics-based inductive biases."
