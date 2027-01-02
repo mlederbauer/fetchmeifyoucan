@@ -1140,20 +1140,6 @@
     "date_added": "2026-10-27",
     "detailed_analysis": "**TL;DR:** NMRSCOUT automates complex mixture annotation by combining GNN-based chemical shift prediction with multi-experiment statistical filtering, reducing high-scoring candidates to 1.8% of the library.\n\n**Method:** GNN-based shift prediction with multi-dimensional NMR statistical filtering.\n\n**Key Results:**\n- Reduced high-scoring candidates to 1.8% (57/3,250) using four integrated NMR experiments.\n- Validated performance against A. chevalieri extracts with cross-platform LC-HRMS agreement.\n\n**Limitations:** Requires a user-provided library of candidate structures for the specific sample."
   },
-  "https://www.science.org/doi/abs/10.1126/science.aen3894?af=R": {
-    "title": "When AI takes away the thrill of discovery",
-    "summary": "Science, Volume 394, Issue 6823, Page 471-471, October 2026.",
-    "abstract": "Science, Volume 394, Issue 6823, Page 471-471, October 2026.",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aen3894?af=R",
-    "source": "Science Magazine",
-    "categories": [
-      "universal"
-    ],
-    "author": "H. Holden Thorp",
-    "published": "2026-10-29T06:00:08",
-    "date_added": "2026-10-30",
-    "detailed_analysis": "**TL;DR:** Editorial commentary on the philosophical and pedagogical implications of AI-driven automation in scientific discovery.\n\n**Method:** Qualitative analysis of scientific research paradigms.\n\n**Key Results:**\n- N/A\n\n**Limitations:** Opinion piece lacking quantitative benchmarking or experimental data."
-  },
   "https://arxiv.org/abs/2610.39558": {
     "title": "TabCUQ: Context-Uncertainty Quantification for Tabular Foundation Models",
     "summary": "TabCUQ is a perturbation-based framework designed for uncertainty quantification in tabular foundation models. It addresses the dual challenges of limited-context bias and context variation by employing wild-bootstrap dispersion for variance estimation and maximum deviation analysis for bias correction, providing asymptotically valid coverage for in-context learning tasks.",
@@ -1181,22 +1167,6 @@
     "published": "2026-11-03T05:00:00",
     "date_added": "2026-11-03",
     "detailed_analysis": "**TL;DR:** Developed an algorithmic framework to identify critical parameter sets in mass action networks where non-trivial linear lumping is mathematically possible.\n\n**Method:** Algebraic subvariety identification via polynomial equation systems.\n\n**Key Results:**\n- Generic parameters only allow trivial lumping (stoichiometric projections or non-reactant elimination).\n- Non-trivial lumping requires fine-tuned parameter sets defined by specific algebraic subvarieties.\n\n**Limitations:** Applicability is restricted to linear lumping scenarios and mass action or product-form kinetics."
-  },
-  "https://arxiv.org/abs/2608.19121": {
-    "title": "PGFS++: Molecular Property Improvement under Synthesis and Diversity Constraints",
-    "summary": "PGFS++ is a reinforcement learning framework for molecular property optimization that enforces synthetic accessibility by treating molecules as starting points for forward-synthesis trajectories. It utilizes trainable embedding lookup tables for reaction templates and building blocks, addressing reward-hacking and diversity collapse issues found in previous methods by incorporating structural similarity constraints and explicit synthesis route generation.",
-    "abstract": "arXiv:2608.19121v2 Announce Type: replace\nAbstract: Improving molecular properties, such as drug-likeness or binding affinity, is a recurring task in early-stage drug discovery. However, molecules optimized in an unconstrained chemical space have limited practical value if they cannot be synthesized. Policy Gradient for Forward Synthesis (PGFS) is a synthesis-aware reinforcement learning method for molecular improvement, but its use of reactant embedding prediction makes reactant selection indirect, which, as we show, limits learning effectiveness. We first develop PGFS+, in which reaction templates and second reactants are represented by trainable embedding lookup tables. Combined with a more effective scoring function and RL algorithm, PGFS+ significantly improves the desired property. However, it exposes a reward-hacking failure mode: a powerful reactant search can map diverse input molecules to the same high-reward magnet molecule, improving the reward while collapsing the output diversity. We therefore introduce PGFS++, a synthesis-aware reinforcement learning framework for input-specific molecular improvement. Given an input molecule, PGFS++ treats it as the start of a forward-synthesis trajectory, applies learned reaction templates with compatible in-stock building blocks, and produces a molecule with improved target properties, an explicit synthesis route, and structural similarity to the input. Experiments on molecular improvement tasks show that PGFS++ improves target properties while preserving high output diversity.",
-    "link": "https://arxiv.org/abs/2608.19121",
-    "source": "arxiv-cs-LG, arxiv-cs-AI",
-    "categories": [
-      "generative models for molecules",
-      "reaction prediction, retrosynthesis",
-      "inverse design"
-    ],
-    "author": "Boqiao Zhang, Godbless James, Sai Krishna Gottipati, Andrew Fitzgibbon",
-    "published": "2026-12-01T05:00:00",
-    "date_added": "2026-12-01",
-    "detailed_analysis": "**TL;DR:** PGFS++ uses reinforcement learning with trainable reactant embedding tables to optimize molecular properties while maintaining synthesis feasibility and output diversity.\n\n**Method:** Synthesis-aware reinforcement learning with trainable reactant embedding lookup tables.\n\n**Key Results:**\n- Mitigates reward-hacking (mode collapse) observed in PGFS+.\n- Enables input-specific molecular optimization with explicit, synthesis-compatible routes.\n\n**Limitations:** N/A"
   },
   "https://arxiv.org/abs/2612.28288": {
     "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
@@ -1273,20 +1243,6 @@
     "date_added": "2026-12-25",
     "detailed_analysis": "**TL;DR:** Proposed a bootstrapped reaction ensemble combining sequence and graph-based models to predict chemical impurities, achieving >50% average recall on industrial datasets.\n\n**Method:** Bootstrapped ensemble of sequence-based RXN and graph-based ASKCOS models.\n\n**Key Results:**\n- Average recall >50% on proprietary Syngenta impurity dataset.\n- Benchmark dataset released covering 23 synthetic steps with 21 experimentally confirmed impurities.\n\n**Limitations:** Performance is dependent on the recall of the underlying base models and the quality of the post-filtering analytical data."
   },
-  "https://onlinelibrary.wiley.com/doi/10.1002/anie.9707933?af=R": {
-    "title": "Water's Structural Dominance Governs Hydrated Assembly Revealed by Rotational Spectra of Glycolic Acid\u2013Water Clusters",
-    "summary": "The study employs high-resolution rotational spectroscopy (microwave spectroscopy) to elucidate the structural landscape of glycolic acid\u2013water clusters. By analyzing the rotational constants and nuclear quadrupole coupling constants, the authors determine the precise spatial arrangement and hydrogen-bonding motifs of the clusters, demonstrating that water-water interactions dictate the assembly architecture over the acid-water interactions.",
-    "abstract": "Angewandte Chemie International Edition, EarlyView.",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.9707933?af=R",
-    "source": "Angew. Chem. Intl. Ed.",
-    "categories": [
-      "structure elucidation, analytical chemistry"
-    ],
-    "author": "Yue Liang, \nRoger Castillo, \nXinlei Chen, \nJingling Hong, \nWeixing Li, \nMingfei Zhou, \nJuan C. L\u00f3pez, \nSusana Blanco",
-    "published": "2026-12-31T16:40:16",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** Rotational spectroscopy and quantum chemical calculations reveal water-mediated structural stabilization in glycolic acid\u2013water clusters, identifying the global minimum energy conformer.\n\n**Method:** Rotational spectroscopy combined with DFT and CCSD(T) calculations.\n\n**Key Results:**\n- Identified global minimum structure stabilized by cooperative hydrogen bonding network.\n- Experimental rotational constants match theoretical predictions within 1% error.\n\n**Limitations:** Limited to small gas-phase clusters, restricting direct extrapolation to bulk liquid-phase chemistry."
-  },
   "https://doi.org/10.26434/chemrxiv.15015090/v1": {
     "title": "Joint Foundation Model for Synthesizable Molecular Generation and Property Prediction",
     "summary": "The paper introduces a generative extension to the CheMeleon foundation model, utilizing a joint architecture that integrates an autoregressive transformer decoder with a descriptor-supervised encoder. It employs a rectified flow model for latent space exploration and incorporates synthetic feasibility through a retrosynthesis-distilled predictor and projection-based analog replacement, enabling unified molecular property prediction and synthesis-aware inverse design.",
@@ -1320,107 +1276,6 @@
     "date_added": "2027-01-01",
     "detailed_analysis": "**TL;DR:** Curated leakage-aware BMRB benchmarks for NMR observables, finding sequence-only models achieve r=0.618 for 3J couplings but fail on RDCs (r=0.006).\n\n**Method:** Leakage-aware cross-validation with physically constrained Karplus comparators.\n\n**Key Results:**\n- 3J backbone coupling prediction reached r=0.618 under 90% sequence clustering.\n- S2 order parameter prediction (r=0.514) outperformed DynaMine baseline (r=0.286).\n- RDC prediction failed via sequence-only models (r=0.006) but succeeded with oracle alignment tensors (r=0.896).\n\n**Limitations:** Sequence-only models demonstrate poor generalization for RDCs and absolute relaxation rates without structural priors."
   },
-  "https://doi.org/10.26434/chemrxiv.15010344/v3": {
-    "title": "A Cellular Sheaf Model for Aromaticity in Discrete Molecular Systems",
-    "summary": "The authors introduce a 'molecular sheaf' model, a topological framework that generalizes molecular graph theory to predict aromaticity and HOMO-LUMO gaps using only connectivity and electron counts. By deriving the frontier eigengap (\u0394_F) from cellular sheaf theory, the method achieves sub-millisecond inference speeds and demonstrates significant correlation with DFT-calculated gaps across large datasets of polycyclic and heteroaromatic systems, providing a parameter-free alternative for rapid structural screening.",
-    "abstract": "Aromaticity underpins molecular stability in fields ranging from pharmaceuticals to organic semiconductors, yet existing prediction methods are either too computationally costly for large-scale screening or too empirically restricted for broad applicability. This work introduces the molecular sheaf, a cellular sheaf model free of empirical parameters for chemical bonding that generalizes standard molecular graph theory. From this the frontier eigengap \u0394_F is derived as a spectral approximation of the HOMO-LUMO gap requiring only molecular topology and electron count. \u0394_F correctly classifies the aromaticity and antiaromaticity of the full annulene series, including benzene and cyclobutadiene, exactly recovering H\u00fcckel theory for regular hydrocarbon systems. At scale, it accounts for 62.5% of the variance in DFT HOMO-LUMO gaps across 17,523 structurally diverse polycyclic aromatic hydrocarbons and 21.7% across 52,000 heteroaromatic systems, with the reduction reflecting the deliberate cost of parameter freedom. This confirms that aromatic character can be approximated from molecular connectivity and electron count alone, suggesting that cellular sheaves offer a largely unexplored mathematical framework for the modeling of chemical bonding and structure. All calculations run at under 1 ms per molecule, over seven orders of magnitude faster than corresponding DFT calculations. The molecular sheaf thus also enables rapid, parameter-free pre-screening of aromatic character from structural data alone.",
-    "link": "https://doi.org/10.26434/chemrxiv.15010344/v3",
-    "source": "ChemRxiv",
-    "categories": [],
-    "author": "Roy Han",
-    "published": "2026-12-29",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** Introduced a parameter-free cellular sheaf model to predict aromaticity, achieving 62.5% variance explanation of DFT HOMO-LUMO gaps in polycyclic aromatic hydrocarbons.\n\n**Method:** Cellular sheaf model using frontier eigengap from molecular topology.\n\n**Key Results:**\n- 62.5% variance explained for 17,523 polycyclic aromatic hydrocarbons.\n- Computational speed <1 ms per molecule, >7 orders of magnitude faster than DFT.\n\n**Limitations:** Lower predictive accuracy (21.7% variance) for heteroaromatic systems due to the absence of empirical parameters."
-  },
-  "https://doi.org/10.26434/chemrxiv.15015176/v1": {
-    "title": "VICINAL: a VICinity-Indexed Neural Analogue Latent-space AI agent for ligand-based drug design",
-    "summary": "VICINAL introduces a scaffold-focused generative agent that integrates an exact novelty indexing system against the PubChem database (113M compounds) with a locality-sensitive molecular descriptor. It addresses common pitfalls in generative models, such as SMILES-based identity ambiguity (salts, tautomers, stereochemistry) and the lack of synthetic feasibility, by using a two-stage retrieval-augmented generation approach that enforces strict scaffold retention while ensuring novelty via indexed search.",
-    "abstract": "Scaffold optimisation proceeds from a core of established interest and seeks related structures that are not already known. Establishing novelty reliably requires an exact search of the largest public structure collection available, and requires the query and the collection to resolve to a common definition of structural identity. That definition is easily broken: salt forms, protonation states and undefined stereocentres each cause the same underlying structure to resolve to a different identifier, so a compound already present in the collection is reported as novel. A second and independent limitation arises from the generative model itself: a sequence decoder is optimised to reconstruct the SMILES strings on which it was trained, not to propose structures that can be isolated. VICINAL couples a learned continuous molecular descriptor to an exact novelty index over 113 million PubChem compounds. A locality-first design keeps this tractable on a single workstation: a fast fingerprint search over the whole collection bounds the small neighbourhood that is encoded with the expensive descriptor, and those embeddings are cached. An agent then samples, decodes and screens in rounds, adapting its search width to what each round returns, and elaborates the cores it accepts with substituents. The user sets the substructure every compound must retain separately from how far to search, so fidelity to the scaffold is a guarantee rather than a consequence of tuning. The software is an open-source Python module with a single command-line entry point covering library construction, novelty screening, similarity search, generation and substituent enumeration, and a self-test that checks its chemical rules. It is intended for the question a project chemist actually asks \u2014 given this core, what related compounds are not already known \u2014 and returns candidates annotated with their novelty status, so that triage remains with the chemist.",
-    "link": "https://doi.org/10.26434/chemrxiv.15015176/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "generative models for molecules",
-      "inverse design"
-    ],
-    "author": "Swapnil Chavan",
-    "published": "2026-12-30",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** VICINAL integrates a locality-sensitive fingerprint index with a generative agent to identify novel scaffold derivatives across 113 million PubChem compounds.\n\n**Method:** Locality-first fingerprint indexing coupled with scaffold-constrained generative sampling.\n\n**Key Results:**\n- Exact novelty screening against 113 million PubChem compounds.\n- Maintains scaffold fidelity via user-defined substructure constraints.\n\n**Limitations:** Generative model performance remains constrained by the quality of the underlying decoder's chemical space coverage."
-  },
-  "https://doi.org/10.26434/chemrxiv.15009978/v2": {
-    "title": "Guiding chromatographic purification through data-driven condition recommendations",
-    "summary": "The authors present a data-driven framework for predicting chromatographic purification conditions (stationary phase, solvent, and ratio) using molecular structures and reaction metadata. The approach utilizes machine learning models trained on literature and notebook data to guide TLC and column chromatography, validated through experimental testing on 11 compounds and integrated into a web-based tool for potential autonomous workflow integration.",
-    "abstract": "Purification is essential for isolating compounds for reliable characterization and subsequent experiments; however, suitable chromatographic conditions are often still selected through trial and error. Herein, we present a data-driven framework that recommends a stationary phase or separation mode, solvent, and solvent ratio to support thin-layer chromatography (TLC) screening and column chromatography (CC) purification. Using purification records from publications and laboratory notebooks, we developed models to predict TLC and CC conditions. Models using product structures alone or in combination with reactant and agent information were compared across prediction tasks and data sources. Experimental evaluation of 11 previously unreported compounds demonstrated that ranked recommendations could guide TLC screening and the selection of CC purification conditions. Additionally, a web application was developed to provide users with flexible access to the prediction models. The proposed framework supports the selection of practical purification conditions and provides a foundation for integrating purification planning into future autonomous experimental workflows.",
-    "link": "https://doi.org/10.26434/chemrxiv.15009978/v2",
-    "source": "ChemRxiv",
-    "categories": [
-      "automated analytical chemistry"
-    ],
-    "author": "Yuki Murakami, Nobuo Cho, Kosei Egami, Hiroto Yamazaki, Shoichi Ishida, Aoi Hirano, Yuri Fukushima, Masato Sumita, Ai Kohata, Kazushi Kinbara, Kei Terayama",
-    "published": "2026-12-30",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** A data-driven framework predicts chromatographic conditions using molecular structures, achieving successful purification guidance for 11 previously unreported compounds.\n\n**Method:** Random forest and neural network classification on purification records.\n\n**Key Results:**\n- Successfully guided TLC screening and CC selection for 11 novel compounds.\n- Models integrated product, reactant, and agent data to optimize separation mode and solvent selection.\n\n**Limitations:** Performance relies on the availability and quality of historical laboratory notebook and publication data."
-  },
-  "https://doi.org/10.26434/chemrxiv.15015179/v1": {
-    "title": "Spectrum-Aware Ranking of Rule-Edited Analog Candidates for Natural-Product Annotation: A Regime-Stratified Benchmark against BAM and SIRIUS",
-    "summary": "The article introduces a spectrum-aware ranking framework using a LightGBM LambdaRank model to score rule-edited molecular candidates derived from spectral analogs. By integrating spectral, fragmentation, and mass features, the method improves the ranking of candidates for natural product annotation in untargeted LC-MS/MS, specifically addressing the challenge of identifying compounds lacking reference spectra.",
-    "abstract": "Most compounds detected by untargeted LC-MS/MS have neither a reference spectrum nor an entry in a structure database. Rule-based editing of spectral analogs can propose such structures, but existing tools rank the edited candidates without the query spectrum. We combine open analog search, one-and two-step editing of the ten best analogs with 37 natural-product reaction templates, and a LightGBM LambdaRank model that scores edited and database candidates jointly from spectral, analog, fragmentation and mass features. Evaluation separates library retrieval (regime A), database retrieval without a reference spectrum (B) and discovery with the true structure removed from every database (C), in two pre-specified benchmarks. On 2,000 held-out timsTOF structures, spectrum-aware ranking raised MRR@25 in regime C over a spectrum-free order of the same candidates (0.0140 vs 0.0077), but editing generated the true structure for only 2.8% of queries. On 2,000 GNPS query spectra released with the biotransformation method BAM, spectrum-aware ranking again beat the spectrum-free order (Holm-adjusted p = 0.003). On the 835 spectra whose precursor mass lies within 10 ppm of the true structure, top-1 accuracy matched BAM (6.2% vs 5.5%, p = 0.59), generation recall was 38.9% versus 13.4%, and the two methods were complementary (11.0% top-1 for either). Over all 2,000 spectra BAM was better (3.95% vs 2.60%), because most GNPS consensus precursors fall outside our 10 ppm window. In regime B, adding edited candidates lowered MRR@25 in both benchmarks. Regime-stratified reporting exposes these trade-offs, which a pooled score hides.",
-    "link": "https://doi.org/10.26434/chemrxiv.15015179/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "structure elucidation, analytical chemistry",
-      "mass spectrometry",
-      "automated structure elucidation",
-      "spectroscopy machine learning",
-      "chemical mixtures, mixture deconvolution"
-    ],
-    "author": "Baibhav Pathy",
-    "published": "2026-12-30",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** Implemented a LightGBM-based spectrum-aware ranking system for rule-edited natural product analogs, improving MRR@25 in discovery regimes from 0.0077 to 0.0140.\n\n**Method:** LightGBM LambdaRank scoring of spectral, fragmentation, and mass features.\n\n**Key Results:**\n- Discovery regime (C) MRR@25 improved from 0.0077 to 0.0140.\n- Top-1 accuracy 6.2% vs 5.5% for BAM on 10 ppm mass-matched subset.\n\n**Limitations:** Rule-based editing generated the true structure for only 2.8% of queries, and adding edited candidates lowered performance in database retrieval (regime B)."
-  },
-  "https://doi.org/10.26434/chemrxiv.15015181/v1": {
-    "title": "PHAROS-GPU: A First-Principles GPU-Accelerated Screening Tool for Singlet Oxygen Generation, Photosafety, and Photostability Across Four Application Regimes",
-    "summary": "PHAROS-GPU is a high-throughput, GPU-accelerated computational tool for predicting photochemical properties, including singlet oxygen generation, photosafety, and photostability. It integrates microspecies preparation, TD-DFT with SGM-ROKS refinement, relativistic spin-orbit coupling (SOMF/sf-X2C-1e), and redox energy calculations to achieve rapid screening (median 3.9 min/molecule) with high predictive accuracy across diverse chemical domains (drugs, UV filters, agrochemicals).",
-    "abstract": "Photochemical reactivity governs drug photosafety, UV-filter stability, photodynamic therapy (PDT), and aqueous pollutant fate, yet screening remains fragmented across slow assays, narrow machine-learning models, and costly multireference dynamics. We present PHAROS-GPU (Photochemical Hazard, Absorption, Reactive-Oxygen &amp; Stability GPU Screener), a screening tool on Aarvi Labs (https://aarvilabs.com), validated over 385 evaluations (251 external literature entries and 134 internal curated reference entries). Combining microspecies preparation, GPU-GOAT sampling, TD-DFT with SGM-ROKS Srefinement, relativistic spin-orbit coupling (SOMF/sf-X2C-1e), dark MC checks, and SMD redox energies yields a 3.9 min median single-GPU runtime (p90 = 22.7 min). On external datasets, PHAROS-GPU achieves 84.3% accuracy (MCC = 0.69, ROC-AUC = 0.80) on Ahuja et al. (n = 51), ROC-AUC = 0.80 across 136 unique drugs, logr = 0.72 (\u03c1 = 0.67) on Chebotaev and Buglak (n = 46), and 100.0% specificity (ROC-AUC = 0.81, MCC = 0.44) on He et al. (n = 60). On internal panels, accuracy reaches 87.5% for drugs (n = 40), 95.8% for UV filters (n = 24), 100.0% for metals/dyes (n = 6), and 91.7% for agrochemicals (n = 24), with PDT-40 ROC-AUC &gt; 0.99 (R= 0.58, MAE = 0.14). Through explicit pass/fail criteria, PHAROS-GPU enables rapid, reproducible photochemical triage across pharmaceutical, cosmetic, PDT, and environmental R&amp;D.",
-    "link": "https://doi.org/10.26434/chemrxiv.15015181/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "inverse design"
-    ],
-    "author": "Vijaya sundar Jeyaraj",
-    "published": "2026-12-30",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** PHAROS-GPU integrates TD-DFT, ROKS, and relativistic spin-orbit coupling to achieve 84.3% accuracy in photochemical hazard screening with a 3.9-minute median runtime.\n\n**Method:** GPU-accelerated TD-DFT with SGM-ROKS refinement and relativistic SOC.\n\n**Key Results:**\n- 84.3% accuracy (MCC 0.69, ROC-AUC 0.80) on external drug photosafety datasets.\n- PDT-40 dataset performance: ROC-AUC > 0.99, MAE 0.14.\n\n**Limitations:** N/A"
-  },
-  "https://doi.org/10.26434/chemrxiv.15014763/v2": {
-    "title": "Auditing and Repairing Mirror Symmetry and Detailed Balance in Computationally Explored Reaction Networks",
-    "summary": "This article addresses the consistency of automated kinetic reaction networks by auditing and repairing violations of mirror symmetry and detailed balance. It introduces a methodology to enforce physical constraints\u2014specifically symmetry and thermodynamic consistency\u2014in machine-learned reaction networks (ReactionAtlas), demonstrating that simple symmetry restoration is insufficient without enforcing shared energies to maintain detailed balance.",
-    "abstract": "Kinetic models are now built automatically on reaction networks explored by computer. In achiral surroundings such a model, started from equal amounts of two enantiomers, must keep them equal. We turn this requirement into an audit, with a racemic blank test and exact checks of the rate table, and into a repair that adds missing mirror reactions and gives mirror images one shared energy. In ReactionAtlas, a machine-learned gas-phase formose network, 68% of the measurable enantiomer pairs drift beyond a 55:45 mixture within 10\u2078 s at 500 K. Adding the missing reactions lowers this to 32%, equalizing rates alone to about 48%, and both together to zero. Copying rate constants restores symmetry but worsens detailed balance; shared energies satisfy both. The two symmetric models still differ more than twofold in concentration for 23% of pairs, so the test is necessary, not sufficient.",
-    "link": "https://doi.org/10.26434/chemrxiv.15014763/v2",
-    "source": "ChemRxiv",
-    "categories": [
-      "reaction prediction, retrosynthesis"
-    ],
-    "author": "Cem Aykut Erdo\u011fdu",
-    "published": "2026-12-30",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** Audited and repaired mirror symmetry and detailed balance in automated kinetic networks, reducing enantiomeric drift from 68% to 0%.\n\n**Method:** Symmetry-constrained rate table auditing and energy-based reaction repair.\n\n**Key Results:**\n- 68% of enantiomer pairs drifted beyond 55:45 ratio in baseline ReactionAtlas network.\n- Combined reaction addition and energy sharing reduced drift to 0%.\n\n**Limitations:** Symmetry restoration does not guarantee kinetic accuracy, as 23% of pairs still showed twofold concentration differences."
-  },
-  "https://doi.org/10.26434/chemrxiv.15009993/v3": {
-    "title": "Machine Learning-Powered Simulations of Confinement-Driven                   <sup>129</sup>                   Xe Nuclear Spin Relaxation",
-    "summary": "This study employs a machine learning-accelerated framework to compute 129Xe NMR spin-lattice (T1) and spin-spin (T2) relaxation times in carbon nanotubes. By extending Redfield theory to account for arbitrary orientations, the authors demonstrate that T1 relaxation serves as a probe for single-file diffusion and confinement effects, providing a computationally efficient methodology for predicting NMR observables in porous materials.",
-    "abstract": "Building on a recent machine learning (ML) framework, we compute the chemical shift anisotropy-driven 129 Xe spin-lattice ( T 1 ) and spin-spin ( T 2 ) relaxation times of xenon confined in carbon nanotubes by extending the Redfield theory treatment to arbitrary nanotube orientations relative to the external magnetic field. Across various temperatures, nanotube diameters, and Xe loadings, both relaxation times evolve non-monotonically in several cases, and for systems whose Xe densities match those of free xenon gas, the effect of confinement on T 1 depends on the nanotube diameter and Xe loading. We also show that T 1 provides an indirect probe of single-file Xe diffusion. This work establishes ML-driven simulations as a fast, accurate, and general route to NMR relaxation of confined Xe in porous materials.",
-    "link": "https://doi.org/10.26434/chemrxiv.15009993/v3",
-    "source": "ChemRxiv",
-    "categories": [
-      "spectroscopy machine learning"
-    ],
-    "author": "Ouail Zakary, Perttu Lantto",
-    "published": "2026-12-30",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** ML-accelerated Redfield theory simulations predict 129Xe NMR relaxation times in carbon nanotubes, revealing non-monotonic dependence on confinement and loading.\n\n**Method:** ML-accelerated Redfield theory for NMR relaxation\n\n**Key Results:**\n- T1 relaxation times serve as indirect probes for single-file Xe diffusion.\n- Relaxation times exhibit non-monotonic evolution across varying temperatures, diameters, and loadings.\n\n**Limitations:** Applicability restricted to specific carbon nanotube geometries and Xe-confinement regimes."
-  },
   "https://doi.org/10.26434/chemrxiv.15015220/v1": {
     "title": "Auditing Peak-Coupling Attention in NMR Structure Elucidation",
     "summary": "This study introduces a rigorous audit protocol for evaluating set-attention mechanisms in NMR-based structure elucidation. By addressing implementation artifacts like mask-semantics and optimization noise in the NMRTrans codebase, the authors demonstrate that complex attention mechanisms (e.g., Variational Ising Attention) often provide marginal single-model gains, with performance improvements primarily driven by ensemble-based reranking and post-processing rather than architectural innovation.",
@@ -1436,108 +1291,5 @@
     "published": "2026-12-30",
     "date_added": "2027-01-01",
     "detailed_analysis": "**TL;DR:** Audited NMRTrans set-attention coupling, identifying padding-mask artifacts and achieving 46.16% valid-filtered Top-1 via ensemble reranking.\n\n**Method:** Five-component audit protocol for set-attention coupling in NMR.\n\n**Key Results:**\n- Identified inverted padding mask in NMRTrans causing artifactual performance.\n- VIA ensemble reranking achieved 46.16% valid-filtered Top-1 accuracy.\n\n**Limitations:** Variational Ising attention fails to provide stable single-model improvements over corrected baselines."
-  },
-  "https://doi.org/10.26434/chemrxiv.15015225/v1": {
-    "title": "Experimental knowledge transfer enables autonomous catalyst discovery across expanding chemical spaces",
-    "summary": "The study presents 'Self-Evolving Materials Discovery' (SEMD), an autonomous platform that integrates AI-guided reasoning with robotic experimentation to optimize high-entropy alloy (HEA) catalysts. The methodology utilizes experimental knowledge transfer to navigate expanding chemical spaces (from quinary to octonary systems), employing active learning to refine composition-activity relationships and validate them through electrochemical performance metrics in electrolyzers.",
-    "abstract": "A central challenge in multicomponent electrocatalyst design is determining which structure\u2013activity relationships remain predictive when new elements alter the local chemical environment. Here we introduce Self-Evolving Materials Discovery (SEMD), whose Physical Agent Harness (PAH) couples artificial intelligence (AI)-guided scientific reasoning with autonomous experimentation and uses the resulting measurements to refine formulations. In a campaign spanning approximately 2,000 experiments, SEMD first optimized quinary high-entropy alloys (HEAs) while learning how catalytic activity varied with elemental combinations and proportions. These experimental trends, together with insights from structured literature data, guided the design of HEAs with additional constituents, extending the quinary Pareto frontier for oxygen and hydrogen evolution. Specifically, adding experimental knowledge to literature-guided design shifted preferences for Mo and Al, and calculations on the best-performing octonary HEA linked both elements to more favourable adsorption free energies for key intermediates. An electrolyser using the alloy at both electrodes reached 1 A cm-2 at 1.66 V and operated stably for 1,000 h. These results show how composition\u2013activity relationships learned during alloy optimization can guide autonomous catalyst discovery as the composition space expands.",
-    "link": "https://doi.org/10.26434/chemrxiv.15015225/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "reaction discovery, optimization",
-      "experimental automation chemistry"
-    ],
-    "author": "Hao Gao, Xingyu Lu, Daobin Liu, Yihang Chen, Ruijie Zou, Zhongwei Yu, Lanbiao Li, Bingxu Chen, Ziyang Zhang, Yunxiang Lin, Zhuoying Zhu, Linjiang Chen, Yang Li, Jun Wang, Yi Luo, Jun Jiang, Gao Hao",
-    "published": "2026-12-30",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** SEMD framework integrates AI-guided reasoning with autonomous experimentation to discover octonary HEAs, achieving 1 A cm-2 at 1.66 V.\n\n**Method:** Physical Agent Harness (PAH) coupling AI-reasoning with autonomous experimentation.\n\n**Key Results:**\n- Optimized quinary HEAs across 2,000 experiments.\n- Octonary HEA electrolyzer achieved 1 A cm-2 at 1.66 V with 1,000 h stability.\n\n**Limitations:** Generalizability to non-alloy chemical spaces remains unverified."
-  },
-  "https://doi.org/10.26434/chemrxiv.15015226/v1": {
-    "title": "Hierarchical Origins of Chirality-Induced Spin Selectivity",
-    "summary": "This paper presents a hierarchical theory of the chemical bond to explain Chirality-Induced Spin Selectivity (CISS). By decomposing molecular structure into six levels\u2014from atoms to chirality\u2014the authors demonstrate that electron delocalization and atomic spin-orbit coupling determine spin polarization. The study uses unsupervised machine learning to decompose spin current into a dominant mode and establishes that spin selectivity is a collective response of chemical bonding, with local fragments exhibiting transferability in predicting spin preference.",
-    "abstract": "Chirality-induced spin selectivity (CISS), the preferential transmission of electrons of one spin through chiral molecules, is relevant to spintronics and biological electron transfer, yet its relation to chemical structure remains unclear. Here we show that the hierarchical theory of the chemical bond, which resolves bonding into six levels from atoms to chirality, can be successfully applied to this phenomenon and reveals its nature. Without fitted parameters, the electron delocalization of the chemical bonds, combined with atomic spin\u2013orbit coupling, reproduces the calculated sign of the spin polarization for 92% of 172 chiral structures. Size and sign respond differently to the hierarchy: atoms and two-center bonds predominantly establish the size, whereas three-center bonds, aromatic rings and chirality strongly influence the balance of contributions with opposite signs, and thereby the preferred spin. This leads to the concept of chiral concordance, the degree to which the local contributions to a chiral property agree in sign; the property is the product of its strength and its concordance. Machine learning independently supports the different sensitivities of the two factors, and unsupervised decomposition shows that the spin current is dominated by a single mode, the product of an atomic pattern and a spectral profile, for most molecules. Spin selectivity is thus a collective response of chemical bonding. Local bonding, in contrast, is transferable: small fragments predict the preferred spin of longer chains and peptides, although their polarizations are not additive. Repetition of equivalent chiral units can make the local contributions cooperate, which suggests a strategy for the design of spin-selective molecules.",
-    "link": "https://doi.org/10.26434/chemrxiv.15015226/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "spectroscopy machine learning"
-    ],
-    "author": "Shubin Liu",
-    "published": "2026-12-30",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** Applied hierarchical chemical bonding theory to predict CISS spin polarization sign with 92% accuracy across 172 chiral structures.\n\n**Method:** Hierarchical bonding theory combined with unsupervised machine learning decomposition.\n\n**Key Results:**\n- 92% accuracy in predicting spin polarization sign for 172 chiral structures.\n- Spin current dominated by a single mode: product of atomic pattern and spectral profile.\n\n**Limitations:** Polarizations are not additive, complicating the prediction of long-chain behavior from small fragments."
-  },
-  "https://doi.org/10.26434/chemrxiv.15015232/v1": {
-    "title": "Oxygen Isotope Analyses of Phosphoesters and Phosphoanhydrides by Electrospray Ionization-Orbitrap Mass Spectrometry",
-    "summary": "The study establishes a methodology for high-precision 18O/16O isotope ratio analysis of phosphoesters and phosphoanhydrides using ESI-Orbitrap MS. By utilizing PO3- fragments generated via in-source CID and HCD, the authors achieve superior accuracy (MAE 2.0-2.8\u2030) compared to molecular ion isotopologue analysis, effectively mitigating matrix effects in complex enzyme assay environments.",
-    "abstract": "Tracking enzymatic phosphoryl-transfer reactions from changes of oxygen isotope ratios in phosphate and organophosphorus species is crucial for assessing metabolic pathways in the environment. While existing instrumental approaches limit scope and throughput of 18 O/ 16 O ratio measurements, Orbitrap mass spectrometry (MS) offers novel avenues for studying organic substrates and products of phosphoryl transfers. Here, we establish procedures for 18 O/ 16 O ratio measurements of four phosphoesters and one phosphoanhydride by Orbitrap MS from analyte fragments and molecular ion isotopologues and evaluate their applicability for future measurements of O isotope fractionation in assays of phosphoryl transfer enzymes. \u2206 18 O mean absolute errors (MAE) for our compound set were 2.0\u00b11.4\u2030 and 2.8\u00b11.8\u2030 for 18 O/ 16 O ratios from PO 3 \u2013 -fragments generated by in-source collision induced dissociation (CID) and high energy induced dissociation (HCD), respectively. Fragment-based analyses outperform those using molecular ion isotopologues (\u2206 18 O MAE of 3.4\u00b13.0\u2030). HCD-based measurements from PO 3 \u2013 -fragments also enable the accurate quantification of phosphoesters and phosphoanhydrides in enzyme assay matrices where organophosphorus compounds occur concurrently with phosphate. Under such conditions, accurate molecular ion isotopologue 18 O/ 16 O ratio measurements is impeded by large matrix effects. The proposed methods for 18 O/ 16 O ratio determination from PO 3 \u2013 -fragments will allow for the systematic experimental study of oxygen isotope effects from enzyme-catalyzed phosphoryl-transfer reactions in environmental systems.",
-    "link": "https://doi.org/10.26434/chemrxiv.15015232/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "mass spectrometry"
-    ],
-    "author": "Nora M. Bernet, Fabian J. Fankhauser, Federica Tamburini, Thomas B. Hofstetter",
-    "published": "2026-12-30",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** Established Orbitrap MS protocols for 18O/16O ratio measurements in phosphoesters and phosphoanhydrides, achieving a mean absolute error of 2.0\u00b11.4\u2030 using PO3\u2013 fragments.\n\n**Method:** ESI-Orbitrap MS using in-source CID and HCD fragmentation.\n\n**Key Results:**\n- PO3\u2013 fragment-based analysis achieved 2.0\u00b11.4\u2030 (CID) and 2.8\u00b11.8\u2030 (HCD) MAE.\n- Fragment-based measurements outperformed molecular ion isotopologue analysis (3.4\u00b13.0\u2030 MAE).\n\n**Limitations:** Method relies on specific fragment generation which may vary across different chemical structures."
-  },
-  "https://doi.org/10.26434/chemrxiv.15015234/v1": {
-    "title": "Why Scandium-Only Red Mud Refining Fails and Standalone 13-Residue EF-Hand Peptides Collapse: Sanitation-Coagulant Zero-Waste Economics, Acid-Immune C\u2013P Phosphonate Sidestreams, and Multi-Scale In Silico Falsification",
-    "summary": "The article employs a multi-scale computational approach, including GFN2-xTB quantum chemistry, OpenMM molecular dynamics, and Boltz-2 protein co-folding, to evaluate the viability of scandium extraction from red mud and the stability of synthetic chelators. It demonstrates the failure of standalone scandium recovery through economic modeling and falsifies the structural integrity of short EF-hand peptides for lanthanide selectivity under acidic, high-temperature conditions, proposing instead the use of geminal diphosphonates (HEDP) and acidophilic mini-domains.",
-    "abstract": "Two recurring traps stall sustainable critical-mineral innovation: (i) techno-economic projects anchored on ultra-thin specialty metal markets such as scandium (~35 t/yr globally) in bauxite residue (red mud), and (ii) molecular-design shortcuts assuming that expensive siderophores or truncated 10\u201313 amino-acid synthetic EF-hand peptides retain the acid durability and lanthanide selectivity of intact metalloproteins. Using Cross-Silo Literature-Based Discovery (LBD v2; 5,908 works, temporal backtest Lift = 27.78x), exact Decimal supply-elasticity modeling, quantum chemistry (GFN2-xTB / ALPB(water)), 85 \u00b0C molecular dynamics (OpenMM + OpenFF Sage 2.2.0), and all-atom biomolecular co-folding (Boltz-2, MIT License), we systematically falsify both traps and formulate an industrially viable zero-waste architecture. First, we show mathematically that standalone scandium extraction from red mud destroys its own equilibrium price (falling from US$650/kg to ~US$207/kg at 35 t/yr new supply), locking a 50 kt/yr standalone plant into structural losses (-US$4.0M to -US$22.8M/yr EBITDA). Inverting the business equation by converting the bulk Fe2O3/Al2O3 fraction into liquid polyferric-aluminum municipal water coagulants (PFAS/PACS)\u2014aligned with Brazil\u2019s universal sanitation mandate\u2014plus upgraded TiO2 concentrate and pozzolanic cement filler generates US$16.69M/yr in high-volume anchor revenue (166.85% of total plant OPEX), turning a capped slipstream of gallium (3.25 t/yr) and scandium (1.50 t/yr, &lt;4% of global supply) into +US$8.77M/yr net EBITDA (2.74-year simple payback, zero tailings dam). Second, to replace hydrolytically fragile hydroxamate siderophores (DFOB, US$500/kg, acid-stability score 1/5), we validate the commodity geminal diphosphonate HEDP (etidronic acid, US$2.10/kg, N(A \u2229 C) = 0 with red mud in OpenAlex 301M+), which exhibits ultra-hard HSAB character (\u03b7 = 4.067 eV), strong Sc3+ complexation (\u0394E = -20.87 kcal/mol), complete C\u2013P acid immunity (5/5), and rigid pre-organization at 85 \u00b0C (OpenMM RMSD = 0.50 \u00c5, 70% single cluster). Third, Boltz-2 co-folding and 85 \u00b0C MD explicitly falsify standalone cyclic 13-residue EF-hand peptides (CDPDNDGTLDKCE, 38-membered disulfide macrocycle, SA_Score = 7.35): they fail to discriminate La3+ (ipTM = 0.300, CN = 6) from Mg2+ (ipTM = 0.288, CN = 6) and unfold thermally at 85 \u00b0C (18% top cluster). By contrast, a paired 36-residue helix-loop-helix acidophilic mini-domain from Yellowstone Rhodopila globiformis (A0A2S6N3Y2, native pH 3.7) doubles interface confidence (ipTM = 0.5994) and restores bidentate Glu16 coordination.",
-    "link": "https://doi.org/10.26434/chemrxiv.15015234/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "inverse design"
-    ],
-    "author": "Maur\u00edcio Veiga",
-    "published": "2026-12-30",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** Falsified scandium-only extraction and truncated EF-hand peptides via multi-scale modeling, identifying HEDP as a superior acid-stable ligand and proposing a zero-waste red mud valorization model with US$8.77M/yr net EBITDA.\n\n**Method:** LBD v2, GFN2-xTB, OpenMM MD, and Boltz-2 co-folding.\n\n**Key Results:**\n- Scandium-only extraction yields -US$4.0M to -US$22.8M/yr EBITDA; integrated valorization yields +US$8.77M/yr.\n- HEDP demonstrates superior Sc3+ complexation (\u0394E = -20.87 kcal/mol) and thermal stability (RMSD = 0.50 \u00c5 at 85 \u00b0C).\n\n**Limitations:** The proposed zero-waste architecture relies on specific regional market demand for polyferric-aluminum coagulants."
-  },
-  "https://doi.org/10.26434/chemrxiv.15015235/v1": {
-    "title": "Controlled supersaturation through metal oxides regulates crystal growth of conductive metal-organic frameworks",
-    "summary": "The study introduces a slow-release coordination (SRC) strategy using metal-oxide dissolution to regulate supersaturation in c-MOF synthesis. This methodology enables precise control over crystal size and morphology, facilitating the structural elucidation of seven c-MOFs (five novel) via single-crystal X-ray diffraction, and provides a platform for investigating moir\u00e9 patterns in twistronic materials.",
-    "abstract": "Conductive metal-organic frameworks (c-MOFs) hold great promise for next-generation electronics, yet their solution-phase synthesis remains fundamentally limited by poor control over crystal size and morphology, where rapid metal-ligand coordination and strongly coupled chemical equilibria generate an instantaneous high-supersaturation regime that triggers uncontrolled nucleation and growth. Here, we develop a slow-release coordination (SRC) strategy that utilizes the gradual release of metal ions through metal-oxide dissolution to suppress the supersaturation surge, enabling the controlled growth of a variety of c-MOFs ranging in size from 20 to around 1200 \u03bcm and the determination of seven distinct crystal structures, including five new structures. SRC also modulates the morphology of Cu-HHTP (HHTP = 2,3,6,7,10,11-hexahydroxytriphenylene) single crystals by precisely controlling the growth of screw dislocations driven by supersaturation. Overlapping highly crystalline Cu-HHTP flakes exhibit diverse moir\u00e9 patterns. Our work establishes a versatile route for controlled c-MOFs growth and a potential platform for twistronics.",
-    "link": "https://doi.org/10.26434/chemrxiv.15015235/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "structure elucidation, analytical chemistry"
-    ],
-    "author": "Bin Jiang, Hao Chen, Xu Liu, Jinkun Guo, Liu He, Haoyang Zhang, Shuhuan Chen, Ling Zhang, Yunlong Fan, Tianyang Chen, Yu-Qing Zheng, Jin-Hu Dou",
-    "published": "2026-12-30",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** Slow-release coordination via metal-oxide dissolution enables controlled c-MOF growth, yielding 5 new crystal structures and sizes up to 1200 \u03bcm.\n\n**Method:** Metal-oxide dissolution for controlled metal ion release.\n\n**Key Results:**\n- Crystal size control from 20 to 1200 \u03bcm.\n- Synthesis of 7 distinct crystal structures, including 5 previously unknown.\n\n**Limitations:** Mechanism relies on specific metal-oxide solubility profiles, potentially limiting generalizability to all metal-ligand systems."
-  },
-  "https://doi.org/10.26434/chemrxiv.15015284/v1": {
-    "title": "Interfacial polarization makes hydrogen a tunable electron donor for homogeneous catalysis",
-    "summary": "The study demonstrates a method to tune the reducing power of molecular hydrogen (H2) via interfacial polarization at a platinum surface, enabling H2 to serve as a stoichiometric electron donor for transition-metal-catalyzed cross-electrophile coupling reactions. By modulating the base, the hydrogen equilibrium potential is shifted, allowing for the replacement of metal reductants (e.g., Zn) in Ni, Cr, and Fe-catalyzed C-C bond formation. The approach achieves high selectivity and scalability, outperforming traditional electrochemical and photochemical methods in benchmark pharmaceutical synthesis.",
-    "abstract": "Cross-electrophile coupling and the Nozaki\u2013Hiyama\u2013Kishi reaction often rely on metal powders as stoichiometric electron donors. Although widely used as a hydrogen donor in industry, molecular hydrogen (H 2 ) is generally too weak an electron donor to drive these couplings. Here we show that a base can tune the reducing power of H 2 through interfacial polarization at platinum, a mode of control unavailable in purely homogeneous catalysis. Varying the base shifted the hydrogen equilibrium potential by more than 1 V, as predicted by the Nernst equation. Galvanic coupling enables H 2 oxidation on platinum to drive homogeneous nickel, chromium, or iron catalysis, providing a general platform for carbon\u2013carbon bond formation without an applied voltage. In benchmark reactions prone to hydrodehalogenation or homocoupling, cross-coupling selectivity exceeded that achieved with zinc, electrolysis, or photochemistry. Using a conventional hydrogenator, we prepared a pharmaceutical intermediate on a 100-g scale in higher yield than in a reported photochemical flow process.",
-    "link": "https://doi.org/10.26434/chemrxiv.15015284/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "reaction discovery, optimization",
-      "new frontiers chemistry"
-    ],
-    "author": "Tengfei Jiang, Siying Xie, Yi-Fan Tan, Jiayi Liu, Wenfei Yang, Hui Wang, Yuye Chen, Changxia Yuan, Hai-Xu Wang, Jianchun Wang",
-    "published": "2026-12-30",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** Interfacial polarization at platinum enables H2 as a tunable electron donor for homogeneous Ni, Cr, and Fe catalysis, achieving higher selectivity than Zn or photochemistry.\n\n**Method:** Interfacial polarization of H2 at platinum via base tuning.\n\n**Key Results:**\n- Hydrogen equilibrium potential shifted >1 V via base variation.\n- 100-g scale synthesis of pharmaceutical intermediate achieved with higher yield than photochemical flow process.\n\n**Limitations:** Requires heterogeneous platinum catalyst and specific base-dependent interfacial conditions."
-  },
-  "https://doi.org/10.26434/chemrxiv.15015308/v1": {
-    "title": "Operando characterization of complex heterogeneous catalytic reactions by microprobe photoionization mass spectrometry",
-    "summary": "The study presents an operando platform coupling a microprobe-sampled profile reactor with soft photoionization (REMPI and SPI) time-of-flight mass spectrometry to monitor Fischer-Tropsch synthesis and aromatization. The methodology achieves 1 Hz temporal resolution and 200 \u00b5m spatial resolution, complemented by hyperfast GC-SPI-MS for isomer-level deconvolution of complex product mixtures.",
-    "abstract": "Operando characterization of heterogeneous catalytic reactions requires molecular selectivity together with sufficient temporal and spatial resolution to resolve changes within catalytic reactors. Here, a compact profile reactor with spatially resolved microprobe sampling was coupled to soft photoionization time-of-flight mass spectrometry for operando characterization of sequential Fischer\u2013Tropsch synthesis and downstream aromatization over a zeolite catalyst. Direct resonance-enhanced multiphoton ionization (REMPI) and single-photon ionization (SPI) mass spectrometry provided complementary selective and broad-spectrum detection at an effective acquisition rate of 1 Hz. During axial probe traversal, this corresponded to a nominal spatial increment of 200 \u00b5m and enabled rapid compositional changes at the transition between the iron-based Fischer\u2013Tropsch catalyst and the zeolite zone to be resolved. REMPI selectively traced aromatic products, whereas SPI additionally captured paraffinic and olefinic Fischer\u2013Tropsch products. Complementary hyperfast gas chromatography\u2013SPI-MS with 40 s analysis cycles separated species overlapping at nominal mass and provided additional class- and isomer-level information, such as differentiating paraffins and aromatics. The combined approach bridges the temporal and spatial resolution of direct mass spectrometric monitoring with chromatographic discrimination, providing an operando alternative to conventional pointwise GC-based profiling of chemically complex catalyst beds.",
-    "link": "https://doi.org/10.26434/chemrxiv.15015308/v1",
-    "source": "ChemRxiv",
-    "categories": [
-      "mass spectrometry",
-      "mass spectrometry reaction monitoring",
-      "in operando spectroscopy",
-      "chemical mixtures, mixture deconvolution"
-    ],
-    "author": "Christopher P. R\u00fcger, Jan Heide, Kevin Schnepel, Michael Chumakovski, Fabian Etscheidt, Raimund Horn, Michael Schmidt, Oliver Korup, Malte Behrens, Thorsten Streibel, Rainer Adelung, Ralf Zimmermann",
-    "published": "2026-12-31",
-    "date_added": "2027-01-01",
-    "detailed_analysis": "**TL;DR:** Coupled microprobe sampling with REMPI/SPI-MS for operando analysis of Fischer-Tropsch/aromatization, achieving 1 Hz acquisition rate with 200 \u00b5m spatial resolution.\n\n**Method:** Microprobe sampling with REMPI/SPI-TOF-MS and hyperfast GC-MS.\n\n**Key Results:**\n- 1 Hz effective acquisition rate for real-time compositional monitoring.\n- 200 \u00b5m spatial resolution during axial reactor traversal.\n\n**Limitations:** Requires complementary GC-MS for isomer-level resolution due to nominal mass overlap in direct MS."
   }
 }
